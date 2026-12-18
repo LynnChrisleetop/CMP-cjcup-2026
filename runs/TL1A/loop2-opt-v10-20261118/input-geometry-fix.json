@@ -1,0 +1,6 @@
+{
+  "source": "v8_03 AF2 model4",
+  "problem": "Binder residue55 C to residue56 N distance 1.619 A inherited from unrelaxed prediction, causing all closure samples to fail bond-length validation.",
+  "fix": "Idealize loop internal bond geometry before KIC closure in retry of failed cases; original source retained. Outside backbone displacement and final C-N distances remain mandatory checks.",
+  "changes_to_inference": "None; AF2/OF3 receive sequences and target MSA, never remodeled coordinates."
+}

@@ -1,0 +1,3 @@
+# V12 interface-consensus iteration
+
+Keep v11_07 primary, v11_06 backup, v10_05 parent and older controls unchanged. Diagnose local target-binder PAE/contact consistency on full180 target. Restrict changes to contact-facing positions 1-51, freeze both connecting loops and residues52-80. Use SolubleMPNN across AF2 and OF3 backbones to propose limited one/two-site edits, then independent native AF2-Multimer and OF3 full-target-MSA validation. Rank by paired interface ipSAE/PAE and geometry, not MPNN score or target-only global iPTM. Preserve failures and all intermediate outputs. No official qualification claims.

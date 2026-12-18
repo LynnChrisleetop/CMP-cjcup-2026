@@ -1,0 +1,42 @@
+[
+  {
+    "id": "d20_v10_03",
+    "parent": "d20_v9_02",
+    "sequence": "DEKVKKEIERLEEKIELLEELIEEGLISKQEALELLKDIKKELERIKKKIEEPEAEEEEAKKKIKELEEKIKKLEKKLEE",
+    "mutation": "G53P",
+    "loop_sequence_52_58": "EPEAEEE"
+  },
+  {
+    "id": "d20_v10_04",
+    "parent": "d20_v9_02",
+    "sequence": "DEKVKKEIERLEEKIELLEELIEEGLISKQEALELLKDIKKELERIKKKIEEGPAEEEEAKKKIKELEEKIKKLEKKLEE",
+    "mutation": "E54P",
+    "loop_sequence_52_58": "EGPAEEE"
+  },
+  {
+    "id": "d20_v10_01",
+    "parent": "d20_v8_03",
+    "sequence": "DEKVKKEIERLEEKIELLEELIEEGLISKQEALELLKDIKKELERIKKKIEEPEANKEEAEAKIKELEEKIKKLEKKLEE",
+    "mutation": "G53P",
+    "loop_sequence_52_58": "EPEANKE"
+  },
+  {
+    "id": "d20_v10_02",
+    "parent": "d20_v8_03",
+    "sequence": "DEKVKKEIERLEEKIELLEELIEEGLISKQEALELLKDIKKELERIKKKIEEGPANKEEAEAKIKELEEKIKKLEKKLEE",
+    "mutation": "E54P",
+    "loop_sequence_52_58": "EGPANKE"
+  },
+  {
+    "id": "d20_v10_05",
+    "parent": "d20_v10_04",
+    "sequence": "DEKVKKEIERLEEKIELLEELIEEGLISKQEALELLKDIKKELERIKKKIEEGPPEEEEAKKKIKELEEKIKKLEKKLEE",
+    "mutation": "A55P",
+    "relative_to_v9_02": [
+      "E54P",
+      "A55P"
+    ],
+    "loop_sequence_52_58": "EGPPEEE",
+    "rationale": "OF3 alternate state has A55 phi near -100; OF3/AF2 matching state near -60. Test one additional Pro constraint to favor common state; not assumed beneficial."
+  }
+]

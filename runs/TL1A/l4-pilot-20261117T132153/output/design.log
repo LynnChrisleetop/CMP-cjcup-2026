@@ -1,0 +1,44 @@
+Available GPUs:
+NVIDIA L41: gpu
+┌───────────────────────────────────────────────────────────────────────────────┐
+│                                  PyRosetta-4                                  │
+│               Created in JHU by Sergey Lyskov and PyRosetta Team              │
+│               (C) Copyright Rosetta Commons Member Institutions               │
+│                                                                               │
+│ NOTE: USE OF PyRosetta FOR COMMERCIAL PURPOSES REQUIRES PURCHASE OF A LICENSE │
+│          See LICENSE.PyRosetta.md or email license@uw.edu for details         │
+└───────────────────────────────────────────────────────────────────────────────┘
+PyRosetta-4 2026 [Rosetta PyRosetta4.Release.python310.ubuntu.cxx11thread.serialization 2026.29+releasequarterly.80a0635615099e1b918474a63acba7b1de6fd107 2026-07-14T16:24:11] retrieved from: http://www.pyrosetta.org
+Running binder design for target settings
+Design settings used: advanced
+Filtering designs based on filters
+Starting trajectory: TL1A_l76_s816237
+Stage 1: Test Logits
+2026-11-17 05:26:13.030629: W external/xla/xla/hlo/transforms/simplifiers/hlo_rematerialization.cc:3020] Can't reduce memory use below 17.27GiB (18546167192 bytes) by rematerialization; only reduced to 18.32GiB (19669270916 bytes), down from 19.11GiB (20522829328 bytes) originally
+2026-11-17 05:26:46.313855: W external/xla/xla/tsl/framework/bfc_allocator.cc:497] Allocator (GPU_0_bfc) ran out of memory trying to allocate 19.04GiB (rounded to 20449884672)requested by op 
+2026-11-17 05:26:46.315332: W external/xla/xla/tsl/framework/bfc_allocator.cc:508] *****____________________________________________***************************************************
+E1117 05:26:46.315630  171148 pjrt_stream_executor_client.cc:3085] Execution of replica 0 failed: RESOURCE_EXHAUSTED: Out of memory while trying to allocate 20449884456 bytes.
+jax.errors.SimplifiedTraceback: For simplicity, JAX has removed its internal frames from the traceback of the following exception. Set JAX_TRACEBACK_FILTERING=off to include these.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/reports/bundles/TL1A_shared_20261117/run_bounded_bindcraft.py", line 22, in <module>
+    exec(code,{'__name__':'__main__','__file__':str(entry.resolve()),'_cpu_prep_attempts':0})
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/BindCraft/bindcraft.py", line 113, in <module>
+    trajectory_pdb = os.path.join(design_paths["Trajectory"], design_name + ".pdb")
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/BindCraft/functions/colabdesign_utils.py", line 97, in binder_hallucination
+    af_model.design_logits(iters=50, e_soft=0.9, models=design_models, num_models=1, sample_models=advanced_settings["sample_models"], save_best=True)
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/bindcraft-env/lib/python3.10/site-packages/colabdesign/af/design.py", line 354, in design_logits
+    self.design(iters, **kwargs)
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/bindcraft-env/lib/python3.10/site-packages/colabdesign/af/design.py", line 348, in design
+    self.step(lr_scale=lr_scale, num_recycles=num_recycles,
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/bindcraft-env/lib/python3.10/site-packages/colabdesign/af/design.py", line 214, in step
+    self.run(num_recycles=num_recycles, num_models=num_models, sample_models=sample_models,
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/bindcraft-env/lib/python3.10/site-packages/colabdesign/af/design.py", line 96, in run
+    auxs.append(self._recycle(p, num_recycles=num_recycles, backprop=backprop))
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/bindcraft-env/lib/python3.10/site-packages/colabdesign/af/design.py", line 197, in _recycle
+    aux = self._single(model_params, backprop)
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/bindcraft-env/lib/python3.10/site-packages/colabdesign/af/design.py", line 140, in _single
+    (loss, aux), grad = self._model["grad_fn"](*flags)
+jaxlib.xla_extension.XlaRuntimeError: RESOURCE_EXHAUSTED: Out of memory while trying to allocate 20449884456 bytes.

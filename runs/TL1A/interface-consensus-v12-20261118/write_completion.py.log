@@ -1,0 +1,68 @@
+{
+  "shortlist": {
+    "priority": "d20_v12_02",
+    "backup": "d20_v12_07",
+    "previous_priority_retained": "d20_v11_07",
+    "previous_backup_retained": "d20_v11_06",
+    "additional_controls": [
+      "d20_v10_05",
+      "d20_v8_03",
+      "d20_v9_02",
+      "d20_v10_02",
+      "d20_v10_04"
+    ],
+    "official_qualification": "pending",
+    "experimental_binding": "not_measured",
+    "sequence_family": "same design_2_0 family; not independent epitope diversity",
+    "sequences": {
+      "d20_v12_02": "DEKVKKEIERLEEKIELLEELIEEGLISKQEALELLKDIKKELEKIKKKIEEGPPEREEAKKKIKELEEKIKKLEKKLEE",
+      "d20_v12_07": "DEKVKKEIERLEEKIELLEELIEEGLISKQEALELLKDIKKELEKIKKKIEEGPPEQEEAKKKIKELEEKIKKLEKKLEE"
+    },
+    "representatives": {
+      "d20_v12_02": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/interface-consensus-v12-20261118/representatives/d20_v12_02/sidechain_refined.pdb",
+      "d20_v12_07": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/interface-consensus-v12-20261118/representatives/d20_v12_07/sidechain_refined.pdb"
+    }
+  },
+  "gates": [
+    {
+      "id": "d20_v12_02",
+      "parent": "d20_v11_07",
+      "checks": {
+        "prespecified_initial_OF3_mean_delta": true,
+        "prespecified_each_initial_delta_floor": true,
+        "prespecified_AF2_delta_floor": true,
+        "prespecified_AF2_pLDDT_floor": true,
+        "both_holdout_deltas_positive": true,
+        "preferred_loop_RMSD_below1A": true,
+        "public_novelty_no_alert": true
+      },
+      "internal_computational_gates_passed": true,
+      "holdout_paired_ipSAE_deltas": [
+        0.07156499999999999,
+        0.07656000000000002
+      ],
+      "holdout_mean_delta": 0.0740625,
+      "scope": "Internal engineering evidence only; not official qualification or measured binding"
+    },
+    {
+      "id": "d20_v12_07",
+      "parent": "d20_v11_06",
+      "checks": {
+        "prespecified_initial_OF3_mean_delta": true,
+        "prespecified_each_initial_delta_floor": true,
+        "prespecified_AF2_delta_floor": true,
+        "prespecified_AF2_pLDDT_floor": true,
+        "both_holdout_deltas_positive": true,
+        "preferred_loop_RMSD_below1A": true,
+        "public_novelty_no_alert": true
+      },
+      "internal_computational_gates_passed": true,
+      "holdout_paired_ipSAE_deltas": [
+        0.081588,
+        0.05974099999999999
+      ],
+      "holdout_mean_delta": 0.07066449999999999,
+      "scope": "Internal engineering evidence only; not official qualification or measured binding"
+    }
+  ]
+}

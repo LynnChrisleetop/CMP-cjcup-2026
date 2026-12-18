@@ -1,0 +1,42 @@
+[
+  {
+    "id": "d20_v12_02",
+    "parent": "d20_v11_07",
+    "checks": {
+      "prespecified_initial_OF3_mean_delta": true,
+      "prespecified_each_initial_delta_floor": true,
+      "prespecified_AF2_delta_floor": true,
+      "prespecified_AF2_pLDDT_floor": true,
+      "both_holdout_deltas_positive": true,
+      "preferred_loop_RMSD_below1A": true,
+      "public_novelty_no_alert": true
+    },
+    "internal_computational_gates_passed": true,
+    "holdout_paired_ipSAE_deltas": [
+      0.07156499999999999,
+      0.07656000000000002
+    ],
+    "holdout_mean_delta": 0.0740625,
+    "scope": "Internal engineering evidence only; not official qualification or measured binding"
+  },
+  {
+    "id": "d20_v12_07",
+    "parent": "d20_v11_06",
+    "checks": {
+      "prespecified_initial_OF3_mean_delta": true,
+      "prespecified_each_initial_delta_floor": true,
+      "prespecified_AF2_delta_floor": true,
+      "prespecified_AF2_pLDDT_floor": true,
+      "both_holdout_deltas_positive": true,
+      "preferred_loop_RMSD_below1A": true,
+      "public_novelty_no_alert": true
+    },
+    "internal_computational_gates_passed": true,
+    "holdout_paired_ipSAE_deltas": [
+      0.081588,
+      0.05974099999999999
+    ],
+    "holdout_mean_delta": 0.07066449999999999,
+    "scope": "Internal engineering evidence only; not official qualification or measured binding"
+  }
+]

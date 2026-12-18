@@ -1,0 +1,15 @@
+[
+  {
+    "issue": "PyRosetta MutateResidue string overload requires residue type name",
+    "fix": "Use explicit uppercase three-letter residue names; retain pilot error",
+    "additional_guard": "Only exposed monomer residues (SASA >=20 A2) may be redesigned; preserve core"
+  },
+  {
+    "issue": "2026 PyRosetta interface API now expects DockingPartners, not str",
+    "fix": "Use documented docking_partners_from_string parser; unchanged ABC_D grouping"
+  },
+  {
+    "issue": "Unrelaxed non-interface sidechains inflate separated-repacking energy differences (hundreds of REU)",
+    "fix": "Add whole-complex sequence-preserving sidechain repacking and chi minimization before matched baseline/design; backbone unchanged. Retain first-pass outputs, do not use their energies for candidate selection."
+  }
+]

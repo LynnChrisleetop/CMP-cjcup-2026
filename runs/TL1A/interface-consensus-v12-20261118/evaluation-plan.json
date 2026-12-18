@@ -1,0 +1,34 @@
+{
+  "OF3_all_candidates": {
+    "seeds": [
+      42,
+      43
+    ],
+    "samples": 1,
+    "target_length": 180,
+    "MSA": "same 1024-row full target MSA as V11",
+    "directory": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/of3-interface-consensus-v12-20261118"
+  },
+  "AF2_first_priority": [
+    "d20_v12_05",
+    "d20_v12_06",
+    "d20_v12_01"
+  ],
+  "AF2_models": [
+    1,
+    3
+  ],
+  "AF2_seed": 42,
+  "AF2_recycles": 6,
+  "controls": "unchanged V11 full180 matched seeds/models; immutable prior outputs",
+  "next_gate": "Promote only if OF3 ipSAE and interface PAE improve versus v11_07, with AF2/loop preservation; confirm best on fresh paired seeds44/45 before replacing lead. MPNN preference alone is not a binding result.",
+  "prespecified_internal_screen": {
+    "OF3_ipSAE10_mean_delta_vs_v11_07_min": 0.015,
+    "OF3_each_matched_seed_delta_floor": -0.005,
+    "AF2_ipSAE10_mean_delta_floor": -0.01,
+    "AF2_binder_pLDDT_mean_delta_floor": -1.0,
+    "loop2_geometry": "nonloop-aligned loop2 RMSD to parent representative <=1 A preferred; investigate larger shifts rather than call an interface gain sufficient",
+    "holdout": "fresh paired OF3 seeds44/45 for shortlisted variants and unchanged v11_07/v11_06 before promotion",
+    "scope": "Engineering selection criteria fixed before candidate scores, not official competition qualification thresholds"
+  }
+}

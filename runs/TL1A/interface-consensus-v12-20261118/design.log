@@ -1,0 +1,276 @@
+Traceback (most recent call last):
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/interface-consensus-v12-20261118/prepare_variants.py", line 23, in <module>
+    model.prep_inputs(pdb_filename=source['file'],chain='A,B,C,D',fix_pos=fixed,rm_aa='CPGM')
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/bindcraft-env/lib/python3.10/site-packages/colabdesign/mpnn/model.py", line 78, in prep_inputs
+    self._inputs["bias"][...,aa_order[aa]] -= 1e6
+KeyError: 'CPGM'
+[
+  {
+    "id": "d20_v12_01",
+    "parent": "d20_v11_07",
+    "sequence": "DEKVKKEIERLEEKIELLEELIEEGLISKQEALELLKEIKKELERIKKKIEEGPPEREEAKKKIKELEEKIKKLEKKLEE",
+    "mutations": [
+      "D38E"
+    ],
+    "proposal_evidence": [
+      {
+        "position": 38,
+        "from": "D",
+        "to": "E",
+        "mutation": "D38E",
+        "delta_logit_by_backbone": [
+          1.377787709236145,
+          1.306840419769287,
+          0.9871875047683716
+        ],
+        "mean_delta_logit": 1.2239385445912678,
+        "worst_delta_logit": 0.9871875047683716
+      }
+    ],
+    "mpnn_scores": {
+      "AF2_model_1": {
+        "parent": 0.9855700311048616,
+        "candidate": 0.8805951377623844,
+        "delta_candidate_minus_parent": -0.10497489334247723
+      },
+      "OF3_seed42": {
+        "parent": 1.1529753256603517,
+        "candidate": 1.055717512153112,
+        "delta_candidate_minus_parent": -0.09725781350723972
+      },
+      "OF3_seed43": {
+        "parent": 1.1098833052644017,
+        "candidate": 1.0427080614065327,
+        "delta_candidate_minus_parent": -0.067175243857869
+      }
+    }
+  },
+  {
+    "id": "d20_v12_02",
+    "parent": "d20_v11_07",
+    "sequence": "DEKVKKEIERLEEKIELLEELIEEGLISKQEALELLKDIKKELEKIKKKIEEGPPEREEAKKKIKELEEKIKKLEKKLEE",
+    "mutations": [
+      "R45K"
+    ],
+    "proposal_evidence": [
+      {
+        "position": 45,
+        "from": "R",
+        "to": "K",
+        "mutation": "R45K",
+        "delta_logit_by_backbone": [
+          0.801556408405304,
+          0.8084316253662109,
+          0.7020385265350342
+        ],
+        "mean_delta_logit": 0.770675520102183,
+        "worst_delta_logit": 0.7020385265350342
+      }
+    ],
+    "mpnn_scores": {
+      "AF2_model_1": {
+        "parent": 0.9855700311048616,
+        "candidate": 0.9289444081790125,
+        "delta_candidate_minus_parent": -0.05662562292584916
+      },
+      "OF3_seed42": {
+        "parent": 1.1529753256603517,
+        "candidate": 1.0912285541888485,
+        "delta_candidate_minus_parent": -0.0617467714715032
+      },
+      "OF3_seed43": {
+        "parent": 1.1098833052644017,
+        "candidate": 1.0534370739792978,
+        "delta_candidate_minus_parent": -0.056446231285103954
+      }
+    }
+  },
+  {
+    "id": "d20_v12_03",
+    "parent": "d20_v11_07",
+    "sequence": "DEKVKKEIEKLEEKIELLEELIEEGLISKQEALELLKDIKKELERIKKKIEEGPPEREEAKKKIKELEEKIKKLEKKLEE",
+    "mutations": [
+      "R10K"
+    ],
+    "proposal_evidence": [
+      {
+        "position": 10,
+        "from": "R",
+        "to": "K",
+        "mutation": "R10K",
+        "delta_logit_by_backbone": [
+          0.7892968654632568,
+          1.2310802936553955,
+          0.5696290731430054
+        ],
+        "mean_delta_logit": 0.8633354107538859,
+        "worst_delta_logit": 0.5696290731430054
+      }
+    ],
+    "mpnn_scores": {
+      "AF2_model_1": {
+        "parent": 0.9855700311048616,
+        "candidate": 0.9323310157133102,
+        "delta_candidate_minus_parent": -0.0532390153915514
+      },
+      "OF3_seed42": {
+        "parent": 1.1529753256603517,
+        "candidate": 1.0631385357179777,
+        "delta_candidate_minus_parent": -0.08983678994237398
+      },
+      "OF3_seed43": {
+        "parent": 1.1098833052644017,
+        "candidate": 1.0696280384088763,
+        "delta_candidate_minus_parent": -0.040255266855525385
+      }
+    }
+  },
+  {
+    "id": "d20_v12_04",
+    "parent": "d20_v11_07",
+    "sequence": "DEKVKKEIERLEEKIELLEKLIEEGLISKQEALELLKDIKKELERIKKKIEEGPPEREEAKKKIKELEEKIKKLEKKLEE",
+    "mutations": [
+      "E20K"
+    ],
+    "proposal_evidence": [
+      {
+        "position": 20,
+        "from": "E",
+        "to": "K",
+        "mutation": "E20K",
+        "delta_logit_by_backbone": [
+          0.2880895137786865,
+          1.4440158605575562,
+          1.371358036994934
+        ],
+        "mean_delta_logit": 1.0344878037770588,
+        "worst_delta_logit": 0.2880895137786865
+      }
+    ],
+    "mpnn_scores": {
+      "AF2_model_1": {
+        "parent": 0.9855700311048616,
+        "candidate": 0.9809275445361672,
+        "delta_candidate_minus_parent": -0.004642486568694482
+      },
+      "OF3_seed42": {
+        "parent": 1.1529753256603517,
+        "candidate": 1.060080863293079,
+        "delta_candidate_minus_parent": -0.09289446236727272
+      },
+      "OF3_seed43": {
+        "parent": 1.1098833052644017,
+        "candidate": 1.0270484884321225,
+        "delta_candidate_minus_parent": -0.08283481683227922
+      }
+    }
+  },
+  {
+    "id": "d20_v12_05",
+    "parent": "d20_v11_07",
+    "sequence": "DEKVKKEIERLEEKIELLEELIEEGLISKQEALELLKEIKKELEKIKKKIEEGPPEREEAKKKIKELEEKIKKLEKKLEE",
+    "mutations": [
+      "D38E",
+      "R45K"
+    ],
+    "proposal_evidence": [
+      {
+        "position": 38,
+        "from": "D",
+        "to": "E",
+        "mutation": "D38E",
+        "delta_logit_by_backbone": [
+          1.377787709236145,
+          1.306840419769287,
+          0.9871875047683716
+        ],
+        "mean_delta_logit": 1.2239385445912678,
+        "worst_delta_logit": 0.9871875047683716
+      },
+      {
+        "position": 45,
+        "from": "R",
+        "to": "K",
+        "mutation": "R45K",
+        "delta_logit_by_backbone": [
+          0.801556408405304,
+          0.8084316253662109,
+          0.7020385265350342
+        ],
+        "mean_delta_logit": 0.770675520102183,
+        "worst_delta_logit": 0.7020385265350342
+      }
+    ],
+    "mpnn_scores": {
+      "AF2_model_1": {
+        "parent": 0.9855700311048616,
+        "candidate": 0.8270005485702125,
+        "delta_candidate_minus_parent": -0.1585694825346491
+      },
+      "OF3_seed42": {
+        "parent": 1.1529753256603517,
+        "candidate": 0.9963167519883274,
+        "delta_candidate_minus_parent": -0.1566585736720243
+      },
+      "OF3_seed43": {
+        "parent": 1.1098833052644017,
+        "candidate": 0.9864332072299442,
+        "delta_candidate_minus_parent": -0.1234500980344575
+      }
+    }
+  },
+  {
+    "id": "d20_v12_06",
+    "parent": "d20_v11_07",
+    "sequence": "DEKVKKEIEKLEEKIELLEELIEEGLISKQEALELLKEIKKELERIKKKIEEGPPEREEAKKKIKELEEKIKKLEKKLEE",
+    "mutations": [
+      "D38E",
+      "R10K"
+    ],
+    "proposal_evidence": [
+      {
+        "position": 38,
+        "from": "D",
+        "to": "E",
+        "mutation": "D38E",
+        "delta_logit_by_backbone": [
+          1.377787709236145,
+          1.306840419769287,
+          0.9871875047683716
+        ],
+        "mean_delta_logit": 1.2239385445912678,
+        "worst_delta_logit": 0.9871875047683716
+      },
+      {
+        "position": 10,
+        "from": "R",
+        "to": "K",
+        "mutation": "R10K",
+        "delta_logit_by_backbone": [
+          0.7892968654632568,
+          1.2310802936553955,
+          0.5696290731430054
+        ],
+        "mean_delta_logit": 0.8633354107538859,
+        "worst_delta_logit": 0.5696290731430054
+      }
+    ],
+    "mpnn_scores": {
+      "AF2_model_1": {
+        "parent": 0.9855700311048616,
+        "candidate": 0.8262284712671402,
+        "delta_candidate_minus_parent": -0.15934155983772147
+      },
+      "OF3_seed42": {
+        "parent": 1.1529753256603517,
+        "candidate": 0.9648467008339697,
+        "delta_candidate_minus_parent": -0.18812862482638193
+      },
+      "OF3_seed43": {
+        "parent": 1.1098833052644017,
+        "candidate": 1.0014165081977393,
+        "delta_candidate_minus_parent": -0.1084667970666624
+      }
+    }
+  }
+]

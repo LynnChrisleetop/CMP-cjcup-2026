@@ -1,0 +1,6 @@
+{
+  "stage": "failed",
+  "time": 1795065164.5794568,
+  "error": "set_interface(): incompatible function arguments. The following argument types are supported:\n    1. (self: pyrosetta.rosetta.protocols.analysis.InterfaceAnalyzerMover, interface: pyrosetta.rosetta.core.pose.DockingPartners) -> None\n\nInvoked with: <pyrosetta.rosetta.protocols.analysis.InterfaceAnalyzerMover object at 0x7f110973ff30>, 'ABC_D'",
+  "traceback": "Traceback (most recent call last):\n  File \"/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/interface-beta-v18-20261119/design_interfaces.py\", line 68, in <module>\n    bm=measure(baseline);(out/'parent-metrics.json').write_text(json.dumps(bm,indent=2))\n  File \"/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/interface-beta-v18-20261119/design_interfaces.py\", line 20, in measure\n    iam.set_interface('ABC_D');iam.set_scorefunction(sf)\nTypeError: set_interface(): incompatible function arguments. The following argument types are supported:\n    1. (self: pyrosetta.rosetta.protocols.analysis.InterfaceAnalyzerMover, interface: pyrosetta.rosetta.core.pose.DockingPartners) -> None\n\nInvoked with: <pyrosetta.rosetta.protocols.analysis.InterfaceAnalyzerMover object at 0x7f110973ff30>, 'ABC_D'\n"
+}

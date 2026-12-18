@@ -1,0 +1,14 @@
+{
+  "joint_gate_passed": 0,
+  "objective": "Test whether improved sidechain complementarity without increasing buried area can improve independent binding prediction. This is exploratory and does not satisfy the original joint burial objective.",
+  "criteria": {
+    "dG_improvement_REU": 5,
+    "shape_complementarity_increase": 0.05,
+    "minimum_SC": 0.5,
+    "minimum_burial_fraction_of_parent": 0.9,
+    "unsatisfied_groups": "no increase"
+  },
+  "selected": [
+    "v18_b2_d1"
+  ]
+}

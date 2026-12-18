@@ -1,0 +1,132 @@
+{
+  "stage": "interface_design",
+  "parents_source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/stable-epitope-beta-v17-20261119",
+  "controls": [
+    "d20_v12_02",
+    "d20_v12_07",
+    "alt80_design_3_0"
+  ],
+  "standard_target_MSA_sha256": "5430628b200b8395cfc37cd31f90aa6c0890f4dc4a6fc2f8881f5e8ad9450ab0",
+  "new_epitope_positions": [
+    129,
+    130,
+    221,
+    222,
+    232,
+    233
+  ],
+  "design_protocol": "Preserve parent backbone/core sequence; local rigid-body approach plus interface-only Rosetta design/repacking; paired parent scoring; blind fold and complex validation",
+  "adaptation": {
+    "fixed_pose_designs": 15,
+    "fixed_pose_passed": 0,
+    "new_designs": 24,
+    "changes": "8 local approach/tilt starts per backbone, two cycles of binder-only rigid-body/chi minimization and interface redesign; internal backbone fixed",
+    "extra_gates": [
+      "Rosetta dG <0",
+      "binder CA displacement <=6 A"
+    ]
+  },
+  "sequences": {
+    "v18_b2_d1": "MVITGEVGAVEGNRVILVDAAEPLEVGARYRARFTRADGRPDVEVEATVVAASGLAAVLELAEPVPELVAGDRVELTPIA",
+    "d20_v12_02": "DEKVKKEIERLEEKIELLEELIEEGLISKQEALELLKDIKKELEKIKKKIEEGPPEREEAKKKIKELEEKIKKLEKKLEE",
+    "d20_v12_07": "DEKVKKEIERLEEKIELLEELIEEGLISKQEALELLKDIKKELEKIKKKIEEGPPEQEEAKKKIKELEEKIKKLEKKLEE",
+    "alt80_design_3_0": "EVEELKEEAIRILEQLRERAREAGQPETAAKIEEALKLVKEGRYDEAIEILKKLKFYGPRANAAIRRAIELLEKAKELEE"
+  },
+  "prediction_sequences": {
+    "v18_b2_d1": "MVITGEVGAVEGNRVILVDAAEPLEVGARYRARFTRADGRPDVEVEATVVAASGLAAVLELAEPVPELVAGDRVELTPIA"
+  },
+  "new_candidates": [
+    {
+      "id": "v18_b2_d1",
+      "parent_id": "v17_bb03_c1",
+      "backbone_id": "v17_bb03",
+      "geometry_condition": "stableKN",
+      "sequence": "MVITGEVGAVEGNRVILVDAAEPLEVGARYRARFTRADGRPDVEVEATVVAASGLAAVLELAEPVPELVAGDRVELTPIA",
+      "backbone": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/interface-beta-v18-20261119/docked/v17_bb03/v18_b2_d1.pdb",
+      "context": "interface_Rosetta",
+      "approach_A": 0,
+      "lateral_A": 0,
+      "initial_tilt_degrees": 0,
+      "rigid_body_minimization": true,
+      "mutable_positions": [
+        6,
+        8,
+        9,
+        17,
+        19,
+        21,
+        37,
+        52,
+        53,
+        54,
+        55,
+        56,
+        58,
+        70,
+        71,
+        73
+      ],
+      "mutated_positions": [
+        6,
+        17,
+        21,
+        52,
+        55,
+        58
+      ],
+      "backbone_CA_displacement_A": 0.48595381692877193,
+      "minimum_backbone_distance_A": 3.7325736586889855,
+      "metrics": {
+        "dG_REU": -15.292804911247345,
+        "total_interface_dSASA_A2": 1029.3297158297396,
+        "shape_complementarity": 0.5478464663028717,
+        "delta_unsatisfied_Hbonds": 6.0,
+        "interface_Hbonds": 4.0,
+        "total_score_REU": -962.5815128006612
+      },
+      "parent_metrics": {
+        "dG_REU": -7.519093294848403,
+        "total_interface_dSASA_A2": 1094.866720643862,
+        "shape_complementarity": 0.47624608874320984,
+        "delta_unsatisfied_Hbonds": 9.0,
+        "interface_Hbonds": 5.0,
+        "total_score_REU": -950.153475390711
+      },
+      "GRAVY": 0.3637500000000001,
+      "pI": 4.3553674697875975,
+      "Cys": 0,
+      "NXS_NXT": false,
+      "minimum_glycosite_ND2_A": 8.169687271118164,
+      "minimum_uncertain_loop_CA_A": 43.73694670455049,
+      "interface_gate_pass": false,
+      "rejection_reasons": [
+        "burial improvement <5%"
+      ],
+      "secondary_sidechain_gate_pass": true,
+      "validation_role": "exploratory sidechain improvement; joint burial gate FAILED",
+      "fold_gate_pass": true,
+      "minimum_monomer_pLDDT": 91.56875,
+      "maximum_monomer_RMSD_A": 1.420555870336892
+    }
+  ],
+  "AF2": {
+    "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/af2-interface-beta-v18-20261119",
+    "models": [
+      1,
+      3
+    ],
+    "seed": 42,
+    "recycles": 6
+  },
+  "OF3": {
+    "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/of3-interface-beta-v18-20261119",
+    "seeds": [
+      42,
+      43,
+      44,
+      45
+    ],
+    "backend_revision": "source-sha256:a0f267b02688aeb1e854018d279ae52222a9cf5b99de6b54ed0cb42ca5574e23"
+  },
+  "controls_reused_from": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/independent-beta-v16-20261119"
+}

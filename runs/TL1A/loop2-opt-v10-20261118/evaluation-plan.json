@@ -1,0 +1,66 @@
+{
+  "rationale": "AF2 and OF3 disagree in second-loop turn at Gly53. Test two local proline substitutions on both retained backgrounds; assess actual backbone closure first, then blind sequence-only standard-MSA inference.",
+  "mutated_positions": [
+    53,
+    54
+  ],
+  "length": 80,
+  "target_and_binder_outside_loop_fixed": true,
+  "screen_AF2_models": [
+    1,
+    3
+  ],
+  "seed": 42,
+  "recycles": 6,
+  "templates": false,
+  "OF3_seeds": [
+    42,
+    43
+  ],
+  "controls": {
+    "d20_v8_03": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/af2-standard-msa-v9-20261118/d20_v8_03",
+    "d20_v9_02": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/af2-standard-msa-v9-20261118/d20_v9_02"
+  },
+  "control_reuse": "Previously completed standard native pipeline, identical source MSA, weights and inference settings; no rerun falsely claimed.",
+  "promotion": "Require loop confidence improvement in both matched AF2 models, no loss of interface support or obvious clash/geometry problem, and retained OF3 support; promising candidate receives all 5 AF2 models and extra OF3 seeds.",
+  "hard_limits": "No alteration of target, interface residues or length; no fabricated MSA pairing; do not treat Rosetta scores as affinity.",
+  "full_validation_followup": {
+    "ids": [
+      "d20_v10_02",
+      "d20_v10_04"
+    ],
+    "models": [
+      2,
+      4,
+      5
+    ],
+    "OF3_extra_seeds": [
+      44,
+      45
+    ],
+    "basis": "Both matched AF2 models improved loop and whole-binder confidence and binder-pair iPTM; OF3 retains an interface but with reduced confidence, so complete cross-check before promotion."
+  },
+  "double_proline_followup": {
+    "id": "d20_v10_05",
+    "mutation_from_v10_04": "A55P",
+    "initial_AF2_models": [
+      1,
+      3
+    ],
+    "loop_confidence_both_improved": true,
+    "AF2_OF3_model1_loop_RMSD_A": [
+      0.3223,
+      0.9203
+    ],
+    "further_models": [
+      2,
+      4,
+      5
+    ],
+    "OF3_extra_seeds": [
+      44,
+      45
+    ],
+    "caveat": "OF3 interface confidence decreases modestly; full check is required and no affinity claim is made."
+  }
+}

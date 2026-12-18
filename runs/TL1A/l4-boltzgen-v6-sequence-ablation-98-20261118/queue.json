@@ -1,0 +1,60 @@
+[
+  {
+    "id": "native_generation_98",
+    "sequence": "VQLTQSPASLSKQVGGSATLTCSFSGVDPANLTVSWLSSSGNLPQSSRFTVSKDSAKNTATLTISSLKAEDSGVYYCQALDNSTSKQYVGAGTKLTVS",
+    "method": "BoltzGen raw generated sequence",
+    "source": "outputs/intermediate_designs/design_0.cif"
+  },
+  {
+    "id": "soluble_mpnn_98_t01_0",
+    "sequence": "MTLTQSPSSVTVAEGGSATLTCSFSGADPSNLEVTWLNEEGKLPTSPRFTITVDSSSSTSTLTMTNLKKEDSGTYYCEVLDLSTAKTYVGEGTTLTVE",
+    "method": "SolubleMPNN",
+    "temperature": 0.1,
+    "mpnn_score": 0.7861148368834903,
+    "fixed_binder_cysteines": [
+      22,
+      77
+    ],
+    "target_fixed": true,
+    "source": "outputs/intermediate_designs/design_0.cif"
+  },
+  {
+    "id": "soluble_mpnn_98_t01_1",
+    "sequence": "MTLTQSPSSVTVAEGGTATLTCSFSGADPANLEVTWLDEKGRLPTSPRFTLSVDPAASTSTLTITDAKKEDSGTYYCEVYDKATAKTYTGEGTTLTVV",
+    "method": "SolubleMPNN",
+    "temperature": 0.1,
+    "mpnn_score": 0.7998500821744449,
+    "fixed_binder_cysteines": [
+      22,
+      77
+    ],
+    "target_fixed": true,
+    "source": "outputs/intermediate_designs/design_0.cif"
+  },
+  {
+    "id": "soluble_mpnn_98_t02_0",
+    "sequence": "MTLTQSPSSVTVPEGGTATLTCSFSGADPANLEVSWLDEKGRLPTSPRFTLTVDAAASTSTLTLTDLRREDSGVYYCEVLDLSTAKSYTGEGTELTVE",
+    "method": "SolubleMPNN",
+    "temperature": 0.2,
+    "mpnn_score": 0.7854816517750535,
+    "fixed_binder_cysteines": [
+      22,
+      77
+    ],
+    "target_fixed": true,
+    "source": "outputs/intermediate_designs/design_0.cif"
+  },
+  {
+    "id": "soluble_mpnn_98_t02_1",
+    "sequence": "MTLTQSPSSVTVPVGGSATLTCKFSGADPKNLEVTWLDEKGRLPTSPRFTLTVDEAASTSTLTLSNLRPEDSGTYYCVALDLATSKTYVGEGTKLTVT",
+    "method": "SolubleMPNN",
+    "temperature": 0.2,
+    "mpnn_score": 0.8078257849685037,
+    "fixed_binder_cysteines": [
+      22,
+      77
+    ],
+    "target_fixed": true,
+    "source": "outputs/intermediate_designs/design_0.cif"
+  }
+]

@@ -1,0 +1,70 @@
+[
+  {
+    "id": "d20_v11_01",
+    "parent": "d20_v10_05",
+    "sequence": "DEKVKKEIERLEEKIELLEELIEEGLISKQEALELLKDIKKELERIKKKIEEGPPNKEEAKKKIKELEEKIKKLEKKLEE",
+    "mutations": [
+      "E56N",
+      "E57K"
+    ],
+    "rationale": "Restore v8 loop-exit residues while retaining PP and v9 helix-3 start"
+  },
+  {
+    "id": "d20_v11_02",
+    "parent": "d20_v10_05",
+    "sequence": "DEKVKKEIERLEEKIELLEELIEEGLISKQEALELLKDIKKELERIKKKIEEGPPEEEEAEAKIKELEEKIKKLEKKLEE",
+    "mutations": [
+      "K61E",
+      "K62A"
+    ],
+    "rationale": "Restore v8 helix-3 start while retaining PP and v9 loop exit"
+  },
+  {
+    "id": "d20_v11_03",
+    "parent": "d20_v10_05",
+    "sequence": "DEKVKKEIERLEEKIELLEELIEEGLISKQEALELLKDIKKELERIKKKIEEGPPNKEEAEAKIKELEEKIKKLEKKLEE",
+    "mutations": [
+      "E56N",
+      "E57K",
+      "K61E",
+      "K62A"
+    ],
+    "rationale": "Combined factorial reversal: v8 background with the convergent PP turn"
+  },
+  {
+    "id": "d20_v11_04",
+    "parent": "d20_v10_05",
+    "sequence": "DEKVKKEIERLEEKIELLEELIEEGLISKQEALELLKDIKKELERIKKKIEEGPPNEEEAKKKIKELEEKIKKLEKKLEE",
+    "mutations": [
+      "E56N"
+    ],
+    "rationale": "Split E56N/E57K after combined reversion improved OF3 iPTM but lost cross-engine loop convergence"
+  },
+  {
+    "id": "d20_v11_05",
+    "parent": "d20_v10_05",
+    "sequence": "DEKVKKEIERLEEKIELLEELIEEGLISKQEALELLKDIKKELERIKKKIEEGPPEKEEAKKKIKELEEKIKKLEKKLEE",
+    "mutations": [
+      "E57K"
+    ],
+    "rationale": "Split E56N/E57K after combined reversion improved OF3 iPTM but lost cross-engine loop convergence"
+  },
+  {
+    "id": "d20_v11_06",
+    "parent": "d20_v10_05",
+    "sequence": "DEKVKKEIERLEEKIELLEELIEEGLISKQEALELLKDIKKELERIKKKIEEGPPEQEEAKKKIKELEEKIKKLEKKLEE",
+    "mutations": [
+      "E57Q"
+    ],
+    "rationale": "Position57 follow-up after E57K gains OF3 confidence but fails full 5x6 loop-convergence gates; Q tests neutral isosteric amide, R tests alternative positively charged sidechain"
+  },
+  {
+    "id": "d20_v11_07",
+    "parent": "d20_v10_05",
+    "sequence": "DEKVKKEIERLEEKIELLEELIEEGLISKQEALELLKDIKKELERIKKKIEEGPPEREEAKKKIKELEEKIKKLEKKLEE",
+    "mutations": [
+      "E57R"
+    ],
+    "rationale": "Position57 follow-up after E57K gains OF3 confidence but fails full 5x6 loop-convergence gates; Q tests neutral isosteric amide, R tests alternative positively charged sidechain"
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "stage": "failed",
+  "time": "2026-11-18T09:52:29.006661+00:00",
+  "error": "'CPGM'",
+  "traceback": "Traceback (most recent call last):\n  File \"/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/interface-consensus-v12-20261118/prepare_variants.py\", line 23, in <module>\n    model.prep_inputs(pdb_filename=source['file'],chain='A,B,C,D',fix_pos=fixed,rm_aa='CPGM')\n  File \"/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/bindcraft-env/lib/python3.10/site-packages/colabdesign/mpnn/model.py\", line 78, in prep_inputs\n    self._inputs[\"bias\"][...,aa_order[aa]] -= 1e6\nKeyError: 'CPGM'\n"
+}

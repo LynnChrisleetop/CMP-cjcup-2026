@@ -1,0 +1,55 @@
+[
+  {
+    "id": "bg7_design_2_0",
+    "sequence": "DEKVKKEIERLEEEIELLEELIEEGLISKQEALEQLKDIKHRLERIKKKIEEGEANKEEAEAKIKELEEKIKKLEKKLEE",
+    "source": "outputs/intermediate_designs_inverse_folded/design_2_0.cif",
+    "generated_geometry": {
+      "file": "outputs/intermediate_designs_inverse_folded/design_2_0.cif",
+      "stage": "intermediate_designs_inverse_folded",
+      "binder_chain": "A",
+      "binder_length": 80,
+      "binder_sequence": "DEKVKKEIERLEEEIELLEELIEEGLISKQEALEQLKDIKHRLERIKKKIEEGEANKEEAEAKIKELEEKIKKLEKKLEE",
+      "target_chains": [
+        "B",
+        "C",
+        "D"
+      ],
+      "target_sequences_exact": true,
+      "target_trimer_CA_RMSD_A": 0.0940062291328909,
+      "output_target_to_input_chain": {
+        "B": "A",
+        "C": "B",
+        "D": "C"
+      },
+      "min_interface_CA_A": 4.830705526906903,
+      "interface_CA_pairs_under10A": 180,
+      "min_interface_heavy_atom_A": 2.272120031792152,
+      "heavy_atom_metrics_scope": "nonzero-coordinate atoms only; IFold sidechains may be unmodeled",
+      "binder_zero_coordinate_atoms": 353,
+      "interface_heavy_pairs_under1_5A": 0,
+      "hotspots": [
+        {
+          "output_chain": "B",
+          "index": 71,
+          "residue": "MET",
+          "min_binder_CA_distance_A": 8.325215912491027
+        },
+        {
+          "output_chain": "B",
+          "index": 122,
+          "residue": "PHE",
+          "min_binder_CA_distance_A": 6.879529087677499
+        },
+        {
+          "output_chain": "B",
+          "index": 148,
+          "residue": "LEU",
+          "min_binder_CA_distance_A": 12.041380819385676
+        }
+      ],
+      "qualified": false,
+      "note": "Generated geometry only; requires independent sequence/complex validation."
+    },
+    "qualification": "provisional input only; not a qualified binder"
+  }
+]

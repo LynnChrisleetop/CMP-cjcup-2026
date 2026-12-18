@@ -1,0 +1,33 @@
+[
+  {
+    "id": "bg6_design_0",
+    "sequence": "MQLTQSPASLTVSVGGSATLTCSFSGADPSNLIIDWLRQDGSRLTSDRFSISRDDSKNQSTLTISDLRPEDSGTYYCVAYDLSTSKVYIGQGTKLTVV",
+    "models": [
+      {
+        "model": 1,
+        "metrics": {
+          "plddt": 0.7544699758291245,
+          "ptm": 0.8111976981163025,
+          "i_ptm": 0.17356136441230774,
+          "pae": 0.7929419875144958,
+          "i_pae": 0.9084784388542175
+        },
+        "failed_filters": [
+          "1_pLDDT",
+          "1_i_pTM",
+          "1_i_pAE"
+        ],
+        "elapsed_seconds": 63.52918941527605,
+        "target_length": 492,
+        "binder_length": 98,
+        "pae_unit": "angstrom",
+        "plddt_scale": [
+          0,
+          1
+        ]
+      }
+    ],
+    "AF2_prefilters_pass": false,
+    "accepted_candidate": false
+  }
+]

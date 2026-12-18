@@ -1,0 +1,21 @@
+┌───────────────────────────────────────────────────────────────────────────────┐
+│                                  PyRosetta-4                                  │
+│               Created in JHU by Sergey Lyskov and PyRosetta Team              │
+│               (C) Copyright Rosetta Commons Member Institutions               │
+│                                                                               │
+│ NOTE: USE OF PyRosetta FOR COMMERCIAL PURPOSES REQUIRES PURCHASE OF A LICENSE │
+│          See LICENSE.PyRosetta.md or email license@uw.edu for details         │
+└───────────────────────────────────────────────────────────────────────────────┘
+PyRosetta-4 2026 [Rosetta PyRosetta4.Release.python310.ubuntu.cxx11thread.serialization 2026.29+releasequarterly.80a0635615099e1b918474a63acba7b1de6fd107 2026-07-14T16:24:11] retrieved from: http://www.pyrosetta.org
+
+ERROR:: Exit from: /home/benchmark/rosetta/source/src/core/conformation/Residue.cc line: 202
+Traceback (most recent call last):
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/interface-beta-v18-20261119/design_interfaces.py", line 47, in <module>
+    if p.residue(i).name1()!=aa:R.protocols.simple_moves.MutateResidue(i,aa).apply(p)
+RuntimeError: 
+
+File: /home/benchmark/rosetta/source/src/core/conformation/Residue.cc:202
+[ ERROR ] UtilityExitException
+ERROR: 
+
+

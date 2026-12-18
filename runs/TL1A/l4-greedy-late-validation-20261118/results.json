@@ -1,0 +1,32 @@
+[
+  {
+    "id": "greedy_late_6p50",
+    "sequence": "MKEYREMDAAYNRLHQHIYNMAANSGHEMSDDEEEMEYVLQVRMYNAVFNNGETWTVAAELAIVEYEKWLAD",
+    "models": [
+      {
+        "model": 1,
+        "metrics": {
+          "plddt": 0.84489905834198,
+          "ptm": 0.8390376567840576,
+          "i_ptm": 0.15552061796188354,
+          "pae": 0.8085613250732422,
+          "i_pae": 0.9098642468452454
+        },
+        "failed_filters": [
+          "1_i_pTM",
+          "1_i_pAE"
+        ],
+        "elapsed_seconds": 55.70356836169958,
+        "target_length": 492,
+        "binder_length": 72,
+        "pae_unit": "angstrom",
+        "plddt_scale": [
+          0,
+          1
+        ]
+      }
+    ],
+    "AF2_prefilters_pass": false,
+    "accepted_candidate": false
+  }
+]

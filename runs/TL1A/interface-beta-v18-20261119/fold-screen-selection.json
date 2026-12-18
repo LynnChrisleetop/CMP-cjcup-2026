@@ -1,0 +1,71 @@
+[
+  {
+    "id": "v18_b2_d1",
+    "parent_id": "v17_bb03_c1",
+    "backbone_id": "v17_bb03",
+    "geometry_condition": "stableKN",
+    "sequence": "MVITGEVGAVEGNRVILVDAAEPLEVGARYRARFTRADGRPDVEVEATVVAASGLAAVLELAEPVPELVAGDRVELTPIA",
+    "backbone": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/interface-beta-v18-20261119/docked/v17_bb03/v18_b2_d1.pdb",
+    "context": "interface_Rosetta",
+    "approach_A": 0,
+    "lateral_A": 0,
+    "initial_tilt_degrees": 0,
+    "rigid_body_minimization": true,
+    "mutable_positions": [
+      6,
+      8,
+      9,
+      17,
+      19,
+      21,
+      37,
+      52,
+      53,
+      54,
+      55,
+      56,
+      58,
+      70,
+      71,
+      73
+    ],
+    "mutated_positions": [
+      6,
+      17,
+      21,
+      52,
+      55,
+      58
+    ],
+    "backbone_CA_displacement_A": 0.48595381692877193,
+    "minimum_backbone_distance_A": 3.7325736586889855,
+    "metrics": {
+      "dG_REU": -15.292804911247345,
+      "total_interface_dSASA_A2": 1029.3297158297396,
+      "shape_complementarity": 0.5478464663028717,
+      "delta_unsatisfied_Hbonds": 6.0,
+      "interface_Hbonds": 4.0,
+      "total_score_REU": -962.5815128006612
+    },
+    "parent_metrics": {
+      "dG_REU": -7.519093294848403,
+      "total_interface_dSASA_A2": 1094.866720643862,
+      "shape_complementarity": 0.47624608874320984,
+      "delta_unsatisfied_Hbonds": 9.0,
+      "interface_Hbonds": 5.0,
+      "total_score_REU": -950.153475390711
+    },
+    "GRAVY": 0.3637500000000001,
+    "pI": 4.3553674697875975,
+    "Cys": 0,
+    "NXS_NXT": false,
+    "minimum_glycosite_ND2_A": 8.169687271118164,
+    "minimum_uncertain_loop_CA_A": 43.73694670455049,
+    "interface_gate_pass": false,
+    "rejection_reasons": [
+      "burial improvement <5%"
+    ],
+    "secondary_sidechain_gate_pass": true,
+    "validation_role": "exploratory sidechain improvement; joint burial gate FAILED"
+  }
+]
