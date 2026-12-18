@@ -1,0 +1,211 @@
+{
+  "id": "tl_stability_tail72_k54g",
+  "seed": 123,
+  "profile": "history",
+  "scores": {
+    "A_to_D": 0.20812411496805616,
+    "D_to_A": 0.3031731727827925,
+    "AD_min": 0.20812411496805616,
+    "B_to_D": 0.18127790763044455,
+    "D_to_B": 0.21400903557966608,
+    "BD_min": 0.18127790763044455,
+    "C_to_D": 0.2739524506756218,
+    "D_to_C": 0.42344944331182655,
+    "CD_min": 0.2739524506756218,
+    "best_pair_min": 0.2739524506756218,
+    "worst_pair_min": 0.18127790763044455,
+    "merged_min": 0.2739524506756218
+  },
+  "contact_PAE": {
+    "A_to_D": {
+      "contact_pairs": 0,
+      "below10_on_contacts": 0,
+      "below10_all_pairs": 6992,
+      "all_pairs": 12960,
+      "contact_PAE_median_A": null,
+      "contact_PAE_P90_A": null
+    },
+    "D_to_A": {
+      "contact_pairs": 0,
+      "below10_on_contacts": 0,
+      "below10_all_pairs": 6498,
+      "all_pairs": 12960,
+      "contact_PAE_median_A": null,
+      "contact_PAE_P90_A": null
+    },
+    "B_to_D": {
+      "contact_pairs": 0,
+      "below10_on_contacts": 0,
+      "below10_all_pairs": 5914,
+      "all_pairs": 12960,
+      "contact_PAE_median_A": null,
+      "contact_PAE_P90_A": null
+    },
+    "D_to_B": {
+      "contact_pairs": 0,
+      "below10_on_contacts": 0,
+      "below10_all_pairs": 3314,
+      "all_pairs": 12960,
+      "contact_PAE_median_A": null,
+      "contact_PAE_P90_A": null
+    },
+    "C_to_D": {
+      "contact_pairs": 48,
+      "below10_on_contacts": 48,
+      "below10_all_pairs": 7545,
+      "all_pairs": 12960,
+      "contact_PAE_median_A": 3.3973910808563232,
+      "contact_PAE_P90_A": 5.690812110900879
+    },
+    "D_to_C": {
+      "contact_pairs": 48,
+      "below10_on_contacts": 46,
+      "below10_all_pairs": 8474,
+      "all_pairs": 12960,
+      "contact_PAE_median_A": 4.086434841156006,
+      "contact_PAE_P90_A": 9.273396492004395
+    }
+  },
+  "hydrophobic_SASA_pct": 19.97926772319866,
+  "hard_overlaps": 1,
+  "source": "two-track-tail72-stability-20261127/TL1A/complex/inference/seed123/tl_stability_tail72_k54g",
+  "raw_confidence_sha256": "df59dfabb87fbdaa38654464ef7cba6aab006fe0148d88fc1b26aecd1db523f4",
+  "model_sha256": "6e5bfd4dd18ab0a2850fbf8e07c1cf54aa66c94f668ad801f55b3a3d5f8cee99",
+  "geometry": {
+    "chain_map": "ACB",
+    "reliable": true,
+    "raw_target_chain": "A",
+    "minimum_A": 7.149452073500936,
+    "closest_pair": [
+      "N",
+      "CE1"
+    ],
+    "CB_OH_A": null,
+    "hard_pairs": [
+      [
+        56,
+        "O",
+        "C",
+        51,
+        "O",
+        0.9268344068883533
+      ]
+    ]
+  },
+  "properties": {
+    "total_hydrophobic_pct": 19.942834611649975,
+    "maximum_residue_patch_A2": 694.490116692006,
+    "atom_patch_A2_by_radius": {
+      "4": 147.3306423568698,
+      "5": 452.8605810149686,
+      "6": 771.911934454118
+    }
+  },
+  "paired_tail72_delta": {
+    "best_pair_min": -0.3070232073011583,
+    "worst_pair_min": -0.22616568270427057,
+    "merged_min": -0.3070232073011583
+  },
+  "paired_fixed2_delta": {
+    "best_pair_min": -0.24785397659674513,
+    "worst_pair_min": -0.1821807906104766,
+    "merged_min": -0.24785397659674513
+  },
+  "own_design_pose": {
+    "chain_map": "BCA",
+    "target_rmsd_A": 2.3851374170044934,
+    "binder_rmsd_A": 1.5268789636612226,
+    "jaccard": 0.8545454545454545,
+    "all_maps": [
+      {
+        "chain_map": "ABC",
+        "target_rmsd_A": 2.3814386857643473,
+        "binder_rmsd_A": 62.47964937972112,
+        "jaccard": 0.0
+      },
+      {
+        "chain_map": "ACB",
+        "target_rmsd_A": 22.86766864484064,
+        "binder_rmsd_A": 54.097372672672755,
+        "jaccard": 0.0
+      },
+      {
+        "chain_map": "BAC",
+        "target_rmsd_A": 22.84332016736656,
+        "binder_rmsd_A": 38.20376754482196,
+        "jaccard": 0.0
+      },
+      {
+        "chain_map": "BCA",
+        "target_rmsd_A": 2.3851374170044934,
+        "binder_rmsd_A": 1.5268789636612226,
+        "jaccard": 0.8545454545454545
+      },
+      {
+        "chain_map": "CAB",
+        "target_rmsd_A": 2.3850237565813672,
+        "binder_rmsd_A": 61.39226794799609,
+        "jaccard": 0.0
+      },
+      {
+        "chain_map": "CBA",
+        "target_rmsd_A": 22.82340497411811,
+        "binder_rmsd_A": 56.49065003425042,
+        "jaccard": 0.8545454545454545
+      }
+    ],
+    "passed": true
+  },
+  "matched_parent_pose": {
+    "chain_map": "ABC",
+    "target_rmsd_A": 0.26635554937639255,
+    "binder_rmsd_A": 0.9222207675487702,
+    "jaccard": 0.8490566037735849,
+    "all_maps": [
+      {
+        "chain_map": "ABC",
+        "target_rmsd_A": 0.26635554937639255,
+        "binder_rmsd_A": 0.9222207675487702,
+        "jaccard": 0.8490566037735849
+      },
+      {
+        "chain_map": "ACB",
+        "target_rmsd_A": 22.58526077503138,
+        "binder_rmsd_A": 70.77403482254755,
+        "jaccard": 0.0
+      },
+      {
+        "chain_map": "BAC",
+        "target_rmsd_A": 22.59831027403591,
+        "binder_rmsd_A": 71.17910198870725,
+        "jaccard": 0.8490566037735849
+      },
+      {
+        "chain_map": "BCA",
+        "target_rmsd_A": 0.3689592975923025,
+        "binder_rmsd_A": 61.858677256432294,
+        "jaccard": 0.0
+      },
+      {
+        "chain_map": "CAB",
+        "target_rmsd_A": 0.3662844584297466,
+        "binder_rmsd_A": 62.1177692378902,
+        "jaccard": 0.0
+      },
+      {
+        "chain_map": "CBA",
+        "target_rmsd_A": 22.56626991459898,
+        "binder_rmsd_A": 3.839666612444672,
+        "jaccard": 0.0
+      }
+    ],
+    "passed": true
+  },
+  "holdout_to_screen_pose": null,
+  "focus_gate": true,
+  "raw_gate": false,
+  "passed": false,
+  "summary_path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-tail72-stability-20261127/TL1A/complex/inference/seed123/tl_stability_tail72_k54g/paired-stability-summary.json",
+  "config_sha256": "6723f23b500cb1a220eeb0f078b4b0e82aa82edf892139eb024672dae8b26191",
+  "exit_status": 0
+}

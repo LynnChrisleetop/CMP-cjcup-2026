@@ -1,0 +1,22 @@
+{
+  "id": "tl_stability_tail72_k54q",
+  "seed": 132,
+  "samples": 1,
+  "loops": 20,
+  "sampling_steps": 200,
+  "executed_sampling_steps": 134,
+  "protocol": "history",
+  "msa_sha256": "5430628b200b8395cfc37cd31f90aa6c0890f4dc4a6fc2f8881f5e8ad9450ab0",
+  "target_msa_rows": 1024,
+  "binder_msa": "query only",
+  "templates": false,
+  "ipSAE": {
+    "10": 0.696131,
+    "15": 0.681736
+  },
+  "global_ipTM": 0.8526760935783386,
+  "global_pTM": 0.8537178635597229,
+  "precision": "native trunk, BF16 ESMC",
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "peak_gpu_gib": 18.55998182296753
+}

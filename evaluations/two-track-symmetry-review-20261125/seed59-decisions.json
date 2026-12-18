@@ -1,0 +1,68 @@
+[
+  {
+    "candidate": "tl1a_surface_followup_1",
+    "target": "TL1A",
+    "seed59": 0.5159047373402126,
+    "prior_seed": 56,
+    "seed59_delta": -0.011374585710434815,
+    "prior_delta": 0.02187764509582646,
+    "seed59_hydrophobic_delta_pp": -4.7670620274356885,
+    "prior_hydrophobic_delta_pp": -2.9303736910024334,
+    "cross_seed": {
+      "map": "ABC",
+      "target_core_rmsd_A": 0.9062089716115198,
+      "trimmed_target_rmsd_A": 0.21185700462130083,
+      "binder_pose_rmsd_A": 1.0479142015681202,
+      "contact_jaccard": 0.9016393442622951
+    },
+    "score_pass": false,
+    "property_pass": true,
+    "hard_clashes": 0,
+    "glycan_pass": true,
+    "decision": "candidate_for_draft_review"
+  },
+  {
+    "candidate": "tl1a_surface_expansion_5",
+    "target": "TL1A",
+    "seed59": 0.47314154525404745,
+    "prior_seed": 57,
+    "seed59_delta": -0.05413777779659995,
+    "prior_delta": 0.0011075276349321594,
+    "seed59_hydrophobic_delta_pp": -3.10622142882589,
+    "prior_hydrophobic_delta_pp": -4.849663824316465,
+    "cross_seed": {
+      "map": "ABC",
+      "target_core_rmsd_A": 1.3668802318299884,
+      "trimmed_target_rmsd_A": 0.22022810999362713,
+      "binder_pose_rmsd_A": 2.058518860853212,
+      "contact_jaccard": 0.864406779661017
+    },
+    "score_pass": false,
+    "property_pass": false,
+    "hard_clashes": 0,
+    "decision": "keep_internal"
+  },
+  {
+    "candidate": "il7ra_surface_followup_1",
+    "target": "IL7RA",
+    "seed59": 0.7280505891847207,
+    "prior_seed": 56,
+    "seed59_delta": 0.0031818375348856565,
+    "prior_delta": 0.0015121349093046854,
+    "seed59_hydrophobic_delta_pp": -1.5226917243952833,
+    "prior_hydrophobic_delta_pp": -2.8755835181895897,
+    "cross_seed": {
+      "map": "A",
+      "target_core_rmsd_A": 0.26241907202689446,
+      "trimmed_target_rmsd_A": 0.17486087117114862,
+      "binder_pose_rmsd_A": 0.5119767015234208,
+      "contact_jaccard": 0.9090909090909091
+    },
+    "score_pass": false,
+    "property_pass": true,
+    "hard_clashes": 0,
+    "glycan_pass": true,
+    "C_terminal_to_binder_A": 55.88759231567383,
+    "decision": "candidate_for_draft_review"
+  }
+]

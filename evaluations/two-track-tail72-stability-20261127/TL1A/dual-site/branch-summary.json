@@ -1,0 +1,165 @@
+{
+  "state": {
+    "stage": "complete",
+    "pid": 3698392,
+    "monomer_pass": 1,
+    "ran_seeds": [
+      132
+    ],
+    "prediction_count": 4,
+    "qualified": [],
+    "exit_status": 0
+  },
+  "fresh_monomers": {
+    "tl_stability_tail72_k54q_r30k": {
+      "plddt": 74.4771957397461,
+      "design_CA_RMSD_A": 0.8589385957971865,
+      "passed": true,
+      "prediction_path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-tail72-stability-20261127/TL1A/dual-site/complex/monomer/tl_stability_tail72_k54q_r30k.cif",
+      "schedule_profile": "history"
+    }
+  },
+  "blinded_records": [
+    {
+      "candidate": "tl_stability_tail72_k54q_r30k",
+      "seed": 132,
+      "candidate_ipSAE": 0.6089090101831779,
+      "score_deltas_vs_tail72": {
+        "best_pair_min": -0.026463158723429414,
+        "worst_pair_min": -0.02013036258353451,
+        "merged_min": -0.026463158723429414
+      },
+      "score_deltas_vs_fixed2": {
+        "best_pair_min": 0.09539477025965448,
+        "worst_pair_min": 0.03903441307534128,
+        "merged_min": 0.09539477025965448
+      },
+      "score_deltas_vs_single_K54Q": {
+        "best_pair_min": -0.006698609090851404,
+        "worst_pair_min": -0.007331388933632943,
+        "merged_min": -0.006698609090851404
+      },
+      "geometry": {
+        "chain_map": "BCA",
+        "reliable": false,
+        "raw_target_chain": "C",
+        "minimum_A": 3.074216734344592,
+        "closest_pair": [
+          "NE2",
+          "CB"
+        ],
+        "CB_OH_A": 6.874828338623047,
+        "hard_pairs": [],
+        "residue30_Tyr117_min_A": 2.6850774483068345
+      },
+      "raw_pose": {
+        "chain_map": "BAC",
+        "target_rmsd_A": 3.2702660181300955,
+        "binder_rmsd_A": 61.865636506674385,
+        "jaccard": 0.0,
+        "all_maps": [
+          {
+            "chain_map": "ABC",
+            "target_rmsd_A": 22.97784994920434,
+            "binder_rmsd_A": 23.856970690193734,
+            "jaccard": 0.0
+          },
+          {
+            "chain_map": "ACB",
+            "target_rmsd_A": 3.2727659337906196,
+            "binder_rmsd_A": 62.19331451309821,
+            "jaccard": 0.0
+          },
+          {
+            "chain_map": "BAC",
+            "target_rmsd_A": 3.2702660181300955,
+            "binder_rmsd_A": 61.865636506674385,
+            "jaccard": 0.0
+          },
+          {
+            "chain_map": "BCA",
+            "target_rmsd_A": 22.96425188929239,
+            "binder_rmsd_A": 69.92704560980481,
+            "jaccard": 0.019417475728155338
+          },
+          {
+            "chain_map": "CAB",
+            "target_rmsd_A": 23.001859348781434,
+            "binder_rmsd_A": 4.092126708989778,
+            "jaccard": 0.8421052631578947
+          },
+          {
+            "chain_map": "CBA",
+            "target_rmsd_A": 3.2739334685419683,
+            "binder_rmsd_A": 0.9677456763955884,
+            "jaccard": 0.9090909090909091
+          }
+        ],
+        "passed": false
+      },
+      "paired_parent_pose": {
+        "chain_map": "ABC",
+        "target_rmsd_A": 0.26433184895700246,
+        "binder_rmsd_A": 0.5038335266402959,
+        "jaccard": 0.9615384615384616,
+        "all_maps": [
+          {
+            "chain_map": "ABC",
+            "target_rmsd_A": 0.26433184895700246,
+            "binder_rmsd_A": 0.5038335266402959,
+            "jaccard": 0.9615384615384616
+          },
+          {
+            "chain_map": "ACB",
+            "target_rmsd_A": 23.33462804128823,
+            "binder_rmsd_A": 7.317917118001379,
+            "jaccard": 0.8888888888888888
+          },
+          {
+            "chain_map": "BAC",
+            "target_rmsd_A": 23.268472028875063,
+            "binder_rmsd_A": 72.11236986089843,
+            "jaccard": 0.02
+          },
+          {
+            "chain_map": "BCA",
+            "target_rmsd_A": 0.5642163321224687,
+            "binder_rmsd_A": 62.24751231311324,
+            "jaccard": 0.0
+          },
+          {
+            "chain_map": "CAB",
+            "target_rmsd_A": 0.5630817955401097,
+            "binder_rmsd_A": 62.61579788528411,
+            "jaccard": 0.0
+          },
+          {
+            "chain_map": "CBA",
+            "target_rmsd_A": 23.27818063307078,
+            "binder_rmsd_A": 0.6094008440699313,
+            "jaccard": 0.0
+          }
+        ],
+        "passed": true
+      },
+      "hydrophobic_pp_delta": -0.5530055935549143,
+      "max_residue_patch_delta_A2": -40.090437193118646,
+      "max_atomic_patch_delta_A2_by_radius": {
+        "4": 1.049291946298979,
+        "5": 6.03814108019958,
+        "6": -7.245769296239473
+      },
+      "passed": false
+    }
+  ],
+  "full_predictions": 4,
+  "frozen_candidate_eligibility": [
+    {
+      "candidate": "tl_stability_tail72_k54q_r30k",
+      "status": "complex_failed"
+    }
+  ],
+  "draft_updated": false,
+  "uploaded": false,
+  "submitted": false
+}

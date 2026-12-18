@@ -1,0 +1,46 @@
+{
+  "candidate": "il7_boltz_independent_design_1_0",
+  "native_design": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-tail72-stability-20261127/IL7RA/coordinates/il7_boltz_independent_design_1_0.pdb",
+  "length": 85,
+  "fold": {
+    "plddt": 84.42318725585938,
+    "design_CA_RMSD_A": 0.7100183928628346,
+    "passed": true
+  },
+  "fixed_core_segments": [
+    "D59-63",
+    "D81-85"
+  ],
+  "proof": {
+    "archive1_partial2": {
+      "ca_by_chain": {
+        "A": 219,
+        "D": 85
+      },
+      "fixed_CA_by_output_chain": {
+        "A": 219,
+        "D": 10
+      }
+    },
+    "archive1_partial5": {
+      "ca_by_chain": {
+        "A": 219,
+        "D": 85
+      },
+      "fixed_CA_by_output_chain": {
+        "A": 219,
+        "D": 10
+      }
+    }
+  },
+  "alternate_partial_displacement_A": [
+    2,
+    5
+  ],
+  "full_seed_sets": [
+    129,
+    130,
+    131
+  ],
+  "note": "CPU input proof only; no generator or GPU queued"
+}

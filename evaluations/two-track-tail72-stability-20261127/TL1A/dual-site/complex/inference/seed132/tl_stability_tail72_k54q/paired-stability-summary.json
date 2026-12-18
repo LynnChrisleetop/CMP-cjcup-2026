@@ -1,0 +1,99 @@
+{
+  "id": "tl_stability_tail72_k54q",
+  "seed": 132,
+  "profile": "history",
+  "scores": {
+    "A_to_D": 0.6156076192740293,
+    "D_to_A": 0.696131107305668,
+    "AD_min": 0.6156076192740293,
+    "B_to_D": 0.42960530869309,
+    "D_to_B": 0.49435722116235126,
+    "BD_min": 0.42960530869309,
+    "C_to_D": 0.5055443811640673,
+    "D_to_C": 0.6132254405670691,
+    "CD_min": 0.5055443811640673,
+    "best_pair_min": 0.6156076192740293,
+    "worst_pair_min": 0.42960530869309,
+    "merged_min": 0.6156076192740293
+  },
+  "contact_PAE": {
+    "A_to_D": {
+      "contact_pairs": 48,
+      "below10_on_contacts": 48,
+      "below10_all_pairs": 8253,
+      "all_pairs": 12960,
+      "contact_PAE_median_A": 1.436746597290039,
+      "contact_PAE_P90_A": 1.7831238508224487
+    },
+    "D_to_A": {
+      "contact_pairs": 48,
+      "below10_on_contacts": 48,
+      "below10_all_pairs": 10475,
+      "all_pairs": 12960,
+      "contact_PAE_median_A": 1.7530548572540283,
+      "contact_PAE_P90_A": 2.1992087364196777
+    },
+    "B_to_D": {
+      "contact_pairs": 0,
+      "below10_on_contacts": 0,
+      "below10_all_pairs": 7758,
+      "all_pairs": 12960,
+      "contact_PAE_median_A": null,
+      "contact_PAE_P90_A": null
+    },
+    "D_to_B": {
+      "contact_pairs": 0,
+      "below10_on_contacts": 0,
+      "below10_all_pairs": 9725,
+      "all_pairs": 12960,
+      "contact_PAE_median_A": null,
+      "contact_PAE_P90_A": null
+    },
+    "C_to_D": {
+      "contact_pairs": 3,
+      "below10_on_contacts": 3,
+      "below10_all_pairs": 8159,
+      "all_pairs": 12960,
+      "contact_PAE_median_A": 6.843463897705078,
+      "contact_PAE_P90_A": 7.1459832191467285
+    },
+    "D_to_C": {
+      "contact_pairs": 3,
+      "below10_on_contacts": 3,
+      "below10_all_pairs": 10432,
+      "all_pairs": 12960,
+      "contact_PAE_median_A": 5.13318395614624,
+      "contact_PAE_P90_A": 5.150528430938721
+    }
+  },
+  "hydrophobic_SASA_pct": 20.385176111785313,
+  "hard_overlaps": 0,
+  "source": "two-track-tail72-stability-20261127/TL1A/dual-site/complex/inference/seed132/tl_stability_tail72_k54q",
+  "raw_confidence_sha256": "7ad587213ef7fe7c29c693878b36f3ca53213709d74ae4107cae655fb243f361",
+  "model_sha256": "7f3202080869fad0bec91f43122f47c42bdbdeef9c3fe494feb517dd31002542",
+  "geometry": {
+    "chain_map": "BCA",
+    "reliable": false,
+    "raw_target_chain": "C",
+    "minimum_A": 2.829395363614681,
+    "closest_pair": [
+      "NE2",
+      "CB"
+    ],
+    "CB_OH_A": 6.79130220413208,
+    "hard_pairs": [],
+    "residue30_Tyr117_min_A": 2.323670873172851
+  },
+  "properties": {
+    "total_hydrophobic_pct": 20.141116162572875,
+    "maximum_residue_patch_A2": 704.3659566719962,
+    "atom_patch_A2_by_radius": {
+      "4": 139.5495456724586,
+      "5": 246.35615607214294,
+      "6": 689.5557113587922
+    }
+  },
+  "summary_path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-tail72-stability-20261127/TL1A/dual-site/complex/inference/seed132/tl_stability_tail72_k54q/paired-stability-summary.json",
+  "config_sha256": "b79497bc6252462a1a439ea7a9bbdf5a3d9176d6722819763c730ced3434f2ca",
+  "exit_status": 0
+}

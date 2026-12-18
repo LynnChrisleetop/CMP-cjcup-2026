@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-tail72-stability-20261127/IL7RA/recover.py", line 19, in <module>
+    q=evaluate(e)
+      ^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-tail72-stability-20261127/IL7RA/portfolio_geometry.py", line 131, in evaluate
+    p=prepare_reference(entry)
+      ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-tail72-stability-20261127/IL7RA/portfolio_geometry.py", line 63, in prepare_reference
+    indices=residue_map(official,target)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-20261125/independent/screen.py", line 109, in residue_map
+    assert len(indexes)==len(observed), (len(indexes),len(observed))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: (192, 193)

@@ -1,0 +1,72 @@
+{
+    "diffused_index_map": {},
+    "metrics": {
+        "max_ca_deviation": 0.26394200325012207,
+        "n_chainbreaks": 0,
+        "n_clashing.interresidue_clashes_w_sidechain": 0,
+        "n_clashing.interresidue_clashes_w_backbone": 0,
+        "non_loop_fraction": 0.7466666666666667,
+        "loop_fraction": 0.25333333333333335,
+        "helix_fraction": 0.7466666666666667,
+        "sheet_fraction": 0.0,
+        "num_ss_elements": 4,
+        "radius_of_gyration": 12.05573169698733,
+        "alanine_content": 0.04276315789473684,
+        "glycine_content": 0.029605263157894735,
+        "num_residues": 304,
+        "diffused_com": [
+            -7.545674800872803,
+            -1.747638463973999,
+            -7.987687587738037
+        ],
+        "fixed_com": [
+            -12.86596965789795,
+            -19.06840705871582,
+            16.913190841674805
+        ]
+    },
+    "specification": {
+        "input": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-tail72-stability-20261127/IL7RA/partial-backbone/archive-design1-cb.pdb",
+        "contig": "D1-85,/0,A1-219",
+        "extra": {
+            "example": "archive1_partial5",
+            "task_name": "design_archive1_partial5",
+            "num_tokens_in": 304,
+            "num_residues_in": 304,
+            "num_chains": 2,
+            "num_atoms": 2201,
+            "num_residues": 221,
+            "example_id": "design_archive1_partial5_0"
+        },
+        "select_fixed_atoms": {
+            "A1-219": "ALL",
+            "D59-63": "BKBN",
+            "D81-85": "BKBN"
+        },
+        "select_unfixed_sequence": "D1-85",
+        "select_hotspots": {
+            "A55": "CA",
+            "A57": "CB",
+            "A59": "CB",
+            "A138": "CB",
+            "A139": "CB",
+            "A141": "CB"
+        },
+        "infer_ori_strategy": "hotspots",
+        "partial_t": 5.0
+    },
+    "ckpt_path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/cjcup-toolkit-v14/checkpoints/rfd3_full.ckpt",
+    "seed": 9431,
+    "inference_settings": {
+        "mode": "fast",
+        "execution_path": "legacy",
+        "random_stream": "legacy_global",
+        "pooling": "fp32_mean",
+        "compile_model": false,
+        "compile_cuda_graphs": false,
+        "inference_batch_size": 1,
+        "kernel_backend": "triton",
+        "dense_attention_backend": "vanilla",
+        "inference_cuda_graph": false
+    }
+}

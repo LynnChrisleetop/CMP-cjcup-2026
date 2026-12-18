@@ -1,0 +1,24 @@
+[
+  {
+    "candidate_id": "tl_stability_tail72_k54g",
+    "prediction_scope": "one-residue contrast",
+    "reason": "atom-ablation hypothesis: removing C-beta clears the raw clash at both prior seeds while retaining most reference contacts; low SolubleMPNN support examined via fresh monomer gate",
+    "conditional_probabilities": {
+      "84": 0.005511539988219738,
+      "112": 0.008969977498054504,
+      "119": 0.00599896814674139
+    },
+    "imputed_reference_has_missing_mutated_sidechain": true
+  },
+  {
+    "candidate_id": "tl_stability_tail72_k54q",
+    "prediction_scope": "one-residue contrast",
+    "reason": "top conditional architecture-preserving variant; keeps C-beta but changes terminal local polar interactions without assuming that shortening will remove the clash",
+    "conditional_probabilities": {
+      "84": 0.2027612328529358,
+      "112": 0.21053346991539001,
+      "119": 0.19923195242881775
+    },
+    "imputed_reference_has_missing_mutated_sidechain": true
+  }
+]

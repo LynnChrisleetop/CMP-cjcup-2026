@@ -1,0 +1,202 @@
+{
+  "id": "tl_stability_tail72_k54q",
+  "seed": 123,
+  "profile": "history",
+  "scores": {
+    "A_to_D": 0.4695877669982479,
+    "D_to_A": 0.5582909985100094,
+    "AD_min": 0.4695877669982479,
+    "B_to_D": 0.39092826851899715,
+    "D_to_B": 0.4593760353220298,
+    "BD_min": 0.39092826851899715,
+    "C_to_D": 0.5659478125686328,
+    "D_to_C": 0.6666426979270879,
+    "CD_min": 0.5659478125686328,
+    "best_pair_min": 0.5659478125686328,
+    "worst_pair_min": 0.39092826851899715,
+    "merged_min": 0.5659478125686328
+  },
+  "contact_PAE": {
+    "A_to_D": {
+      "contact_pairs": 2,
+      "below10_on_contacts": 2,
+      "below10_all_pairs": 8143,
+      "all_pairs": 12960,
+      "contact_PAE_median_A": 4.288000106811523,
+      "contact_PAE_P90_A": 6.323819160461426
+    },
+    "D_to_A": {
+      "contact_pairs": 2,
+      "below10_on_contacts": 2,
+      "below10_all_pairs": 10294,
+      "all_pairs": 12960,
+      "contact_PAE_median_A": 3.986539125442505,
+      "contact_PAE_P90_A": 5.042673587799072
+    },
+    "B_to_D": {
+      "contact_pairs": 0,
+      "below10_on_contacts": 0,
+      "below10_all_pairs": 7682,
+      "all_pairs": 12960,
+      "contact_PAE_median_A": null,
+      "contact_PAE_P90_A": null
+    },
+    "D_to_B": {
+      "contact_pairs": 0,
+      "below10_on_contacts": 0,
+      "below10_all_pairs": 9457,
+      "all_pairs": 12960,
+      "contact_PAE_median_A": null,
+      "contact_PAE_P90_A": null
+    },
+    "C_to_D": {
+      "contact_pairs": 51,
+      "below10_on_contacts": 51,
+      "below10_all_pairs": 8223,
+      "all_pairs": 12960,
+      "contact_PAE_median_A": 1.5467058420181274,
+      "contact_PAE_P90_A": 2.0296685695648193
+    },
+    "D_to_C": {
+      "contact_pairs": 51,
+      "below10_on_contacts": 51,
+      "below10_all_pairs": 10535,
+      "all_pairs": 12960,
+      "contact_PAE_median_A": 1.879289150238037,
+      "contact_PAE_P90_A": 2.4006104469299316
+    }
+  },
+  "hydrophobic_SASA_pct": 19.776585094377538,
+  "hard_overlaps": 0,
+  "source": "two-track-tail72-stability-20261127/TL1A/complex/inference/seed123/tl_stability_tail72_k54q",
+  "raw_confidence_sha256": "490ae679294b5f127a9d7c0ae9d5435c41d3f1db32f342d76bbfe64fe9c03267",
+  "model_sha256": "96cbc66062a442e6ccdf26b10205c11300782226ea8cd35e5243edaf9fbd1a74",
+  "geometry": {
+    "chain_map": "ACB",
+    "reliable": true,
+    "raw_target_chain": "A",
+    "minimum_A": 4.871533193416274,
+    "closest_pair": [
+      "NE2",
+      "CB"
+    ],
+    "CB_OH_A": 8.422677040100098,
+    "hard_pairs": []
+  },
+  "properties": {
+    "total_hydrophobic_pct": 19.74183643715847,
+    "maximum_residue_patch_A2": 709.7227255755404,
+    "atom_patch_A2_by_radius": {
+      "4": 125.5933344681513,
+      "5": 362.84264175606813,
+      "6": 801.2116841785578
+    }
+  },
+  "paired_tail72_delta": {
+    "best_pair_min": -0.015027845408147278,
+    "worst_pair_min": -0.016515321815717965,
+    "merged_min": -0.015027845408147278
+  },
+  "paired_fixed2_delta": {
+    "best_pair_min": 0.04414138529626588,
+    "worst_pair_min": 0.027469570278076005,
+    "merged_min": 0.04414138529626588
+  },
+  "own_design_pose": {
+    "chain_map": "BCA",
+    "target_rmsd_A": 2.3897283208528615,
+    "binder_rmsd_A": 0.9579866927084849,
+    "jaccard": 0.8771929824561403,
+    "all_maps": [
+      {
+        "chain_map": "ABC",
+        "target_rmsd_A": 2.3840579172177057,
+        "binder_rmsd_A": 62.012793505715095,
+        "jaccard": 0.0
+      },
+      {
+        "chain_map": "ACB",
+        "target_rmsd_A": 22.84955542437391,
+        "binder_rmsd_A": 57.807015016208105,
+        "jaccard": 0.0
+      },
+      {
+        "chain_map": "BAC",
+        "target_rmsd_A": 22.838600662113766,
+        "binder_rmsd_A": 37.738759677649384,
+        "jaccard": 0.01904761904761905
+      },
+      {
+        "chain_map": "BCA",
+        "target_rmsd_A": 2.3897283208528615,
+        "binder_rmsd_A": 0.9579866927084849,
+        "jaccard": 0.8771929824561403
+      },
+      {
+        "chain_map": "CAB",
+        "target_rmsd_A": 2.3897372226656826,
+        "binder_rmsd_A": 61.55252480226209,
+        "jaccard": 0.0
+      },
+      {
+        "chain_map": "CBA",
+        "target_rmsd_A": 22.815065183194836,
+        "binder_rmsd_A": 53.63280947850181,
+        "jaccard": 0.8135593220338984
+      }
+    ],
+    "passed": true
+  },
+  "matched_parent_pose": {
+    "chain_map": "ABC",
+    "target_rmsd_A": 0.16071461227784037,
+    "binder_rmsd_A": 0.4176675757179604,
+    "jaccard": 0.9433962264150944,
+    "all_maps": [
+      {
+        "chain_map": "ABC",
+        "target_rmsd_A": 0.16071461227784037,
+        "binder_rmsd_A": 0.4176675757179604,
+        "jaccard": 0.9433962264150944
+      },
+      {
+        "chain_map": "ACB",
+        "target_rmsd_A": 22.5705829308807,
+        "binder_rmsd_A": 71.31183912921325,
+        "jaccard": 0.00980392156862745
+      },
+      {
+        "chain_map": "BAC",
+        "target_rmsd_A": 22.591656199180527,
+        "binder_rmsd_A": 70.76175906562935,
+        "jaccard": 0.9074074074074074
+      },
+      {
+        "chain_map": "BCA",
+        "target_rmsd_A": 0.30294119069638414,
+        "binder_rmsd_A": 62.01123730813535,
+        "jaccard": 0.0
+      },
+      {
+        "chain_map": "CAB",
+        "target_rmsd_A": 0.3035337528821519,
+        "binder_rmsd_A": 61.644245324844555,
+        "jaccard": 0.0
+      },
+      {
+        "chain_map": "CBA",
+        "target_rmsd_A": 22.557435322987693,
+        "binder_rmsd_A": 0.43047884581594204,
+        "jaccard": 0.0
+      }
+    ],
+    "passed": true
+  },
+  "holdout_to_screen_pose": null,
+  "focus_gate": true,
+  "raw_gate": true,
+  "passed": true,
+  "summary_path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-tail72-stability-20261127/TL1A/complex/inference/seed123/tl_stability_tail72_k54q/paired-stability-summary.json",
+  "config_sha256": "6723f23b500cb1a220eeb0f078b4b0e82aa82edf892139eb024672dae8b26191",
+  "exit_status": 0
+}

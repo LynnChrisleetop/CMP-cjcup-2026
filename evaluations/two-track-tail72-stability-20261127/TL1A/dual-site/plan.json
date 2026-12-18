@@ -1,0 +1,58 @@
+{
+  "screen_seed": 132,
+  "holdout_seeds": [
+    133,
+    134
+  ],
+  "profile": "history",
+  "nominees": [
+    {
+      "id": "tl_stability_tail72_k54q_r30k",
+      "comparator": "tl_stability_tail72_k54q",
+      "binder_chain": "D",
+      "sequence": "MEERLREAAERLERLAERLEEAGQPETAEKVREAARLAKEGRAEEAIALLKALQFYGPKAVAELQEIIETLG",
+      "sequence_sha256": "0a8517a8c379cdb6cef908d20d9233801b4adaa44ce007d5393129e3f4a3726e",
+      "source": "evaluations/two-track-tail72-stability-20261127/TL1A/dual-site/tl_stability_tail72_k54q_r30k.pdb",
+      "design_reference_sha256": "f035ece407308efba010369c27153ea9646e5f4f5e22b460a1d04ba5d210e0d5"
+    }
+  ],
+  "controls": [
+    "tl_dualmotif69_2_variant1_tail72",
+    "tl_prospective_fixed_2",
+    "tl_stability_tail72_k54q"
+  ],
+  "prior_reference_84": "evaluations/two-track-paired-codesign-20261126/TL1A/history/inference/seed84/tl_dualmotif69_2_variant1_tail72/model.pdb",
+  "prior_reference_84_sha256": "90261ad5d8500ce7110b5417efdf4336e9a858d0dd6392546ac270f3e80df50d",
+  "old_clash_reference_112": "evaluations/two-track-calibration-expansion-20261127/TL1A/archive-complex/inference/seed112/tl_dualmotif69_2_variant1_tail72/model.pdb",
+  "control_always_runs_while_nominee_active": true,
+  "primary_gate": {
+    "max_binder_rmsd_A": 3.0,
+    "minimum_contact_jaccard": 0.6,
+    "max_hard_overlaps": 0,
+    "max_matched_parent_score_loss": 0.02,
+    "raw_focus_min_A": null
+  },
+  "monomer_gate": {
+    "minimum_mean_plddt": 70,
+    "maximum_own_design_ca_rmsd_A": 4
+  },
+  "dimensions": "complete TL1A trimer 3x180, standard target MSA, binder query only, one sample, no template or coordinate initialization",
+  "focus": "Binder residue54 nearest heavy atom to Tyr117 in the equivalent physical protomer, with raw CB/CG distances where present",
+  "property_followup": "Retain isolated hydrophobic exposure, largest patch, N133/N229 and novelty for a separate preflight after blinded review.",
+  "radius_sensitivity_A": [
+    4,
+    5,
+    6
+  ],
+  "near_site_reporting_threshold_A": 2.2,
+  "mechanistic_parent": "tl_stability_tail72_k54q",
+  "mechanistic_parent_sequence": "MEERLREAAERLERLAERLEEAGQPETAERVREAARLAKEGRAEEAIALLKALQFYGPKAVAELQEIIETLG",
+  "matched_score_tolerance_applies_to": [
+    "native_tail72",
+    "Q54"
+  ],
+  "reference_only": true,
+  "geometry": "test immediate local change at R30 next to previously observed NH1 clash paired with Q54 condition",
+  "source_q54_model": "evaluations/two-track-tail72-stability-20261127/TL1A/complex/inference/seed123/tl_stability_tail72_k54q/model.pdb",
+  "source_q54_model_sha256": "96cbc66062a442e6ccdf26b10205c11300782226ea8cd35e5243edaf9fbd1a74"
+}

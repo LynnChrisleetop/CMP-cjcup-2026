@@ -1,0 +1,8 @@
+# Chn1 Chn2  PAE Dist  Type   ipSAE    ipSAE_d0chn ipSAE_d0dom  ipTM_af  ipTM_d0chn     pDockQ     pDockQ2    LIS      n0res  n0chn  n0dom   d0res   d0chn   d0dom  nres1   nres2   dist1   dist2  Model
+# A    D     15   15   asym  0.659782    0.872446    0.861171    -1.000    0.872446      0.0183     0.0073     0.6121      85    304    272    3.31    6.40    6.08    187      85      59      52   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-tail72-stability-20261127/IL7RA/partial-backbone/inference/seed131/il7ra_stable_archive1_partial5_0_1/model
+alias color_A_D, color gray80, all; color magenta, chain  A and resi 18-151+158-210; color orange, chain  D and resi 1-85
+
+# D    A     15   15   asym  0.641029    0.709881    0.702344    -1.000    0.668350      0.0183     0.0073     0.5418     204    304    290    5.32    6.40    6.26     84     206      52      59   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-tail72-stability-20261127/IL7RA/partial-backbone/inference/seed131/il7ra_stable_archive1_partial5_0_1/model
+# A    D     15   15   max   0.659782    0.872446    0.861171    -1.000    0.872446      0.0183     0.0073     0.5769      85    304    272    3.31    6.40    6.08    206      85      59      52   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-tail72-stability-20261127/IL7RA/partial-backbone/inference/seed131/il7ra_stable_archive1_partial5_0_1/model
+alias color_D_A, color gray80, all; color orange, chain  D and resi 2-85; color magenta, chain  A and resi 10-215
+

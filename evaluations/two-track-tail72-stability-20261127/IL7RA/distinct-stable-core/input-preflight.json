@@ -1,0 +1,37 @@
+{
+  "candidate": "il7ra_pf_orient_fixed_design_1_0",
+  "native_design": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-portfolio-20261126/IL7RA/orientation/coordinates/il7ra_pf_orient_fixed_design_1_0.pdb",
+  "length": 83,
+  "fold": {
+    "plddt": 81.86321258544922,
+    "design_CA_RMSD_A": 0.7030808900252252,
+    "passed": true,
+    "prediction_path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-portfolio-20261126/IL7RA/orientation/monomer/il7ra_pf_orient_fixed_design_1_0.cif",
+    "schedule_profile": "paper_schedule"
+  },
+  "fixed_core_segments": [
+    "D33-37",
+    "D76-80"
+  ],
+  "proof": {
+    "distinct83_partial5": {
+      "ca_by_chain": {
+        "A": 219,
+        "D": 83
+      },
+      "fixed_CA_by_output_chain": {
+        "A": 219,
+        "D": 10
+      }
+    }
+  },
+  "alternate_partial_displacement_A": [
+    5
+  ],
+  "full_seed_sets": [
+    135,
+    136,
+    137
+  ],
+  "note": "CPU input proof only; no generator or GPU queued"
+}

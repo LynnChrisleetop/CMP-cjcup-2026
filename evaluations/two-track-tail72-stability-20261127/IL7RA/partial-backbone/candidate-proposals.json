@@ -1,0 +1,62 @@
+[
+  {
+    "candidate_id": "il7ra_stable_archive1_partial2_0_0",
+    "target_id": "IL7RA",
+    "sequence": "MKELVIRALEAVLAYLESQGVDPVEFLEEFIRMLQENPELALDSLRRMLKALGFSEEEIEKIISYIKENPEEVLEILEELKKKYS",
+    "sequence_sha256": "7fd9c168f7de36885df0e388b8ec5ecf4c31d787f3d1aa99af356585482dfa6c",
+    "source": "evaluations/two-track-tail72-stability-20261127/IL7RA/partial-backbone/inverse/archive1_partial2_0/il7ra_stable_archive1_partial2_0_0.pdb",
+    "source_sha256": "435278a54e276aa194a485f3ef494b16eab9dbdf72b81e72e1711871025e50e6",
+    "parent_candidate_id": "il7_boltz_independent_design_1_0",
+    "family": "partial_archived_85",
+    "method": "RFD3 partial diffusion and SolubleMPNN",
+    "generation_config_path": "evaluations/two-track-tail72-stability-20261127/IL7RA/partial-backbone/generation-inputs.json",
+    "generation_config_sha256": "ea23020ccee6fbc254db7224e2e31b312a3571204c19b64449a220d50edded9f",
+    "status": "blind_failed",
+    "reason": "preregistered pose, full complex confidence or geometry gate"
+  },
+  {
+    "candidate_id": "il7ra_stable_archive1_partial2_0_1",
+    "target_id": "IL7RA",
+    "sequence": "MKELVREALEKILNYLSSQGVDPVEVIEELIRMLKENKELALDSLKKMLKSLGFSEEEIEEIIKYIEEHEEEFLEILEELKEKYK",
+    "sequence_sha256": "7294e0e11f8dbea6d9c038c9476f0be0923cca1c9ef6776f598d7a3f68a1905e",
+    "source": "evaluations/two-track-tail72-stability-20261127/IL7RA/partial-backbone/inverse/archive1_partial2_0/il7ra_stable_archive1_partial2_0_1.pdb",
+    "source_sha256": "1e03bd2a01e28191b8d5d4ac06cabefced724df7348bf646779e66d214f0eaa8",
+    "parent_candidate_id": "il7_boltz_independent_design_1_0",
+    "family": "partial_archived_85",
+    "method": "RFD3 partial diffusion and SolubleMPNN",
+    "generation_config_path": "evaluations/two-track-tail72-stability-20261127/IL7RA/partial-backbone/generation-inputs.json",
+    "generation_config_sha256": "ea23020ccee6fbc254db7224e2e31b312a3571204c19b64449a220d50edded9f",
+    "status": "monomer_passed",
+    "reason": "common ESMFold2 monomer gate"
+  },
+  {
+    "candidate_id": "il7ra_stable_archive1_partial5_0_0",
+    "target_id": "IL7RA",
+    "sequence": "TKELLEKSLEAIIEYLKSIDSDVIESLNELIKLFQTNEELFYDILRKLLKSTKFSEEEIEAFLSAVKQNKELFLEILEEKKKKLS",
+    "sequence_sha256": "63c02e4f64258adf44f88be5070e91b2cc130369f91a22b52cc5f13fae5e59f5",
+    "source": "evaluations/two-track-tail72-stability-20261127/IL7RA/partial-backbone/inverse/archive1_partial5_0/il7ra_stable_archive1_partial5_0_0.pdb",
+    "source_sha256": "6ed154353ea403739df9d543aebc278f9733364cd62e6e58f5a2e751ec26b459",
+    "parent_candidate_id": "il7_boltz_independent_design_1_0",
+    "family": "partial_archived_85",
+    "method": "RFD3 partial diffusion and SolubleMPNN",
+    "generation_config_path": "evaluations/two-track-tail72-stability-20261127/IL7RA/partial-backbone/generation-inputs.json",
+    "generation_config_sha256": "ea23020ccee6fbc254db7224e2e31b312a3571204c19b64449a220d50edded9f",
+    "status": "monomer_passed",
+    "reason": "common ESMFold2 monomer gate"
+  },
+  {
+    "candidate_id": "il7ra_stable_archive1_partial5_0_1",
+    "target_id": "IL7RA",
+    "sequence": "MKKLLEEALEKIIEYLKSQDTDVIESLEQLIKLLKENEELFLDILRKLLKATGMSEEEIEAVLKAVKENKELFLEILEKLKEKYK",
+    "sequence_sha256": "e02300166b5a81d9bfae82ea9b50fdf4c2ef6097cf20eb3a2768a155b02324b9",
+    "source": "evaluations/two-track-tail72-stability-20261127/IL7RA/partial-backbone/inverse/archive1_partial5_0/il7ra_stable_archive1_partial5_0_1.pdb",
+    "source_sha256": "fee5ae98a676ffad5556335345d6f47992997f37a5b1d6f7766371ddd0245f9f",
+    "parent_candidate_id": "il7_boltz_independent_design_1_0",
+    "family": "partial_archived_85",
+    "method": "RFD3 partial diffusion and SolubleMPNN",
+    "generation_config_path": "evaluations/two-track-tail72-stability-20261127/IL7RA/partial-backbone/generation-inputs.json",
+    "generation_config_sha256": "ea23020ccee6fbc254db7224e2e31b312a3571204c19b64449a220d50edded9f",
+    "status": "passed_holdouts",
+    "reason": "absolute gate passed; conditional under relative-to-lead 0.05 window; preserve current draft"
+  }
+]

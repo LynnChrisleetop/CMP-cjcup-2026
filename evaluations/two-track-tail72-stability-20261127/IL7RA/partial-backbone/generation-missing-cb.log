@@ -1,0 +1,243 @@
+/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/cjcup-toolkit-v14/modern-reuse-env/lib/python3.12/site-packages/hydra/_internal/config_loader_impl.py:216: UserWarning: provider=hydra.searchpath in main, path=configs is not available.
+  warnings.warn(
+Environment variable CCD_MIRROR_PATH not set. Will not be able to use function requiring this variable. To set it you may:
+  (1) add the line 'export VAR_NAME=path/to/variable' to your .bashrc or .zshrc file
+  (2) set it in your current shell with 'export VAR_NAME=path/to/variable'
+  (3) write it to a .env file in the root of the atomworks.io repository
+Environment variable PDB_MIRROR_PATH not set. Will not be able to use function requiring this variable. To set it you may:
+  (1) add the line 'export VAR_NAME=path/to/variable' to your .bashrc or .zshrc file
+  (2) set it in your current shell with 'export VAR_NAME=path/to/variable'
+  (3) write it to a .env file in the root of the atomworks.io repository
+Seed set to 9431
+14:27:57 INFO rfd3.engine: [rank: 0] Outputs will be written to /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-tail72-stability-20261127/IL7RA/partial-backbone/raw.
+14:27:57 INFO rfd3.engine: [rank: 0] Found 0 existing example IDs in the output directory (0 total).
+Using bfloat16 Automatic Mixed Precision (AMP)
+You are using a CUDA device ('NVIDIA A100-SXM4-80GB') that has Tensor Cores. To properly utilize them, you should set `torch.set_float32_matmul_precision('medium' | 'high')` which will trade-off precision for performance. For more details, read https://pytorch.org/docs/stable/generated/torch.set_float32_matmul_precision.html#torch.set_float32_matmul_precision
+14:28:06 INFO rfd3.engine: [rank: 0] RFD3 inference: mode=fast, policy=auto, kernels=triton, compile_model=False, token_and_atom_cuda_graph=False, low_memory_mode=False
+14:28:06 WARNING atomworks.io: PDB files always build all assemblies; ignoring build_assembly=('1',)
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/cjcup-toolkit-v14/mo │
+│ dern-reuse-env/lib/python3.12/site-packages/rfd3/cli.py:43 in design         │
+│                                                                              │
+│   40 │   │   from rfd3.run_inference import run_inference                    │
+│   41 │   │                                                                   │
+│   42 │   │   with suppress_warnings(is_inference=True):                      │
+│ ❱ 43 │   │   │   run_inference(cfg)                                          │
+│   44                                                                         │
+│   45                                                                         │
+│   46 if __name__ == "__main__":                                              │
+│                                                                              │
+│ /pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/cjcup-toolkit-v14/mo │
+│ dern-reuse-env/lib/python3.12/site-packages/hydra/main.py:83 in              │
+│ decorated_main                                                               │
+│                                                                              │
+│    80 │   │   @functools.wraps(task_function)                                │
+│    81 │   │   def decorated_main(cfg_passthrough: Optional[DictConfig] =     │
+│       None) -> Any:                                                          │
+│    82 │   │   │   if cfg_passthrough is not None:                            │
+│ ❱  83 │   │   │   │   return task_function(cfg_passthrough)                  │
+│    84 │   │   │   else:                                                      │
+│    85 │   │   │   │   args_parser = get_args_parser()                        │
+│    86 │   │   │   │   args = args_parser.parse_args()                        │
+│                                                                              │
+│ /pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/cjcup-toolkit-v14/mo │
+│ dern-reuse-env/lib/python3.12/site-packages/rfd3/run_inference.py:43 in      │
+│ run_inference                                                                │
+│                                                                              │
+│   40 │                                                                       │
+│   41 │   # Run                                                               │
+│   42 │   engine =                                                            │
+│      RFD3InferenceEngine(**RFD3InferenceConfig(**init_cfg_dict))             │
+│ ❱ 43 │   engine.run(**run_params)                                            │
+│   44                                                                         │
+│   45                                                                         │
+│   46 if __name__ == "__main__":                                              │
+│                                                                              │
+│ /pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/cjcup-toolkit-v14/mo │
+│ dern-reuse-env/lib/python3.12/site-packages/rfd3/engine.py:433 in run        │
+│                                                                              │
+│   430 │   │   )                                                              │
+│   431 │   │   # init before                                                  │
+│   432 │   │   self.initialize()                                              │
+│ ❱ 433 │   │   outputs = self._run_multi(design_specifications)               │
+│   434 │   │   return outputs                                                 │
+│   435 │                                                                      │
+│   436 │   def _set_out_dir(self, out_dir: str | PathLike | None):            │
+│                                                                              │
+│ /pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/cjcup-toolkit-v14/mo │
+│ dern-reuse-env/lib/python3.12/site-packages/rfd3/engine.py:470 in _run_multi │
+│                                                                              │
+│   467 │   │   # Evaluate, using `validation_step`                            │
+│   468 │   │   #                                                              │
+│       ====================================================================== │
+│       ========                                                               │
+│   469 │   │   outputs = {}                                                   │
+│ ❱ 470 │   │   for batch_idx, batch in enumerate(loader):                     │
+│   471 │   │   │   pipeline_output = batch[0]                                 │
+│   472 │   │   │   example_id = pipeline_output["example_id"]                 │
+│   473                                                                        │
+│                                                                              │
+│ /pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/cjcup-toolkit-v14/mo │
+│ dern-reuse-env/lib/python3.12/site-packages/lightning/fabric/wrappers.py:326 │
+│  in __iter__                                                                 │
+│                                                                              │
+│   323 │   │   if self._device is None:                                       │
+│   324 │   │   │   yield from iter(self._dataloader)                          │
+│   325 │   │   else:                                                          │
+│ ❱ 326 │   │   │   for item in self._dataloader:                              │
+│   327 │   │   │   │   yield move_data_to_device(item, self._device)          │
+│   328                                                                        │
+│   329                                                                        │
+│                                                                              │
+│ /pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/cjcup-toolkit-v14/mo │
+│ dern-reuse-env/lib/python3.12/site-packages/torch/utils/data/dataloader.py:7 │
+│ 41 in __next__                                                               │
+│                                                                              │
+│    738 │   │   │   if self._sampler_iter is None:                            │
+│    739 │   │   │   │   #                                                     │
+│        TODO(https://github.com/pytorch/pytorch/issues/76750)                 │
+│    740 │   │   │   │   self._reset()  # type: ignore[call-arg]               │
+│ ❱  741 │   │   │   data = self._next_data()                                  │
+│    742 │   │   │   self._num_yielded += 1                                    │
+│    743 │   │   │   if (                                                      │
+│    744 │   │   │   │   self._dataset_kind == _DatasetKind.Iterable           │
+│                                                                              │
+│ /pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/cjcup-toolkit-v14/mo │
+│ dern-reuse-env/lib/python3.12/site-packages/torch/utils/data/dataloader.py:8 │
+│ 01 in _next_data                                                             │
+│                                                                              │
+│    798 │                                                                     │
+│    799 │   def _next_data(self):                                             │
+│    800 │   │   index = self._next_index()  # may raise StopIteration         │
+│ ❱  801 │   │   data = self._dataset_fetcher.fetch(index)  # may raise        │
+│        StopIteration                                                         │
+│    802 │   │   if self._pin_memory:                                          │
+│    803 │   │   │   data = _utils.pin_memory.pin_memory(data,                 │
+│        self._pin_memory_device)                                              │
+│    804 │   │   return data                                                   │
+│                                                                              │
+│ /pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/cjcup-toolkit-v14/mo │
+│ dern-reuse-env/lib/python3.12/site-packages/torch/utils/data/_utils/fetch.py │
+│ :54 in fetch                                                                 │
+│                                                                              │
+│   51 │   │   │   if hasattr(self.dataset, "__getitems__") and                │
+│      self.dataset.__getitems__:                                              │
+│   52 │   │   │   │   data =                                                  │
+│      self.dataset.__getitems__(possibly_batched_index)                       │
+│   53 │   │   │   else:                                                       │
+│ ❱ 54 │   │   │   │   data = [self.dataset[idx] for idx in                    │
+│      possibly_batched_index]                                                 │
+│   55 │   │   else:                                                           │
+│   56 │   │   │   data = self.dataset[possibly_batched_index]                 │
+│   57 │   │   return self.collate_fn(data)                                    │
+│                                                                              │
+│ /pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/cjcup-toolkit-v14/mo │
+│ dern-reuse-env/lib/python3.12/site-packages/rfd3/inference/datasets.py:172   │
+│ in __getitem__                                                               │
+│                                                                              │
+│   169 │   │                                                                  │
+│   170 │   │   # Apply transforms and return                                  │
+│   171 │   │   assert self.transform is not None                              │
+│ ❱ 172 │   │   data = self.transform(data)                                    │
+│   173 │   │   return data                                                    │
+│   174                                                                        │
+│   175                                                                        │
+│                                                                              │
+│ /pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/cjcup-toolkit-v14/mo │
+│ dern-reuse-env/lib/python3.12/site-packages/atomworks/ml/transforms/base.py: │
+│ 344 in __call__                                                              │
+│                                                                              │
+│   341 │   │   transform_history = self._get_transform_history(data)          │
+│   342 │   │                                                                  │
+│   343 │   │   # apply the transformation                                     │
+│ ❱ 344 │   │   data = self.forward(data, *args, **kwargs)                     │
+│   345 │   │   assert isinstance(                                             │
+│   346 │   │   │   data, dict                                                 │
+│   347 │   │   ), f"`forward` method of {self.__class__.__name__} must return │
+│       a dictionary, not {type(data)}."                                       │
+│                                                                              │
+│ /pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/cjcup-toolkit-v14/mo │
+│ dern-reuse-env/lib/python3.12/site-packages/atomworks/ml/transforms/base.py: │
+│ 581 in forward                                                               │
+│                                                                              │
+│   578 │   │   │   │   e.args = (msg,)                                        │
+│   579 │   │   │   │                                                          │
+│   580 │   │   │   │   # Raise the new custom exception with the original     │
+│       traceback                                                              │
+│ ❱ 581 │   │   │   │   raise e.with_traceback(e.__traceback__)  # noqa: B904  │
+│   582 │   │                                                                  │
+│   583 │   │   return data                                                    │
+│   584                                                                        │
+│                                                                              │
+│ /pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/cjcup-toolkit-v14/mo │
+│ dern-reuse-env/lib/python3.12/site-packages/atomworks/ml/transforms/base.py: │
+│ 551 in forward                                                               │
+│                                                                              │
+│   548 │   │   │   │   │   │   break                                          │
+│   549 │   │   │   │   │                                                      │
+│   550 │   │   │   │   │   # ... otherwise apply the transform                │
+│ ❱ 551 │   │   │   │   │   data = transform(                                  │
+│   552 │   │   │   │   │   │   data                                           │
+│   553 │   │   │   │   │   )  # BREAKPOINT: Set debug breakpoint here to step │
+│       through the transforms one-by-one                                      │
+│   554 │   │   │   except KeyboardInterrupt:                                  │
+│                                                                              │
+│ /pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/cjcup-toolkit-v14/mo │
+│ dern-reuse-env/lib/python3.12/site-packages/atomworks/ml/transforms/base.py: │
+│ 344 in __call__                                                              │
+│                                                                              │
+│   341 │   │   transform_history = self._get_transform_history(data)          │
+│   342 │   │                                                                  │
+│   343 │   │   # apply the transformation                                     │
+│ ❱ 344 │   │   data = self.forward(data, *args, **kwargs)                     │
+│   345 │   │   assert isinstance(                                             │
+│   346 │   │   │   data, dict                                                 │
+│   347 │   │   ), f"`forward` method of {self.__class__.__name__} must return │
+│       a dictionary, not {type(data)}."                                       │
+│                                                                              │
+│ /pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/cjcup-toolkit-v14/mo │
+│ dern-reuse-env/lib/python3.12/site-packages/rfd3/transforms/virtual_atoms.py │
+│ :194 in forward                                                              │
+│                                                                              │
+│   191 │   │   n_pad = self.n_atoms_per_token - np.diff(starts)               │
+│   192 │   │   pad_token_idxs = np.flatnonzero(is_paddable & (n_pad > 0))     │
+│   193 │   │   if len(pad_token_idxs) > 0:                                    │
+│ ❱ 194 │   │   │   atom_array_padded = self._insert_virtual_atoms(            │
+│   195 │   │   │   │   atom_array,                                            │
+│   196 │   │   │   │   starts,                                                │
+│   197 │   │   │   │   pad_token_idxs,                                        │
+│                                                                              │
+│ /pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/cjcup-toolkit-v14/mo │
+│ dern-reuse-env/lib/python3.12/site-packages/rfd3/transforms/virtual_atoms.py │
+│ :298 in _insert_virtual_atoms                                                │
+│                                                                              │
+│   295 │   │   │   mask = get_af3_token_representative_masks(                 │
+│   296 │   │   │   │   token, central_atom=self.atom_to_pad_from              │
+│   297 │   │   │   )                                                          │
+│ ❱ 298 │   │   │   assert_single_representative(token)                        │
+│   299 │   │   │   token[mask][0]                                             │
+│   300 │   │   │   raise AssertionError(f"Token {token_idx} has no            │
+│       representative atom")                                                  │
+│   301                                                                        │
+│                                                                              │
+│ /pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/cjcup-toolkit-v14/mo │
+│ dern-reuse-env/lib/python3.12/site-packages/rfd3/transforms/util_transforms. │
+│ py:39 in assert_single_representative                                        │
+│                                                                              │
+│    36 def assert_single_representative(token, central_atom="CB"):            │
+│    37 │   mask = get_af3_token_representative_masks(token,                   │
+│       central_atom=central_atom)                                             │
+│    38 │   assert (                                                           │
+│ ❱  39 │   │   np.sum(mask) == 1                                              │
+│    40 │   ), f"No representative atom (CB) found. mask: {mask}\nToken:       │
+│       {token}"                                                               │
+│    41                                                                        │
+│    42                                                                        │
+╰──────────────────────────────────────────────────────────────────────────────╯
+AssertionError: Transforms failed at stage `PadTokensWithVirtualAtoms`: No 
+representative atom (CB) found. mask: [False False False False]
+Token:     D       1  SER N      N        -6.551   10.065  -12.225
+    D       1  SER CA     C        -7.079   10.028  -13.579
+    D       1  SER C      C        -7.178    8.602  -14.097
+    D       1  SER O      O        -6.676    7.676  -13.471
+Failure occurred for example ID: design_archive1_partial2_0.

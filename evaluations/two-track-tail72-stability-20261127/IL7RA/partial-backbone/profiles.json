@@ -1,0 +1,70 @@
+{
+  "publication": "https://www.biorxiv.org/content/10.64898/2026.06.03.729735v1.full",
+  "official_match": "unverified",
+  "comparison_seed": 59,
+  "screen_seed": 61,
+  "holdout_seeds": [
+    62,
+    63
+  ],
+  "sample_count": 1,
+  "templates": false,
+  "protein_msa": "target only",
+  "runtime_commit": "42fc6babbfe499aeb42beaba232376d4e811bd71",
+  "runtime_source_sha256": {
+    "esm/models/esmfold2/processor.py": "c7a123a0cd7318a273502894b87c3b0c0242abeb5dc91e9fe67ee8460937f29c",
+    "esm/models/esmfold2/model.py": "07cd8fcd4353beac0b4023c5c3fc40e0478d36be1d7d346cf29710806e433222",
+    "esm/models/esmfold2/layers.py": "43e03be86e32e154312b061ac36cf2aa2989a3976c401386afc4473643f82900"
+  },
+  "checkpoint_path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/esmfold2-calibration-20261120/weights-xet",
+  "checkpoint_config_sha256": "72054c1af92f432ac2d8e0628ba08b377d04c6a8679b5128b798dbc7f644ddc8",
+  "checkpoint_index_sha256": "5e1f94eb5cd4b0ff0bfdeae3dbf64be564ba34352fe6ef3a6ee9830f584134b2",
+  "checkpoint_shards": {
+    "model-00001-of-00006.safetensors": 4955672788,
+    "model-00002-of-00006.safetensors": 4971194264,
+    "model-00003-of-00006.safetensors": 4997460576,
+    "model-00004-of-00006.safetensors": 4979069192,
+    "model-00005-of-00006.safetensors": 4934556472,
+    "model-00006-of-00006.safetensors": 1481396616
+  },
+  "sampler": {
+    "sigma_data": 16.0,
+    "power": 7.0,
+    "sigma_max_ratio": 160.0,
+    "sigma_min_ratio": 0.0004,
+    "max_inference_sigma": 256.0,
+    "noise_scale": 1.003,
+    "step_scale": 1.5,
+    "gamma_min": 1.0,
+    "gamma_0": 0.8
+  },
+  "profiles": {
+    "history": {
+      "loops": 20,
+      "schedule_entries": 200,
+      "executed_steps": 134
+    },
+    "paper_schedule": {
+      "loops": 10,
+      "schedule_entries": 100,
+      "executed_steps": 68
+    }
+  },
+  "direct_68_argument_executed_steps": 46,
+  "bridge_ids": {
+    "TL1A": [
+      "tl_prospective_fixed_2",
+      "tl1a_surface_followup_1"
+    ],
+    "IL7RA": [
+      "il7_long_design_7_1",
+      "il7ra_surface_followup_1"
+    ]
+  },
+  "device": "NVIDIA A100-SXM4-80GB",
+  "chunk_size": 32,
+  "msa_column_mask_rate": 0.1,
+  "lm_dropout": 0.3,
+  "historical_effective_steps_basis": "derived from verified pinned source and default cap, no recorded trace in older outputs",
+  "input_choice": "Reuse paired seed 59 on the same OpenFold3 A100."
+}
