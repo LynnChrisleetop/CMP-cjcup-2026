@@ -1,0 +1,78 @@
+[
+  {
+    "id": "tl_contact_retained_t28_k31",
+    "seed46": 0.503996,
+    "gate46": true,
+    "geometry46": {
+      "anchor_RMSD_A": 0.7075063779278705,
+      "anchor_contact_recovery": 0.9423076923076923,
+      "hard_overlap": 0,
+      "N133_ND2_min_A": 8.65934628194824
+    },
+    "seed47": 0.623674,
+    "seed_pair_pose_A": 0.8173996389310175,
+    "contact_jaccard": 0.8688524590163934,
+    "geometry47": {
+      "anchor_RMSD_A": 0.802124531889171,
+      "anchor_contact_recovery": 0.9230769230769231,
+      "hard_overlap": 0,
+      "N133_ND2_min_A": 8.023627699332808
+    },
+    "passed": true,
+    "N133": [
+      {
+        "seed": 46,
+        "clear": true,
+        "distance_A": 8.951453033572848
+      },
+      {
+        "seed": 47,
+        "clear": true,
+        "distance_A": 8.265409731144091
+      }
+    ],
+    "developability": {
+      "GRAVY": -0.7224999999999999,
+      "instability_proxy": 55.04762499999999,
+      "charge_pH7_4": -3.3432836038032683
+    }
+  },
+  {
+    "id": "tl_contact_retained_R60K_E33D",
+    "seed46": 0.530982,
+    "gate46": true,
+    "geometry46": {
+      "anchor_RMSD_A": 0.5131875743124211,
+      "anchor_contact_recovery": 0.9423076923076923,
+      "hard_overlap": 0,
+      "N133_ND2_min_A": 8.49406023177759
+    },
+    "seed47": 0.615258,
+    "seed_pair_pose_A": 0.8572795730954068,
+    "contact_jaccard": 0.8524590163934426,
+    "geometry47": {
+      "anchor_RMSD_A": 0.767933342266266,
+      "anchor_contact_recovery": 0.9230769230769231,
+      "hard_overlap": 0,
+      "N133_ND2_min_A": 7.789865818355008
+    },
+    "passed": true,
+    "N133": [
+      {
+        "seed": 46,
+        "clear": true,
+        "distance_A": 8.619578419854937
+      },
+      {
+        "seed": 47,
+        "clear": true,
+        "distance_A": 7.828122735464442
+      }
+    ],
+    "developability": {
+      "GRAVY": -0.705,
+      "instability_proxy": 54.105124999999994,
+      "charge_pH7_4": -3.3408031293693554
+    }
+  }
+]

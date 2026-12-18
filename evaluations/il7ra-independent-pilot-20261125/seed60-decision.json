@@ -1,0 +1,44 @@
+{
+  "candidate": "il7_boltz_independent_design_3_0",
+  "seed_scores": {
+    "46": {
+      "il7_long_design_7_1": 0.713518,
+      "il7_boltz_independent_design_1_1": 0.160693,
+      "il7_boltz_independent_design_3_0": 0.771608
+    },
+    "60": {
+      "il7_long_design_7_1": 0.720374,
+      "il7_boltz_independent_design_3_0": 0.703092
+    }
+  },
+  "epitope_pose": {
+    "map": "A",
+    "target_core_rmsd_A": 0.3493298262566813,
+    "trimmed_target_rmsd_A": 0.2685237114667936,
+    "binder_pose_rmsd_A": 0.9070031701884843,
+    "contact_jaccard": 0.8974358974358975
+  },
+  "properties": [
+    {
+      "seed": 46,
+      "compatible_glycan_conformers": 5,
+      "min_glycan_distance_A": 19.914174172549842,
+      "C_terminal_to_binder_A": 61.588401794433594,
+      "hydrophobic_SASA_pct": 25.328328571269832,
+      "hydrophobic_SASA_parent_pct": 21.553297700940703,
+      "hard_clashes": 0
+    },
+    {
+      "seed": 60,
+      "compatible_glycan_conformers": 472,
+      "min_glycan_distance_A": 22.243983985078604,
+      "C_terminal_to_binder_A": 63.37826156616211,
+      "hydrophobic_SASA_pct": 25.42133387035782,
+      "hydrophobic_SASA_parent_pct": 21.24290662416002,
+      "hard_clashes": 0
+    }
+  ],
+  "official_novelty": "unverified",
+  "decision": "independent_draft_backup",
+  "replace_primary": false
+}

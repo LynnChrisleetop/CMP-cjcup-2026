@@ -1,0 +1,16 @@
+{
+  "status": "diagnosis_complete_generation_pending",
+  "parents": ["tl_i79t_contact_53A", "tl_solmpnn_a11e_a14r"],
+  "routes": ["fixed_interface", "independent_scaffold_with_interface_geometry_prescreen"],
+  "full_complex_slots_per_route": 2,
+  "controls_do_not_count_against_route_slots": true,
+  "screen_seed": 46,
+  "holdout_seed": 54,
+  "target": "full TL1A trimer; standard 1024-row target MSA",
+  "msa_sha256": "5430628b200b8395cfc37cd31f90aa6c0890f4dc4a6fc2f8881f5e8ad9450ab0",
+  "diffusion_samples": 1,
+  "templates": false,
+  "report": ["both directional scores per chain pair", "best_pair_min", "worst_pair_min", "merged_target_min"],
+  "advance": "compare against both parental controls under the same device and seed; require reproduced interface, N133 glycan compatibility, and developability review",
+  "submit": false
+}
