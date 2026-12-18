@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "id": "2122879827684892672",
+      "created_by": "",
+      "created_by_name": "",
+      "updated_by": "",
+      "updated_by_name": "",
+      "created_at": "2026-11-18T02:29:26.778Z",
+      "updated_at": "2026-11-18T02:29:52.191Z",
+      "training_job_id": "2122848031991672832",
+      "training_job_name": "cjcup-tl1a-surface-v5-84-1118",
+      "run_attempt": 0,
+      "name": "checkpoint-0001",
+      "framework": "custom",
+      "mode": "full",
+      "status": "ready",
+      "artifact_type": "opaque",
+      "source_prefix": "prod/output/training/2122848031991672832/checkpoint-0001/",
+      "storage_path": "prod/checkpoints/training/2122848031991672832/0/checkpoint-0001/raw/",
+      "step": 1,
+      "file_count": 237,
+      "total_size_bytes": 104674422,
+      "resumable": true,
+      "registerable": true,
+      "deployable": false,
+      "adapter": false,
+      "convertible": false,
+      "archive_only": false,
+      "capability_reason": "custom checkpoint restore is delegated to the custom image",
+      "last_discovered_at": "2026-11-18T02:29:51.935Z",
+      "archived_at": "2026-11-18T02:29:52.186Z"
+    }
+  ],
+  "total": 1,
+  "limit": 20,
+  "summary": {
+    "total": 1,
+    "ready": 1,
+    "archiving": 0,
+    "discovered": 0,
+    "failed": 0
+  }
+}
