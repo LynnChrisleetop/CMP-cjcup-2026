@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "job_id": "836864aff7d9",
+  "samples": [
+    {
+      "seed": 201,
+      "sample_id": 1,
+      "mapping": "TL1A_d12_G3/seed_201/TL1A_d12_G3_seed_201_sample_1_mapping.json",
+      "structure": "TL1A_d12_G3/seed_201/TL1A_d12_G3_seed_201_sample_1_model.cif",
+      "confidence": "TL1A_d12_G3/seed_201/TL1A_d12_G3_seed_201_sample_1_confidences.json",
+      "summary": "TL1A_d12_G3/seed_201/TL1A_d12_G3_seed_201_sample_1_confidences_aggregated.json"
+    },
+    {
+      "seed": 202,
+      "sample_id": 1,
+      "mapping": "TL1A_d12_G3/seed_202/TL1A_d12_G3_seed_202_sample_1_mapping.json",
+      "structure": "TL1A_d12_G3/seed_202/TL1A_d12_G3_seed_202_sample_1_model.cif",
+      "confidence": "TL1A_d12_G3/seed_202/TL1A_d12_G3_seed_202_sample_1_confidences.json",
+      "summary": "TL1A_d12_G3/seed_202/TL1A_d12_G3_seed_202_sample_1_confidences_aggregated.json"
+    },
+    {
+      "seed": 203,
+      "sample_id": 1,
+      "mapping": "TL1A_d12_G3/seed_203/TL1A_d12_G3_seed_203_sample_1_mapping.json",
+      "structure": "TL1A_d12_G3/seed_203/TL1A_d12_G3_seed_203_sample_1_model.cif",
+      "confidence": "TL1A_d12_G3/seed_203/TL1A_d12_G3_seed_203_sample_1_confidences.json",
+      "summary": "TL1A_d12_G3/seed_203/TL1A_d12_G3_seed_203_sample_1_confidences_aggregated.json"
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "chains": [
+      {
+        "chain_id": "A",
+        "role": "target",
+        "msa_mode": "precomputed"
+      },
+      {
+        "chain_id": "B",
+        "role": "target",
+        "msa_mode": "precomputed"
+      },
+      {
+        "chain_id": "C",
+        "role": "target",
+        "msa_mode": "precomputed"
+      },
+      {
+        "chain_id": "D",
+        "role": "binder",
+        "msa_mode": "single_sequence"
+      }
+    ],
+    "ligands": []
+  },
+  "output_dir": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/20261128_r03/routeB/verify_d12/results/836864aff7d9"
+}

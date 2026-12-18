@@ -1,0 +1,59 @@
+{
+  "candidate": "tl1a_r03B_pt10_d_12",
+  "parent": "alt80_design_3_0",
+  "contract": "three-chain official 72-251 trimer (180 aa per chain) + binder",
+  "per_seed": [
+    {
+      "group": "G1_repeat",
+      "seed": "101",
+      "binder_iptm": 0.487938,
+      "pae_min": 8.82
+    },
+    {
+      "group": "G2",
+      "seed": "102",
+      "binder_iptm": 0.546082,
+      "pae_min": 7.87
+    },
+    {
+      "group": "G2",
+      "seed": "103",
+      "binder_iptm": 0.492005,
+      "pae_min": 9.19
+    },
+    {
+      "group": "G3",
+      "seed": "201",
+      "binder_iptm": 0.451098,
+      "pae_min": 9.25
+    },
+    {
+      "group": "G3",
+      "seed": "202",
+      "binder_iptm": 0.484129,
+      "pae_min": 8.9
+    },
+    {
+      "group": "G3",
+      "seed": "203",
+      "binder_iptm": 0.563499,
+      "pae_min": 7.5
+    }
+  ],
+  "selection_seeds": {
+    "n": 3,
+    "median": 0.492005,
+    "worst": 0.487938
+  },
+  "holdout_seeds": {
+    "n": 3,
+    "median": 0.484129
+  },
+  "gates": {
+    "G2_median_ge_0.40": true,
+    "G2_worst_ge_0.30": true,
+    "G3_holdout_median_ge_0.40": true
+  },
+  "metric": "OF3 binder chain-pair ipTM and binder PAE. Computational proxy; not the project ipSAE contract.",
+  "promote": true
+}
