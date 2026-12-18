@@ -1,0 +1,8 @@
+# Chn1 Chn2  PAE Dist  Type   ipSAE    ipSAE_d0chn ipSAE_d0dom  ipTM_af  ipTM_d0chn     pDockQ     pDockQ2    LIS      n0res  n0chn  n0dom   d0res   d0chn   d0dom  nres1   nres2   dist1   dist2  Model
+# A    D     10   10   asym  0.029667    0.416037    0.338150    -1.000    0.256375      0.0183     0.0073     0.2190      31    299    207    1.32    6.35    5.35    173      34      18      17   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/IL7RA/shared-face03-variant-review-20261122/interface-review/OF3_seed42_02/OF3_seed45/model
+alias color_A_D, color gray80, all; color magenta, chain  A and resi 19-41+49-68+70-91+93-120+123-151+158-208; color orange, chain  D and resi 9+11-28+30+32-44+47
+
+# D    A     10   10   asym  0.013361    0.350266    0.123697    -1.000    0.176979      0.0183     0.0073     0.1293      26    299     82    1.00    6.35    3.24     54      28      18      12   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/IL7RA/shared-face03-variant-review-20261122/interface-review/OF3_seed42_02/OF3_seed45/model
+# A    D     10   10   max   0.029667    0.416037    0.338150    -1.000    0.256375      0.0183     0.0073     0.1742      31    299    207    1.32    6.35    5.35    173      54      18      18   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/IL7RA/shared-face03-variant-review-20261122/interface-review/OF3_seed42_02/OF3_seed45/model
+alias color_D_A, color gray80, all; color orange, chain  D and resi 4-57; color magenta, chain  A and resi 23-28+33-36+56-58+79-83+103-104+106-108+138-140+192-193
+
