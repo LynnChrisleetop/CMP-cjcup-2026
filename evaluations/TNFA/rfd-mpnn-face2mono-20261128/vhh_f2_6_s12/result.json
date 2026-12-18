@@ -1,0 +1,46 @@
+{
+  "id": "vhh_f2_6_s12",
+  "length": 120,
+  "sequence_sha256": "cc5bde5879c07fa7293df624571f291bd0d275cb6eabcf80c1211f4baab89f1e",
+  "target_copies": 1,
+  "target_chains": [
+    "A"
+  ],
+  "binder_chain": "B",
+  "seed": 42,
+  "samples": 1,
+  "loops": 20,
+  "sampling_steps": 200,
+  "templates": false,
+  "target_msa_rows": 202,
+  "msa_sha256": "91ba642352a8b89cd0638d10de0475d06773e9ddaf6aed3bd65b237d4a2737ff",
+  "binder_msa": "query only",
+  "ipSAE": {
+    "10": 0.0,
+    "15": 0.004479
+  },
+  "ipSAE_pairs": {
+    "10": [
+      {
+        "chain1": "A",
+        "chain2": "B",
+        "ipSAE": 0.0
+      }
+    ],
+    "15": [
+      {
+        "chain1": "A",
+        "chain2": "B",
+        "ipSAE": 0.004479
+      }
+    ]
+  },
+  "global_ipTM": 0.17900244891643524,
+  "global_pTM": 0.5731201171875,
+  "peak_gpu_gib": 13.821790218353271,
+  "gpu": "NVIDIA L4",
+  "seconds": 71.7,
+  "status": "complete",
+  "score_kind": "computational_proxy",
+  "official_alignment": "documented protocol reproduced; weights/seed/ipSAE params unconfirmed"
+}
