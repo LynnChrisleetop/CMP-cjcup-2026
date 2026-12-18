@@ -1,0 +1,43 @@
+{
+  "native_design_algorithm": "BindCraft native 3stage, 12 logits + 10 temporary + 4 hard iterations",
+  "generation_seeds": [
+    27311,
+    27329,
+    27361,
+    27371
+  ],
+  "generation_trajectories_per_arm": 2,
+  "length": 65,
+  "max_footprint_jaccard_with_old_or_between_routes": 0.2,
+  "max_approach_cosine_with_old_or_between_routes": 0.9,
+  "geometry": {
+    "min_anchor_residues": 3,
+    "min_anchor_groups": 2,
+    "min_binder_backbone_contact_residues": 4,
+    "min_binder_backbone_buried_A2": 80,
+    "min_heavy_atom_distance_A": 1.5,
+    "min_n151_resolved_clearance_A": 2,
+    "min_n182_compatible_conformations": 3,
+    "min_n182_compatible_fraction": 0.5,
+    "min_C_tail_endpoint_A": 12
+  },
+  "blind": {
+    "screen_seed": 86,
+    "holdout_seeds": [
+      87,
+      88
+    ],
+    "max_nominees": 2,
+    "protocol": "paper_schedule",
+    "min_ipSAE_min": 0.55,
+    "max_gap_vs_paired_7_1": 0.05,
+    "max_RMSD_A": 3,
+    "min_contact_jaccard": 0.6
+  },
+  "generation_checkpoint": "AF2 Multimer v3 model_1 for 22 soft stages; native stage-3 explicitly uses models 1\u20135 for the 4 hard steps. Local weight hashes in BindCraft-WEIGHT-SHA256SUMS. Best-output model count is checked separately.",
+  "monomer": {
+    "seed": 75,
+    "min_pLDDT": 70,
+    "max_design_CA_RMSD_A": 4
+  }
+}

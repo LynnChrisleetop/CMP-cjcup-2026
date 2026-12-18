@@ -1,0 +1,164 @@
+{
+  "mode": "independent model diagnostic only",
+  "protocol": {
+    "candidates": [
+      "tl_prospective_fixed_2",
+      "tl_fixed2_next_a53e"
+    ],
+    "reference": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-symmetry-review-20261125/TL1A/refold/seed59/tl_prospective_fixed_2/model.pdb",
+    "seed": 64,
+    "model": "Boltz-2 offline structural diagnostic",
+    "protocol": "no templates; target-only MSA; one sample; no affinity"
+  },
+  "observations": [
+    {
+      "candidate": "tl_prospective_fixed_2",
+      "source": "evaluations/two-track-motif-epitope-20261125/orthogonal/results/boltz_results_inputs/predictions/tl_prospective_fixed_2/tl_prospective_fixed_2_model_0.pdb",
+      "pose_to_control_template": {
+        "chain_map": "ABC",
+        "target_rmsd_A": 1.5843352240638455,
+        "binder_rmsd_A": 16.690787009014738,
+        "jaccard": 0.039603960396039604,
+        "all_maps": [
+          {
+            "chain_map": "ABC",
+            "target_rmsd_A": 1.5843352240638455,
+            "binder_rmsd_A": 16.690787009014738,
+            "jaccard": 0.039603960396039604
+          },
+          {
+            "chain_map": "ACB",
+            "target_rmsd_A": 22.768645447575256,
+            "binder_rmsd_A": 43.015632501921104,
+            "jaccard": 0.039603960396039604
+          },
+          {
+            "chain_map": "BAC",
+            "target_rmsd_A": 22.78446633112476,
+            "binder_rmsd_A": 43.64161059661312,
+            "jaccard": 0.0
+          },
+          {
+            "chain_map": "BCA",
+            "target_rmsd_A": 1.582231215889353,
+            "binder_rmsd_A": 65.46231173060829,
+            "jaccard": 0.0
+          },
+          {
+            "chain_map": "CAB",
+            "target_rmsd_A": 1.579277742398523,
+            "binder_rmsd_A": 61.59408559509294,
+            "jaccard": 0.0
+          },
+          {
+            "chain_map": "CBA",
+            "target_rmsd_A": 22.789756615188885,
+            "binder_rmsd_A": 71.8406294990487,
+            "jaccard": 0.0
+          }
+        ],
+        "passed": false
+      },
+      "hard_overlaps": [
+        {
+          "binder_res": 31,
+          "binder_atom": "NH1",
+          "target_chain": "A",
+          "target_res": 51,
+          "target_atom": "OE2",
+          "distance_A": 1.417762718696742
+        }
+      ],
+      "specific_pair_all_chains": [
+        {
+          "chain": "A",
+          "Lys55_CB_Tyr117_OH_A": 42.4138069152832
+        },
+        {
+          "chain": "B",
+          "Lys55_CB_Tyr117_OH_A": 51.32274627685547
+        },
+        {
+          "chain": "C",
+          "Lys55_CB_Tyr117_OH_A": 10.885222434997559
+        }
+      ],
+      "boltz_confidence": {
+        "ptm": 0.95870441198349,
+        "iptm": 0.9549963474273682,
+        "protein_iptm": 0.9549963474273682,
+        "complex_plddt": 0.8330885171890259
+      }
+    },
+    {
+      "candidate": "tl_fixed2_next_a53e",
+      "source": "evaluations/two-track-motif-epitope-20261125/orthogonal/results/boltz_results_inputs/predictions/tl_fixed2_next_a53e/tl_fixed2_next_a53e_model_0.pdb",
+      "pose_to_control_template": {
+        "chain_map": "CAB",
+        "target_rmsd_A": 2.6271965292934385,
+        "binder_rmsd_A": 2.9608657560775895,
+        "jaccard": 0.6875,
+        "all_maps": [
+          {
+            "chain_map": "ABC",
+            "target_rmsd_A": 2.633973108017138,
+            "binder_rmsd_A": 64.7840334424929,
+            "jaccard": 0.0
+          },
+          {
+            "chain_map": "ACB",
+            "target_rmsd_A": 22.96269552785585,
+            "binder_rmsd_A": 74.3101043738961,
+            "jaccard": 0.0
+          },
+          {
+            "chain_map": "BAC",
+            "target_rmsd_A": 22.97185464327505,
+            "binder_rmsd_A": 28.871318910970096,
+            "jaccard": 0.6363636363636364
+          },
+          {
+            "chain_map": "BCA",
+            "target_rmsd_A": 2.6305232630864817,
+            "binder_rmsd_A": 64.17231925311081,
+            "jaccard": 0.0
+          },
+          {
+            "chain_map": "CAB",
+            "target_rmsd_A": 2.6271965292934385,
+            "binder_rmsd_A": 2.9608657560775895,
+            "jaccard": 0.6875
+          },
+          {
+            "chain_map": "CBA",
+            "target_rmsd_A": 22.984011390489485,
+            "binder_rmsd_A": 33.50167632235509,
+            "jaccard": 0.018867924528301886
+          }
+        ],
+        "passed": true
+      },
+      "hard_overlaps": [],
+      "specific_pair_all_chains": [
+        {
+          "chain": "A",
+          "Lys55_CB_Tyr117_OH_A": 6.735034942626953
+        },
+        {
+          "chain": "B",
+          "Lys55_CB_Tyr117_OH_A": 43.27449035644531
+        },
+        {
+          "chain": "C",
+          "Lys55_CB_Tyr117_OH_A": 44.98817825317383
+        }
+      ],
+      "boltz_confidence": {
+        "ptm": 0.9267367720603943,
+        "iptm": 0.9197752475738525,
+        "protein_iptm": 0.9197752475738525,
+        "complex_plddt": 0.8341739773750305
+      }
+    }
+  ]
+}

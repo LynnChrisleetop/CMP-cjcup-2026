@@ -1,0 +1,857 @@
+{
+  "scope": "Monomer predictions at seed64. Motif self-alignment measures local conformation; global alignment measures placement. Neither reports binding.",
+  "rows": [
+    {
+      "id": "tl_motif53_61_early_1",
+      "monomer_stage_passed": false,
+      "all_residues_plddt": 60.0932731628418,
+      "motif_CA_plddt_mean": 53.60666666666666,
+      "nonmotif_CA_plddt_mean": 60.91577464788732,
+      "global_CA_RMSD_A": 3.738419713049831,
+      "motif_CA_RMSD_on_global_alignment_A": 3.7270028036790155,
+      "motif_CA_RMSD_on_own_alignment_A": 2.0972597912070987,
+      "motif_internal_CA_distance_RMSE_A": 2.0441362787094426,
+      "nonmotif_CA_RMSD_after_motif_alignment_A": 5.89194875316719,
+      "motif_positions": [
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56
+      ],
+      "source_refold_sha256": "b17545d566751172b9ca4672cdccc04052d33ea25c603f873735cfc90229564b",
+      "per_residue_CA": [
+        {
+          "position": 1,
+          "global_alignment_deviation_A": 2.669135968765738,
+          "plddt": 59.74
+        },
+        {
+          "position": 2,
+          "global_alignment_deviation_A": 2.4032828462954994,
+          "plddt": 62.4
+        },
+        {
+          "position": 3,
+          "global_alignment_deviation_A": 2.2123475492435585,
+          "plddt": 65.15
+        },
+        {
+          "position": 4,
+          "global_alignment_deviation_A": 3.0657118292108256,
+          "plddt": 62.47
+        },
+        {
+          "position": 5,
+          "global_alignment_deviation_A": 3.4143490446438793,
+          "plddt": 64.31
+        },
+        {
+          "position": 6,
+          "global_alignment_deviation_A": 4.343280205728913,
+          "plddt": 61.73
+        },
+        {
+          "position": 7,
+          "global_alignment_deviation_A": 4.189568547576144,
+          "plddt": 67.59
+        },
+        {
+          "position": 8,
+          "global_alignment_deviation_A": 3.409260380620978,
+          "plddt": 67.1
+        },
+        {
+          "position": 9,
+          "global_alignment_deviation_A": 3.6095881438196193,
+          "plddt": 64.26
+        },
+        {
+          "position": 10,
+          "global_alignment_deviation_A": 3.3856542306267916,
+          "plddt": 63.64
+        },
+        {
+          "position": 11,
+          "global_alignment_deviation_A": 2.3034252976705547,
+          "plddt": 71.01
+        },
+        {
+          "position": 12,
+          "global_alignment_deviation_A": 2.1880457497419488,
+          "plddt": 68.79
+        },
+        {
+          "position": 13,
+          "global_alignment_deviation_A": 2.9636463700833273,
+          "plddt": 63.14
+        },
+        {
+          "position": 14,
+          "global_alignment_deviation_A": 2.2305674793920196,
+          "plddt": 65.79
+        },
+        {
+          "position": 15,
+          "global_alignment_deviation_A": 1.2210346938689238,
+          "plddt": 73.23
+        },
+        {
+          "position": 16,
+          "global_alignment_deviation_A": 2.5621582388078554,
+          "plddt": 67.42
+        },
+        {
+          "position": 17,
+          "global_alignment_deviation_A": 2.8061457596850268,
+          "plddt": 63.15
+        },
+        {
+          "position": 18,
+          "global_alignment_deviation_A": 1.6955361890670917,
+          "plddt": 66.76
+        },
+        {
+          "position": 19,
+          "global_alignment_deviation_A": 2.4988941122726107,
+          "plddt": 67.21
+        },
+        {
+          "position": 20,
+          "global_alignment_deviation_A": 3.7339332437758666,
+          "plddt": 66.54
+        },
+        {
+          "position": 21,
+          "global_alignment_deviation_A": 3.4185571339173917,
+          "plddt": 58.94
+        },
+        {
+          "position": 22,
+          "global_alignment_deviation_A": 3.523849877023617,
+          "plddt": 65.34
+        },
+        {
+          "position": 23,
+          "global_alignment_deviation_A": 2.326012859483637,
+          "plddt": 64.61
+        },
+        {
+          "position": 24,
+          "global_alignment_deviation_A": 2.6120580836433946,
+          "plddt": 64.18
+        },
+        {
+          "position": 25,
+          "global_alignment_deviation_A": 1.6347493196618292,
+          "plddt": 71.26
+        },
+        {
+          "position": 26,
+          "global_alignment_deviation_A": 2.2936015117492357,
+          "plddt": 68.62
+        },
+        {
+          "position": 27,
+          "global_alignment_deviation_A": 1.5826618568100141,
+          "plddt": 74.71
+        },
+        {
+          "position": 28,
+          "global_alignment_deviation_A": 0.8282465120683694,
+          "plddt": 72.81
+        },
+        {
+          "position": 29,
+          "global_alignment_deviation_A": 1.644117172058473,
+          "plddt": 68.75
+        },
+        {
+          "position": 30,
+          "global_alignment_deviation_A": 2.5404604928311434,
+          "plddt": 66.69
+        },
+        {
+          "position": 31,
+          "global_alignment_deviation_A": 3.0800089116128677,
+          "plddt": 66.42
+        },
+        {
+          "position": 32,
+          "global_alignment_deviation_A": 2.515797765833613,
+          "plddt": 70.91
+        },
+        {
+          "position": 33,
+          "global_alignment_deviation_A": 1.325622441708678,
+          "plddt": 67.33
+        },
+        {
+          "position": 34,
+          "global_alignment_deviation_A": 1.7201439346804734,
+          "plddt": 72.01
+        },
+        {
+          "position": 35,
+          "global_alignment_deviation_A": 1.5206362232114496,
+          "plddt": 66.85
+        },
+        {
+          "position": 36,
+          "global_alignment_deviation_A": 2.8945246451251583,
+          "plddt": 66.52
+        },
+        {
+          "position": 37,
+          "global_alignment_deviation_A": 1.6719853387003143,
+          "plddt": 62.96
+        },
+        {
+          "position": 38,
+          "global_alignment_deviation_A": 1.9806035446415744,
+          "plddt": 58.32
+        },
+        {
+          "position": 39,
+          "global_alignment_deviation_A": 1.9343718474114688,
+          "plddt": 57.67
+        },
+        {
+          "position": 40,
+          "global_alignment_deviation_A": 1.911436875233672,
+          "plddt": 58.55
+        },
+        {
+          "position": 41,
+          "global_alignment_deviation_A": 1.2904588399220276,
+          "plddt": 57.0
+        },
+        {
+          "position": 42,
+          "global_alignment_deviation_A": 0.92482442545482,
+          "plddt": 60.14
+        },
+        {
+          "position": 43,
+          "global_alignment_deviation_A": 1.5179838865721245,
+          "plddt": 64.57
+        },
+        {
+          "position": 44,
+          "global_alignment_deviation_A": 1.1073867092328356,
+          "plddt": 57.42
+        },
+        {
+          "position": 45,
+          "global_alignment_deviation_A": 0.7875175386518918,
+          "plddt": 60.21
+        },
+        {
+          "position": 46,
+          "global_alignment_deviation_A": 1.1380085829654687,
+          "plddt": 61.09
+        },
+        {
+          "position": 47,
+          "global_alignment_deviation_A": 1.7387132367648188,
+          "plddt": 57.95
+        },
+        {
+          "position": 48,
+          "global_alignment_deviation_A": 1.6072347954250994,
+          "plddt": 57.05
+        },
+        {
+          "position": 49,
+          "global_alignment_deviation_A": 1.3721648947232006,
+          "plddt": 54.45
+        },
+        {
+          "position": 50,
+          "global_alignment_deviation_A": 1.3890333018759538,
+          "plddt": 51.23
+        },
+        {
+          "position": 51,
+          "global_alignment_deviation_A": 4.7747723824472414,
+          "plddt": 45.75
+        },
+        {
+          "position": 52,
+          "global_alignment_deviation_A": 4.688866025009631,
+          "plddt": 47.34
+        },
+        {
+          "position": 53,
+          "global_alignment_deviation_A": 4.257328361884362,
+          "plddt": 55.09
+        },
+        {
+          "position": 54,
+          "global_alignment_deviation_A": 3.884057317298118,
+          "plddt": 56.3
+        },
+        {
+          "position": 55,
+          "global_alignment_deviation_A": 5.136632122276836,
+          "plddt": 54.94
+        },
+        {
+          "position": 56,
+          "global_alignment_deviation_A": 3.7735717693964803,
+          "plddt": 60.31
+        },
+        {
+          "position": 57,
+          "global_alignment_deviation_A": 1.862959060224817,
+          "plddt": 62.83
+        },
+        {
+          "position": 58,
+          "global_alignment_deviation_A": 3.4571241540400526,
+          "plddt": 60.55
+        },
+        {
+          "position": 59,
+          "global_alignment_deviation_A": 3.310083866102209,
+          "plddt": 60.33
+        },
+        {
+          "position": 60,
+          "global_alignment_deviation_A": 1.1664302699781857,
+          "plddt": 59.77
+        },
+        {
+          "position": 61,
+          "global_alignment_deviation_A": 2.2925374111330017,
+          "plddt": 64.52
+        },
+        {
+          "position": 62,
+          "global_alignment_deviation_A": 3.4285755785638217,
+          "plddt": 61.89
+        },
+        {
+          "position": 63,
+          "global_alignment_deviation_A": 1.6063277574209576,
+          "plddt": 62.43
+        },
+        {
+          "position": 64,
+          "global_alignment_deviation_A": 2.3193757699906667,
+          "plddt": 61.66
+        },
+        {
+          "position": 65,
+          "global_alignment_deviation_A": 4.061351689215277,
+          "plddt": 59.89
+        },
+        {
+          "position": 66,
+          "global_alignment_deviation_A": 3.1413112991660763,
+          "plddt": 58.18
+        },
+        {
+          "position": 67,
+          "global_alignment_deviation_A": 2.377020227105027,
+          "plddt": 57.57
+        },
+        {
+          "position": 68,
+          "global_alignment_deviation_A": 4.179287980067432,
+          "plddt": 58.39
+        },
+        {
+          "position": 69,
+          "global_alignment_deviation_A": 4.192127727523893,
+          "plddt": 53.41
+        },
+        {
+          "position": 70,
+          "global_alignment_deviation_A": 5.299565027408608,
+          "plddt": 47.38
+        },
+        {
+          "position": 71,
+          "global_alignment_deviation_A": 6.110568302667117,
+          "plddt": 48.36
+        },
+        {
+          "position": 72,
+          "global_alignment_deviation_A": 7.8932696011995676,
+          "plddt": 48.24
+        },
+        {
+          "position": 73,
+          "global_alignment_deviation_A": 5.410435196244536,
+          "plddt": 44.88
+        },
+        {
+          "position": 74,
+          "global_alignment_deviation_A": 6.426429621005594,
+          "plddt": 44.18
+        },
+        {
+          "position": 75,
+          "global_alignment_deviation_A": 2.7502246061006925,
+          "plddt": 44.21
+        },
+        {
+          "position": 76,
+          "global_alignment_deviation_A": 3.6450339420783973,
+          "plddt": 41.29
+        },
+        {
+          "position": 77,
+          "global_alignment_deviation_A": 7.2236126727039665,
+          "plddt": 42.31
+        },
+        {
+          "position": 78,
+          "global_alignment_deviation_A": 6.1153044768802065,
+          "plddt": 44.0
+        },
+        {
+          "position": 79,
+          "global_alignment_deviation_A": 8.962229580833837,
+          "plddt": 44.33
+        },
+        {
+          "position": 80,
+          "global_alignment_deviation_A": 14.03800755836394,
+          "plddt": 41.16
+        }
+      ]
+    },
+    {
+      "id": "tl_motif53_61_late_1",
+      "monomer_stage_passed": true,
+      "all_residues_plddt": 72.4742202758789,
+      "motif_CA_plddt_mean": 74.34,
+      "nonmotif_CA_plddt_mean": 72.23760563380281,
+      "global_CA_RMSD_A": 3.608055184437392,
+      "motif_CA_RMSD_on_global_alignment_A": 2.6789399335301174,
+      "motif_CA_RMSD_on_own_alignment_A": 0.8988560544977781,
+      "motif_internal_CA_distance_RMSE_A": 0.624832644536521,
+      "nonmotif_CA_RMSD_after_motif_alignment_A": 4.3332135417071065,
+      "motif_positions": [
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66
+      ],
+      "source_refold_sha256": "333baca6997f8ca4193f0519328459f5341685815eed491ef754883ddec91885",
+      "per_residue_CA": [
+        {
+          "position": 1,
+          "global_alignment_deviation_A": 2.2560135339614678,
+          "plddt": 74.03
+        },
+        {
+          "position": 2,
+          "global_alignment_deviation_A": 1.4982493587076342,
+          "plddt": 74.07
+        },
+        {
+          "position": 3,
+          "global_alignment_deviation_A": 1.4567971074458022,
+          "plddt": 79.73
+        },
+        {
+          "position": 4,
+          "global_alignment_deviation_A": 1.9186501231682658,
+          "plddt": 82.84
+        },
+        {
+          "position": 5,
+          "global_alignment_deviation_A": 1.782224727684808,
+          "plddt": 73.22
+        },
+        {
+          "position": 6,
+          "global_alignment_deviation_A": 1.2176773626011024,
+          "plddt": 77.74
+        },
+        {
+          "position": 7,
+          "global_alignment_deviation_A": 1.5892298531148636,
+          "plddt": 83.49
+        },
+        {
+          "position": 8,
+          "global_alignment_deviation_A": 2.074322493826551,
+          "plddt": 82.83
+        },
+        {
+          "position": 9,
+          "global_alignment_deviation_A": 1.8502894962216911,
+          "plddt": 79.36
+        },
+        {
+          "position": 10,
+          "global_alignment_deviation_A": 1.7978765251123077,
+          "plddt": 70.37
+        },
+        {
+          "position": 11,
+          "global_alignment_deviation_A": 2.406757208447149,
+          "plddt": 80.82
+        },
+        {
+          "position": 12,
+          "global_alignment_deviation_A": 2.5806322880790296,
+          "plddt": 71.96
+        },
+        {
+          "position": 13,
+          "global_alignment_deviation_A": 2.407629869720228,
+          "plddt": 75.45
+        },
+        {
+          "position": 14,
+          "global_alignment_deviation_A": 2.745432050405425,
+          "plddt": 70.64
+        },
+        {
+          "position": 15,
+          "global_alignment_deviation_A": 3.2524963993938236,
+          "plddt": 71.46
+        },
+        {
+          "position": 16,
+          "global_alignment_deviation_A": 3.9381634997093475,
+          "plddt": 65.33
+        },
+        {
+          "position": 17,
+          "global_alignment_deviation_A": 4.597009839179094,
+          "plddt": 51.61
+        },
+        {
+          "position": 18,
+          "global_alignment_deviation_A": 3.4199049771800443,
+          "plddt": 47.82
+        },
+        {
+          "position": 19,
+          "global_alignment_deviation_A": 7.417921856953273,
+          "plddt": 49.13
+        },
+        {
+          "position": 20,
+          "global_alignment_deviation_A": 7.419415894534511,
+          "plddt": 52.2
+        },
+        {
+          "position": 21,
+          "global_alignment_deviation_A": 8.091543293767652,
+          "plddt": 46.9
+        },
+        {
+          "position": 22,
+          "global_alignment_deviation_A": 12.771395790846492,
+          "plddt": 55.34
+        },
+        {
+          "position": 23,
+          "global_alignment_deviation_A": 9.620071636036025,
+          "plddt": 60.19
+        },
+        {
+          "position": 24,
+          "global_alignment_deviation_A": 9.029049670833501,
+          "plddt": 61.03
+        },
+        {
+          "position": 25,
+          "global_alignment_deviation_A": 6.124499564874791,
+          "plddt": 66.56
+        },
+        {
+          "position": 26,
+          "global_alignment_deviation_A": 6.377239260473025,
+          "plddt": 68.41
+        },
+        {
+          "position": 27,
+          "global_alignment_deviation_A": 7.620087380604261,
+          "plddt": 63.74
+        },
+        {
+          "position": 28,
+          "global_alignment_deviation_A": 3.534975712323618,
+          "plddt": 63.12
+        },
+        {
+          "position": 29,
+          "global_alignment_deviation_A": 3.7743534703059076,
+          "plddt": 60.82
+        },
+        {
+          "position": 30,
+          "global_alignment_deviation_A": 5.711988762313484,
+          "plddt": 53.14
+        },
+        {
+          "position": 31,
+          "global_alignment_deviation_A": 6.251108039034092,
+          "plddt": 48.28
+        },
+        {
+          "position": 32,
+          "global_alignment_deviation_A": 1.7019735186939975,
+          "plddt": 49.64
+        },
+        {
+          "position": 33,
+          "global_alignment_deviation_A": 2.480848181646192,
+          "plddt": 64.97
+        },
+        {
+          "position": 34,
+          "global_alignment_deviation_A": 2.53711681772701,
+          "plddt": 72.18
+        },
+        {
+          "position": 35,
+          "global_alignment_deviation_A": 2.230082536382261,
+          "plddt": 65.06
+        },
+        {
+          "position": 36,
+          "global_alignment_deviation_A": 2.334132384286738,
+          "plddt": 72.5
+        },
+        {
+          "position": 37,
+          "global_alignment_deviation_A": 2.2770385584964283,
+          "plddt": 75.2
+        },
+        {
+          "position": 38,
+          "global_alignment_deviation_A": 1.973972663210484,
+          "plddt": 75.69
+        },
+        {
+          "position": 39,
+          "global_alignment_deviation_A": 2.077685514214756,
+          "plddt": 78.32
+        },
+        {
+          "position": 40,
+          "global_alignment_deviation_A": 2.2265769824289476,
+          "plddt": 69.22
+        },
+        {
+          "position": 41,
+          "global_alignment_deviation_A": 1.8548832855974833,
+          "plddt": 78.17
+        },
+        {
+          "position": 42,
+          "global_alignment_deviation_A": 1.4930897545224935,
+          "plddt": 81.21
+        },
+        {
+          "position": 43,
+          "global_alignment_deviation_A": 1.6839435921237211,
+          "plddt": 83.48
+        },
+        {
+          "position": 44,
+          "global_alignment_deviation_A": 1.810827439653526,
+          "plddt": 84.73
+        },
+        {
+          "position": 45,
+          "global_alignment_deviation_A": 1.4109937868959668,
+          "plddt": 81.53
+        },
+        {
+          "position": 46,
+          "global_alignment_deviation_A": 1.1157313696832514,
+          "plddt": 82.27
+        },
+        {
+          "position": 47,
+          "global_alignment_deviation_A": 1.2724287614418115,
+          "plddt": 71.19
+        },
+        {
+          "position": 48,
+          "global_alignment_deviation_A": 1.7715466938349462,
+          "plddt": 82.52
+        },
+        {
+          "position": 49,
+          "global_alignment_deviation_A": 2.078819598570029,
+          "plddt": 82.8
+        },
+        {
+          "position": 50,
+          "global_alignment_deviation_A": 2.4293949988742085,
+          "plddt": 83.38
+        },
+        {
+          "position": 51,
+          "global_alignment_deviation_A": 2.858016033748957,
+          "plddt": 77.25
+        },
+        {
+          "position": 52,
+          "global_alignment_deviation_A": 1.9743576712281052,
+          "plddt": 83.38
+        },
+        {
+          "position": 53,
+          "global_alignment_deviation_A": 0.9608286255489735,
+          "plddt": 80.01
+        },
+        {
+          "position": 54,
+          "global_alignment_deviation_A": 1.77702741924606,
+          "plddt": 84.38
+        },
+        {
+          "position": 55,
+          "global_alignment_deviation_A": 2.3507680500774955,
+          "plddt": 81.35
+        },
+        {
+          "position": 56,
+          "global_alignment_deviation_A": 1.6965736600857155,
+          "plddt": 79.45
+        },
+        {
+          "position": 57,
+          "global_alignment_deviation_A": 1.3175506464536049,
+          "plddt": 78.86
+        },
+        {
+          "position": 58,
+          "global_alignment_deviation_A": 2.284008959733291,
+          "plddt": 80.54
+        },
+        {
+          "position": 59,
+          "global_alignment_deviation_A": 2.9727994377701097,
+          "plddt": 75.72
+        },
+        {
+          "position": 60,
+          "global_alignment_deviation_A": 2.866284640429335,
+          "plddt": 70.83
+        },
+        {
+          "position": 61,
+          "global_alignment_deviation_A": 2.645896007078351,
+          "plddt": 75.93
+        },
+        {
+          "position": 62,
+          "global_alignment_deviation_A": 3.375339150107227,
+          "plddt": 70.38
+        },
+        {
+          "position": 63,
+          "global_alignment_deviation_A": 2.6400072186194157,
+          "plddt": 75.82
+        },
+        {
+          "position": 64,
+          "global_alignment_deviation_A": 2.1574517174131684,
+          "plddt": 75.8
+        },
+        {
+          "position": 65,
+          "global_alignment_deviation_A": 2.60452416071681,
+          "plddt": 67.44
+        },
+        {
+          "position": 66,
+          "global_alignment_deviation_A": 2.3492954799775196,
+          "plddt": 76.6
+        },
+        {
+          "position": 67,
+          "global_alignment_deviation_A": 1.4867177451260596,
+          "plddt": 73.04
+        },
+        {
+          "position": 68,
+          "global_alignment_deviation_A": 1.520793694849584,
+          "plddt": 80.27
+        },
+        {
+          "position": 69,
+          "global_alignment_deviation_A": 1.759049104049257,
+          "plddt": 77.17
+        },
+        {
+          "position": 70,
+          "global_alignment_deviation_A": 1.2204077563058031,
+          "plddt": 75.7
+        },
+        {
+          "position": 71,
+          "global_alignment_deviation_A": 0.5601177851676374,
+          "plddt": 76.41
+        },
+        {
+          "position": 72,
+          "global_alignment_deviation_A": 1.0280868872179656,
+          "plddt": 75.14
+        },
+        {
+          "position": 73,
+          "global_alignment_deviation_A": 0.8232973172161941,
+          "plddt": 80.43
+        },
+        {
+          "position": 74,
+          "global_alignment_deviation_A": 0.24501943482317226,
+          "plddt": 81.21
+        },
+        {
+          "position": 75,
+          "global_alignment_deviation_A": 0.599438135309882,
+          "plddt": 83.16
+        },
+        {
+          "position": 76,
+          "global_alignment_deviation_A": 0.4608802356571373,
+          "plddt": 77.64
+        },
+        {
+          "position": 77,
+          "global_alignment_deviation_A": 0.2987352245725393,
+          "plddt": 80.96
+        },
+        {
+          "position": 78,
+          "global_alignment_deviation_A": 0.6523210628609349,
+          "plddt": 71.48
+        },
+        {
+          "position": 79,
+          "global_alignment_deviation_A": 0.6135849687281302,
+          "plddt": 67.48
+        },
+        {
+          "position": 80,
+          "global_alignment_deviation_A": 0.47330618708422756,
+          "plddt": 68.41
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "boltzgen_primary": {
+    "inputs": [
+      {
+        "source": "two-track-calibration-20261125/independent/TL1A/stage-counts.json",
+        "sha256": "e2fdb244615bca031d25904ef27e500883f9774b709822572157a290989f9686"
+      },
+      {
+        "source": "two-track-calibration-20261125/independent/TL1A/complex-observations.json",
+        "sha256": "26cb84293d0dc2193036ac5ba902216d28a8abc716541c21329ca7de549643b7"
+      },
+      {
+        "source": "two-track-calibration-20261125/independent/TL1A/screen-diagnostics.json",
+        "sha256": "cc9f88e12433d8d44beb21927e3cd286b0c202a1607d97b1389225feaf353e30"
+      }
+    ],
+    "counts": {
+      "generated_scaffolds": 4,
+      "inverse_folded": 8,
+      "unique": 8,
+      "geometry_pass": 4,
+      "monomer_pass": 4,
+      "novel_families_that_pass_fold": 2,
+      "new_complex_candidates": 2,
+      "complex_evaluations": 3,
+      "properties_review_required": []
+    },
+    "paired_complex_failures": [
+      {
+        "id": "tl1a_c25_boltz_design_0_1",
+        "seed": 61,
+        "binder_RMSD_A": 28.035341246913998,
+        "contact_Jaccard": 0.0,
+        "best_pair_min": 0.0,
+        "binder_backbone_burial_A2": 190.3846617098443,
+        "admissible_pairs_either_PAE_direction": 0
+      },
+      {
+        "id": "tl1a_c25_boltz_design_3_1",
+        "seed": 61,
+        "binder_RMSD_A": 6.3231426848801275,
+        "contact_Jaccard": 0.3877551020408163,
+        "best_pair_min": 0.0,
+        "binder_backbone_burial_A2": 147.01213512727827,
+        "admissible_pairs_either_PAE_direction": 0
+      }
+    ]
+  },
+  "boltzgen_two_subunit": {
+    "inputs": [
+      {
+        "source": "two-track-calibration-20261125/tl1a-two-subunit/TL1A/stage-counts.json",
+        "sha256": "bcd0bbab361cfe6228489989593c6bf1ed710dd1edface72acebc414e50c1254"
+      },
+      {
+        "source": "two-track-calibration-20261125/tl1a-two-subunit/TL1A/conditioning.json",
+        "sha256": "bb2a6ebc7e338960165a4b5206e11ae850b9b3e775d7dc40403281d222d1f1e3"
+      }
+    ],
+    "counts": {
+      "generated_scaffolds": 2,
+      "inverse_folded": 4,
+      "unique": 4,
+      "geometry_pass": 0,
+      "monomer_pass": 0,
+      "novel_families_that_pass_fold": 0,
+      "new_complex_candidates": 0,
+      "complex_evaluations": 0,
+      "properties_review_required": []
+    },
+    "anchor_atom_scope": "The archived secondary gate uses target and binder N/CA/C/O and requires at least one hotspot plus two neighbor residues within 5 A. A separate target-heavy/binder-backbone result shows individual side-chain proximity.",
+    "raw_before_inverse": [
+      {
+        "source": "two-track-calibration-20261125/tl1a-two-subunit/TL1A/outputs/intermediate_designs/design_0.cif",
+        "sha256": "3ce3d589d56297e03cbe351fb0fa5dbd56c931ccb721d24a109597d4a91d6486",
+        "canonical_target_chain": "B",
+        "output_target_chain": "C",
+        "min_binder_backbone_to_target_backbone_A": {
+          "112": 11.28319599566062,
+          "117": 8.609078295440945
+        },
+        "neighbor_target_backbone_residues_within_5A": [],
+        "archived_backbone_gate_passed": false,
+        "min_binder_backbone_to_target_heavy_A": {
+          "112": 8.92758641755746,
+          "117": 3.7692406728652186
+        }
+      },
+      {
+        "source": "two-track-calibration-20261125/tl1a-two-subunit/TL1A/outputs/intermediate_designs/design_1.cif",
+        "sha256": "1266350a63ad296132d1682fa3049e7e9ea8373b6f35260454e1bcfe74e52357",
+        "canonical_target_chain": "B",
+        "output_target_chain": "C",
+        "min_binder_backbone_to_target_backbone_A": {
+          "112": 9.243820835385883,
+          "117": 6.106017596313108
+        },
+        "neighbor_target_backbone_residues_within_5A": [],
+        "archived_backbone_gate_passed": false,
+        "min_binder_backbone_to_target_heavy_A": {
+          "112": 7.874932188720822,
+          "117": 3.629679978240749
+        }
+      }
+    ],
+    "inverse": [
+      {
+        "source": "two-track-calibration-20261125/tl1a-two-subunit/TL1A/outputs/intermediate_designs_inverse_folded/design_0_0.cif",
+        "sha256": "6eaa176fc5d8dba50747ffc0cfdb5e51784a7cfe0985a76d2294ef37694feaa1",
+        "canonical_target_chain": "B",
+        "output_target_chain": "C",
+        "min_binder_backbone_to_target_backbone_A": {
+          "112": 11.283195002226956,
+          "117": 8.609079187189808
+        },
+        "neighbor_target_backbone_residues_within_5A": [],
+        "archived_backbone_gate_passed": false,
+        "min_binder_backbone_to_target_heavy_A": {
+          "112": 8.927586212698497,
+          "117": 3.769239868632394
+        }
+      },
+      {
+        "source": "two-track-calibration-20261125/tl1a-two-subunit/TL1A/outputs/intermediate_designs_inverse_folded/design_0_1.cif",
+        "sha256": "4fcc9326c5ec578666c54e9750b89bcc917eefc68b73eaebb1a0f202562b849b",
+        "canonical_target_chain": "B",
+        "output_target_chain": "C",
+        "min_binder_backbone_to_target_backbone_A": {
+          "112": 11.283195002226956,
+          "117": 8.609079187189808
+        },
+        "neighbor_target_backbone_residues_within_5A": [],
+        "archived_backbone_gate_passed": false,
+        "min_binder_backbone_to_target_heavy_A": {
+          "112": 8.927586212698497,
+          "117": 3.769239868632394
+        }
+      },
+      {
+        "source": "two-track-calibration-20261125/tl1a-two-subunit/TL1A/outputs/intermediate_designs_inverse_folded/design_1_0.cif",
+        "sha256": "4b1db43b6fd5cec32a279750c1baca84c41f2e5c48f7b7c5ae3bfdfe47e42889",
+        "canonical_target_chain": "B",
+        "output_target_chain": "C",
+        "min_binder_backbone_to_target_backbone_A": {
+          "112": 9.243820801864686,
+          "117": 6.1060173202409205
+        },
+        "neighbor_target_backbone_residues_within_5A": [],
+        "archived_backbone_gate_passed": false,
+        "min_binder_backbone_to_target_heavy_A": {
+          "112": 7.8749326530129595,
+          "117": 3.629679978240749
+        }
+      },
+      {
+        "source": "two-track-calibration-20261125/tl1a-two-subunit/TL1A/outputs/intermediate_designs_inverse_folded/design_1_1.cif",
+        "sha256": "964454acd8e4f04f756514499670077b8bf87716d614f8b66ad7d33a7d0051ae",
+        "canonical_target_chain": "B",
+        "output_target_chain": "C",
+        "min_binder_backbone_to_target_backbone_A": {
+          "112": 9.243820801864686,
+          "117": 6.1060173202409205
+        },
+        "neighbor_target_backbone_residues_within_5A": [],
+        "archived_backbone_gate_passed": false,
+        "min_binder_backbone_to_target_heavy_A": {
+          "112": 7.8749326530129595,
+          "117": 3.629679978240749
+        }
+      }
+    ]
+  },
+  "pxdesign_seed46": {
+    "input": {
+      "source": "tl1a-pxdesign-20261123/px_independent/decisions.json",
+      "sha256": "24ece040426a94d9ee0a5c193f69acf3de41c822f904084cf4ede97871219b6d"
+    },
+    "outcomes": [
+      {
+        "id": "tl_independent_px_independent_distal166_sample_0_0",
+        "local_seed46_ipSAE10": 0.0,
+        "pose_RMSD_A": 54.694106398920795,
+        "design_contact_recovery": 0.0,
+        "passed": false
+      },
+      {
+        "id": "tl_independent_px_independent_distal166_sample_0_1",
+        "local_seed46_ipSAE10": 0.0,
+        "pose_RMSD_A": 66.15616873812495,
+        "design_contact_recovery": 0.0,
+        "passed": false
+      },
+      {
+        "id": "tl_independent_px_independent_edge221_sample_0_0",
+        "local_seed46_ipSAE10": 0.014314,
+        "pose_RMSD_A": 25.63172917870808,
+        "design_contact_recovery": 0.06060606060606061,
+        "passed": false
+      },
+      {
+        "id": "tl_independent_px_independent_edge221_sample_0_1",
+        "local_seed46_ipSAE10": 0.019269,
+        "pose_RMSD_A": 30.000496082219982,
+        "design_contact_recovery": 0.030303030303030304,
+        "passed": false
+      },
+      {
+        "id": "tl_independent_px_independent_edge221_sample_1_0",
+        "local_seed46_ipSAE10": 0.0,
+        "pose_RMSD_A": 2.1974133839196393,
+        "design_contact_recovery": 0.5,
+        "passed": false
+      },
+      {
+        "id": "tl_independent_px_independent_edge221_sample_1_1",
+        "local_seed46_ipSAE10": 0.322156,
+        "pose_RMSD_A": 7.773548822332059,
+        "design_contact_recovery": 0.2727272727272727,
+        "passed": false
+      }
+    ]
+  },
+  "decisions_applied_to_rfd3_motif": [
+    "The BoltzGen and PXDesign examples show that generic burial and an acceptable single-chain fold alone do not establish a replayed interface.",
+    "Measure direct contacts on the intended two protomers in raw and normalized coordinates and compare matched atoms across processing.",
+    "Require at least 3 directly retained motif-contact residues of each intended protomer and at least 70% recurrence of the source contact set. These are pilot prefilters, not official validated thresholds.",
+    "Pilot contact requirements use the source fixed_2 motif. The independent ESMFold2 design and repeat gates still apply after single-chain folding."
+  ]
+}

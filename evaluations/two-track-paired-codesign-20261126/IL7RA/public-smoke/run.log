@@ -1,0 +1,33 @@
+Starting bindcraft_pdl1_smoke_27119
+Stage 1: running (logits → soft)
+1 models [0] recycles 0 hard 0 soft 0.08 temp 1 loss 12.24 helix 1.61 pae 0.78 i_pae 0.74 con 4.61 i_con 3.95 plddt 0.29 ptm 0.60 i_ptm 0.12 rg 12.37
+2 models [0] recycles 0 hard 0 soft 0.17 temp 1 loss 10.53 helix 0.85 pae 0.75 i_pae 0.78 con 4.37 i_con 4.31 plddt 0.34 ptm 0.58 i_ptm 0.10 rg 5.54
+3 models [0] recycles 0 hard 0 soft 0.25 temp 1 loss 7.84 helix 1.03 pae 0.64 i_pae 0.60 con 4.04 i_con 3.81 plddt 0.35 ptm 0.61 i_ptm 0.16 rg -0.30
+4 models [0] recycles 0 hard 0 soft 0.33 temp 1 loss 8.70 helix 1.02 pae 0.67 i_pae 0.66 con 4.30 i_con 3.91 plddt 0.36 ptm 0.60 i_ptm 0.14 rg 1.31
+5 models [0] recycles 0 hard 0 soft 0.42 temp 1 loss 9.26 helix 1.16 pae 0.68 i_pae 0.65 con 4.35 i_con 3.93 plddt 0.33 ptm 0.61 i_ptm 0.15 rg 3.10
+6 models [0] recycles 0 hard 0 soft 0.50 temp 1 loss 8.96 helix 1.06 pae 0.70 i_pae 0.68 con 4.29 i_con 3.96 plddt 0.33 ptm 0.60 i_ptm 0.13 rg 2.05
+7 models [0] recycles 1 hard 0 soft 0.58 temp 1 loss 7.40 helix 0.93 pae 0.60 i_pae 0.54 con 4.00 i_con 3.53 plddt 0.36 ptm 0.63 i_ptm 0.22 rg -0.70
+8 models [0] recycles 1 hard 0 soft 0.67 temp 1 loss 7.80 helix 1.07 pae 0.63 i_pae 0.59 con 3.98 i_con 3.71 plddt 0.40 ptm 0.62 i_ptm 0.18 rg 0.19
+9 models [0] recycles 1 hard 0 soft 0.75 temp 1 loss 9.21 helix 1.29 pae 0.69 i_pae 0.64 con 4.49 i_con 3.38 plddt 0.36 ptm 0.63 i_ptm 0.27 rg 4.41
+10 models [0] recycles 1 hard 0 soft 0.83 temp 1 loss 7.45 helix 0.92 pae 0.57 i_pae 0.51 con 3.88 i_con 3.23 plddt 0.45 ptm 0.65 i_ptm 0.29 rg 0.89
+11 models [0] recycles 1 hard 0 soft 0.92 temp 1 loss 9.29 helix 0.90 pae 0.63 i_pae 0.62 con 4.23 i_con 3.80 plddt 0.45 ptm 0.61 i_ptm 0.17 rg 3.88
+12 models [0] recycles 1 hard 0 soft 1 temp 1 loss 10.19 helix 1.45 pae 0.73 i_pae 0.70 con 4.47 i_con 3.83 plddt 0.35 ptm 0.60 i_ptm 0.14 rg 6.34
+Stage 2: running (soft → hard)
+13 models [0] recycles 1 hard 0 soft 1 temp 0.81 loss 8.83 helix 1.17 pae 0.68 i_pae 0.65 con 4.22 i_con 3.95 plddt 0.37 ptm 0.61 i_ptm 0.16 rg 2.04
+14 models [0] recycles 1 hard 0 soft 1 temp 0.64 loss 8.83 helix 1.16 pae 0.66 i_pae 0.63 con 4.27 i_con 3.77 plddt 0.41 ptm 0.61 i_ptm 0.16 rg 2.47
+15 models [0] recycles 1 hard 0 soft 1 temp 0.50 loss 8.67 helix 1.26 pae 0.66 i_pae 0.61 con 4.16 i_con 3.86 plddt 0.37 ptm 0.62 i_ptm 0.18 rg 2.13
+16 models [0] recycles 1 hard 0 soft 1 temp 0.37 loss 8.47 helix 1.11 pae 0.61 i_pae 0.57 con 3.94 i_con 3.55 plddt 0.46 ptm 0.63 i_ptm 0.20 rg 3.20
+17 models [0] recycles 1 hard 0 soft 1 temp 0.26 loss 7.55 helix 1.15 pae 0.59 i_pae 0.56 con 3.81 i_con 3.51 plddt 0.42 ptm 0.63 i_ptm 0.20 rg 0.74
+18 models [0] recycles 1 hard 0 soft 1 temp 0.17 loss 7.55 helix 1.09 pae 0.61 i_pae 0.58 con 3.77 i_con 3.76 plddt 0.41 ptm 0.62 i_ptm 0.18 rg -0.07
+19 models [0] recycles 1 hard 0 soft 1 temp 0.10 loss 7.46 helix 1.06 pae 0.57 i_pae 0.54 con 3.67 i_con 3.60 plddt 0.46 ptm 0.63 i_ptm 0.23 rg 0.58
+20 models [0] recycles 1 hard 0 soft 1 temp 0.05 loss 7.51 helix 1.15 pae 0.57 i_pae 0.56 con 3.57 i_con 3.73 plddt 0.47 ptm 0.63 i_ptm 0.20 rg 0.75
+21 models [0] recycles 1 hard 0 soft 1 temp 0.02 loss 7.44 helix 1.18 pae 0.58 i_pae 0.58 con 3.53 i_con 3.69 plddt 0.48 ptm 0.62 i_ptm 0.20 rg 0.79
+22 models [0] recycles 1 hard 0 soft 1 temp 0.01 loss 7.60 helix 1.23 pae 0.58 i_pae 0.58 con 3.60 i_con 3.76 plddt 0.47 ptm 0.62 i_ptm 0.19 rg 0.89
+Stage 3: running (hard)
+23 models [0, 1, 2, 3, 4] recycles 1 hard 1 soft 1 temp 0.01 loss 7.75 helix 1.12 pae 0.59 i_pae 0.57 con 3.63 i_con 3.78 plddt 0.42 ptm 0.63 i_ptm 0.19 rg 1.10
+24 models [0, 1, 2, 3, 4] recycles 1 hard 1 soft 1 temp 0.01 loss 7.79 helix 1.12 pae 0.58 i_pae 0.57 con 3.62 i_con 3.76 plddt 0.42 ptm 0.63 i_ptm 0.20 rg 1.36
+25 models [0, 1, 2, 3, 4] recycles 1 hard 1 soft 1 temp 0.01 loss 7.65 helix 1.13 pae 0.57 i_pae 0.55 con 3.60 i_con 3.71 plddt 0.43 ptm 0.63 i_ptm 0.20 rg 1.16
+26 models [0, 1, 2, 3, 4] recycles 1 hard 1 soft 1 temp 0.01 loss 7.73 helix 1.13 pae 0.58 i_pae 0.56 con 3.62 i_con 3.69 plddt 0.43 ptm 0.63 i_ptm 0.21 rg 1.35
+Severe clashes detected, skipping analysis and MPNN optimisation
+
+{"id": "bindcraft_pdl1_smoke_27119", "seed": 27119, "sequence": "PRKQALRWRQAMNHHPQDVEFIREDFQELRRFFRHSHQKVAPSKRNRDMLWAAFIMYIRRIIMLV", "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-paired-codesign-20261126/IL7RA/public-smoke/trajectory/Trajectory/Clashing/bindcraft_pdl1_smoke_27119.pdb", "source_sha256": "b324ee144fb56bdc7544c5585d236453881297eb9811dc2806045b9363df7aac", "confidence": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-paired-codesign-20261126/IL7RA/public-smoke/trajectory/Trajectory/Clashing/bindcraft_pdl1_smoke_27119.npz", "confidence_sha256": "f4661ecadac6c4210ca2bcf65c9c72e1df991dfa27f198f41177bb8f3c4da13d", "trajectory_seconds": 122.0930193811655, "completion": "native_trajectory_complete", "native_filter_result": "Clashing", "cuda_end_snapshot": "NVIDIA A100-SXM4-80GB, 6596 MiB", "binder_plddt": 0.36000001430511475}

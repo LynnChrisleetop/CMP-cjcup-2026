@@ -1,0 +1,97 @@
+{
+  "models": {
+    "coverage_76": {
+      "closest_donor_proxy": {
+        "A51:OE1": {
+          "min_A": 3.9097094535827637,
+          "binder_residue": 53,
+          "donor_atom": "NZ",
+          "donor_resname": "LYS"
+        },
+        "A170:OE1": {
+          "min_A": 4.093255043029785,
+          "binder_residue": 18,
+          "donor_atom": "NH2",
+          "donor_resname": "ARG"
+        },
+        "A168:O": {
+          "min_A": 2.9494290351867676,
+          "binder_residue": 13,
+          "donor_atom": "N",
+          "donor_resname": "GLY"
+        }
+      },
+      "accepted_geometry": false
+    },
+    "coverage_88": {
+      "closest_donor_proxy": {
+        "A51:OE1": {
+          "min_A": 6.378788471221924,
+          "binder_residue": 43,
+          "donor_atom": "ND2",
+          "donor_resname": "ASN"
+        },
+        "A170:OE1": {
+          "min_A": 4.484948635101318,
+          "binder_residue": 32,
+          "donor_atom": "NZ",
+          "donor_resname": "LYS"
+        },
+        "A168:O": {
+          "min_A": 5.735234260559082,
+          "binder_residue": 32,
+          "donor_atom": "NZ",
+          "donor_resname": "LYS"
+        }
+      },
+      "accepted_geometry": true
+    },
+    "coverage_polar_76": {
+      "closest_donor_proxy": {
+        "A51:OE1": {
+          "min_A": 4.039793968200684,
+          "binder_residue": 40,
+          "donor_atom": "NH1",
+          "donor_resname": "ARG"
+        },
+        "A170:OE1": {
+          "min_A": 7.0916008949279785,
+          "binder_residue": 49,
+          "donor_atom": "NE2",
+          "donor_resname": "GLN"
+        },
+        "A168:O": {
+          "min_A": 11.060471534729004,
+          "binder_residue": 48,
+          "donor_atom": "N",
+          "donor_resname": "GLN"
+        }
+      },
+      "accepted_geometry": true
+    },
+    "coverage_polar_88": {
+      "closest_donor_proxy": {
+        "A51:OE1": {
+          "min_A": 3.3138935565948486,
+          "binder_residue": 82,
+          "donor_atom": "NH1",
+          "donor_resname": "ARG"
+        },
+        "A170:OE1": {
+          "min_A": 5.856688976287842,
+          "binder_residue": 78,
+          "donor_atom": "N",
+          "donor_resname": "VAL"
+        },
+        "A168:O": {
+          "min_A": 3.4330294132232666,
+          "binder_residue": 3,
+          "donor_atom": "N",
+          "donor_resname": "GLN"
+        }
+      },
+      "accepted_geometry": true
+    }
+  },
+  "scope": "Raw RFD3 geometry. Distance-only donor proxies do not establish conditioned bond formation."
+}

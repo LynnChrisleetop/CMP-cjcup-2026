@@ -1,0 +1,80 @@
+[
+  {
+    "id": "tl_motif53_61_early_1",
+    "sequence": "MKIELDSEELAEKLAELLESKGIEVESVENKVLTLSGDKEKLAEVVKALKFYGPKAAKLLVEIAKKLGAEPSEFLIENSK",
+    "sequence_sha256": "544dc769ee3f94ee655ec1a70ca87626bcb10c8fc86400f10b535978a97e1fd2",
+    "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-motif-epitope-20261125/TL1A/B/inverse/motif_early/normalized-proposal.pdb",
+    "source_model": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-motif-epitope-20261125/TL1A/B/inverse/motif_early/normalized-proposal.pdb",
+    "parent": "tl_prospective_fixed_2",
+    "parent_id": "tl_prospective_fixed_2",
+    "binder_chain": "D",
+    "target_output_to_canonical": {
+      "A": "A",
+      "B": "B",
+      "C": "C"
+    },
+    "target_map": {
+      "A": "A",
+      "B": "B",
+      "C": "C"
+    },
+    "own_design": true,
+    "pose_basis": "design",
+    "motif_positions": [
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56
+    ],
+    "mpnn_score": 0.8398,
+    "requires_monomer_gate": true,
+    "stage": "prioritized_after_geometry_and_inverse",
+    "role": "rfd3_motif_design",
+    "source_record": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-motif-epitope-20261125/TL1A/B/motif-audit.json",
+    "raw_model": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-motif-epitope-20261125/TL1A/B/raw/design_motif_early_0_model_0.cif.gz"
+  },
+  {
+    "id": "tl_motif53_61_late_1",
+    "sequence": "SIAAELAALRAEIEATAGSGTGMKFGTLPEEQDARDYLLRLLAGIGRGSPEALAALKALKFYGPKAQALRERLLALGERL",
+    "sequence_sha256": "347aeb1697238835b01dd110aa9fb18dcca4218b58e335bdac60f732bfa9e16a",
+    "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-motif-epitope-20261125/TL1A/B/inverse/motif_late/normalized-proposal.pdb",
+    "source_model": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-motif-epitope-20261125/TL1A/B/inverse/motif_late/normalized-proposal.pdb",
+    "parent": "tl_prospective_fixed_2",
+    "parent_id": "tl_prospective_fixed_2",
+    "binder_chain": "D",
+    "target_output_to_canonical": {
+      "A": "A",
+      "B": "B",
+      "C": "C"
+    },
+    "target_map": {
+      "A": "A",
+      "B": "B",
+      "C": "C"
+    },
+    "own_design": true,
+    "pose_basis": "design",
+    "motif_positions": [
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66
+    ],
+    "mpnn_score": 0.9077,
+    "requires_monomer_gate": true,
+    "stage": "prioritized_after_geometry_and_inverse",
+    "role": "rfd3_motif_design",
+    "source_record": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-motif-epitope-20261125/TL1A/B/motif-audit.json",
+    "raw_model": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-motif-epitope-20261125/TL1A/B/raw/design_motif_late_0_model_0.cif.gz"
+  }
+]

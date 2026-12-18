@@ -1,0 +1,61 @@
+{
+  "track": "IL7RA",
+  "secondary_review": {},
+  "measurements": [
+    {
+      "candidate": "il7_d2_alt64_design_0_0",
+      "seed": 64,
+      "Ipsae_min": 0.0,
+      "relaxed_nothing": true,
+      "targeted_anchor_hits": [],
+      "new_epitope_uniprot": [
+        41,
+        43,
+        48,
+        49,
+        54,
+        56,
+        57,
+        58,
+        60,
+        62,
+        86,
+        88,
+        89,
+        90,
+        91,
+        93,
+        95,
+        128,
+        131,
+        206,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222
+      ],
+      "max_existing_footprint_Jaccard": 0.0,
+      "alternate_face_ok": false,
+      "no_raw_hard_overlaps": true,
+      "glycan_attachment_min_A": {
+        "49": 3.832793455670685,
+        "65": 15.201416397162726,
+        "151": 11.491089774697128,
+        "182": 11.147869676753839,
+        "232": 34.32034322106497
+      },
+      "glycan_probe_ensemble": {},
+      "glyco_proximity_screen_A": 14,
+      "C_terminal_attachment_proxy_A": 31.023554730446868,
+      "charge_at_pH7_4": -1.6885525429863364,
+      "hydrophobic_SASA_pct": 22.50207239500949,
+      "largest_hydrophobic_patch_A2": 481.2970713436845,
+      "property_warning": [
+        "above_family_largest_hydrophobic_patch"
+      ]
+    }
+  ],
+  "note": "Raw inference models; glycan graft compatibility is a proximal steric proxy and no assay glycoform or tag linker occupancy is assumed."
+}

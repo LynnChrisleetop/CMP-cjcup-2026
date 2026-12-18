@@ -1,0 +1,38 @@
+{
+  "checkpoint_history_seeds": [
+    80,
+    81,
+    82
+  ],
+  "resume_if": "Six valid records and no repeated severe raw interchain geometry on tail72.",
+  "stop_on": [
+    "technical_failure",
+    "same_mapped_site_robust_severe_in_at_least_two_new_seeds"
+  ],
+  "single_tail72_hard_overlap": "conditional_backup",
+  "hard_overlap_A_strictly_below": 1.5,
+  "soft_short_contact_A_strictly_below": 2.2,
+  "promotion_history": {
+    "median_paired_primary_delta_min": 0.02,
+    "positive_pair_count_min": 5,
+    "pose_pass_count_min": 5,
+    "comparison_count": 6,
+    "binder_rmsd_A_max": 3,
+    "contact_jaccard_min": 0.6,
+    "geometry_flag": "any verified same-site hard overlap makes candidate conditional pending review"
+  },
+  "paper_seeds": [
+    84,
+    85
+  ],
+  "robust_severe_focal": {
+    "residues": [
+      "D:Arg30",
+      "aligned B:Tyr117"
+    ],
+    "direct_N_O_A_strictly_below": 1.5,
+    "probe_type": "bo",
+    "probe_minimum_gap_A_at_most": -0.4,
+    "target_core_rmsd_A_max": 3.0
+  }
+}

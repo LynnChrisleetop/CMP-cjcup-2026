@@ -1,0 +1,161 @@
+{
+  "source": "two-track-calibration-20261125/independent/IL7RA/seed61",
+  "target_Ca_binder_Ca_cutoff_A": 8,
+  "ipSAE_PAE_support_cutoff_A": 10,
+  "control": {
+    "candidate": "il7_long_design_7_1",
+    "predicted_contacts": {
+      "A_to_D": {
+        "n": 53,
+        "support_below_10": 53,
+        "median_A": 1.2506647109985352,
+        "p90_A": 1.9147886037826538
+      },
+      "D_to_A": {
+        "n": 53,
+        "support_below_10": 53,
+        "median_A": 1.2938235998153687,
+        "p90_A": 2.367142677307129
+      }
+    },
+    "whole_support": {
+      "A_to_D": 16682,
+      "D_to_A": 17366,
+      "total_per_direction": 20367
+    }
+  },
+  "candidates": [
+    {
+      "candidate": "il7ra_c25_boltz_design_2_1",
+      "designed_contacts_in_prediction_PAE": {
+        "A_to_D": {
+          "n": 52,
+          "support_below_10": 52,
+          "median_A": 3.6020328998565674,
+          "p90_A": 4.705381393432617
+        },
+        "D_to_A": {
+          "n": 52,
+          "support_below_10": 52,
+          "median_A": 3.8139915466308594,
+          "p90_A": 4.749519348144531
+        }
+      },
+      "retained_contacts_in_prediction_PAE": {
+        "A_to_D": {
+          "n": 41,
+          "support_below_10": 41,
+          "median_A": 3.5844719409942627,
+          "p90_A": 4.551789283752441
+        },
+        "D_to_A": {
+          "n": 41,
+          "support_below_10": 41,
+          "median_A": 3.7531466484069824,
+          "p90_A": 4.730003356933594
+        }
+      },
+      "lost_contacts_in_prediction_PAE": {
+        "A_to_D": {
+          "n": 11,
+          "support_below_10": 11,
+          "median_A": 3.7676515579223633,
+          "p90_A": 5.1723432540893555
+        },
+        "D_to_A": {
+          "n": 11,
+          "support_below_10": 11,
+          "median_A": 4.064518451690674,
+          "p90_A": 4.751688003540039
+        }
+      },
+      "gained_contacts_in_prediction_PAE": {
+        "A_to_D": {
+          "n": 4,
+          "support_below_10": 4,
+          "median_A": 4.348852634429932,
+          "p90_A": 5.399249076843262
+        },
+        "D_to_A": {
+          "n": 4,
+          "support_below_10": 4,
+          "median_A": 4.005139350891113,
+          "p90_A": 4.573550224304199
+        }
+      },
+      "contact_recall": 0.7884615384615384,
+      "contact_precision": 0.9111111111111111,
+      "whole_support": {
+        "A_to_D": 13714,
+        "D_to_A": 11552,
+        "total_per_direction": 18177
+      }
+    },
+    {
+      "candidate": "il7ra_c25_boltz_design_3_1",
+      "designed_contacts_in_prediction_PAE": {
+        "A_to_D": {
+          "n": 34,
+          "support_below_10": 34,
+          "median_A": 3.6754720211029053,
+          "p90_A": 4.566960334777832
+        },
+        "D_to_A": {
+          "n": 34,
+          "support_below_10": 34,
+          "median_A": 3.8062093257904053,
+          "p90_A": 5.4822468757629395
+        }
+      },
+      "retained_contacts_in_prediction_PAE": {
+        "A_to_D": {
+          "n": 28,
+          "support_below_10": 28,
+          "median_A": 3.660233736038208,
+          "p90_A": 4.533472061157227
+        },
+        "D_to_A": {
+          "n": 28,
+          "support_below_10": 28,
+          "median_A": 3.7596120834350586,
+          "p90_A": 4.983444690704346
+        }
+      },
+      "lost_contacts_in_prediction_PAE": {
+        "A_to_D": {
+          "n": 6,
+          "support_below_10": 6,
+          "median_A": 4.181056022644043,
+          "p90_A": 5.767329216003418
+        },
+        "D_to_A": {
+          "n": 6,
+          "support_below_10": 6,
+          "median_A": 5.8071112632751465,
+          "p90_A": 7.346914768218994
+        }
+      },
+      "gained_contacts_in_prediction_PAE": {
+        "A_to_D": {
+          "n": 6,
+          "support_below_10": 6,
+          "median_A": 3.928616762161255,
+          "p90_A": 4.445469856262207
+        },
+        "D_to_A": {
+          "n": 6,
+          "support_below_10": 6,
+          "median_A": 3.38520884513855,
+          "p90_A": 4.801197528839111
+        }
+      },
+      "contact_recall": 0.8235294117647058,
+      "contact_precision": 0.8235294117647058,
+      "whole_support": {
+        "A_to_D": 13540,
+        "D_to_A": 11519,
+        "total_per_direction": 17520
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "method": "native BindCraft AF2-Multimer three-stage co-design",
+  "rationale": "Sequential RFD3 geometry and independent inverse folding failed to retain assembly placement with confidence. Full-assembly co-design uses gradients on folding and interchain PAE/contacts jointly.",
+  "generation_seed": 106220,
+  "plan_steps": [
+    36,
+    18,
+    6
+  ],
+  "budget_seconds": 3900,
+  "binder_length": 80,
+  "target_file": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-mechanism-switch-20261127/TL1A/bindcraft/target-ABC.pdb",
+  "target_file_sha256": "de20c57c60abc7673e97fa715201177003b4afc9cd22fb95256458bf3d0f2e3d",
+  "hotspots_in_model_numbering": {
+    "A51": "CB",
+    "A56": "CB",
+    "A168": "OG1",
+    "A170": "CD",
+    "C112": "CB",
+    "C117": "OH",
+    "C148": "OG"
+  },
+  "model_chain_lengths": [
+    180,
+    180,
+    180,
+    80
+  ],
+  "asym_id": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "entity_id": [
+    0,
+    0,
+    0,
+    1
+  ],
+  "sym_id": [
+    0,
+    1,
+    2,
+    0
+  ],
+  "advanced_sha256": "61b0135a618984940d54b135fc73ad36a3074e1f344560b291baaa0502e5c260",
+  "final_geometry": {
+    "require_both_raw_and_full_target": true,
+    "hard_clash_A": 1.5,
+    "min_target_contacts": 10,
+    "min_contacted_each_intended_protomer": 3
+  },
+  "after_generation": "one native completed candidate only; no partial output may enter monomer/ESMFold2",
+  "initial_protein_structure_used_in_final_evaluator": false
+}

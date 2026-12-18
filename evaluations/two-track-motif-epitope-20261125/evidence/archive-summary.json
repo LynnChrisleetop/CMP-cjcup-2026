@@ -1,0 +1,68 @@
+{
+  "registry_rows": 224,
+  "registered_hash_groups": 221,
+  "evaluation_rows": 148,
+  "legacy_audit_rows": 120,
+  "local_result_paths": 258,
+  "asset_hash_count": 801,
+  "missing_index_paths": 0,
+  "archive_status_counts": {
+    "verified_full_standard": 258
+  },
+  "partial_reasons": {},
+  "full_standard_candidates_by_track": {
+    "IL7RA": 34,
+    "TL1A": 84
+  },
+  "representative_seeds_rule": "standard contract first, local primary profile, A100, usable target mapping, earliest seed, lexical path",
+  "cluster_counts": {
+    "seq": 153,
+    "fold": 41,
+    "footprint": 41
+  },
+  "grouping": "deterministic complete link; sequence identity≥0.90 mutual coverage≥0.80; binder-only RMSD≤2 Å CE coverage≥0.80; target-fixed footprint Jaccard≥0.60 over physically fitted mappings, contacts Cα<8 Å",
+  "caveats": [
+    "Proxy evidence from complete archived PPI model bundles; no wet assay or official novelty inferred.",
+    "Representative clusters are exploratory, not admission gates; preserved per-seed structures and zero values remain independent.",
+    "Shared-target Protomer swap only when proper-fit target core RMSD≤3 Å; unmappable poses are left unassigned.",
+    "Historical schedule effective steps inferred only where a trace is absent; criterion direction retained."
+  ],
+  "profile_manifest_sha256": "70c0655f51283beb6ab0bd22fe45f4404a20c48af144b61d0775a93c8ea7a809",
+  "input_registry_sha256": "40862729f6934d95db3501a175a1277a234fb4956a49730b32d2fc6c30e77e16",
+  "input_evaluations_sha256": "dccc35b75390abf4aa72f0fe0c32fb91b95f955de9d00211b05ad5ae0e2bfc21",
+  "old_audit_sha256": "71ae634c77c643082545401e9f3daa8d7cc7c9c4e7cced18b3d2e5a783de377e",
+  "provisional_nominees": [
+    {
+      "target": "TL1A",
+      "candidate": "tl_g53a_r31q",
+      "sequence_sha256": "4dd11e04f45d99b25a7654ca301442b3b62ccb68b54adcf368b7cab570564faa",
+      "canonical": "tl_g53a_r31q",
+      "draft_role": "",
+      "registry_status": "shortlisted",
+      "sequence_group": "TL1A_seq_056",
+      "fold_group": "TL1A_fold_016",
+      "footprint_group": "TL1A_footprint_015",
+      "representative_path": "evaluations/tl1a-g53a-interface-surface-20261123/contact_retained/ESM/seed46/tl_g53a_r31q/result.json",
+      "standard_bundles": 3,
+      "observed_seed_scores_by_profile_gpu_precision": "{\"history@NVIDIA A100-SXM4-80GB@native trunk, BF16 ESMC\":[\"46:0.53804\",\"47:0.50135\",\"51:0.51419\"]}",
+      "decision": "historical_rescreen",
+      "reason": "multiple_A100_standard_records; matched_primary_and_new_seed_missing; no_conflict_with_available_local_refs"
+    },
+    {
+      "target": "TL1A",
+      "candidate": "tl_i79t_contact_53A",
+      "sequence_sha256": "a2106ed8e987e0743f560620b80ad58fabe6d892a5a34eec80ffd59464b8cf28",
+      "canonical": "tl_i79t_contact_53A",
+      "draft_role": "",
+      "registry_status": "shortlisted",
+      "sequence_group": "TL1A_seq_056",
+      "fold_group": "TL1A_fold_017",
+      "footprint_group": "TL1A_footprint_015",
+      "representative_path": "evaluations/tl1a-i79t-recurrent-interface-20261123/contact_retained/ESM/seed46/tl_i79t_contact_53A/result.json",
+      "standard_bundles": 10,
+      "observed_seed_scores_by_profile_gpu_precision": "{\"history@NVIDIA A100-SXM4-80GB@native trunk, BF16 ESMC\":[\"46:0.52513\",\"46:0.52848\",\"47:0.49641\",\"50:0.56798\",\"51:0.53130\",\"52:0.45621\",\"53:0.51344\",\"54:0.51239\",\"55:0.51006\"],\"history@NVIDIA L4@native trunk, BF16 ESMC\":[\"51:0.54834\"]}",
+      "decision": "historical_rescreen",
+      "reason": "multiple_A100_standard_records; matched_primary_and_new_seed_missing; no_conflict_with_available_local_refs"
+    }
+  ]
+}

@@ -1,0 +1,1646 @@
+{
+  "geometric_scope": "Full trimer ABC against binder D. No additional packing. Rosetta reports newly buried unsatisfied atoms and may count donor hydrogens separately.",
+  "confidence_scope": "Native PAE comes from the archived model before any local geometry operations. No PAE is computed for repacked or minimized coordinates.",
+  "paired_comparison": "Fixed_2, A53E and A53Q are archived seed62. Followup_1 seed59 is descriptive.",
+  "results": {
+    "fixed_2": {
+      "raw_direction_pae": {
+        "archive_natives_path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-20261125/TL1A-interface/inference/seed62/tl_prospective_fixed_2/confidence-native.npz",
+        "archive_natives_sha256": "77e8ad3378d4eee3be5e53e57fc75428c62ac47a52bea517e7b06630b8299af2",
+        "seed": 62,
+        "direction_contact_medians": {
+          "A_to_D": {
+            "contact_pairs": 57,
+            "PAE_lt_10A_on_contacts": 57,
+            "median_PAE_A": 1.4999531507492065,
+            "p90_PAE_A": 1.9950662136077881
+          },
+          "D_to_A": {
+            "contact_pairs": 57,
+            "PAE_lt_10A_on_contacts": 57,
+            "median_PAE_A": 1.876490831375122,
+            "p90_PAE_A": 2.4808651924133303
+          },
+          "B_to_D": {
+            "contact_pairs": 0,
+            "PAE_lt_10A_on_contacts": 0,
+            "median_PAE_A": null,
+            "p90_PAE_A": null
+          },
+          "D_to_B": {
+            "contact_pairs": 0,
+            "PAE_lt_10A_on_contacts": 0,
+            "median_PAE_A": null,
+            "p90_PAE_A": null
+          },
+          "C_to_D": {
+            "contact_pairs": 3,
+            "PAE_lt_10A_on_contacts": 3,
+            "median_PAE_A": 7.965154647827148,
+            "p90_PAE_A": 8.180334091186523
+          },
+          "D_to_C": {
+            "contact_pairs": 3,
+            "PAE_lt_10A_on_contacts": 3,
+            "median_PAE_A": 5.590620040893555,
+            "p90_PAE_A": 5.7675739288330075
+          }
+        },
+        "C117_to_D55_PAE_A": 8.234128952026367,
+        "D55_to_C117_PAE_A": 5.811812400817871
+      },
+      "raw": {
+        "Lawrence_Colman_Sc": 0.694119930267334,
+        "new_buried_unsatisfied_atom_count_Rosetta": 17,
+        "unsatisfied_atoms_by_chain": {
+          "A": 11,
+          "B": 0,
+          "C": 0,
+          "D": 6
+        },
+        "unsatisfied_atoms": [
+          {
+            "chain": "A",
+            "residue": 29,
+            "atom": "OG1"
+          },
+          {
+            "chain": "A",
+            "residue": 30,
+            "atom": "O"
+          },
+          {
+            "chain": "A",
+            "residue": 32,
+            "atom": "N"
+          },
+          {
+            "chain": "A",
+            "residue": 32,
+            "atom": "H"
+          },
+          {
+            "chain": "A",
+            "residue": 53,
+            "atom": "N"
+          },
+          {
+            "chain": "A",
+            "residue": 53,
+            "atom": "O"
+          },
+          {
+            "chain": "A",
+            "residue": 53,
+            "atom": "H"
+          },
+          {
+            "chain": "A",
+            "residue": 55,
+            "atom": "O"
+          },
+          {
+            "chain": "A",
+            "residue": 57,
+            "atom": "N"
+          },
+          {
+            "chain": "A",
+            "residue": 57,
+            "atom": "H"
+          },
+          {
+            "chain": "A",
+            "residue": 168,
+            "atom": "O"
+          },
+          {
+            "chain": "D",
+            "residue": 22,
+            "atom": "O"
+          },
+          {
+            "chain": "D",
+            "residue": 25,
+            "atom": "1HE2"
+          },
+          {
+            "chain": "D",
+            "residue": 55,
+            "atom": "1HZ"
+          },
+          {
+            "chain": "D",
+            "residue": 55,
+            "atom": "3HZ"
+          },
+          {
+            "chain": "D",
+            "residue": 57,
+            "atom": "N"
+          },
+          {
+            "chain": "D",
+            "residue": 57,
+            "atom": "H"
+          }
+        ],
+        "D53_and_D55_unsatisfied_atoms": [
+          {
+            "chain": "D",
+            "residue": 55,
+            "atom": "1HZ"
+          },
+          {
+            "chain": "D",
+            "residue": 55,
+            "atom": "3HZ"
+          }
+        ]
+      },
+      "repack": {
+        "Lawrence_Colman_Sc": 0.7093480825424194,
+        "new_buried_unsatisfied_atom_count_Rosetta": 17,
+        "unsatisfied_atoms_by_chain": {
+          "A": 12,
+          "B": 0,
+          "C": 0,
+          "D": 5
+        },
+        "unsatisfied_atoms": [
+          {
+            "chain": "A",
+            "residue": 29,
+            "atom": "OG1"
+          },
+          {
+            "chain": "A",
+            "residue": 30,
+            "atom": "O"
+          },
+          {
+            "chain": "A",
+            "residue": 32,
+            "atom": "N"
+          },
+          {
+            "chain": "A",
+            "residue": 32,
+            "atom": "H"
+          },
+          {
+            "chain": "A",
+            "residue": 50,
+            "atom": "O"
+          },
+          {
+            "chain": "A",
+            "residue": 53,
+            "atom": "N"
+          },
+          {
+            "chain": "A",
+            "residue": 53,
+            "atom": "O"
+          },
+          {
+            "chain": "A",
+            "residue": 53,
+            "atom": "H"
+          },
+          {
+            "chain": "A",
+            "residue": 55,
+            "atom": "O"
+          },
+          {
+            "chain": "A",
+            "residue": 57,
+            "atom": "N"
+          },
+          {
+            "chain": "A",
+            "residue": 57,
+            "atom": "H"
+          },
+          {
+            "chain": "A",
+            "residue": 168,
+            "atom": "O"
+          },
+          {
+            "chain": "D",
+            "residue": 22,
+            "atom": "O"
+          },
+          {
+            "chain": "D",
+            "residue": 25,
+            "atom": "1HE2"
+          },
+          {
+            "chain": "D",
+            "residue": 53,
+            "atom": "O"
+          },
+          {
+            "chain": "D",
+            "residue": 57,
+            "atom": "N"
+          },
+          {
+            "chain": "D",
+            "residue": 57,
+            "atom": "H"
+          }
+        ],
+        "D53_and_D55_unsatisfied_atoms": [
+          {
+            "chain": "D",
+            "residue": 53,
+            "atom": "O"
+          }
+        ]
+      },
+      "backbone": {
+        "Lawrence_Colman_Sc": 0.693337619304657,
+        "new_buried_unsatisfied_atom_count_Rosetta": 18,
+        "unsatisfied_atoms_by_chain": {
+          "A": 11,
+          "B": 0,
+          "C": 2,
+          "D": 5
+        },
+        "unsatisfied_atoms": [
+          {
+            "chain": "A",
+            "residue": 29,
+            "atom": "OG1"
+          },
+          {
+            "chain": "A",
+            "residue": 30,
+            "atom": "O"
+          },
+          {
+            "chain": "A",
+            "residue": 32,
+            "atom": "N"
+          },
+          {
+            "chain": "A",
+            "residue": 32,
+            "atom": "H"
+          },
+          {
+            "chain": "A",
+            "residue": 53,
+            "atom": "N"
+          },
+          {
+            "chain": "A",
+            "residue": 53,
+            "atom": "O"
+          },
+          {
+            "chain": "A",
+            "residue": 53,
+            "atom": "H"
+          },
+          {
+            "chain": "A",
+            "residue": 55,
+            "atom": "O"
+          },
+          {
+            "chain": "A",
+            "residue": 57,
+            "atom": "N"
+          },
+          {
+            "chain": "A",
+            "residue": 57,
+            "atom": "H"
+          },
+          {
+            "chain": "A",
+            "residue": 168,
+            "atom": "O"
+          },
+          {
+            "chain": "C",
+            "residue": 148,
+            "atom": "N"
+          },
+          {
+            "chain": "C",
+            "residue": 148,
+            "atom": "H"
+          },
+          {
+            "chain": "D",
+            "residue": 22,
+            "atom": "O"
+          },
+          {
+            "chain": "D",
+            "residue": 25,
+            "atom": "1HE2"
+          },
+          {
+            "chain": "D",
+            "residue": 53,
+            "atom": "O"
+          },
+          {
+            "chain": "D",
+            "residue": 57,
+            "atom": "N"
+          },
+          {
+            "chain": "D",
+            "residue": 57,
+            "atom": "H"
+          }
+        ],
+        "D53_and_D55_unsatisfied_atoms": [
+          {
+            "chain": "D",
+            "residue": 53,
+            "atom": "O"
+          }
+        ]
+      }
+    },
+    "a53e": {
+      "raw_direction_pae": {
+        "archive_natives_path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-20261125/TL1A-interface/inference/seed62/tl_fixed2_next_a53e/confidence-native.npz",
+        "archive_natives_sha256": "b335a4c23f174aa26735453d7fe009df27193c0a07f839f1b8a8d05636de6d02",
+        "seed": 62,
+        "direction_contact_medians": {
+          "A_to_D": {
+            "contact_pairs": 57,
+            "PAE_lt_10A_on_contacts": 57,
+            "median_PAE_A": 1.4370131492614746,
+            "p90_PAE_A": 1.9632588386535643
+          },
+          "D_to_A": {
+            "contact_pairs": 57,
+            "PAE_lt_10A_on_contacts": 57,
+            "median_PAE_A": 1.8398094177246094,
+            "p90_PAE_A": 2.3720598220825195
+          },
+          "B_to_D": {
+            "contact_pairs": 0,
+            "PAE_lt_10A_on_contacts": 0,
+            "median_PAE_A": null,
+            "p90_PAE_A": null
+          },
+          "D_to_B": {
+            "contact_pairs": 0,
+            "PAE_lt_10A_on_contacts": 0,
+            "median_PAE_A": null,
+            "p90_PAE_A": null
+          },
+          "C_to_D": {
+            "contact_pairs": 3,
+            "PAE_lt_10A_on_contacts": 3,
+            "median_PAE_A": 7.8123321533203125,
+            "p90_PAE_A": 8.216157531738281
+          },
+          "D_to_C": {
+            "contact_pairs": 3,
+            "PAE_lt_10A_on_contacts": 3,
+            "median_PAE_A": 5.594346523284912,
+            "p90_PAE_A": 5.647670269012451
+          }
+        },
+        "C117_to_D55_PAE_A": 8.317113876342773,
+        "D55_to_C117_PAE_A": 5.661001205444336
+      },
+      "raw": {
+        "Lawrence_Colman_Sc": 0.6610677242279053,
+        "new_buried_unsatisfied_atom_count_Rosetta": 24,
+        "unsatisfied_atoms_by_chain": {
+          "A": 11,
+          "B": 0,
+          "C": 2,
+          "D": 11
+        },
+        "unsatisfied_atoms": [
+          {
+            "chain": "A",
+            "residue": 29,
+            "atom": "OG1"
+          },
+          {
+            "chain": "A",
+            "residue": 30,
+            "atom": "O"
+          },
+          {
+            "chain": "A",
+            "residue": 32,
+            "atom": "N"
+          },
+          {
+            "chain": "A",
+            "residue": 32,
+            "atom": "H"
+          },
+          {
+            "chain": "A",
+            "residue": 53,
+            "atom": "N"
+          },
+          {
+            "chain": "A",
+            "residue": 53,
+            "atom": "O"
+          },
+          {
+            "chain": "A",
+            "residue": 53,
+            "atom": "H"
+          },
+          {
+            "chain": "A",
+            "residue": 55,
+            "atom": "O"
+          },
+          {
+            "chain": "A",
+            "residue": 57,
+            "atom": "N"
+          },
+          {
+            "chain": "A",
+            "residue": 57,
+            "atom": "H"
+          },
+          {
+            "chain": "A",
+            "residue": 168,
+            "atom": "O"
+          },
+          {
+            "chain": "C",
+            "residue": 116,
+            "atom": "OG"
+          },
+          {
+            "chain": "C",
+            "residue": 148,
+            "atom": "O"
+          },
+          {
+            "chain": "D",
+            "residue": 22,
+            "atom": "O"
+          },
+          {
+            "chain": "D",
+            "residue": 23,
+            "atom": "O"
+          },
+          {
+            "chain": "D",
+            "residue": 25,
+            "atom": "NE2"
+          },
+          {
+            "chain": "D",
+            "residue": 25,
+            "atom": "1HE2"
+          },
+          {
+            "chain": "D",
+            "residue": 25,
+            "atom": "2HE2"
+          },
+          {
+            "chain": "D",
+            "residue": 55,
+            "atom": "NZ"
+          },
+          {
+            "chain": "D",
+            "residue": 55,
+            "atom": "1HZ"
+          },
+          {
+            "chain": "D",
+            "residue": 55,
+            "atom": "2HZ"
+          },
+          {
+            "chain": "D",
+            "residue": 55,
+            "atom": "3HZ"
+          },
+          {
+            "chain": "D",
+            "residue": 57,
+            "atom": "N"
+          },
+          {
+            "chain": "D",
+            "residue": 57,
+            "atom": "H"
+          }
+        ],
+        "D53_and_D55_unsatisfied_atoms": [
+          {
+            "chain": "D",
+            "residue": 55,
+            "atom": "NZ"
+          },
+          {
+            "chain": "D",
+            "residue": 55,
+            "atom": "1HZ"
+          },
+          {
+            "chain": "D",
+            "residue": 55,
+            "atom": "2HZ"
+          },
+          {
+            "chain": "D",
+            "residue": 55,
+            "atom": "3HZ"
+          }
+        ]
+      },
+      "repack": {
+        "Lawrence_Colman_Sc": 0.6701584756374359,
+        "new_buried_unsatisfied_atom_count_Rosetta": 19,
+        "unsatisfied_atoms_by_chain": {
+          "A": 11,
+          "B": 0,
+          "C": 1,
+          "D": 7
+        },
+        "unsatisfied_atoms": [
+          {
+            "chain": "A",
+            "residue": 29,
+            "atom": "OG1"
+          },
+          {
+            "chain": "A",
+            "residue": 30,
+            "atom": "O"
+          },
+          {
+            "chain": "A",
+            "residue": 32,
+            "atom": "N"
+          },
+          {
+            "chain": "A",
+            "residue": 32,
+            "atom": "H"
+          },
+          {
+            "chain": "A",
+            "residue": 53,
+            "atom": "N"
+          },
+          {
+            "chain": "A",
+            "residue": 53,
+            "atom": "O"
+          },
+          {
+            "chain": "A",
+            "residue": 53,
+            "atom": "H"
+          },
+          {
+            "chain": "A",
+            "residue": 55,
+            "atom": "O"
+          },
+          {
+            "chain": "A",
+            "residue": 57,
+            "atom": "N"
+          },
+          {
+            "chain": "A",
+            "residue": 57,
+            "atom": "H"
+          },
+          {
+            "chain": "A",
+            "residue": 168,
+            "atom": "O"
+          },
+          {
+            "chain": "C",
+            "residue": 148,
+            "atom": "O"
+          },
+          {
+            "chain": "D",
+            "residue": 22,
+            "atom": "O"
+          },
+          {
+            "chain": "D",
+            "residue": 23,
+            "atom": "O"
+          },
+          {
+            "chain": "D",
+            "residue": 25,
+            "atom": "NE2"
+          },
+          {
+            "chain": "D",
+            "residue": 25,
+            "atom": "1HE2"
+          },
+          {
+            "chain": "D",
+            "residue": 25,
+            "atom": "2HE2"
+          },
+          {
+            "chain": "D",
+            "residue": 57,
+            "atom": "N"
+          },
+          {
+            "chain": "D",
+            "residue": 57,
+            "atom": "H"
+          }
+        ],
+        "D53_and_D55_unsatisfied_atoms": []
+      },
+      "backbone": {
+        "Lawrence_Colman_Sc": 0.675599992275238,
+        "new_buried_unsatisfied_atom_count_Rosetta": 22,
+        "unsatisfied_atoms_by_chain": {
+          "A": 12,
+          "B": 0,
+          "C": 3,
+          "D": 7
+        },
+        "unsatisfied_atoms": [
+          {
+            "chain": "A",
+            "residue": 29,
+            "atom": "OG1"
+          },
+          {
+            "chain": "A",
+            "residue": 30,
+            "atom": "O"
+          },
+          {
+            "chain": "A",
+            "residue": 32,
+            "atom": "N"
+          },
+          {
+            "chain": "A",
+            "residue": 32,
+            "atom": "H"
+          },
+          {
+            "chain": "A",
+            "residue": 53,
+            "atom": "N"
+          },
+          {
+            "chain": "A",
+            "residue": 53,
+            "atom": "O"
+          },
+          {
+            "chain": "A",
+            "residue": 53,
+            "atom": "H"
+          },
+          {
+            "chain": "A",
+            "residue": 54,
+            "atom": "O"
+          },
+          {
+            "chain": "A",
+            "residue": 55,
+            "atom": "O"
+          },
+          {
+            "chain": "A",
+            "residue": 57,
+            "atom": "N"
+          },
+          {
+            "chain": "A",
+            "residue": 57,
+            "atom": "H"
+          },
+          {
+            "chain": "A",
+            "residue": 168,
+            "atom": "O"
+          },
+          {
+            "chain": "C",
+            "residue": 148,
+            "atom": "N"
+          },
+          {
+            "chain": "C",
+            "residue": 148,
+            "atom": "O"
+          },
+          {
+            "chain": "C",
+            "residue": 148,
+            "atom": "H"
+          },
+          {
+            "chain": "D",
+            "residue": 22,
+            "atom": "O"
+          },
+          {
+            "chain": "D",
+            "residue": 23,
+            "atom": "O"
+          },
+          {
+            "chain": "D",
+            "residue": 25,
+            "atom": "NE2"
+          },
+          {
+            "chain": "D",
+            "residue": 25,
+            "atom": "1HE2"
+          },
+          {
+            "chain": "D",
+            "residue": 25,
+            "atom": "2HE2"
+          },
+          {
+            "chain": "D",
+            "residue": 57,
+            "atom": "N"
+          },
+          {
+            "chain": "D",
+            "residue": 57,
+            "atom": "H"
+          }
+        ],
+        "D53_and_D55_unsatisfied_atoms": []
+      }
+    },
+    "a53q": {
+      "raw_direction_pae": {
+        "archive_natives_path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-20261125/TL1A-interface/inference/seed62/tl_fixed2_next_a53q/confidence-native.npz",
+        "archive_natives_sha256": "99a10eeb9c90e5b3f2c06ccdb4fa6132ce4a1e921b3dcdfdf01f9dffa1707353",
+        "seed": 62,
+        "direction_contact_medians": {
+          "A_to_D": {
+            "contact_pairs": 57,
+            "PAE_lt_10A_on_contacts": 57,
+            "median_PAE_A": 1.4915052652359009,
+            "p90_PAE_A": 1.9862146377563477
+          },
+          "D_to_A": {
+            "contact_pairs": 57,
+            "PAE_lt_10A_on_contacts": 57,
+            "median_PAE_A": 1.8788537979125977,
+            "p90_PAE_A": 2.4494483947753904
+          },
+          "B_to_D": {
+            "contact_pairs": 0,
+            "PAE_lt_10A_on_contacts": 0,
+            "median_PAE_A": null,
+            "p90_PAE_A": null
+          },
+          "D_to_B": {
+            "contact_pairs": 0,
+            "PAE_lt_10A_on_contacts": 0,
+            "median_PAE_A": null,
+            "p90_PAE_A": null
+          },
+          "C_to_D": {
+            "contact_pairs": 5,
+            "PAE_lt_10A_on_contacts": 5,
+            "median_PAE_A": 7.519854545593262,
+            "p90_PAE_A": 7.936698341369629
+          },
+          "D_to_C": {
+            "contact_pairs": 5,
+            "PAE_lt_10A_on_contacts": 5,
+            "median_PAE_A": 5.538055419921875,
+            "p90_PAE_A": 5.917021083831787
+          }
+        },
+        "C117_to_D55_PAE_A": 8.126510620117188,
+        "D55_to_C117_PAE_A": 5.538055419921875
+      },
+      "raw": {
+        "Lawrence_Colman_Sc": 0.6772052347660065,
+        "new_buried_unsatisfied_atom_count_Rosetta": 21,
+        "unsatisfied_atoms_by_chain": {
+          "A": 11,
+          "B": 0,
+          "C": 0,
+          "D": 10
+        },
+        "unsatisfied_atoms": [
+          {
+            "chain": "A",
+            "residue": 29,
+            "atom": "OG1"
+          },
+          {
+            "chain": "A",
+            "residue": 30,
+            "atom": "O"
+          },
+          {
+            "chain": "A",
+            "residue": 32,
+            "atom": "N"
+          },
+          {
+            "chain": "A",
+            "residue": 32,
+            "atom": "H"
+          },
+          {
+            "chain": "A",
+            "residue": 53,
+            "atom": "N"
+          },
+          {
+            "chain": "A",
+            "residue": 53,
+            "atom": "O"
+          },
+          {
+            "chain": "A",
+            "residue": 53,
+            "atom": "H"
+          },
+          {
+            "chain": "A",
+            "residue": 55,
+            "atom": "O"
+          },
+          {
+            "chain": "A",
+            "residue": 57,
+            "atom": "N"
+          },
+          {
+            "chain": "A",
+            "residue": 57,
+            "atom": "H"
+          },
+          {
+            "chain": "A",
+            "residue": 168,
+            "atom": "O"
+          },
+          {
+            "chain": "D",
+            "residue": 22,
+            "atom": "O"
+          },
+          {
+            "chain": "D",
+            "residue": 23,
+            "atom": "O"
+          },
+          {
+            "chain": "D",
+            "residue": 25,
+            "atom": "NE2"
+          },
+          {
+            "chain": "D",
+            "residue": 25,
+            "atom": "1HE2"
+          },
+          {
+            "chain": "D",
+            "residue": 25,
+            "atom": "2HE2"
+          },
+          {
+            "chain": "D",
+            "residue": 55,
+            "atom": "1HZ"
+          },
+          {
+            "chain": "D",
+            "residue": 55,
+            "atom": "3HZ"
+          },
+          {
+            "chain": "D",
+            "residue": 57,
+            "atom": "N"
+          },
+          {
+            "chain": "D",
+            "residue": 57,
+            "atom": "OH"
+          },
+          {
+            "chain": "D",
+            "residue": 57,
+            "atom": "H"
+          }
+        ],
+        "D53_and_D55_unsatisfied_atoms": [
+          {
+            "chain": "D",
+            "residue": 55,
+            "atom": "1HZ"
+          },
+          {
+            "chain": "D",
+            "residue": 55,
+            "atom": "3HZ"
+          }
+        ]
+      },
+      "repack": {
+        "Lawrence_Colman_Sc": 0.6618536710739136,
+        "new_buried_unsatisfied_atom_count_Rosetta": 18,
+        "unsatisfied_atoms_by_chain": {
+          "A": 11,
+          "B": 0,
+          "C": 0,
+          "D": 7
+        },
+        "unsatisfied_atoms": [
+          {
+            "chain": "A",
+            "residue": 29,
+            "atom": "OG1"
+          },
+          {
+            "chain": "A",
+            "residue": 30,
+            "atom": "O"
+          },
+          {
+            "chain": "A",
+            "residue": 32,
+            "atom": "N"
+          },
+          {
+            "chain": "A",
+            "residue": 32,
+            "atom": "H"
+          },
+          {
+            "chain": "A",
+            "residue": 53,
+            "atom": "N"
+          },
+          {
+            "chain": "A",
+            "residue": 53,
+            "atom": "O"
+          },
+          {
+            "chain": "A",
+            "residue": 53,
+            "atom": "H"
+          },
+          {
+            "chain": "A",
+            "residue": 55,
+            "atom": "O"
+          },
+          {
+            "chain": "A",
+            "residue": 57,
+            "atom": "N"
+          },
+          {
+            "chain": "A",
+            "residue": 57,
+            "atom": "H"
+          },
+          {
+            "chain": "A",
+            "residue": 168,
+            "atom": "O"
+          },
+          {
+            "chain": "D",
+            "residue": 22,
+            "atom": "O"
+          },
+          {
+            "chain": "D",
+            "residue": 23,
+            "atom": "O"
+          },
+          {
+            "chain": "D",
+            "residue": 25,
+            "atom": "NE2"
+          },
+          {
+            "chain": "D",
+            "residue": 25,
+            "atom": "1HE2"
+          },
+          {
+            "chain": "D",
+            "residue": 25,
+            "atom": "2HE2"
+          },
+          {
+            "chain": "D",
+            "residue": 57,
+            "atom": "N"
+          },
+          {
+            "chain": "D",
+            "residue": 57,
+            "atom": "H"
+          }
+        ],
+        "D53_and_D55_unsatisfied_atoms": []
+      },
+      "backbone": {
+        "Lawrence_Colman_Sc": 0.6718299090862274,
+        "new_buried_unsatisfied_atom_count_Rosetta": 20,
+        "unsatisfied_atoms_by_chain": {
+          "A": 12,
+          "B": 0,
+          "C": 1,
+          "D": 7
+        },
+        "unsatisfied_atoms": [
+          {
+            "chain": "A",
+            "residue": 29,
+            "atom": "OG1"
+          },
+          {
+            "chain": "A",
+            "residue": 30,
+            "atom": "O"
+          },
+          {
+            "chain": "A",
+            "residue": 32,
+            "atom": "N"
+          },
+          {
+            "chain": "A",
+            "residue": 32,
+            "atom": "H"
+          },
+          {
+            "chain": "A",
+            "residue": 53,
+            "atom": "N"
+          },
+          {
+            "chain": "A",
+            "residue": 53,
+            "atom": "O"
+          },
+          {
+            "chain": "A",
+            "residue": 53,
+            "atom": "H"
+          },
+          {
+            "chain": "A",
+            "residue": 54,
+            "atom": "O"
+          },
+          {
+            "chain": "A",
+            "residue": 55,
+            "atom": "O"
+          },
+          {
+            "chain": "A",
+            "residue": 57,
+            "atom": "N"
+          },
+          {
+            "chain": "A",
+            "residue": 57,
+            "atom": "H"
+          },
+          {
+            "chain": "A",
+            "residue": 168,
+            "atom": "O"
+          },
+          {
+            "chain": "C",
+            "residue": 148,
+            "atom": "O"
+          },
+          {
+            "chain": "D",
+            "residue": 22,
+            "atom": "O"
+          },
+          {
+            "chain": "D",
+            "residue": 23,
+            "atom": "O"
+          },
+          {
+            "chain": "D",
+            "residue": 25,
+            "atom": "NE2"
+          },
+          {
+            "chain": "D",
+            "residue": 25,
+            "atom": "1HE2"
+          },
+          {
+            "chain": "D",
+            "residue": 25,
+            "atom": "2HE2"
+          },
+          {
+            "chain": "D",
+            "residue": 57,
+            "atom": "N"
+          },
+          {
+            "chain": "D",
+            "residue": 57,
+            "atom": "H"
+          }
+        ],
+        "D53_and_D55_unsatisfied_atoms": []
+      }
+    },
+    "followup_1": {
+      "raw_direction_pae": {
+        "archive_natives_path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-symmetry-review-20261125/TL1A/refold/seed59/tl1a_surface_followup_1/confidence-native.npz",
+        "archive_natives_sha256": "1a5a5599b6632133e4b0db51e279ac49cad22cceda9a7de8e09c8b3e7f2efc1a",
+        "seed": 59,
+        "direction_contact_medians": {
+          "A_to_D": {
+            "contact_pairs": 56,
+            "PAE_lt_10A_on_contacts": 56,
+            "median_PAE_A": 1.956256628036499,
+            "p90_PAE_A": 2.3641586303710938
+          },
+          "D_to_A": {
+            "contact_pairs": 56,
+            "PAE_lt_10A_on_contacts": 56,
+            "median_PAE_A": 2.3961985111236572,
+            "p90_PAE_A": 3.2432292699813843
+          },
+          "B_to_D": {
+            "contact_pairs": 0,
+            "PAE_lt_10A_on_contacts": 0,
+            "median_PAE_A": null,
+            "p90_PAE_A": null
+          },
+          "D_to_B": {
+            "contact_pairs": 0,
+            "PAE_lt_10A_on_contacts": 0,
+            "median_PAE_A": null,
+            "p90_PAE_A": null
+          },
+          "C_to_D": {
+            "contact_pairs": 2,
+            "PAE_lt_10A_on_contacts": 2,
+            "median_PAE_A": 4.965627670288086,
+            "p90_PAE_A": 7.107172060012817
+          },
+          "D_to_C": {
+            "contact_pairs": 2,
+            "PAE_lt_10A_on_contacts": 2,
+            "median_PAE_A": 4.61085844039917,
+            "p90_PAE_A": 5.48578519821167
+          }
+        },
+        "C117_to_D55_PAE_A": 8.21257209777832,
+        "D55_to_C117_PAE_A": 6.662132263183594
+      },
+      "raw": {
+        "Lawrence_Colman_Sc": 0.6752007901668549,
+        "new_buried_unsatisfied_atom_count_Rosetta": 22,
+        "unsatisfied_atoms_by_chain": {
+          "A": 13,
+          "B": 0,
+          "C": 0,
+          "D": 9
+        },
+        "unsatisfied_atoms": [
+          {
+            "chain": "A",
+            "residue": 29,
+            "atom": "OG1"
+          },
+          {
+            "chain": "A",
+            "residue": 30,
+            "atom": "O"
+          },
+          {
+            "chain": "A",
+            "residue": 32,
+            "atom": "N"
+          },
+          {
+            "chain": "A",
+            "residue": 32,
+            "atom": "H"
+          },
+          {
+            "chain": "A",
+            "residue": 50,
+            "atom": "N"
+          },
+          {
+            "chain": "A",
+            "residue": 50,
+            "atom": "H"
+          },
+          {
+            "chain": "A",
+            "residue": 53,
+            "atom": "N"
+          },
+          {
+            "chain": "A",
+            "residue": 53,
+            "atom": "O"
+          },
+          {
+            "chain": "A",
+            "residue": 53,
+            "atom": "H"
+          },
+          {
+            "chain": "A",
+            "residue": 55,
+            "atom": "O"
+          },
+          {
+            "chain": "A",
+            "residue": 57,
+            "atom": "N"
+          },
+          {
+            "chain": "A",
+            "residue": 57,
+            "atom": "H"
+          },
+          {
+            "chain": "A",
+            "residue": 167,
+            "atom": "O"
+          },
+          {
+            "chain": "D",
+            "residue": 22,
+            "atom": "O"
+          },
+          {
+            "chain": "D",
+            "residue": 23,
+            "atom": "O"
+          },
+          {
+            "chain": "D",
+            "residue": 25,
+            "atom": "NE2"
+          },
+          {
+            "chain": "D",
+            "residue": 25,
+            "atom": "1HE2"
+          },
+          {
+            "chain": "D",
+            "residue": 25,
+            "atom": "2HE2"
+          },
+          {
+            "chain": "D",
+            "residue": 57,
+            "atom": "N"
+          },
+          {
+            "chain": "D",
+            "residue": 57,
+            "atom": "H"
+          },
+          {
+            "chain": "D",
+            "residue": 60,
+            "atom": "N"
+          },
+          {
+            "chain": "D",
+            "residue": 60,
+            "atom": "H"
+          }
+        ],
+        "D53_and_D55_unsatisfied_atoms": []
+      },
+      "repack": {
+        "Lawrence_Colman_Sc": 0.6756365597248077,
+        "new_buried_unsatisfied_atom_count_Rosetta": 25,
+        "unsatisfied_atoms_by_chain": {
+          "A": 14,
+          "B": 0,
+          "C": 2,
+          "D": 9
+        },
+        "unsatisfied_atoms": [
+          {
+            "chain": "A",
+            "residue": 29,
+            "atom": "OG1"
+          },
+          {
+            "chain": "A",
+            "residue": 30,
+            "atom": "O"
+          },
+          {
+            "chain": "A",
+            "residue": 32,
+            "atom": "N"
+          },
+          {
+            "chain": "A",
+            "residue": 32,
+            "atom": "H"
+          },
+          {
+            "chain": "A",
+            "residue": 50,
+            "atom": "N"
+          },
+          {
+            "chain": "A",
+            "residue": 50,
+            "atom": "H"
+          },
+          {
+            "chain": "A",
+            "residue": 53,
+            "atom": "N"
+          },
+          {
+            "chain": "A",
+            "residue": 53,
+            "atom": "O"
+          },
+          {
+            "chain": "A",
+            "residue": 53,
+            "atom": "H"
+          },
+          {
+            "chain": "A",
+            "residue": 54,
+            "atom": "O"
+          },
+          {
+            "chain": "A",
+            "residue": 55,
+            "atom": "O"
+          },
+          {
+            "chain": "A",
+            "residue": 57,
+            "atom": "N"
+          },
+          {
+            "chain": "A",
+            "residue": 57,
+            "atom": "H"
+          },
+          {
+            "chain": "A",
+            "residue": 167,
+            "atom": "O"
+          },
+          {
+            "chain": "C",
+            "residue": 148,
+            "atom": "N"
+          },
+          {
+            "chain": "C",
+            "residue": 148,
+            "atom": "H"
+          },
+          {
+            "chain": "D",
+            "residue": 22,
+            "atom": "O"
+          },
+          {
+            "chain": "D",
+            "residue": 23,
+            "atom": "O"
+          },
+          {
+            "chain": "D",
+            "residue": 25,
+            "atom": "NE2"
+          },
+          {
+            "chain": "D",
+            "residue": 25,
+            "atom": "1HE2"
+          },
+          {
+            "chain": "D",
+            "residue": 25,
+            "atom": "2HE2"
+          },
+          {
+            "chain": "D",
+            "residue": 57,
+            "atom": "N"
+          },
+          {
+            "chain": "D",
+            "residue": 57,
+            "atom": "H"
+          },
+          {
+            "chain": "D",
+            "residue": 60,
+            "atom": "N"
+          },
+          {
+            "chain": "D",
+            "residue": 60,
+            "atom": "H"
+          }
+        ],
+        "D53_and_D55_unsatisfied_atoms": []
+      },
+      "backbone": {
+        "Lawrence_Colman_Sc": 0.6824235618114471,
+        "new_buried_unsatisfied_atom_count_Rosetta": 25,
+        "unsatisfied_atoms_by_chain": {
+          "A": 14,
+          "B": 0,
+          "C": 2,
+          "D": 9
+        },
+        "unsatisfied_atoms": [
+          {
+            "chain": "A",
+            "residue": 29,
+            "atom": "OG1"
+          },
+          {
+            "chain": "A",
+            "residue": 30,
+            "atom": "O"
+          },
+          {
+            "chain": "A",
+            "residue": 32,
+            "atom": "N"
+          },
+          {
+            "chain": "A",
+            "residue": 32,
+            "atom": "H"
+          },
+          {
+            "chain": "A",
+            "residue": 50,
+            "atom": "N"
+          },
+          {
+            "chain": "A",
+            "residue": 50,
+            "atom": "H"
+          },
+          {
+            "chain": "A",
+            "residue": 53,
+            "atom": "N"
+          },
+          {
+            "chain": "A",
+            "residue": 53,
+            "atom": "O"
+          },
+          {
+            "chain": "A",
+            "residue": 53,
+            "atom": "H"
+          },
+          {
+            "chain": "A",
+            "residue": 54,
+            "atom": "O"
+          },
+          {
+            "chain": "A",
+            "residue": 55,
+            "atom": "O"
+          },
+          {
+            "chain": "A",
+            "residue": 57,
+            "atom": "N"
+          },
+          {
+            "chain": "A",
+            "residue": 57,
+            "atom": "H"
+          },
+          {
+            "chain": "A",
+            "residue": 167,
+            "atom": "O"
+          },
+          {
+            "chain": "C",
+            "residue": 148,
+            "atom": "N"
+          },
+          {
+            "chain": "C",
+            "residue": 148,
+            "atom": "H"
+          },
+          {
+            "chain": "D",
+            "residue": 22,
+            "atom": "O"
+          },
+          {
+            "chain": "D",
+            "residue": 23,
+            "atom": "O"
+          },
+          {
+            "chain": "D",
+            "residue": 25,
+            "atom": "NE2"
+          },
+          {
+            "chain": "D",
+            "residue": 25,
+            "atom": "1HE2"
+          },
+          {
+            "chain": "D",
+            "residue": 25,
+            "atom": "2HE2"
+          },
+          {
+            "chain": "D",
+            "residue": 57,
+            "atom": "N"
+          },
+          {
+            "chain": "D",
+            "residue": 57,
+            "atom": "H"
+          },
+          {
+            "chain": "D",
+            "residue": 60,
+            "atom": "N"
+          },
+          {
+            "chain": "D",
+            "residue": 60,
+            "atom": "H"
+          }
+        ],
+        "D53_and_D55_unsatisfied_atoms": []
+      }
+    }
+  }
+}

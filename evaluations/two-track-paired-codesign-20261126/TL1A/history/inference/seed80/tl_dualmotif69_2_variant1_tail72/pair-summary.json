@@ -1,0 +1,147 @@
+{
+  "id": "tl_dualmotif69_2_variant1_tail72",
+  "seed": 80,
+  "profile": "history",
+  "scores": {
+    "A_to_D": 0.4270906618045639,
+    "D_to_A": 0.5208211485460785,
+    "AD_min": 0.4270906618045639,
+    "B_to_D": 0.3662349718720297,
+    "D_to_B": 0.4315006939167765,
+    "BD_min": 0.3662349718720297,
+    "C_to_D": 0.5402418941140739,
+    "D_to_C": 0.6431242533082802,
+    "CD_min": 0.5402418941140739,
+    "best_pair_min": 0.5402418941140739,
+    "worst_pair_min": 0.3662349718720297,
+    "merged_min": 0.5402418941140739
+  },
+  "contact_PAE": {
+    "A_to_D": {
+      "contact_pairs": 6,
+      "below10_on_contacts": 2,
+      "below10_all_pairs": 8030,
+      "all_pairs": 12960,
+      "contact_PAE_median_A": 28.587615966796875,
+      "contact_PAE_P90_A": 29.6729736328125
+    },
+    "D_to_A": {
+      "contact_pairs": 6,
+      "below10_on_contacts": 2,
+      "below10_all_pairs": 10170,
+      "all_pairs": 12960,
+      "contact_PAE_median_A": 26.714550018310547,
+      "contact_PAE_P90_A": 27.503379821777344
+    },
+    "B_to_D": {
+      "contact_pairs": 0,
+      "below10_on_contacts": 0,
+      "below10_all_pairs": 7496,
+      "all_pairs": 12960,
+      "contact_PAE_median_A": null,
+      "contact_PAE_P90_A": null
+    },
+    "D_to_B": {
+      "contact_pairs": 0,
+      "below10_on_contacts": 0,
+      "below10_all_pairs": 9349,
+      "all_pairs": 12960,
+      "contact_PAE_median_A": null,
+      "contact_PAE_P90_A": null
+    },
+    "C_to_D": {
+      "contact_pairs": 56,
+      "below10_on_contacts": 56,
+      "below10_all_pairs": 8195,
+      "all_pairs": 12960,
+      "contact_PAE_median_A": 1.5610170364379883,
+      "contact_PAE_P90_A": 2.327838182449341
+    },
+    "D_to_C": {
+      "contact_pairs": 56,
+      "below10_on_contacts": 56,
+      "below10_all_pairs": 10488,
+      "all_pairs": 12960,
+      "contact_PAE_median_A": 1.9706478118896484,
+      "contact_PAE_P90_A": 2.3756725788116455
+    }
+  },
+  "hydrophobic_SASA_pct": 19.043315653937373,
+  "hard_overlaps": 0,
+  "source": "two-track-paired-codesign-20261126/TL1A/history/inference/seed80/tl_dualmotif69_2_variant1_tail72",
+  "raw_confidence_sha256": "df3ad871d9c1cf66d77fd21b1d06a387acd31bfd7388702dcf563b547a6dbcbb",
+  "model_sha256": "704ed569d7c4a985b66f990647ad25dc775ddbd992ee7f0d33c0e0247f5bfca7",
+  "summary_path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-paired-codesign-20261126/TL1A/history/inference/seed80/tl_dualmotif69_2_variant1_tail72/pair-summary.json",
+  "candidate_id": "tl_dualmotif69_2_variant1_tail72",
+  "config_path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-paired-codesign-20261126/TL1A/preregister.json",
+  "config_sha256": "c86ac701d51c5dbb5114bf2328f976045bebe7fc88dbda7f2da1eea7e58c959c",
+  "exit_status": 0,
+  "version": "42fc6babbfe499aeb42beaba232376d4e811bd71",
+  "aligned_pose": {
+    "chain_map": "BAC",
+    "target_rmsd_A": 2.827811019392448,
+    "binder_rmsd_A": 1.629799801992361,
+    "jaccard": 0.796875,
+    "all_maps": [
+      {
+        "chain_map": "ABC",
+        "target_rmsd_A": 22.745641981301976,
+        "binder_rmsd_A": 26.740576249595975,
+        "jaccard": 0.7424242424242424
+      },
+      {
+        "chain_map": "ACB",
+        "target_rmsd_A": 2.825839510928335,
+        "binder_rmsd_A": 62.05839383493867,
+        "jaccard": 0.0
+      },
+      {
+        "chain_map": "BAC",
+        "target_rmsd_A": 2.827811019392448,
+        "binder_rmsd_A": 1.629799801992361,
+        "jaccard": 0.796875
+      },
+      {
+        "chain_map": "BCA",
+        "target_rmsd_A": 22.777017866865656,
+        "binder_rmsd_A": 46.59950066562614,
+        "jaccard": 0.017699115044247787
+      },
+      {
+        "chain_map": "CAB",
+        "target_rmsd_A": 22.760331713316052,
+        "binder_rmsd_A": 70.98680879645663,
+        "jaccard": 0.0
+      },
+      {
+        "chain_map": "CBA",
+        "target_rmsd_A": 2.8237653309092923,
+        "binder_rmsd_A": 61.12962160280276,
+        "jaccard": 0.0
+      }
+    ],
+    "passed": true
+  },
+  "monitored_atom_pair": {
+    "A": {
+      "nh1_oh_A": 2.7692439556121826,
+      "ca_A": 13.89177131652832,
+      "mapped_chain": "B"
+    },
+    "B": {
+      "nh1_oh_A": 49.134090423583984,
+      "ca_A": 56.991939544677734,
+      "mapped_chain": "A"
+    },
+    "C": {
+      "nh1_oh_A": 47.499176025390625,
+      "ca_A": 46.38517379760742,
+      "mapped_chain": "C"
+    }
+  },
+  "score_deltas": {
+    "best_pair_min": -0.03620919846959292,
+    "worst_pair_min": -0.035835977611271,
+    "merged_min": -0.03620919846959292
+  }
+}

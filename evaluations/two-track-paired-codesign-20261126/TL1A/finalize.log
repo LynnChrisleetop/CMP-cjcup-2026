@@ -1,0 +1,61 @@
+2026-11-26T07:29:39+00:00
+audited 24
+{
+  "stage": {
+    "stage": "complete",
+    "prediction_count": 16,
+    "exit_status": 0
+  },
+  "counts": {
+    "models": 16,
+    "paired": 8,
+    "history": 6
+  },
+  "history_primary_statistics": {
+    "median_deltas": {
+      "best_pair_min": 0.08769756520323085,
+      "worst_pair_min": 0.019020787524803212,
+      "merged_min": 0.08769756520323085
+    },
+    "positive_pairs": 4,
+    "pose_pass": 6,
+    "stable_score_and_pose_lead": false
+  },
+  "profile_sensitivity": [
+    {
+      "seed": 84,
+      "delta_sensitivity": {
+        "best_pair_min": -0.006462231936782636,
+        "worst_pair_min": 0.02283948646484385,
+        "merged_min": -0.006462231936782636
+      },
+      "history_overlap": 0,
+      "paper_overlap": 0,
+      "history_focal_A": 3.4889190196990967,
+      "paper_focal_A": 2.8456408977508545
+    },
+    {
+      "seed": 85,
+      "delta_sensitivity": {
+        "best_pair_min": 0.060071110039950804,
+        "worst_pair_min": 0.018252057591336135,
+        "merged_min": 0.060071110039950804
+      },
+      "history_overlap": 0,
+      "paper_overlap": 0,
+      "history_focal_A": 3.327127456665039,
+      "paper_focal_A": 8.93940258026123
+    }
+  ],
+  "focal_hard_overlap_events": [],
+  "hard_overlap_events": [],
+  "replicated_hard_sites_in_history": [],
+  "geometry_conditional": false,
+  "mapped_B_robust_severe_events": [],
+  "gpu_prediction_wall_seconds_by_profile": {
+    "history": 3104.21,
+    "paper_schedule": 681.13
+  },
+  "submitted": false,
+  "uploaded": false
+}

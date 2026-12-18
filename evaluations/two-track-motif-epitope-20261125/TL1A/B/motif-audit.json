@@ -1,0 +1,188 @@
+{
+  "schema": "TL1A two-protomer contact motif v1",
+  "source_seeds": [
+    62,
+    61
+  ],
+  "source_paths": [
+    "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-20261125/TL1A-interface/inference/seed62/tl_prospective_fixed_2/model.pdb",
+    "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-20261125/TL1A-interface/inference/seed61/tl_prospective_fixed_2/model.pdb"
+  ],
+  "chain_equivalence_seed61_to_seed62": "CBA",
+  "source_pose_rmsd_A": 0.70281946623333,
+  "source_jaccard": 0.8571428571428571,
+  "source_motif_positions": [
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61
+  ],
+  "source_motif_sequence": "ALKFYGPKA",
+  "paired_source_contact_count_4p5A": 23,
+  "paired_target_residue_contacts_by_chain": {
+    "A": 8,
+    "B": 0,
+    "C": 6
+  },
+  "paired_source_contacts": [
+    [
+      "A",
+      50,
+      58
+    ],
+    [
+      "A",
+      51,
+      56
+    ],
+    [
+      "A",
+      51,
+      57
+    ],
+    [
+      "A",
+      51,
+      58
+    ],
+    [
+      "A",
+      51,
+      60
+    ],
+    [
+      "A",
+      51,
+      61
+    ],
+    [
+      "A",
+      52,
+      56
+    ],
+    [
+      "A",
+      52,
+      61
+    ],
+    [
+      "A",
+      53,
+      55
+    ],
+    [
+      "A",
+      53,
+      56
+    ],
+    [
+      "A",
+      53,
+      57
+    ],
+    [
+      "A",
+      54,
+      57
+    ],
+    [
+      "A",
+      55,
+      57
+    ],
+    [
+      "A",
+      55,
+      58
+    ],
+    [
+      "A",
+      56,
+      57
+    ],
+    [
+      "A",
+      56,
+      58
+    ],
+    [
+      "A",
+      57,
+      59
+    ],
+    [
+      "C",
+      112,
+      57
+    ],
+    [
+      "C",
+      114,
+      55
+    ],
+    [
+      "C",
+      116,
+      55
+    ],
+    [
+      "C",
+      117,
+      53
+    ],
+    [
+      "C",
+      148,
+      57
+    ],
+    [
+      "C",
+      150,
+      55
+    ]
+  ],
+  "target_CAlpha_per_protomer": 164,
+  "target_model_indices": [
+    17,
+    180
+  ],
+  "binder_motif_positions_in_products": {
+    "motif_early": [
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56
+    ],
+    "motif_late": [
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66
+    ]
+  },
+  "target_numbering": "full-length assay sequence segment, local indices. UniProt O95150 follows local index +71 after verification.",
+  "output_model_numbering": "contig outputs renumber binder and target chains. Audit by lengths, sequence and all physically valid target permutations.",
+  "tool": "locally pinned all-atom RFD3",
+  "samples_per_specification": 1,
+  "local_score_profile": "history",
+  "screen_seed": 64,
+  "holdout_seeds": [
+    65,
+    66
+  ]
+}

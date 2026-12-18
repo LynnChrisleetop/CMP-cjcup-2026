@@ -1,0 +1,182 @@
+{
+  "disposition": "staged; schedule only if the RFD motif route fails the geometry decision",
+  "observation": "generation configuration, not official or independent validation",
+  "target_sequence_sha256": "c9315088db05300f0ae9b73cfe24550d026defc505141632c791e098740e2f7b",
+  "target_coords_sha256": "2c8e5c51216ee97339c2f4bbb2e177bffeba34045a3f0ce66e0174a3ef1a8ddc",
+  "residues_per_chain": 180,
+  "target_chains": [
+    "A",
+    "B",
+    "C"
+  ],
+  "hotspots": "A112,A117,A148,C30,C31,C32,C49,C51,C52,C53,C54,C55,C56,C57,C167,C168,C169,C170",
+  "hotspot_derivation": "heavy atom distance <4.5 A in every accepted symmetry-aligned reference seed",
+  "historical_source_models": [
+    {
+      "seed": 55,
+      "relative_path": "evaluations/tl1a-prospective-20261123/seed55/tl_prospective_fixed_2/model.pdb",
+      "sha256": "7e6ef44c1ecee7828dc1d293917d80657956850fa31a6f472759c11bb1951d85",
+      "permutation": {
+        "A": "C",
+        "B": "B",
+        "C": "A"
+      },
+      "binder_rmsd": 2.3883731033446605,
+      "target_rmsd": 1.0328604927140153,
+      "heavy_contacts_4p5A": {
+        "C": {
+          "30": 3.3086320442091255,
+          "31": 3.5781624068764795,
+          "32": 2.9927093454687745,
+          "49": 3.83804799594931,
+          "51": 3.0199268861422706,
+          "52": 3.4370477111323563,
+          "53": 3.0542977211572557,
+          "54": 3.786406645489067,
+          "55": 3.430539772380272,
+          "56": 3.518618553867194,
+          "57": 4.12140519518918,
+          "167": 3.5951171964470117,
+          "168": 3.275727891466952,
+          "169": 2.092948247781016,
+          "170": 3.216774990202639
+        },
+        "B": {},
+        "A": {
+          "112": 2.5289477452830056,
+          "117": 3.111140064602089,
+          "148": 3.2851144619888113
+        }
+      }
+    },
+    {
+      "seed": 61,
+      "relative_path": "evaluations/two-track-calibration-20261125/independent/TL1A/seed61/tl_prospective_fixed_2/model.pdb",
+      "sha256": "0da0ef5782178baed830d8fa41b80e0a86a0077b5367f15d7f1889efc87ee6b6",
+      "permutation": {
+        "A": "A",
+        "B": "B",
+        "C": "C"
+      },
+      "binder_rmsd": 4.734064370613948e-14,
+      "target_rmsd": 1.9189252528504552e-14,
+      "heavy_contacts_4p5A": {
+        "A": {
+          "112": 2.776990632099262,
+          "114": 4.163449922899794,
+          "116": 2.4767131273384804,
+          "117": 3.902020886875384,
+          "148": 3.5589212691144785,
+          "150": 3.9625216456129584
+        },
+        "B": {},
+        "C": {
+          "29": 4.4630371506164925,
+          "30": 3.018266202502606,
+          "31": 3.1193542201455045,
+          "32": 2.3948521484437246,
+          "49": 3.803613952879403,
+          "50": 4.413625435764653,
+          "51": 2.5023555892572507,
+          "52": 3.4039930958862086,
+          "53": 2.698747551276057,
+          "54": 3.879777071778992,
+          "55": 3.3744301265639574,
+          "56": 3.440671287434049,
+          "57": 3.735156569289638,
+          "167": 3.3836635953899257,
+          "168": 3.2968290186621996,
+          "169": 3.0949946802689396,
+          "170": 2.947891476081631
+        }
+      }
+    },
+    {
+      "seed": 62,
+      "relative_path": "evaluations/two-track-calibration-20261125/TL1A-interface/inference/seed62/tl_prospective_fixed_2/model.pdb",
+      "sha256": "36a6b40462b0423abc1f191edeb2927f4af3c6566ec77b78d050a1885ceb8559",
+      "permutation": {
+        "A": "C",
+        "B": "B",
+        "C": "A"
+      },
+      "binder_rmsd": 0.7028221073068389,
+      "target_rmsd": 1.2860397501757015,
+      "heavy_contacts_4p5A": {
+        "C": {
+          "30": 3.1683934564172254,
+          "31": 3.0955460854579693,
+          "32": 2.401453465107179,
+          "49": 3.980937197188885,
+          "50": 4.297453266713068,
+          "51": 2.6671720999340303,
+          "52": 3.379291560164729,
+          "53": 2.9866600524597935,
+          "54": 3.9830860635732694,
+          "55": 3.2554919486481877,
+          "56": 3.4585950120595936,
+          "57": 3.7985049819773304,
+          "167": 3.441059803718511,
+          "168": 3.3419387191475187,
+          "169": 3.08245126606734,
+          "170": 2.9314491703029377
+        },
+        "B": {},
+        "A": {
+          "112": 2.888069478517479,
+          "114": 4.478840648861478,
+          "116": 3.2601406347967123,
+          "117": 2.65357088196831,
+          "148": 3.8498834989257884,
+          "150": 3.273922947572075
+        }
+      }
+    }
+  ],
+  "design_condition": "independent backbone on historical face",
+  "source_sha256": "cc1103a96ac4b414d9e765c0ba58302914aacc3f47504a2b669a5a47f0deb33a",
+  "bounded_entry_sha256": "c4c257d05ece45b58df309cddb8486878c53fc605fba84c6d9c7f4a14b5315d7",
+  "max_attempts": 4,
+  "weights": {
+    "params_model_1_multimer_v3.npz": {
+      "bytes": 373043148,
+      "npz_member_count": 330
+    },
+    "params_model_2_multimer_v3.npz": {
+      "bytes": 373043148,
+      "npz_member_count": 330
+    },
+    "params_model_3_multimer_v3.npz": {
+      "bytes": 373043148,
+      "npz_member_count": 330
+    },
+    "params_model_4_multimer_v3.npz": {
+      "bytes": 373043148,
+      "npz_member_count": 330
+    },
+    "params_model_5_multimer_v3.npz": {
+      "bytes": 373043148,
+      "npz_member_count": 330
+    },
+    "params_model_1_ptm.npz": {
+      "bytes": 373103340,
+      "npz_member_count": 338
+    },
+    "params_model_2_ptm.npz": {
+      "bytes": 373103340,
+      "npz_member_count": 338
+    },
+    "params_model_3_ptm.npz": {
+      "bytes": 371746284,
+      "npz_member_count": 267
+    },
+    "params_model_4_ptm.npz": {
+      "bytes": 371746284,
+      "npz_member_count": 267
+    },
+    "params_model_5_ptm.npz": {
+      "bytes": 371746284,
+      "npz_member_count": 267
+    }
+  }
+}

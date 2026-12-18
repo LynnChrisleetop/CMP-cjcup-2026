@@ -1,0 +1,82 @@
+{
+  "stage": "complete",
+  "track": "TL1A",
+  "mode": "independent",
+  "profile": "history",
+  "draft_promotion_requires_additional_properties": true,
+  "planned": 2,
+  "nominated": 1,
+  "ran_seeds": [
+    64
+  ],
+  "observations": [
+    {
+      "candidate": "tl_motif53_61_late_1",
+      "parent": "tl_prospective_fixed_2",
+      "seed": 64,
+      "delta": {
+        "best_pair_min": -0.4681468008837374,
+        "worst_pair_min": -0.34924857125884107,
+        "merged_min": -0.4681468008837374
+      },
+      "pose_to_source": {
+        "chain_map": "BCA",
+        "target_rmsd_A": 1.8228476958732658,
+        "binder_rmsd_A": 18.64498712756844,
+        "jaccard": 0.0,
+        "all_maps": [
+          {
+            "chain_map": "ABC",
+            "target_rmsd_A": 1.8395301242674895,
+            "binder_rmsd_A": 59.76899230475284,
+            "jaccard": 0.0
+          },
+          {
+            "chain_map": "ACB",
+            "target_rmsd_A": 22.808573198106675,
+            "binder_rmsd_A": 19.148419354461307,
+            "jaccard": 0.0
+          },
+          {
+            "chain_map": "BAC",
+            "target_rmsd_A": 22.795515312325087,
+            "binder_rmsd_A": 68.94251549269744,
+            "jaccard": 0.0
+          },
+          {
+            "chain_map": "BCA",
+            "target_rmsd_A": 1.8228476958732658,
+            "binder_rmsd_A": 18.64498712756844,
+            "jaccard": 0.0
+          },
+          {
+            "chain_map": "CAB",
+            "target_rmsd_A": 1.8162857710557876,
+            "binder_rmsd_A": 61.0743720116011,
+            "jaccard": 0.0
+          },
+          {
+            "chain_map": "CBA",
+            "target_rmsd_A": 22.85542139376121,
+            "binder_rmsd_A": 28.619663641280944,
+            "jaccard": 0.0
+          }
+        ],
+        "passed": false
+      },
+      "pose_to_screen": null,
+      "target_chain_contradiction": true,
+      "hard_overlaps": 0,
+      "candidate_props": {
+        "pct": 26.41800629930256,
+        "patch_area_A2": 456.4230999602496
+      },
+      "parent_props": {
+        "pct": 21.178222810691455,
+        "patch_area_A2": 579.3352107622682
+      },
+      "remaining_lanes": []
+    }
+  ],
+  "qualified": []
+}

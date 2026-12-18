@@ -1,0 +1,20 @@
+Environment variable CCD_MIRROR_PATH not set. Will not be able to use function requiring this variable. To set it you may:
+  (1) add the line 'export VAR_NAME=path/to/variable' to your .bashrc or .zshrc file
+  (2) set it in your current shell with 'export VAR_NAME=path/to/variable'
+  (3) write it to a .env file in the root of the atomworks.io repository
+Environment variable PDB_MIRROR_PATH not set. Will not be able to use function requiring this variable. To set it you may:
+  (1) add the line 'export VAR_NAME=path/to/variable' to your .bashrc or .zshrc file
+  (2) set it in your current shell with 'export VAR_NAME=path/to/variable'
+  (3) write it to a .env file in the root of the atomworks.io repository
+WARNING:atomworks.io:PDB files always build all assemblies; ignoring build_assembly=('1',)
+/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/cjcup-toolkit-v14/modern-reuse-env/lib/python3.12/site-packages/rfd3/utils/inference.py:415: DeprecationWarning: get_atom_mask_from_cell_list is deprecated. Use scipy.spatial.cKDTree instead:
+  tree = cKDTree(target_coords)
+  nearby = tree.query_ball_point(query_coords, r=cutoff)
+For pair detection, use tree.query_pairs(r=cutoff).
+  nearby_atoms_mask = get_atom_mask_from_cell_list(
+INFO:rfd3.utils.inference:[rank: 0] Inferred origin using strategy 'hotspots'. Setting origin as [11.301174 12.089036 -9.81505 ].
+/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/cjcup-toolkit-v14/modern-reuse-env/lib/python3.12/site-packages/rfd3/transforms/conditioning_base.py:164: DeprecationWarning: Setting the dtype on a NumPy array has been deprecated in NumPy 2.5.
+Instead of changing the dtype on an array x, create a new array with x.view(new_dtype)
+  atom_array.get_annotation(annotation).dtype = bool
+WARNING:atomworks.io:PDB files always build all assemblies; ignoring build_assembly=('1',)
+INFO:rfd3.utils.inference:[rank: 0] Inferred origin using strategy 'hotspots'. Setting origin as [11.301174 12.089036 -9.81505 ].

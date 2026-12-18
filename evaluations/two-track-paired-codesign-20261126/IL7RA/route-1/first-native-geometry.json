@@ -1,0 +1,766 @@
+{
+  "geometry": {
+    "target_residues": 1,
+    "binder_residues": 1,
+    "ca_pairs": 25,
+    "backbone_clashes": 0,
+    "binder_backbone_burial_A2": 24.11677529728877,
+    "target_backbone_burial_A2": 21.97385724916421
+  },
+  "conformer": {
+    "observed": {
+      "anchors_hit": [
+        89,
+        91
+      ],
+      "minimum_atom_distance_A": 1.2262167821253882,
+      "passed": false
+    },
+    "independent62": {
+      "anchors_hit": [
+        89,
+        91
+      ],
+      "minimum_atom_distance_A": 1.0782308347175908,
+      "passed": false
+    },
+    "lead63": {
+      "anchors_hit": [
+        89,
+        91
+      ],
+      "minimum_atom_distance_A": 1.7457109877489034,
+      "passed": false
+    },
+    "independent63": {
+      "anchors_hit": [
+        89,
+        91
+      ],
+      "minimum_atom_distance_A": 0.39761156353424426,
+      "passed": false
+    },
+    "lead62": {
+      "anchors_hit": [
+        89,
+        91
+      ],
+      "minimum_atom_distance_A": 1.0348794981538518,
+      "passed": false
+    }
+  },
+  "experimental_conformers": {
+    "3DI3_B": {
+      "matched_core_count": 63,
+      "anchor_hits": [
+        89,
+        91
+      ],
+      "minimum_atom_distance_A": 1.0631382504880387,
+      "overlap": true,
+      "retained_two_anchor_groups": false
+    },
+    "3UP1_A": {
+      "matched_core_count": 68,
+      "anchor_hits": [
+        89,
+        91
+      ],
+      "minimum_atom_distance_A": 0.593515240896059,
+      "overlap": true,
+      "retained_two_anchor_groups": false
+    },
+    "3UP1_B": {
+      "matched_core_count": 64,
+      "anchor_hits": [
+        89,
+        91
+      ],
+      "minimum_atom_distance_A": 0.8774642658183113,
+      "overlap": true,
+      "retained_two_anchor_groups": false
+    },
+    "5J11_B": {
+      "matched_core_count": 64,
+      "anchor_hits": [
+        89,
+        91
+      ],
+      "minimum_atom_distance_A": 1.0252280416535497,
+      "overlap": true,
+      "retained_two_anchor_groups": false
+    }
+  },
+  "experimental_conformer_gate": false,
+  "footprint": [
+    34,
+    41,
+    42,
+    43,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    88,
+    89,
+    90,
+    91,
+    128,
+    206,
+    216,
+    217,
+    219,
+    220
+  ],
+  "nearest_prior_footprint_J": 0.5,
+  "prior_approach_max_cosine": 0.6574655493834247,
+  "dual_glycan": {
+    "independent62": {
+      "n151_resolved_min_binder_A": 20.571538016279277,
+      "n182_available_conformations": 17,
+      "n182_compatible_conformations": 17,
+      "n182_conformations": [
+        {
+          "torsion_rotation_degrees": [
+            0,
+            300
+          ],
+          "min_binder_A": 2.8385399316796596
+        },
+        {
+          "torsion_rotation_degrees": [
+            45,
+            0
+          ],
+          "min_binder_A": 5.4352393439189814
+        },
+        {
+          "torsion_rotation_degrees": [
+            45,
+            240
+          ],
+          "min_binder_A": 3.5371410874212876
+        },
+        {
+          "torsion_rotation_degrees": [
+            45,
+            300
+          ],
+          "min_binder_A": 6.072783723657656
+        },
+        {
+          "torsion_rotation_degrees": [
+            90,
+            0
+          ],
+          "min_binder_A": 4.21959169738843
+        },
+        {
+          "torsion_rotation_degrees": [
+            90,
+            300
+          ],
+          "min_binder_A": 7.019662746569038
+        },
+        {
+          "torsion_rotation_degrees": [
+            135,
+            0
+          ],
+          "min_binder_A": 7.585739948166413
+        },
+        {
+          "torsion_rotation_degrees": [
+            135,
+            300
+          ],
+          "min_binder_A": 8.740020690086125
+        },
+        {
+          "torsion_rotation_degrees": [
+            180,
+            0
+          ],
+          "min_binder_A": 9.087849342610363
+        },
+        {
+          "torsion_rotation_degrees": [
+            180,
+            60
+          ],
+          "min_binder_A": 7.875543375710357
+        },
+        {
+          "torsion_rotation_degrees": [
+            180,
+            120
+          ],
+          "min_binder_A": 8.19753400458994
+        },
+        {
+          "torsion_rotation_degrees": [
+            225,
+            0
+          ],
+          "min_binder_A": 8.180541209098905
+        },
+        {
+          "torsion_rotation_degrees": [
+            225,
+            60
+          ],
+          "min_binder_A": 8.327124723104792
+        },
+        {
+          "torsion_rotation_degrees": [
+            225,
+            120
+          ],
+          "min_binder_A": 11.098110782733052
+        },
+        {
+          "torsion_rotation_degrees": [
+            225,
+            180
+          ],
+          "min_binder_A": 11.365165194637648
+        },
+        {
+          "torsion_rotation_degrees": [
+            270,
+            0
+          ],
+          "min_binder_A": 6.779192593274634
+        },
+        {
+          "torsion_rotation_degrees": [
+            315,
+            300
+          ],
+          "min_binder_A": 7.1629122536380665
+        }
+      ],
+      "nd2_attachment_min_A": {
+        "49": 17.810250546276897,
+        "65": 7.735506538374984,
+        "151": 20.62843074019599,
+        "182": 10.476095557644738,
+        "232": 33.374060710932504,
+        "233": 33.52405486774907
+      },
+      "tag_anchor_min_A": 42.68230105952793
+    },
+    "lead63": {
+      "n151_resolved_min_binder_A": 20.736804108031905,
+      "n182_available_conformations": 18,
+      "n182_compatible_conformations": 18,
+      "n182_conformations": [
+        {
+          "torsion_rotation_degrees": [
+            0,
+            240
+          ],
+          "min_binder_A": 2.4893869836101072
+        },
+        {
+          "torsion_rotation_degrees": [
+            0,
+            300
+          ],
+          "min_binder_A": 3.133292918193614
+        },
+        {
+          "torsion_rotation_degrees": [
+            45,
+            0
+          ],
+          "min_binder_A": 6.211486345884669
+        },
+        {
+          "torsion_rotation_degrees": [
+            45,
+            240
+          ],
+          "min_binder_A": 4.499938829715093
+        },
+        {
+          "torsion_rotation_degrees": [
+            45,
+            300
+          ],
+          "min_binder_A": 6.890211752494113
+        },
+        {
+          "torsion_rotation_degrees": [
+            90,
+            0
+          ],
+          "min_binder_A": 4.885823971488609
+        },
+        {
+          "torsion_rotation_degrees": [
+            90,
+            300
+          ],
+          "min_binder_A": 7.702486290204682
+        },
+        {
+          "torsion_rotation_degrees": [
+            135,
+            0
+          ],
+          "min_binder_A": 8.466734499289487
+        },
+        {
+          "torsion_rotation_degrees": [
+            135,
+            300
+          ],
+          "min_binder_A": 9.471417952121941
+        },
+        {
+          "torsion_rotation_degrees": [
+            180,
+            0
+          ],
+          "min_binder_A": 9.522097895236707
+        },
+        {
+          "torsion_rotation_degrees": [
+            180,
+            60
+          ],
+          "min_binder_A": 8.406930986634393
+        },
+        {
+          "torsion_rotation_degrees": [
+            180,
+            120
+          ],
+          "min_binder_A": 8.900499551712532
+        },
+        {
+          "torsion_rotation_degrees": [
+            225,
+            0
+          ],
+          "min_binder_A": 8.486940851464631
+        },
+        {
+          "torsion_rotation_degrees": [
+            225,
+            60
+          ],
+          "min_binder_A": 9.00400938503016
+        },
+        {
+          "torsion_rotation_degrees": [
+            225,
+            120
+          ],
+          "min_binder_A": 11.81640396738737
+        },
+        {
+          "torsion_rotation_degrees": [
+            225,
+            180
+          ],
+          "min_binder_A": 11.776927165124144
+        },
+        {
+          "torsion_rotation_degrees": [
+            270,
+            0
+          ],
+          "min_binder_A": 7.321166787113421
+        },
+        {
+          "torsion_rotation_degrees": [
+            315,
+            300
+          ],
+          "min_binder_A": 7.533821359353948
+        }
+      ],
+      "nd2_attachment_min_A": {
+        "49": 15.667819796595062,
+        "65": 8.683322523336066,
+        "151": 20.698247306245563,
+        "182": 10.94717815646788,
+        "232": 37.699330995027324,
+        "233": 34.24511907552143
+      },
+      "tag_anchor_min_A": 52.14977342781218
+    },
+    "independent63": {
+      "n151_resolved_min_binder_A": 20.8920652958537,
+      "n182_available_conformations": 19,
+      "n182_compatible_conformations": 17,
+      "n182_conformations": [
+        {
+          "torsion_rotation_degrees": [
+            0,
+            0
+          ],
+          "min_binder_A": 4.575105082606614
+        },
+        {
+          "torsion_rotation_degrees": [
+            0,
+            300
+          ],
+          "min_binder_A": 1.749009150236571
+        },
+        {
+          "torsion_rotation_degrees": [
+            45,
+            0
+          ],
+          "min_binder_A": 4.927761893954875
+        },
+        {
+          "torsion_rotation_degrees": [
+            45,
+            180
+          ],
+          "min_binder_A": 1.3858755455320502
+        },
+        {
+          "torsion_rotation_degrees": [
+            45,
+            240
+          ],
+          "min_binder_A": 3.403258363804722
+        },
+        {
+          "torsion_rotation_degrees": [
+            45,
+            300
+          ],
+          "min_binder_A": 5.491393425396256
+        },
+        {
+          "torsion_rotation_degrees": [
+            90,
+            0
+          ],
+          "min_binder_A": 3.6115678034413508
+        },
+        {
+          "torsion_rotation_degrees": [
+            90,
+            300
+          ],
+          "min_binder_A": 6.4657542641221095
+        },
+        {
+          "torsion_rotation_degrees": [
+            135,
+            0
+          ],
+          "min_binder_A": 7.605107476624018
+        },
+        {
+          "torsion_rotation_degrees": [
+            135,
+            120
+          ],
+          "min_binder_A": 5.996408376157353
+        },
+        {
+          "torsion_rotation_degrees": [
+            135,
+            300
+          ],
+          "min_binder_A": 8.231954566200049
+        },
+        {
+          "torsion_rotation_degrees": [
+            180,
+            0
+          ],
+          "min_binder_A": 8.23249696234475
+        },
+        {
+          "torsion_rotation_degrees": [
+            180,
+            60
+          ],
+          "min_binder_A": 7.092527728059515
+        },
+        {
+          "torsion_rotation_degrees": [
+            180,
+            120
+          ],
+          "min_binder_A": 8.002203041973447
+        },
+        {
+          "torsion_rotation_degrees": [
+            225,
+            0
+          ],
+          "min_binder_A": 7.23477592801012
+        },
+        {
+          "torsion_rotation_degrees": [
+            225,
+            60
+          ],
+          "min_binder_A": 7.780277692670017
+        },
+        {
+          "torsion_rotation_degrees": [
+            270,
+            0
+          ],
+          "min_binder_A": 6.132947512485079
+        },
+        {
+          "torsion_rotation_degrees": [
+            315,
+            0
+          ],
+          "min_binder_A": 7.767598546376254
+        },
+        {
+          "torsion_rotation_degrees": [
+            315,
+            300
+          ],
+          "min_binder_A": 6.19107757655145
+        }
+      ],
+      "nd2_attachment_min_A": {
+        "49": 17.869779422714043,
+        "65": 6.877849897930735,
+        "151": 20.83494703331493,
+        "182": 9.894240271933356,
+        "232": 38.02746271749987,
+        "233": 33.84980820137446
+      },
+      "tag_anchor_min_A": 54.545272697704654
+    },
+    "lead62": {
+      "n151_resolved_min_binder_A": 20.790585349031826,
+      "n182_available_conformations": 18,
+      "n182_compatible_conformations": 16,
+      "n182_conformations": [
+        {
+          "torsion_rotation_degrees": [
+            0,
+            0
+          ],
+          "min_binder_A": 4.575890919164312
+        },
+        {
+          "torsion_rotation_degrees": [
+            0,
+            300
+          ],
+          "min_binder_A": 1.8628337303776363
+        },
+        {
+          "torsion_rotation_degrees": [
+            45,
+            180
+          ],
+          "min_binder_A": 1.6975228951131136
+        },
+        {
+          "torsion_rotation_degrees": [
+            45,
+            240
+          ],
+          "min_binder_A": 4.055965325386125
+        },
+        {
+          "torsion_rotation_degrees": [
+            45,
+            300
+          ],
+          "min_binder_A": 5.914467951575851
+        },
+        {
+          "torsion_rotation_degrees": [
+            90,
+            0
+          ],
+          "min_binder_A": 3.9893585673911236
+        },
+        {
+          "torsion_rotation_degrees": [
+            90,
+            300
+          ],
+          "min_binder_A": 6.861809226295162
+        },
+        {
+          "torsion_rotation_degrees": [
+            135,
+            0
+          ],
+          "min_binder_A": 7.6945542943973555
+        },
+        {
+          "torsion_rotation_degrees": [
+            135,
+            120
+          ],
+          "min_binder_A": 6.604042712180717
+        },
+        {
+          "torsion_rotation_degrees": [
+            135,
+            300
+          ],
+          "min_binder_A": 8.545342763023065
+        },
+        {
+          "torsion_rotation_degrees": [
+            180,
+            0
+          ],
+          "min_binder_A": 8.8190329279605
+        },
+        {
+          "torsion_rotation_degrees": [
+            180,
+            60
+          ],
+          "min_binder_A": 7.601664817335288
+        },
+        {
+          "torsion_rotation_degrees": [
+            180,
+            120
+          ],
+          "min_binder_A": 8.429584547688126
+        },
+        {
+          "torsion_rotation_degrees": [
+            225,
+            0
+          ],
+          "min_binder_A": 7.894039953873105
+        },
+        {
+          "torsion_rotation_degrees": [
+            225,
+            60
+          ],
+          "min_binder_A": 8.190097941381511
+        },
+        {
+          "torsion_rotation_degrees": [
+            270,
+            0
+          ],
+          "min_binder_A": 6.690540671836941
+        },
+        {
+          "torsion_rotation_degrees": [
+            315,
+            0
+          ],
+          "min_binder_A": 8.168015368419763
+        },
+        {
+          "torsion_rotation_degrees": [
+            315,
+            300
+          ],
+          "min_binder_A": 6.78584240901797
+        }
+      ],
+      "nd2_attachment_min_A": {
+        "49": 16.154625707582944,
+        "65": 9.795251225615965,
+        "151": 20.655205093018992,
+        "182": 10.518324965396394,
+        "232": 28.905672878637915,
+        "233": 33.62338437081881
+      },
+      "tag_anchor_min_A": 35.24024548820935
+    }
+  },
+  "dual_glycan_pass": true,
+  "passed": false,
+  "alignment_core_uniprot": [
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100
+  ]
+}

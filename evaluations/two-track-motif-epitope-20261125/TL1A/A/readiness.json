@@ -1,0 +1,22 @@
+{
+  "state": "ready_for_common_ESMFold2_history",
+  "nominated": [
+    "tl_fixed2_next_a53d",
+    "tl_fixed2_next_a53n"
+  ],
+  "original_controls": [
+    "tl_prospective_fixed_2",
+    "tl1a_surface_followup_1"
+  ],
+  "historical_refold_failures": [
+    "tl_fixed2_next_a53e",
+    "tl_fixed2_next_a53q"
+  ],
+  "screen_seed": 64,
+  "holdout_seeds": [
+    65,
+    66
+  ],
+  "reason": "fixed-backbone local side-chain repack resolves both original overlaps; short-linker paired chemistry already single-chain tested and not complex tested",
+  "design_mutability": "Only residue D53 differs. Retain D55/56."
+}

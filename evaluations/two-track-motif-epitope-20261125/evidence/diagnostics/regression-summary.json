@@ -1,0 +1,110 @@
+{
+  "results": [
+    {
+      "candidate": "tl_prospective_fixed_2",
+      "seed": 61,
+      "path": "evaluations/two-track-calibration-20261125/independent/TL1A/seed61/tl_prospective_fixed_2/result.json",
+      "old_local_best_pair_min": 0.513261903587283,
+      "ipsae2_best_pair_min": 0.513262,
+      "ipsae2_merged_min": 0.513262,
+      "pinc_best_symmetric": 0.8744,
+      "pinc_worst_symmetric": 0.0,
+      "ipsae2_best_pair_max": 0.627259
+    },
+    {
+      "candidate": "tl_fixed2_next_a53e",
+      "seed": 62,
+      "path": "evaluations/two-track-calibration-20261125/TL1A-interface/inference/seed62/tl_fixed2_next_a53e/result.json",
+      "old_local_best_pair_min": 0.6108547201946861,
+      "ipsae2_best_pair_min": 0.610855,
+      "ipsae2_merged_min": 0.610855,
+      "pinc_best_symmetric": 0.896,
+      "pinc_worst_symmetric": 0.0,
+      "ipsae2_best_pair_max": 0.676971
+    },
+    {
+      "candidate": "tl_fixed2_next_a53q",
+      "seed": 62,
+      "path": "evaluations/two-track-calibration-20261125/TL1A-interface/inference/seed62/tl_fixed2_next_a53q/result.json",
+      "old_local_best_pair_min": 0.6020903456339249,
+      "ipsae2_best_pair_min": 0.60209,
+      "ipsae2_merged_min": 0.60209,
+      "pinc_best_symmetric": 0.8917,
+      "pinc_worst_symmetric": 0.0,
+      "ipsae2_best_pair_max": 0.673449
+    },
+    {
+      "candidate": "tl1a_c25_boltz_design_0_1",
+      "seed": 61,
+      "path": "evaluations/two-track-calibration-20261125/independent/TL1A/seed61/tl1a_c25_boltz_design_0_1/result.json",
+      "old_local_best_pair_min": 0.0,
+      "ipsae2_best_pair_min": 0.0,
+      "ipsae2_merged_min": 0.0,
+      "pinc_best_symmetric": 0.1715,
+      "pinc_worst_symmetric": 0.0,
+      "ipsae2_best_pair_max": 0.0
+    },
+    {
+      "candidate": "tl1a_c25_boltz_design_3_1",
+      "seed": 61,
+      "path": "evaluations/two-track-calibration-20261125/independent/TL1A/seed61/tl1a_c25_boltz_design_3_1/result.json",
+      "old_local_best_pair_min": 0.0,
+      "ipsae2_best_pair_min": 0.0,
+      "ipsae2_merged_min": 0.0,
+      "pinc_best_symmetric": 0.1839,
+      "pinc_worst_symmetric": 0.066,
+      "ipsae2_best_pair_max": 0.0
+    },
+    {
+      "candidate": "il7_long_design_3_1",
+      "seed": 55,
+      "path": "evaluations/il7ra-holdout-20261125/seed55/il7_long_design_3_1/result.json",
+      "old_local_best_pair_min": 0.0,
+      "ipsae2_best_pair_min": 0.0,
+      "ipsae2_merged_min": null,
+      "pinc_best_symmetric": 0.2172,
+      "pinc_worst_symmetric": 0.2172,
+      "ipsae2_best_pair_max": 0.0
+    },
+    {
+      "candidate": "il7_independent_surface_f847376e8d",
+      "seed": 63,
+      "path": "evaluations/two-track-calibration-20261125/IL7RA-surface/inference/seed63/il7_independent_surface_f847376e8d/result.json",
+      "old_local_best_pair_min": 0.7622379595570437,
+      "ipsae2_best_pair_min": 0.762238,
+      "ipsae2_merged_min": null,
+      "pinc_best_symmetric": 0.9078,
+      "pinc_worst_symmetric": 0.9078,
+      "ipsae2_best_pair_max": 0.772286
+    },
+    {
+      "candidate": "il7ra_c25_boltz_design_2_1",
+      "seed": 61,
+      "path": "evaluations/two-track-calibration-20261125/independent/IL7RA/seed61/il7ra_c25_boltz_design_2_1/result.json",
+      "old_local_best_pair_min": 0.37089000797827437,
+      "ipsae2_best_pair_min": 0.37089,
+      "ipsae2_merged_min": null,
+      "pinc_best_symmetric": 0.7616,
+      "pinc_worst_symmetric": 0.7616,
+      "ipsae2_best_pair_max": 0.453581
+    },
+    {
+      "candidate": "il7ra_c25_boltz_design_3_1",
+      "seed": 61,
+      "path": "evaluations/two-track-calibration-20261125/independent/IL7RA/seed61/il7ra_c25_boltz_design_3_1/result.json",
+      "old_local_best_pair_min": 0.377953257699571,
+      "ipsae2_best_pair_min": 0.377953,
+      "ipsae2_merged_min": null,
+      "pinc_best_symmetric": 0.7598,
+      "pinc_worst_symmetric": 0.7598,
+      "ipsae2_best_pair_max": 0.422026
+    }
+  ],
+  "ipsae2_source": "fe560f4c2461eeb91aebded61ac8c1e83b264f60",
+  "pinc_source": "57afb08e29fe97379db5b155da5fb78c4c8715d1",
+  "notes": [
+    "Pinc is an AlphaFold-calibrated auxiliary comparison; no official use or ESMFold2 probability calibration inferred.",
+    "ipSAE2 values reflect its own pair handling and contact definitions. Existing separately recorded direction-minimum decision thresholds remain in use.",
+    "Near-contact confidence can coexist with a hard clash. Retain physical geometry gates."
+  ]
+}

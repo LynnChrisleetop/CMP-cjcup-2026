@@ -1,0 +1,2151 @@
+{
+  "holdout_seeds": [
+    62,
+    63
+  ],
+  "matched_id_list": [
+    "il7_independent_surface_f847376e8d",
+    "il7_boltz_independent_design_3_0",
+    "il7_long_design_7_1"
+  ],
+  "aligned_target_core_source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/il7ra-holdout-20261125/seed54/il7_long_design_7_1/model.pdb",
+  "target_core_one_based": [
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199
+  ],
+  "measures": [
+    {
+      "id": "il7_independent_surface_f847376e8d",
+      "seed": 61,
+      "seq_sha256": "f847376e8d9a9fc372387561941e9345b9d2c02a2e26c7b18fc534c7e9b0e6e9",
+      "score": {
+        "seed": 61,
+        "A_to_D": 0.7651947865363462,
+        "D_to_A": 0.7680863137362469,
+        "ipsae_min": 0.7651947865363462,
+        "A_to_D_PAE_below_10_pairs": 15207,
+        "D_to_A_PAE_below_10_pairs": 15829,
+        "hard_clashes": 0,
+        "target_C_terminal_distance_proxy_A": 60.79580467308098,
+        "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-20261125/IL7RA-surface/inference/seed61/il7_independent_surface_f847376e8d/model.pdb",
+        "model_sha256": "687aefbf73096debe132813559efe1fe552dd7fbdfe6d5c908d83c9bea37971a",
+        "hydrophobic_SASA_pct": 16.806063106393427,
+        "largest_patch_A2": 197.70711099957248,
+        "patches": [
+          {
+            "sites": [
+              21,
+              25,
+              27
+            ],
+            "area_A2": 197.70711099957248
+          },
+          {
+            "sites": [
+              47
+            ],
+            "area_A2": 104.83557516882212
+          },
+          {
+            "sites": [
+              84
+            ],
+            "area_A2": 76.55367633140412
+          },
+          {
+            "sites": [
+              76
+            ],
+            "area_A2": 59.292057266178254
+          },
+          {
+            "sites": [
+              35
+            ],
+            "area_A2": 54.347504588693276
+          },
+          {
+            "sites": [
+              58
+            ],
+            "area_A2": 40.80915034005465
+          }
+        ]
+      },
+      "protocol": {
+        "seed": 61,
+        "samples": 1,
+        "loops": 10,
+        "sampling_steps": 100,
+        "msa_sha256": "c4630ca68e05214c08207c09e0913d788d6e05f8a0a7a52c9d615281c004ecba",
+        "target_msa_rows": 535,
+        "binder_msa": "query only",
+        "templates": false,
+        "precision": "native trunk, BF16 ESMC",
+        "gpu": "NVIDIA A100-SXM4-80GB",
+        "checkpoint": null,
+        "checkpoint_sha256": null,
+        "schedule": null,
+        "masking": null
+      },
+      "residue_contact_CA8_uniprot": [
+        75,
+        76,
+        77,
+        78,
+        79,
+        81,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        158,
+        159,
+        211,
+        212
+      ],
+      "hydrophobic": {
+        "hydrophobic_SASA_pct": 16.806063106393427,
+        "largest_patch_A2": 197.70711099957248,
+        "patches": [
+          {
+            "sites": [
+              21,
+              25,
+              27
+            ],
+            "area_A2": 197.70711099957248
+          },
+          {
+            "sites": [
+              47
+            ],
+            "area_A2": 104.83557516882212
+          },
+          {
+            "sites": [
+              84
+            ],
+            "area_A2": 76.55367633140412
+          },
+          {
+            "sites": [
+              76
+            ],
+            "area_A2": 59.292057266178254
+          },
+          {
+            "sites": [
+              35
+            ],
+            "area_A2": 54.347504588693276
+          },
+          {
+            "sites": [
+              58
+            ],
+            "area_A2": 40.80915034005465
+          }
+        ],
+        "contiguous_hydrophobic_runs": [
+          {
+            "start": 15,
+            "end": 17,
+            "length": 3
+          },
+          {
+            "start": 19,
+            "end": 23,
+            "length": 5
+          },
+          {
+            "start": 35,
+            "end": 37,
+            "length": 3
+          },
+          {
+            "start": 74,
+            "end": 78,
+            "length": 5
+          }
+        ],
+        "metrics_role": "exposure and colloidal self-association proxies"
+      },
+      "charge": {
+        "charge_at_pH_7_4": -5.442796678884212,
+        "charge_at_pH_6_5": -4.935090917412124,
+        "pI": 4.868680381774902,
+        "exposed_ion_clusters": {
+          "negative": {
+            "site": 28,
+            "neighbors": [
+              28,
+              30,
+              31
+            ],
+            "opposite_ion_positions": [],
+            "local_same_minus_opposite": 3,
+            "total_ions": 18
+          },
+          "positive": {
+            "site": 73,
+            "neighbors": [
+              18,
+              73
+            ],
+            "opposite_ion_positions": [
+              11
+            ],
+            "local_same_minus_opposite": 1,
+            "total_ions": 12
+          }
+        },
+        "histidine_in_pH_charge_only": true
+      },
+      "glycan_attachment_clearance_A": {
+        "49": 14.021605949740897,
+        "65": 30.810312842337233,
+        "151": 19.416301075881293,
+        "182": 19.21569473862467,
+        "232": 46.738692469856886
+      },
+      "N182_geometrical_ensemble": {
+        "seed": 61,
+        "donor_3DI3_site": 49,
+        "chi1_shift": 0,
+        "chi2_shift": 0,
+        "attachment_axis_twist": -30,
+        "link_twist": 30,
+        "target_overlap": 0,
+        "binder_overlap": 0,
+        "binder_min_A": 19.359205241748917,
+        "C1_ND2_A": 1.4500276373816245,
+        "tested": 45,
+        "fixed_site_target_compatible": 7,
+        "target_compatible": 7,
+        "target_and_binder_compatible": 7,
+        "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-20261125/IL7RA-surface/reviews/seed61/il7_independent_surface_f847376e8d/N182-seed61/glycan/seed61-N182.pdb",
+        "report_source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-20261125/IL7RA-surface/reviews/seed61/il7_independent_surface_f847376e8d/N182-seed61/glycan/summary.json"
+      },
+      "tail_C_attachment_to_binder_A": 60.79580467308098,
+      "last_nine_residue_heavy_to_binder_A": 43.98736178619203
+    },
+    {
+      "id": "il7_boltz_independent_design_3_0",
+      "seed": 61,
+      "seq_sha256": "a5aec24871096f17d455de77f4868762b1f31aa0e0814572b2f796543308994d",
+      "score": {
+        "seed": 61,
+        "A_to_D": 0.7632555637410608,
+        "D_to_A": 0.7670552259679849,
+        "ipsae_min": 0.7632555637410608,
+        "A_to_D_PAE_below_10_pairs": 15170,
+        "D_to_A_PAE_below_10_pairs": 15919,
+        "hard_clashes": 0,
+        "target_C_terminal_distance_proxy_A": 52.744217009742876,
+        "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-20261125/IL7RA-surface/inference/seed61/il7_boltz_independent_design_3_0/model.pdb",
+        "model_sha256": "b88742baec3d86947bdaf8c3a22ea6fb9254264ab38ee78cb99f1d1813cf2f11",
+        "hydrophobic_SASA_pct": 25.599817649041757,
+        "largest_patch_A2": 210.91021961296124,
+        "patches": [
+          {
+            "sites": [
+              2,
+              3,
+              7
+            ],
+            "area_A2": 210.91021961296124
+          },
+          {
+            "sites": [
+              21,
+              25,
+              27
+            ],
+            "area_A2": 202.28741485842966
+          },
+          {
+            "sites": [
+              83,
+              84
+            ],
+            "area_A2": 179.81134260766362
+          },
+          {
+            "sites": [
+              47
+            ],
+            "area_A2": 105.92916357153672
+          },
+          {
+            "sites": [
+              69
+            ],
+            "area_A2": 64.0085303170126
+          },
+          {
+            "sites": [
+              35
+            ],
+            "area_A2": 58.24272762076741
+          },
+          {
+            "sites": [
+              76
+            ],
+            "area_A2": 54.61984297264767
+          },
+          {
+            "sites": [
+              58
+            ],
+            "area_A2": 43.202277393482596
+          }
+        ]
+      },
+      "protocol": {
+        "seed": 61,
+        "samples": 1,
+        "loops": 10,
+        "sampling_steps": 100,
+        "msa_sha256": "c4630ca68e05214c08207c09e0913d788d6e05f8a0a7a52c9d615281c004ecba",
+        "target_msa_rows": 535,
+        "binder_msa": "query only",
+        "templates": false,
+        "precision": "native trunk, BF16 ESMC",
+        "gpu": "NVIDIA A100-SXM4-80GB",
+        "checkpoint": null,
+        "checkpoint_sha256": null,
+        "schedule": null,
+        "masking": null
+      },
+      "residue_contact_CA8_uniprot": [
+        75,
+        76,
+        77,
+        78,
+        79,
+        81,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        158,
+        159,
+        211,
+        212
+      ],
+      "hydrophobic": {
+        "hydrophobic_SASA_pct": 25.599817649041757,
+        "largest_patch_A2": 210.91021961296124,
+        "patches": [
+          {
+            "sites": [
+              2,
+              3,
+              7
+            ],
+            "area_A2": 210.91021961296124
+          },
+          {
+            "sites": [
+              21,
+              25,
+              27
+            ],
+            "area_A2": 202.28741485842966
+          },
+          {
+            "sites": [
+              83,
+              84
+            ],
+            "area_A2": 179.81134260766362
+          },
+          {
+            "sites": [
+              47
+            ],
+            "area_A2": 105.92916357153672
+          },
+          {
+            "sites": [
+              69
+            ],
+            "area_A2": 64.0085303170126
+          },
+          {
+            "sites": [
+              35
+            ],
+            "area_A2": 58.24272762076741
+          },
+          {
+            "sites": [
+              76
+            ],
+            "area_A2": 54.61984297264767
+          },
+          {
+            "sites": [
+              58
+            ],
+            "area_A2": 43.202277393482596
+          }
+        ],
+        "contiguous_hydrophobic_runs": [
+          {
+            "start": 7,
+            "end": 9,
+            "length": 3
+          },
+          {
+            "start": 15,
+            "end": 17,
+            "length": 3
+          },
+          {
+            "start": 19,
+            "end": 23,
+            "length": 5
+          },
+          {
+            "start": 35,
+            "end": 37,
+            "length": 3
+          },
+          {
+            "start": 67,
+            "end": 71,
+            "length": 5
+          },
+          {
+            "start": 74,
+            "end": 78,
+            "length": 5
+          }
+        ],
+        "metrics_role": "exposure and colloidal self-association proxies"
+      },
+      "charge": {
+        "charge_at_pH_7_4": -1.4472797226435894,
+        "charge_at_pH_6_5": -0.9704260304113763,
+        "pI": 5.557455253601074,
+        "exposed_ion_clusters": {
+          "negative": {
+            "site": 28,
+            "neighbors": [
+              28,
+              30,
+              31
+            ],
+            "opposite_ion_positions": [],
+            "local_same_minus_opposite": 3,
+            "total_ions": 14
+          },
+          "positive": {
+            "site": 18,
+            "neighbors": [
+              18,
+              73
+            ],
+            "opposite_ion_positions": [
+              66
+            ],
+            "local_same_minus_opposite": 1,
+            "total_ions": 12
+          }
+        },
+        "histidine_in_pH_charge_only": true
+      },
+      "glycan_attachment_clearance_A": {
+        "49": 14.284499622723247,
+        "65": 31.06375273082516,
+        "151": 19.74715757773631,
+        "182": 19.42639931762661,
+        "232": 47.95321059283279
+      },
+      "N182_geometrical_ensemble": {
+        "seed": 61,
+        "donor_3DI3_site": 151,
+        "chi1_shift": 0,
+        "chi2_shift": 0,
+        "attachment_axis_twist": -30,
+        "link_twist": -30,
+        "target_overlap": 0,
+        "binder_overlap": 0,
+        "binder_min_A": 16.10660410564363,
+        "C1_ND2_A": 1.450384099676386,
+        "tested": 45,
+        "fixed_site_target_compatible": 4,
+        "target_compatible": 4,
+        "target_and_binder_compatible": 4,
+        "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-motif-epitope-20261125/IL7RA/property-review/seed61/il7_boltz_independent_design_3_0/N182/glycan/seed61-N182.pdb",
+        "template_script_sha256": "a198cf802b2411a9bdc9f7f9df7993cefff60d064f7950a2e95b02c5fee0a96c",
+        "report_source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-motif-epitope-20261125/IL7RA/property-review/seed61/il7_boltz_independent_design_3_0/N182/glycan/summary.json"
+      },
+      "tail_C_attachment_to_binder_A": 52.744217009742876,
+      "last_nine_residue_heavy_to_binder_A": 43.849410763336756
+    },
+    {
+      "id": "il7_long_design_7_1",
+      "seed": 61,
+      "seq_sha256": "b8457337ee35c8ba16e45679e066fecca63d5467aa360f9e5debc0473ab2cbbb",
+      "score": {
+        "seed": 61,
+        "A_to_D": 0.7733031962282877,
+        "D_to_A": 0.7269389637978054,
+        "ipsae_min": 0.7269389637978054,
+        "A_to_D_PAE_below_10_pairs": 16682,
+        "D_to_A_PAE_below_10_pairs": 17366,
+        "hard_clashes": 0,
+        "target_C_terminal_distance_proxy_A": 54.7885833485669,
+        "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-20261125/IL7RA-surface/inference/seed61/il7_long_design_7_1/model.pdb",
+        "model_sha256": "73566c6648a2cb23513675ab69c9f15d8f56f693943de0ffb474b2a362534a5b",
+        "hydrophobic_SASA_pct": 21.648009587007056,
+        "largest_patch_A2": 331.74685607794163,
+        "patches": [
+          {
+            "sites": [
+              6,
+              21,
+              23,
+              52
+            ],
+            "area_A2": 331.74685607794163
+          },
+          {
+            "sites": [
+              11,
+              13,
+              93
+            ],
+            "area_A2": 327.8773564065151
+          },
+          {
+            "sites": [
+              82
+            ],
+            "area_A2": 99.95137876939789
+          }
+        ]
+      },
+      "protocol": {
+        "seed": 61,
+        "samples": 1,
+        "loops": 10,
+        "sampling_steps": 100,
+        "msa_sha256": "c4630ca68e05214c08207c09e0913d788d6e05f8a0a7a52c9d615281c004ecba",
+        "target_msa_rows": 535,
+        "binder_msa": "query only",
+        "templates": false,
+        "precision": "native trunk, BF16 ESMC",
+        "gpu": "NVIDIA A100-SXM4-80GB",
+        "checkpoint": null,
+        "checkpoint_sha256": null,
+        "schedule": null,
+        "masking": null
+      },
+      "residue_contact_CA8_uniprot": [
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        100,
+        102,
+        103,
+        104,
+        105,
+        158,
+        159,
+        160,
+        161,
+        162,
+        211,
+        212,
+        213
+      ],
+      "hydrophobic": {
+        "hydrophobic_SASA_pct": 21.648009587007056,
+        "largest_patch_A2": 331.74685607794163,
+        "patches": [
+          {
+            "sites": [
+              6,
+              21,
+              23,
+              52
+            ],
+            "area_A2": 331.74685607794163
+          },
+          {
+            "sites": [
+              11,
+              13,
+              93
+            ],
+            "area_A2": 327.8773564065151
+          },
+          {
+            "sites": [
+              82
+            ],
+            "area_A2": 99.95137876939789
+          }
+        ],
+        "contiguous_hydrophobic_runs": [
+          {
+            "start": 10,
+            "end": 13,
+            "length": 4
+          },
+          {
+            "start": 20,
+            "end": 24,
+            "length": 5
+          },
+          {
+            "start": 34,
+            "end": 36,
+            "length": 3
+          },
+          {
+            "start": 56,
+            "end": 59,
+            "length": 4
+          }
+        ],
+        "metrics_role": "exposure and colloidal self-association proxies"
+      },
+      "charge": {
+        "charge_at_pH_7_4": -0.7044853700201319,
+        "charge_at_pH_6_5": 0.09906839473302043,
+        "pI": 6.592209053039551,
+        "exposed_ion_clusters": {
+          "negative": {
+            "site": 50,
+            "neighbors": [
+              29,
+              50
+            ],
+            "opposite_ion_positions": [],
+            "local_same_minus_opposite": 2,
+            "total_ions": 12
+          },
+          "positive": {
+            "site": 72,
+            "neighbors": [
+              39,
+              44,
+              72
+            ],
+            "opposite_ion_positions": [
+              37,
+              85
+            ],
+            "local_same_minus_opposite": 1,
+            "total_ions": 15
+          }
+        },
+        "histidine_in_pH_charge_only": true
+      },
+      "glycan_attachment_clearance_A": {
+        "49": 17.709866522846703,
+        "65": 27.22571564376621,
+        "151": 14.782572355475557,
+        "182": 19.43323812779316,
+        "232": 43.59457211436334
+      },
+      "N182_geometrical_ensemble": {
+        "seed": 61,
+        "donor_3DI3_site": 49,
+        "chi1_shift": 0,
+        "chi2_shift": 0,
+        "attachment_axis_twist": -30,
+        "link_twist": 30,
+        "target_overlap": 0,
+        "binder_overlap": 0,
+        "binder_min_A": 19.962227564855816,
+        "C1_ND2_A": 1.4500276373816243,
+        "tested": 45,
+        "fixed_site_target_compatible": 12,
+        "target_compatible": 12,
+        "target_and_binder_compatible": 12,
+        "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-motif-epitope-20261125/IL7RA/property-review/seed61/il7_long_design_7_1/N182/glycan/seed61-N182.pdb",
+        "template_script_sha256": "a198cf802b2411a9bdc9f7f9df7993cefff60d064f7950a2e95b02c5fee0a96c",
+        "report_source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-motif-epitope-20261125/IL7RA/property-review/seed61/il7_long_design_7_1/N182/glycan/summary.json"
+      },
+      "tail_C_attachment_to_binder_A": 54.7885833485669,
+      "last_nine_residue_heavy_to_binder_A": 40.01316762377663
+    },
+    {
+      "id": "il7_independent_surface_f847376e8d",
+      "seed": 62,
+      "seq_sha256": "f847376e8d9a9fc372387561941e9345b9d2c02a2e26c7b18fc534c7e9b0e6e9",
+      "score": {
+        "seed": 62,
+        "A_to_D": 0.7434865075863796,
+        "D_to_A": 0.7484350023730839,
+        "ipsae_min": 0.7434865075863796,
+        "A_to_D_PAE_below_10_pairs": 15382,
+        "D_to_A_PAE_below_10_pairs": 15664,
+        "hard_clashes": 0,
+        "target_C_terminal_distance_proxy_A": 56.699026022628644,
+        "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-20261125/IL7RA-surface/inference/seed62/il7_independent_surface_f847376e8d/model.pdb",
+        "model_sha256": "3cc9158baa112c3b0e48dc609db3a4df5fcf49ada5e41af6530480e5106e3bbf",
+        "hydrophobic_SASA_pct": 17.10510806780811,
+        "largest_patch_A2": 195.01951618353826,
+        "patches": [
+          {
+            "sites": [
+              21,
+              25,
+              27
+            ],
+            "area_A2": 195.01951618353826
+          },
+          {
+            "sites": [
+              47
+            ],
+            "area_A2": 111.85326483841098
+          },
+          {
+            "sites": [
+              84
+            ],
+            "area_A2": 109.80469510085814
+          },
+          {
+            "sites": [
+              35
+            ],
+            "area_A2": 59.31418664483013
+          },
+          {
+            "sites": [
+              76
+            ],
+            "area_A2": 55.44109299140788
+          }
+        ]
+      },
+      "protocol": {
+        "seed": 62,
+        "samples": 1,
+        "loops": 10,
+        "sampling_steps": 100,
+        "msa_sha256": "c4630ca68e05214c08207c09e0913d788d6e05f8a0a7a52c9d615281c004ecba",
+        "target_msa_rows": 535,
+        "binder_msa": "query only",
+        "templates": false,
+        "precision": "native trunk, BF16 ESMC",
+        "gpu": "NVIDIA A100-SXM4-80GB",
+        "checkpoint": null,
+        "checkpoint_sha256": null,
+        "schedule": null,
+        "masking": null
+      },
+      "residue_contact_CA8_uniprot": [
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        81,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        158,
+        159,
+        212
+      ],
+      "hydrophobic": {
+        "hydrophobic_SASA_pct": 17.10510806780811,
+        "largest_patch_A2": 195.01951618353826,
+        "patches": [
+          {
+            "sites": [
+              21,
+              25,
+              27
+            ],
+            "area_A2": 195.01951618353826
+          },
+          {
+            "sites": [
+              47
+            ],
+            "area_A2": 111.85326483841098
+          },
+          {
+            "sites": [
+              84
+            ],
+            "area_A2": 109.80469510085814
+          },
+          {
+            "sites": [
+              35
+            ],
+            "area_A2": 59.31418664483013
+          },
+          {
+            "sites": [
+              76
+            ],
+            "area_A2": 55.44109299140788
+          }
+        ],
+        "contiguous_hydrophobic_runs": [
+          {
+            "start": 15,
+            "end": 17,
+            "length": 3
+          },
+          {
+            "start": 19,
+            "end": 23,
+            "length": 5
+          },
+          {
+            "start": 35,
+            "end": 37,
+            "length": 3
+          },
+          {
+            "start": 74,
+            "end": 78,
+            "length": 5
+          }
+        ],
+        "metrics_role": "exposure and colloidal self-association proxies"
+      },
+      "charge": {
+        "charge_at_pH_7_4": -5.442796678884212,
+        "charge_at_pH_6_5": -4.935090917412124,
+        "pI": 4.868680381774902,
+        "exposed_ion_clusters": {
+          "negative": {
+            "site": 28,
+            "neighbors": [
+              28,
+              30,
+              31
+            ],
+            "opposite_ion_positions": [],
+            "local_same_minus_opposite": 3,
+            "total_ions": 17
+          },
+          "positive": {
+            "site": 61,
+            "neighbors": [
+              57,
+              61
+            ],
+            "opposite_ion_positions": [],
+            "local_same_minus_opposite": 2,
+            "total_ions": 12
+          }
+        },
+        "histidine_in_pH_charge_only": true
+      },
+      "glycan_attachment_clearance_A": {
+        "49": 13.525893845204719,
+        "65": 30.328413393530496,
+        "151": 20.486789996966877,
+        "182": 19.825588193989695,
+        "232": 50.88458764939553
+      },
+      "N182_geometrical_ensemble": {
+        "seed": 62,
+        "donor_3DI3_site": 49,
+        "chi1_shift": 0,
+        "chi2_shift": 0,
+        "attachment_axis_twist": -30,
+        "link_twist": 0,
+        "target_overlap": 0,
+        "binder_overlap": 0,
+        "binder_min_A": 20.003606760341935,
+        "C1_ND2_A": 1.4500276373816234,
+        "tested": 45,
+        "fixed_site_target_compatible": 5,
+        "target_compatible": 5,
+        "target_and_binder_compatible": 5,
+        "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-20261125/IL7RA-surface/reviews/seed62/il7_independent_surface_f847376e8d/N182-seed62/glycan/seed62-N182.pdb",
+        "report_source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-20261125/IL7RA-surface/reviews/seed62/il7_independent_surface_f847376e8d/N182-seed62/glycan/summary.json"
+      },
+      "tail_C_attachment_to_binder_A": 56.699026022628644,
+      "last_nine_residue_heavy_to_binder_A": 44.89086979708112
+    },
+    {
+      "id": "il7_boltz_independent_design_3_0",
+      "seed": 62,
+      "seq_sha256": "a5aec24871096f17d455de77f4868762b1f31aa0e0814572b2f796543308994d",
+      "score": {
+        "seed": 62,
+        "A_to_D": 0.7446517797569057,
+        "D_to_A": 0.7475511984161937,
+        "ipsae_min": 0.7446517797569057,
+        "A_to_D_PAE_below_10_pairs": 15390,
+        "D_to_A_PAE_below_10_pairs": 15798,
+        "hard_clashes": 0,
+        "target_C_terminal_distance_proxy_A": 56.263893908237215,
+        "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-20261125/IL7RA-surface/inference/seed62/il7_boltz_independent_design_3_0/model.pdb",
+        "model_sha256": "9100ef9dadaa1a126d72eb1b9b3238f68f7855f3cd677955de882e1f0b8bd670",
+        "hydrophobic_SASA_pct": 24.63648403266619,
+        "largest_patch_A2": 204.56650209853228,
+        "patches": [
+          {
+            "sites": [
+              21,
+              25,
+              27
+            ],
+            "area_A2": 204.56650209853228
+          },
+          {
+            "sites": [
+              2,
+              3,
+              7
+            ],
+            "area_A2": 194.02131910015726
+          },
+          {
+            "sites": [
+              83,
+              84
+            ],
+            "area_A2": 180.62835775952675
+          },
+          {
+            "sites": [
+              47
+            ],
+            "area_A2": 113.17493286777622
+          },
+          {
+            "sites": [
+              69
+            ],
+            "area_A2": 58.22059824211553
+          },
+          {
+            "sites": [
+              35
+            ],
+            "area_A2": 54.48367378067047
+          },
+          {
+            "sites": [
+              76
+            ],
+            "area_A2": 53.39008537795586
+          },
+          {
+            "sites": [
+              58
+            ],
+            "area_A2": 38.393893907974814
+          }
+        ]
+      },
+      "protocol": {
+        "seed": 62,
+        "samples": 1,
+        "loops": 10,
+        "sampling_steps": 100,
+        "msa_sha256": "c4630ca68e05214c08207c09e0913d788d6e05f8a0a7a52c9d615281c004ecba",
+        "target_msa_rows": 535,
+        "binder_msa": "query only",
+        "templates": false,
+        "precision": "native trunk, BF16 ESMC",
+        "gpu": "NVIDIA A100-SXM4-80GB",
+        "checkpoint": null,
+        "checkpoint_sha256": null,
+        "schedule": null,
+        "masking": null
+      },
+      "residue_contact_CA8_uniprot": [
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        81,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        158,
+        159,
+        211,
+        212
+      ],
+      "hydrophobic": {
+        "hydrophobic_SASA_pct": 24.63648403266619,
+        "largest_patch_A2": 204.56650209853228,
+        "patches": [
+          {
+            "sites": [
+              21,
+              25,
+              27
+            ],
+            "area_A2": 204.56650209853228
+          },
+          {
+            "sites": [
+              2,
+              3,
+              7
+            ],
+            "area_A2": 194.02131910015726
+          },
+          {
+            "sites": [
+              83,
+              84
+            ],
+            "area_A2": 180.62835775952675
+          },
+          {
+            "sites": [
+              47
+            ],
+            "area_A2": 113.17493286777622
+          },
+          {
+            "sites": [
+              69
+            ],
+            "area_A2": 58.22059824211553
+          },
+          {
+            "sites": [
+              35
+            ],
+            "area_A2": 54.48367378067047
+          },
+          {
+            "sites": [
+              76
+            ],
+            "area_A2": 53.39008537795586
+          },
+          {
+            "sites": [
+              58
+            ],
+            "area_A2": 38.393893907974814
+          }
+        ],
+        "contiguous_hydrophobic_runs": [
+          {
+            "start": 7,
+            "end": 9,
+            "length": 3
+          },
+          {
+            "start": 15,
+            "end": 17,
+            "length": 3
+          },
+          {
+            "start": 19,
+            "end": 23,
+            "length": 5
+          },
+          {
+            "start": 35,
+            "end": 37,
+            "length": 3
+          },
+          {
+            "start": 67,
+            "end": 71,
+            "length": 5
+          },
+          {
+            "start": 74,
+            "end": 78,
+            "length": 5
+          }
+        ],
+        "metrics_role": "exposure and colloidal self-association proxies"
+      },
+      "charge": {
+        "charge_at_pH_7_4": -1.4472797226435894,
+        "charge_at_pH_6_5": -0.9704260304113763,
+        "pI": 5.557455253601074,
+        "exposed_ion_clusters": {
+          "negative": {
+            "site": 28,
+            "neighbors": [
+              28,
+              30,
+              31
+            ],
+            "opposite_ion_positions": [],
+            "local_same_minus_opposite": 3,
+            "total_ions": 14
+          },
+          "positive": {
+            "site": 57,
+            "neighbors": [
+              57,
+              61
+            ],
+            "opposite_ion_positions": [],
+            "local_same_minus_opposite": 2,
+            "total_ions": 12
+          }
+        },
+        "histidine_in_pH_charge_only": true
+      },
+      "glycan_attachment_clearance_A": {
+        "49": 13.155331020507129,
+        "65": 30.224506606337055,
+        "151": 20.628149275830186,
+        "182": 19.74694887964863,
+        "232": 51.146446014732724
+      },
+      "N182_geometrical_ensemble": {
+        "seed": 62,
+        "donor_3DI3_site": 49,
+        "chi1_shift": 0,
+        "chi2_shift": 0,
+        "attachment_axis_twist": -30,
+        "link_twist": 0,
+        "target_overlap": 0,
+        "binder_overlap": 0,
+        "binder_min_A": 19.906769368809766,
+        "C1_ND2_A": 1.450027637381624,
+        "tested": 45,
+        "fixed_site_target_compatible": 5,
+        "target_compatible": 5,
+        "target_and_binder_compatible": 5,
+        "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-motif-epitope-20261125/IL7RA/property-review/seed62/il7_boltz_independent_design_3_0/N182/glycan/seed62-N182.pdb",
+        "template_script_sha256": "a198cf802b2411a9bdc9f7f9df7993cefff60d064f7950a2e95b02c5fee0a96c",
+        "report_source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-motif-epitope-20261125/IL7RA/property-review/seed62/il7_boltz_independent_design_3_0/N182/glycan/summary.json"
+      },
+      "tail_C_attachment_to_binder_A": 56.263893908237215,
+      "last_nine_residue_heavy_to_binder_A": 44.226750928130365
+    },
+    {
+      "id": "il7_long_design_7_1",
+      "seed": 62,
+      "seq_sha256": "b8457337ee35c8ba16e45679e066fecca63d5467aa360f9e5debc0473ab2cbbb",
+      "score": {
+        "seed": 62,
+        "A_to_D": 0.7604221056190853,
+        "D_to_A": 0.731971724906489,
+        "ipsae_min": 0.731971724906489,
+        "A_to_D_PAE_below_10_pairs": 16596,
+        "D_to_A_PAE_below_10_pairs": 17213,
+        "hard_clashes": 0,
+        "target_C_terminal_distance_proxy_A": 57.46969814963964,
+        "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-20261125/IL7RA-surface/inference/seed62/il7_long_design_7_1/model.pdb",
+        "model_sha256": "c611a1622a30c51be6704aa3db51f2385f4fd42a43bd49f75d6f821181f2bd01",
+        "hydrophobic_SASA_pct": 21.960536110650903,
+        "largest_patch_A2": 325.18193274158807,
+        "patches": [
+          {
+            "sites": [
+              6,
+              21,
+              23,
+              52
+            ],
+            "area_A2": 325.18193274158807
+          },
+          {
+            "sites": [
+              11,
+              13,
+              93
+            ],
+            "area_A2": 314.2989782674697
+          },
+          {
+            "sites": [
+              1,
+              82
+            ],
+            "area_A2": 174.21068715403237
+          }
+        ]
+      },
+      "protocol": {
+        "seed": 62,
+        "samples": 1,
+        "loops": 10,
+        "sampling_steps": 100,
+        "msa_sha256": "c4630ca68e05214c08207c09e0913d788d6e05f8a0a7a52c9d615281c004ecba",
+        "target_msa_rows": 535,
+        "binder_msa": "query only",
+        "templates": false,
+        "precision": "native trunk, BF16 ESMC",
+        "gpu": "NVIDIA A100-SXM4-80GB",
+        "checkpoint": null,
+        "checkpoint_sha256": null,
+        "schedule": null,
+        "masking": null
+      },
+      "residue_contact_CA8_uniprot": [
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        100,
+        102,
+        103,
+        104,
+        105,
+        158,
+        159,
+        160,
+        161,
+        162,
+        211,
+        212,
+        213
+      ],
+      "hydrophobic": {
+        "hydrophobic_SASA_pct": 21.960536110650903,
+        "largest_patch_A2": 325.18193274158807,
+        "patches": [
+          {
+            "sites": [
+              6,
+              21,
+              23,
+              52
+            ],
+            "area_A2": 325.18193274158807
+          },
+          {
+            "sites": [
+              11,
+              13,
+              93
+            ],
+            "area_A2": 314.2989782674697
+          },
+          {
+            "sites": [
+              1,
+              82
+            ],
+            "area_A2": 174.21068715403237
+          }
+        ],
+        "contiguous_hydrophobic_runs": [
+          {
+            "start": 10,
+            "end": 13,
+            "length": 4
+          },
+          {
+            "start": 20,
+            "end": 24,
+            "length": 5
+          },
+          {
+            "start": 34,
+            "end": 36,
+            "length": 3
+          },
+          {
+            "start": 56,
+            "end": 59,
+            "length": 4
+          }
+        ],
+        "metrics_role": "exposure and colloidal self-association proxies"
+      },
+      "charge": {
+        "charge_at_pH_7_4": -0.7044853700201319,
+        "charge_at_pH_6_5": 0.09906839473302043,
+        "pI": 6.592209053039551,
+        "exposed_ion_clusters": {
+          "negative": {
+            "site": 29,
+            "neighbors": [
+              29,
+              30,
+              50
+            ],
+            "opposite_ion_positions": [],
+            "local_same_minus_opposite": 3,
+            "total_ions": 12
+          },
+          "positive": {
+            "site": 72,
+            "neighbors": [
+              39,
+              44,
+              72,
+              83
+            ],
+            "opposite_ion_positions": [
+              37,
+              85
+            ],
+            "local_same_minus_opposite": 2,
+            "total_ions": 15
+          }
+        },
+        "histidine_in_pH_charge_only": true
+      },
+      "glycan_attachment_clearance_A": {
+        "49": 17.358140068666742,
+        "65": 27.225527418684493,
+        "151": 14.892133853369977,
+        "182": 19.75260998466066,
+        "232": 42.73672593854762
+      },
+      "N182_geometrical_ensemble": {
+        "seed": 62,
+        "donor_3DI3_site": 151,
+        "chi1_shift": 0,
+        "chi2_shift": 0,
+        "attachment_axis_twist": -15,
+        "link_twist": -30,
+        "target_overlap": 0,
+        "binder_overlap": 0,
+        "binder_min_A": 17.325762829495396,
+        "C1_ND2_A": 1.4503840996763862,
+        "tested": 45,
+        "fixed_site_target_compatible": 7,
+        "target_compatible": 7,
+        "target_and_binder_compatible": 7,
+        "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-motif-epitope-20261125/IL7RA/property-review/seed62/il7_long_design_7_1/N182/glycan/seed62-N182.pdb",
+        "template_script_sha256": "a198cf802b2411a9bdc9f7f9df7993cefff60d064f7950a2e95b02c5fee0a96c",
+        "report_source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-motif-epitope-20261125/IL7RA/property-review/seed62/il7_long_design_7_1/N182/glycan/summary.json"
+      },
+      "tail_C_attachment_to_binder_A": 57.46969814963964,
+      "last_nine_residue_heavy_to_binder_A": 38.87568618712922
+    },
+    {
+      "id": "il7_independent_surface_f847376e8d",
+      "seed": 63,
+      "seq_sha256": "f847376e8d9a9fc372387561941e9345b9d2c02a2e26c7b18fc534c7e9b0e6e9",
+      "score": {
+        "seed": 63,
+        "A_to_D": 0.7622379595570437,
+        "D_to_A": 0.7722859588238666,
+        "ipsae_min": 0.7622379595570437,
+        "A_to_D_PAE_below_10_pairs": 15362,
+        "D_to_A_PAE_below_10_pairs": 15749,
+        "hard_clashes": 0,
+        "target_C_terminal_distance_proxy_A": 68.31852112205196,
+        "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-20261125/IL7RA-surface/inference/seed63/il7_independent_surface_f847376e8d/model.pdb",
+        "model_sha256": "ad5c3d82d7d0c9ef11a468a24bf32f88643115308b35a9441282663566cb4055",
+        "hydrophobic_SASA_pct": 17.164284360851138,
+        "largest_patch_A2": 203.47291369581768,
+        "patches": [
+          {
+            "sites": [
+              21,
+              25,
+              27
+            ],
+            "area_A2": 203.47291369581768
+          },
+          {
+            "sites": [
+              47
+            ],
+            "area_A2": 110.64563662237107
+          },
+          {
+            "sites": [
+              84
+            ],
+            "area_A2": 107.27116398855597
+          },
+          {
+            "sites": [
+              35
+            ],
+            "area_A2": 56.8989302127503
+          },
+          {
+            "sites": [
+              76
+            ],
+            "area_A2": 49.9254993004652
+          },
+          {
+            "sites": [
+              58
+            ],
+            "area_A2": 41.608270980162985
+          }
+        ]
+      },
+      "protocol": {
+        "seed": 63,
+        "samples": 1,
+        "loops": 10,
+        "sampling_steps": 100,
+        "msa_sha256": "c4630ca68e05214c08207c09e0913d788d6e05f8a0a7a52c9d615281c004ecba",
+        "target_msa_rows": 535,
+        "binder_msa": "query only",
+        "templates": false,
+        "precision": "native trunk, BF16 ESMC",
+        "gpu": "NVIDIA A100-SXM4-80GB",
+        "checkpoint": null,
+        "checkpoint_sha256": null,
+        "schedule": null,
+        "masking": null
+      },
+      "residue_contact_CA8_uniprot": [
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        81,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        158,
+        159,
+        211,
+        212
+      ],
+      "hydrophobic": {
+        "hydrophobic_SASA_pct": 17.164284360851138,
+        "largest_patch_A2": 203.47291369581768,
+        "patches": [
+          {
+            "sites": [
+              21,
+              25,
+              27
+            ],
+            "area_A2": 203.47291369581768
+          },
+          {
+            "sites": [
+              47
+            ],
+            "area_A2": 110.64563662237107
+          },
+          {
+            "sites": [
+              84
+            ],
+            "area_A2": 107.27116398855597
+          },
+          {
+            "sites": [
+              35
+            ],
+            "area_A2": 56.8989302127503
+          },
+          {
+            "sites": [
+              76
+            ],
+            "area_A2": 49.9254993004652
+          },
+          {
+            "sites": [
+              58
+            ],
+            "area_A2": 41.608270980162985
+          }
+        ],
+        "contiguous_hydrophobic_runs": [
+          {
+            "start": 15,
+            "end": 17,
+            "length": 3
+          },
+          {
+            "start": 19,
+            "end": 23,
+            "length": 5
+          },
+          {
+            "start": 35,
+            "end": 37,
+            "length": 3
+          },
+          {
+            "start": 74,
+            "end": 78,
+            "length": 5
+          }
+        ],
+        "metrics_role": "exposure and colloidal self-association proxies"
+      },
+      "charge": {
+        "charge_at_pH_7_4": -5.442796678884212,
+        "charge_at_pH_6_5": -4.935090917412124,
+        "pI": 4.868680381774902,
+        "exposed_ion_clusters": {
+          "negative": {
+            "site": 28,
+            "neighbors": [
+              28,
+              30,
+              31
+            ],
+            "opposite_ion_positions": [],
+            "local_same_minus_opposite": 3,
+            "total_ions": 18
+          },
+          "positive": {
+            "site": 54,
+            "neighbors": [
+              54
+            ],
+            "opposite_ion_positions": [],
+            "local_same_minus_opposite": 1,
+            "total_ions": 12
+          }
+        },
+        "histidine_in_pH_charge_only": true
+      },
+      "glycan_attachment_clearance_A": {
+        "49": 13.44996291535623,
+        "65": 30.098659825587742,
+        "151": 20.820880590171146,
+        "182": 19.058270221343395,
+        "232": 52.06665513436742
+      },
+      "N182_geometrical_ensemble": {
+        "seed": 63,
+        "donor_3DI3_site": 49,
+        "chi1_shift": 0,
+        "chi2_shift": 0,
+        "attachment_axis_twist": -30,
+        "link_twist": 0,
+        "target_overlap": 0,
+        "binder_overlap": 0,
+        "binder_min_A": 19.156947272004242,
+        "C1_ND2_A": 1.4500276373816243,
+        "tested": 45,
+        "fixed_site_target_compatible": 12,
+        "target_compatible": 12,
+        "target_and_binder_compatible": 12,
+        "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-20261125/IL7RA-surface/reviews/seed63/il7_independent_surface_f847376e8d/N182-seed63/glycan/seed63-N182.pdb",
+        "report_source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-20261125/IL7RA-surface/reviews/seed63/il7_independent_surface_f847376e8d/N182-seed63/glycan/summary.json"
+      },
+      "tail_C_attachment_to_binder_A": 68.31852112205196,
+      "last_nine_residue_heavy_to_binder_A": 45.15314461132071
+    },
+    {
+      "id": "il7_boltz_independent_design_3_0",
+      "seed": 63,
+      "seq_sha256": "a5aec24871096f17d455de77f4868762b1f31aa0e0814572b2f796543308994d",
+      "score": {
+        "seed": 63,
+        "A_to_D": 0.7607029637800494,
+        "D_to_A": 0.7659888111384479,
+        "ipsae_min": 0.7607029637800494,
+        "A_to_D_PAE_below_10_pairs": 15371,
+        "D_to_A_PAE_below_10_pairs": 15887,
+        "hard_clashes": 0,
+        "target_C_terminal_distance_proxy_A": 68.46261427911666,
+        "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-20261125/IL7RA-surface/inference/seed63/il7_boltz_independent_design_3_0/model.pdb",
+        "model_sha256": "b9d89fcc8cedc454f10ec9cbd5d18ca0155097cea1b916536a7fcf78d0a48eb1",
+        "hydrophobic_SASA_pct": 25.54512885816713,
+        "largest_patch_A2": 227.20255681358975,
+        "patches": [
+          {
+            "sites": [
+              2,
+              3,
+              7
+            ],
+            "area_A2": 227.20255681358975
+          },
+          {
+            "sites": [
+              21,
+              25,
+              27
+            ],
+            "area_A2": 201.99294709582338
+          },
+          {
+            "sites": [
+              83,
+              84
+            ],
+            "area_A2": 186.93883722368076
+          },
+          {
+            "sites": [
+              47
+            ],
+            "area_A2": 113.17493286777619
+          },
+          {
+            "sites": [
+              69
+            ],
+            "area_A2": 62.80090210097269
+          },
+          {
+            "sites": [
+              76
+            ],
+            "area_A2": 54.59771359399578
+          },
+          {
+            "sites": [
+              35
+            ],
+            "area_A2": 50.97482894587603
+          },
+          {
+            "sites": [
+              58
+            ],
+            "area_A2": 38.50793372130013
+          }
+        ]
+      },
+      "protocol": {
+        "seed": 63,
+        "samples": 1,
+        "loops": 10,
+        "sampling_steps": 100,
+        "msa_sha256": "c4630ca68e05214c08207c09e0913d788d6e05f8a0a7a52c9d615281c004ecba",
+        "target_msa_rows": 535,
+        "binder_msa": "query only",
+        "templates": false,
+        "precision": "native trunk, BF16 ESMC",
+        "gpu": "NVIDIA A100-SXM4-80GB",
+        "checkpoint": null,
+        "checkpoint_sha256": null,
+        "schedule": null,
+        "masking": null
+      },
+      "residue_contact_CA8_uniprot": [
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        81,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        158,
+        159,
+        211,
+        212
+      ],
+      "hydrophobic": {
+        "hydrophobic_SASA_pct": 25.54512885816713,
+        "largest_patch_A2": 227.20255681358975,
+        "patches": [
+          {
+            "sites": [
+              2,
+              3,
+              7
+            ],
+            "area_A2": 227.20255681358975
+          },
+          {
+            "sites": [
+              21,
+              25,
+              27
+            ],
+            "area_A2": 201.99294709582338
+          },
+          {
+            "sites": [
+              83,
+              84
+            ],
+            "area_A2": 186.93883722368076
+          },
+          {
+            "sites": [
+              47
+            ],
+            "area_A2": 113.17493286777619
+          },
+          {
+            "sites": [
+              69
+            ],
+            "area_A2": 62.80090210097269
+          },
+          {
+            "sites": [
+              76
+            ],
+            "area_A2": 54.59771359399578
+          },
+          {
+            "sites": [
+              35
+            ],
+            "area_A2": 50.97482894587603
+          },
+          {
+            "sites": [
+              58
+            ],
+            "area_A2": 38.50793372130013
+          }
+        ],
+        "contiguous_hydrophobic_runs": [
+          {
+            "start": 7,
+            "end": 9,
+            "length": 3
+          },
+          {
+            "start": 15,
+            "end": 17,
+            "length": 3
+          },
+          {
+            "start": 19,
+            "end": 23,
+            "length": 5
+          },
+          {
+            "start": 35,
+            "end": 37,
+            "length": 3
+          },
+          {
+            "start": 67,
+            "end": 71,
+            "length": 5
+          },
+          {
+            "start": 74,
+            "end": 78,
+            "length": 5
+          }
+        ],
+        "metrics_role": "exposure and colloidal self-association proxies"
+      },
+      "charge": {
+        "charge_at_pH_7_4": -1.4472797226435894,
+        "charge_at_pH_6_5": -0.9704260304113763,
+        "pI": 5.557455253601074,
+        "exposed_ion_clusters": {
+          "negative": {
+            "site": 28,
+            "neighbors": [
+              28,
+              30,
+              31
+            ],
+            "opposite_ion_positions": [],
+            "local_same_minus_opposite": 3,
+            "total_ions": 14
+          },
+          "positive": {
+            "site": 57,
+            "neighbors": [
+              57,
+              61
+            ],
+            "opposite_ion_positions": [],
+            "local_same_minus_opposite": 2,
+            "total_ions": 12
+          }
+        },
+        "histidine_in_pH_charge_only": true
+      },
+      "glycan_attachment_clearance_A": {
+        "49": 13.711231703861749,
+        "65": 30.096671313039828,
+        "151": 20.74877298558242,
+        "182": 19.167788784992922,
+        "232": 52.294687013780084
+      },
+      "N182_geometrical_ensemble": {
+        "seed": 63,
+        "donor_3DI3_site": 49,
+        "chi1_shift": 0,
+        "chi2_shift": 0,
+        "attachment_axis_twist": -30,
+        "link_twist": 0,
+        "target_overlap": 0,
+        "binder_overlap": 0,
+        "binder_min_A": 19.279476860951515,
+        "C1_ND2_A": 1.450027637381624,
+        "tested": 45,
+        "fixed_site_target_compatible": 11,
+        "target_compatible": 11,
+        "target_and_binder_compatible": 11,
+        "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-motif-epitope-20261125/IL7RA/property-review/seed63/il7_boltz_independent_design_3_0/N182/glycan/seed63-N182.pdb",
+        "template_script_sha256": "a198cf802b2411a9bdc9f7f9df7993cefff60d064f7950a2e95b02c5fee0a96c",
+        "report_source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-motif-epitope-20261125/IL7RA/property-review/seed63/il7_boltz_independent_design_3_0/N182/glycan/summary.json"
+      },
+      "tail_C_attachment_to_binder_A": 68.46261427911666,
+      "last_nine_residue_heavy_to_binder_A": 44.73897984541958
+    },
+    {
+      "id": "il7_long_design_7_1",
+      "seed": 63,
+      "seq_sha256": "b8457337ee35c8ba16e45679e066fecca63d5467aa360f9e5debc0473ab2cbbb",
+      "score": {
+        "seed": 63,
+        "A_to_D": 0.7426388523761009,
+        "D_to_A": 0.7171019610788901,
+        "ipsae_min": 0.7171019610788901,
+        "A_to_D_PAE_below_10_pairs": 16776,
+        "D_to_A_PAE_below_10_pairs": 17203,
+        "hard_clashes": 0,
+        "target_C_terminal_distance_proxy_A": 56.59469705445186,
+        "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-20261125/IL7RA-surface/inference/seed63/il7_long_design_7_1/model.pdb",
+        "model_sha256": "2cfd1221bf102ab0bb936948772f8b39350d04284fab015434bfbc5fc31fd51e",
+        "hydrophobic_SASA_pct": 21.583792126588467,
+        "largest_patch_A2": 324.7955545443084,
+        "patches": [
+          {
+            "sites": [
+              6,
+              21,
+              23,
+              52
+            ],
+            "area_A2": 324.7955545443084
+          },
+          {
+            "sites": [
+              11,
+              13,
+              93
+            ],
+            "area_A2": 309.83271422193786
+          },
+          {
+            "sites": [
+              1,
+              82
+            ],
+            "area_A2": 169.78868186580428
+          }
+        ]
+      },
+      "protocol": {
+        "seed": 63,
+        "samples": 1,
+        "loops": 10,
+        "sampling_steps": 100,
+        "msa_sha256": "c4630ca68e05214c08207c09e0913d788d6e05f8a0a7a52c9d615281c004ecba",
+        "target_msa_rows": 535,
+        "binder_msa": "query only",
+        "templates": false,
+        "precision": "native trunk, BF16 ESMC",
+        "gpu": "NVIDIA A100-SXM4-80GB",
+        "checkpoint": null,
+        "checkpoint_sha256": null,
+        "schedule": null,
+        "masking": null
+      },
+      "residue_contact_CA8_uniprot": [
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        100,
+        102,
+        103,
+        104,
+        105,
+        158,
+        159,
+        160,
+        161,
+        162,
+        212
+      ],
+      "hydrophobic": {
+        "hydrophobic_SASA_pct": 21.583792126588467,
+        "largest_patch_A2": 324.7955545443084,
+        "patches": [
+          {
+            "sites": [
+              6,
+              21,
+              23,
+              52
+            ],
+            "area_A2": 324.7955545443084
+          },
+          {
+            "sites": [
+              11,
+              13,
+              93
+            ],
+            "area_A2": 309.83271422193786
+          },
+          {
+            "sites": [
+              1,
+              82
+            ],
+            "area_A2": 169.78868186580428
+          }
+        ],
+        "contiguous_hydrophobic_runs": [
+          {
+            "start": 10,
+            "end": 13,
+            "length": 4
+          },
+          {
+            "start": 20,
+            "end": 24,
+            "length": 5
+          },
+          {
+            "start": 34,
+            "end": 36,
+            "length": 3
+          },
+          {
+            "start": 56,
+            "end": 59,
+            "length": 4
+          }
+        ],
+        "metrics_role": "exposure and colloidal self-association proxies"
+      },
+      "charge": {
+        "charge_at_pH_7_4": -0.7044853700201319,
+        "charge_at_pH_6_5": 0.09906839473302043,
+        "pI": 6.592209053039551,
+        "exposed_ion_clusters": {
+          "negative": {
+            "site": 29,
+            "neighbors": [
+              29,
+              30,
+              50
+            ],
+            "opposite_ion_positions": [
+              51
+            ],
+            "local_same_minus_opposite": 2,
+            "total_ions": 12
+          },
+          "positive": {
+            "site": 72,
+            "neighbors": [
+              39,
+              44,
+              72
+            ],
+            "opposite_ion_positions": [
+              37,
+              85
+            ],
+            "local_same_minus_opposite": 1,
+            "total_ions": 15
+          }
+        },
+        "histidine_in_pH_charge_only": true
+      },
+      "glycan_attachment_clearance_A": {
+        "49": 17.38479587957946,
+        "65": 27.412043297626447,
+        "151": 15.08685454983921,
+        "182": 20.318676005873364,
+        "232": 45.59648271349663
+      },
+      "N182_geometrical_ensemble": {
+        "seed": 63,
+        "donor_3DI3_site": 49,
+        "chi1_shift": 0,
+        "chi2_shift": 0,
+        "attachment_axis_twist": -30,
+        "link_twist": 0,
+        "target_overlap": 0,
+        "binder_overlap": 0,
+        "binder_min_A": 20.44051804278848,
+        "C1_ND2_A": 1.4500276373816237,
+        "tested": 45,
+        "fixed_site_target_compatible": 6,
+        "target_compatible": 6,
+        "target_and_binder_compatible": 6,
+        "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-motif-epitope-20261125/IL7RA/property-review/seed63/il7_long_design_7_1/N182/glycan/seed63-N182.pdb",
+        "template_script_sha256": "a198cf802b2411a9bdc9f7f9df7993cefff60d064f7950a2e95b02c5fee0a96c",
+        "report_source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-motif-epitope-20261125/IL7RA/property-review/seed63/il7_long_design_7_1/N182/glycan/summary.json"
+      },
+      "tail_C_attachment_to_binder_A": 56.59469705445186,
+      "last_nine_residue_heavy_to_binder_A": 42.874258648530656
+    }
+  ],
+  "comparisons_vs_independent_parent": [
+    {
+      "seed": 61,
+      "delta_ipsae": 0.0019392227952853558,
+      "hydrophobic_delta_pp": -8.79375454264833,
+      "largest_hydrophobic_patch_delta_A2": -13.203108613388764,
+      "charge_delta_pH_7_4": -3.995516956240623,
+      "paired_pose": {
+        "target_core_RMSD_A": 0.10458570188202551,
+        "binder_RMSD_A": 0.26112928939971153,
+        "contact_Jaccard": 0.9736842105263158,
+        "old_contacts": 37,
+        "new_contacts": 38,
+        "consensus_contacts": 37
+      }
+    },
+    {
+      "seed": 62,
+      "delta_ipsae": -0.0011652721705260882,
+      "hydrophobic_delta_pp": -7.5313759648580785,
+      "largest_hydrophobic_patch_delta_A2": -9.546985914994025,
+      "charge_delta_pH_7_4": -3.995516956240623,
+      "paired_pose": {
+        "target_core_RMSD_A": 0.06968019802265882,
+        "binder_RMSD_A": 0.2739147471938934,
+        "contact_Jaccard": 0.9473684210526315,
+        "old_contacts": 37,
+        "new_contacts": 37,
+        "consensus_contacts": 36
+      }
+    },
+    {
+      "seed": 63,
+      "delta_ipsae": 0.0015349957769942302,
+      "hydrophobic_delta_pp": -8.38084449731599,
+      "largest_hydrophobic_patch_delta_A2": -23.72964311777207,
+      "charge_delta_pH_7_4": -3.995516956240623,
+      "paired_pose": {
+        "target_core_RMSD_A": 0.02672520952661061,
+        "binder_RMSD_A": 0.3417765354480405,
+        "contact_Jaccard": 0.95,
+        "old_contacts": 39,
+        "new_contacts": 39,
+        "consensus_contacts": 38
+      }
+    }
+  ],
+  "assessment": {
+    "supports_existing_developability_candidate": true,
+    "ownership": "existing local draft candidate",
+    "negative_patch_neighbour_count_change": [
+      0,
+      0
+    ],
+    "follow_up_on_nominal_charge_concentration": false
+  },
+  "note": "Computed structure and sequence proxies. N182 library samples mapped di-GlcNAc donors; other sequons and the His attachment use heavy-atom clearances. Exact glycoform, tag/linker conformation, and oligomeric state require experiment."
+}

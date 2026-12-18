@@ -1,0 +1,2265 @@
+{
+  "tools": {
+    "Reduce": "6749e64de95fd37bc552014c03a0ababba8a8ef3",
+    "Probe": "f3e0fadd3986d228f3b37c17f4ec20a7391daf37"
+  },
+  "interpretation": "N/O radii sum 3.07 A is a pairwise screening proxy. Probe surface dot absence does not exclude directly measured overlaps. The prior 0.884 A positive control has no localized Probe dots.",
+  "models": {
+    "control_history_seed80": {
+      "model": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-paired-codesign-20261126/TL1A/history/inference/seed80/tl_prospective_fixed_2/model.pdb",
+      "status": "site_residue_missing_or_not_arg"
+    },
+    "control_history_seed81": {
+      "model": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-paired-codesign-20261126/TL1A/history/inference/seed81/tl_prospective_fixed_2/model.pdb",
+      "status": "site_residue_missing_or_not_arg"
+    },
+    "control_history_seed82": {
+      "model": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-paired-codesign-20261126/TL1A/history/inference/seed82/tl_prospective_fixed_2/model.pdb",
+      "status": "site_residue_missing_or_not_arg"
+    },
+    "control_history_seed83": {
+      "model": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-paired-codesign-20261126/TL1A/history/inference/seed83/tl_prospective_fixed_2/model.pdb",
+      "status": "site_residue_missing_or_not_arg"
+    },
+    "control_history_seed84": {
+      "model": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-paired-codesign-20261126/TL1A/history/inference/seed84/tl_prospective_fixed_2/model.pdb",
+      "status": "site_residue_missing_or_not_arg"
+    },
+    "control_history_seed85": {
+      "model": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-paired-codesign-20261126/TL1A/history/inference/seed85/tl_prospective_fixed_2/model.pdb",
+      "status": "site_residue_missing_or_not_arg"
+    },
+    "control_paper_schedule_seed84": {
+      "model": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-paired-codesign-20261126/TL1A/paper_schedule/inference/seed84/tl_prospective_fixed_2/model.pdb",
+      "status": "site_residue_missing_or_not_arg"
+    },
+    "control_paper_schedule_seed85": {
+      "model": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-paired-codesign-20261126/TL1A/paper_schedule/inference/seed85/tl_prospective_fixed_2/model.pdb",
+      "status": "site_residue_missing_or_not_arg"
+    },
+    "history_seed80": {
+      "model": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-paired-codesign-20261126/TL1A/history/inference/seed80/tl_dualmotif69_2_variant1_tail72/model.pdb",
+      "model_sha256": "704ed569d7c4a985b66f990647ad25dc775ddbd992ee7f0d33c0e0247f5bfca7",
+      "status": "complete",
+      "closest_backbone_protomer": "A",
+      "chains": {
+        "A": {
+          "CA_distance_A": 13.891771701262584,
+          "N_to_O_A": {
+            "NH1": 2.769243579030201,
+            "NH2": 3.2003195152984336
+          },
+          "min_N_to_O_A": 2.769243579030201,
+          "raw_hard_overlap": false,
+          "N_O_vdw_penetration_A": 0.3007564209697988,
+          "arg_donor_geometry": {
+            "NH1:HH11": {
+              "H_to_O_A": 3.056292852460314,
+              "N_H_O_degrees": 62.68633086485851
+            },
+            "NH1:HH12": {
+              "H_to_O_A": 2.865816986480471,
+              "N_H_O_degrees": 74.90279666887734
+            },
+            "NH2:HH21": {
+              "H_to_O_A": 3.6874377282877604,
+              "N_H_O_degrees": 49.77650658893056
+            },
+            "NH2:HH22": {
+              "H_to_O_A": 3.2834813841409236,
+              "N_H_O_degrees": 76.91218716808636
+            }
+          },
+          "site_probe_dots": [
+            {
+              "type": "wc",
+              "source": "CZ",
+              "target": "OH",
+              "minimum_gap_A": -0.223,
+              "representative_gap_A": 0.254
+            },
+            {
+              "type": "cc",
+              "source": "CZ",
+              "target": "OH",
+              "minimum_gap_A": -0.223,
+              "representative_gap_A": 0.013
+            },
+            {
+              "type": "so",
+              "source": "CZ",
+              "target": "OH",
+              "minimum_gap_A": -0.223,
+              "representative_gap_A": -0.205
+            },
+            {
+              "type": "wc",
+              "source": "NH1",
+              "target": "OH",
+              "minimum_gap_A": -0.181,
+              "representative_gap_A": 0.259
+            },
+            {
+              "type": "wc",
+              "source": "NH2",
+              "target": "OH",
+              "minimum_gap_A": 0.25,
+              "representative_gap_A": 0.336
+            },
+            {
+              "type": "cc",
+              "source": "NH1",
+              "target": "OH",
+              "minimum_gap_A": -0.181,
+              "representative_gap_A": 0.074
+            },
+            {
+              "type": "so",
+              "source": "NH1",
+              "target": "OH",
+              "minimum_gap_A": -0.181,
+              "representative_gap_A": -0.169
+            }
+          ]
+        },
+        "B": {
+          "CA_distance_A": 56.991941228563185,
+          "N_to_O_A": {
+            "NH1": 49.134093112623944,
+            "NH2": 48.77041768326369
+          },
+          "min_N_to_O_A": 48.77041768326369,
+          "raw_hard_overlap": false,
+          "N_O_vdw_penetration_A": -45.70041768326369,
+          "arg_donor_geometry": {
+            "NH1:HH11": {
+              "H_to_O_A": 49.684452276340934,
+              "N_H_O_degrees": 49.81255344498124
+            },
+            "NH1:HH12": {
+              "H_to_O_A": 48.305636658675766,
+              "N_H_O_degrees": 164.2436900622093
+            },
+            "NH2:HH21": {
+              "H_to_O_A": 49.090637284516895,
+              "N_H_O_degrees": 67.66451738648325
+            },
+            "NH2:HH22": {
+              "H_to_O_A": 47.93698605461132,
+              "N_H_O_degrees": 165.52914735256238
+            }
+          },
+          "site_probe_dots": []
+        },
+        "C": {
+          "CA_distance_A": 46.38517346092391,
+          "N_to_O_A": {
+            "NH1": 47.49917656128367,
+            "NH2": 48.553442071597765
+          },
+          "min_N_to_O_A": 47.49917656128367,
+          "raw_hard_overlap": false,
+          "N_O_vdw_penetration_A": -44.42917656128367,
+          "arg_donor_geometry": {
+            "NH1:HH11": {
+              "H_to_O_A": 47.35869831403731,
+              "N_H_O_degrees": 98.89197584211051
+            },
+            "NH1:HH12": {
+              "H_to_O_A": 47.143939260524256,
+              "N_H_O_degrees": 113.91567167559363
+            },
+            "NH2:HH21": {
+              "H_to_O_A": 49.096340810695864,
+              "N_H_O_degrees": 50.44804999344869
+            },
+            "NH2:HH22": {
+              "H_to_O_A": 48.20244429486953,
+              "N_H_O_degrees": 113.61449708875358
+            }
+          },
+          "site_probe_dots": []
+        }
+      }
+    },
+    "history_seed81": {
+      "model": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-paired-codesign-20261126/TL1A/history/inference/seed81/tl_dualmotif69_2_variant1_tail72/model.pdb",
+      "model_sha256": "8901a82bf6a2c18c7adf5138dabff5c20574666441c4d6036552d8c5804bd272",
+      "status": "complete",
+      "closest_backbone_protomer": "B",
+      "chains": {
+        "A": {
+          "CA_distance_A": 46.67277696902125,
+          "N_to_O_A": {
+            "NH1": 48.223072569051425,
+            "NH2": 46.348747922678555
+          },
+          "min_N_to_O_A": 46.348747922678555,
+          "raw_hard_overlap": false,
+          "N_O_vdw_penetration_A": -43.278747922678555,
+          "arg_donor_geometry": {
+            "NH1:HH11": {
+              "H_to_O_A": 49.01397230382373,
+              "N_H_O_degrees": 22.92929747457859
+            },
+            "NH1:HH12": {
+              "H_to_O_A": 47.88030178476322,
+              "N_H_O_degrees": 113.01469072187338
+            },
+            "NH2:HH21": {
+              "H_to_O_A": 45.91601921987576,
+              "N_H_O_degrees": 119.75665061255614
+            },
+            "NH2:HH22": {
+              "H_to_O_A": 46.008658076496864,
+              "N_H_O_degrees": 112.79835918578658
+            }
+          },
+          "site_probe_dots": []
+        },
+        "B": {
+          "CA_distance_A": 14.41700197683277,
+          "N_to_O_A": {
+            "NH1": 3.822276415959474,
+            "NH2": 3.988033726035927
+          },
+          "min_N_to_O_A": 3.822276415959474,
+          "raw_hard_overlap": false,
+          "N_O_vdw_penetration_A": -0.7522764159594741,
+          "arg_donor_geometry": {
+            "NH1:HH11": {
+              "H_to_O_A": 4.074401551148339,
+              "N_H_O_degrees": 67.06842473840197
+            },
+            "NH1:HH12": {
+              "H_to_O_A": 3.9266492076578463,
+              "N_H_O_degrees": 76.74663020163952
+            },
+            "NH2:HH21": {
+              "H_to_O_A": 4.3299281749239205,
+              "N_H_O_degrees": 61.233523501073165
+            },
+            "NH2:HH22": {
+              "H_to_O_A": 4.086313130439222,
+              "N_H_O_degrees": 77.40066224878728
+            }
+          },
+          "site_probe_dots": []
+        },
+        "C": {
+          "CA_distance_A": 56.832100480274356,
+          "N_to_O_A": {
+            "NH1": 49.52685721908872,
+            "NH2": 48.66661325796156
+          },
+          "min_N_to_O_A": 48.66661325796156,
+          "raw_hard_overlap": false,
+          "N_O_vdw_penetration_A": -45.59661325796156,
+          "arg_donor_geometry": {
+            "NH1:HH11": {
+              "H_to_O_A": 50.18157798435597,
+              "N_H_O_degrees": 40.10269854915202
+            },
+            "NH1:HH12": {
+              "H_to_O_A": 48.805369100130775,
+              "N_H_O_degrees": 146.74380380952556
+            },
+            "NH2:HH21": {
+              "H_to_O_A": 48.764158323506415,
+              "N_H_O_degrees": 82.98339099594835
+            },
+            "NH2:HH22": {
+              "H_to_O_A": 47.93971866834431,
+              "N_H_O_degrees": 147.40463118818622
+            }
+          },
+          "site_probe_dots": []
+        }
+      }
+    },
+    "history_seed82": {
+      "model": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-paired-codesign-20261126/TL1A/history/inference/seed82/tl_dualmotif69_2_variant1_tail72/model.pdb",
+      "model_sha256": "355c0792e616005cd0113b9cf42ee16538000c4cadd75658ac152c2dba2cb36e",
+      "status": "complete",
+      "closest_backbone_protomer": "B",
+      "chains": {
+        "A": {
+          "CA_distance_A": 46.610670999246516,
+          "N_to_O_A": {
+            "NH1": 47.14953314721154,
+            "NH2": 48.35406354175417
+          },
+          "min_N_to_O_A": 47.14953314721154,
+          "raw_hard_overlap": false,
+          "N_O_vdw_penetration_A": -44.07953314721154,
+          "arg_donor_geometry": {
+            "NH1:HH11": {
+              "H_to_O_A": 46.9439718068252,
+              "N_H_O_degrees": 103.32705609573014
+            },
+            "NH1:HH12": {
+              "H_to_O_A": 46.82158503297384,
+              "N_H_O_degrees": 111.92033095674685
+            },
+            "NH2:HH21": {
+              "H_to_O_A": 48.93180554608628,
+              "N_H_O_degrees": 47.392457031689844
+            },
+            "NH2:HH22": {
+              "H_to_O_A": 48.03155050589144,
+              "N_H_O_degrees": 111.55437237524418
+            }
+          },
+          "site_probe_dots": []
+        },
+        "B": {
+          "CA_distance_A": 13.959766008067614,
+          "N_to_O_A": {
+            "NH1": 2.6561726224023934,
+            "NH2": 3.1012739317899674
+          },
+          "min_N_to_O_A": 2.6561726224023934,
+          "raw_hard_overlap": false,
+          "N_O_vdw_penetration_A": 0.41382737759760646,
+          "arg_donor_geometry": {
+            "NH1:HH11": {
+              "H_to_O_A": 3.0019743503234673,
+              "N_H_O_degrees": 58.51402553399966
+            },
+            "NH1:HH12": {
+              "H_to_O_A": 2.650757250296602,
+              "N_H_O_degrees": 81.02593154732683
+            },
+            "NH2:HH21": {
+              "H_to_O_A": 3.640327045747402,
+              "N_H_O_degrees": 45.671576610596276
+            },
+            "NH2:HH22": {
+              "H_to_O_A": 3.0962805105481013,
+              "N_H_O_degrees": 82.35458998991912
+            }
+          },
+          "site_probe_dots": [
+            {
+              "type": "wc",
+              "source": "CZ",
+              "target": "OH",
+              "minimum_gap_A": -0.255,
+              "representative_gap_A": 0.272
+            },
+            {
+              "type": "cc",
+              "source": "CZ",
+              "target": "OH",
+              "minimum_gap_A": -0.255,
+              "representative_gap_A": 0.039
+            },
+            {
+              "type": "so",
+              "source": "CZ",
+              "target": "OH",
+              "minimum_gap_A": -0.255,
+              "representative_gap_A": -0.246
+            },
+            {
+              "type": "wc",
+              "source": "NH1",
+              "target": "HH",
+              "minimum_gap_A": 0.133,
+              "representative_gap_A": 0.356
+            },
+            {
+              "type": "wc",
+              "source": "NH1",
+              "target": "OH",
+              "minimum_gap_A": -0.294,
+              "representative_gap_A": 0.254
+            },
+            {
+              "type": "wc",
+              "source": "NH2",
+              "target": "OH",
+              "minimum_gap_A": 0.151,
+              "representative_gap_A": 0.265
+            },
+            {
+              "type": "cc",
+              "source": "NH1",
+              "target": "OH",
+              "minimum_gap_A": -0.294,
+              "representative_gap_A": 0.021
+            },
+            {
+              "type": "cc",
+              "source": "NH2",
+              "target": "OH",
+              "minimum_gap_A": 0.151,
+              "representative_gap_A": 0.19
+            },
+            {
+              "type": "so",
+              "source": "NH1",
+              "target": "OH",
+              "minimum_gap_A": -0.294,
+              "representative_gap_A": -0.289
+            }
+          ]
+        },
+        "C": {
+          "CA_distance_A": 56.49594057098261,
+          "N_to_O_A": {
+            "NH1": 47.83986519629837,
+            "NH2": 47.63578592822837
+          },
+          "min_N_to_O_A": 47.63578592822837,
+          "raw_hard_overlap": false,
+          "N_O_vdw_penetration_A": -44.56578592822837,
+          "arg_donor_geometry": {
+            "NH1:HH11": {
+              "H_to_O_A": 48.34164247313076,
+              "N_H_O_degrees": 53.87088427137127
+            },
+            "NH1:HH12": {
+              "H_to_O_A": 47.00920559847826,
+              "N_H_O_degrees": 164.76230996618062
+            },
+            "NH2:HH21": {
+              "H_to_O_A": 48.00907095539342,
+              "N_H_O_degrees": 63.79707898626923
+            },
+            "NH2:HH22": {
+              "H_to_O_A": 46.80258751393987,
+              "N_H_O_degrees": 165.56500624486006
+            }
+          },
+          "site_probe_dots": []
+        }
+      }
+    },
+    "history_seed83": {
+      "model": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-paired-codesign-20261126/TL1A/history/inference/seed83/tl_dualmotif69_2_variant1_tail72/model.pdb",
+      "model_sha256": "892dd8adb83a6127cad995723603049038924c17b34e60d2deb32fc95d8662de",
+      "status": "complete",
+      "closest_backbone_protomer": "A",
+      "chains": {
+        "A": {
+          "CA_distance_A": 12.533331121453706,
+          "N_to_O_A": {
+            "NH1": 4.914702330762261,
+            "NH2": 4.553242690654651
+          },
+          "min_N_to_O_A": 4.553242690654651,
+          "raw_hard_overlap": false,
+          "N_O_vdw_penetration_A": -1.483242690654651,
+          "arg_donor_geometry": {
+            "NH1:HH11": {
+              "H_to_O_A": 4.978084470958684,
+              "N_H_O_degrees": 80.81574654433355
+            },
+            "NH1:HH12": {
+              "H_to_O_A": 5.548609465442671,
+              "N_H_O_degrees": 39.405151859239304
+            },
+            "NH2:HH21": {
+              "H_to_O_A": 4.372893435701354,
+              "N_H_O_degrees": 96.64703764558013
+            },
+            "NH2:HH22": {
+              "H_to_O_A": 5.232028000689597,
+              "N_H_O_degrees": 34.88417101168983
+            }
+          },
+          "site_probe_dots": [
+            {
+              "type": "wc",
+              "source": "CD",
+              "target": "OH",
+              "minimum_gap_A": 0.472,
+              "representative_gap_A": 0.48
+            },
+            {
+              "type": "wc",
+              "source": "HD2",
+              "target": "OH",
+              "minimum_gap_A": 0.466,
+              "representative_gap_A": 0.475
+            },
+            {
+              "type": "wc",
+              "source": "NE",
+              "target": "OH",
+              "minimum_gap_A": 0.425,
+              "representative_gap_A": 0.432
+            }
+          ]
+        },
+        "B": {
+          "CA_distance_A": 46.540489361415176,
+          "N_to_O_A": {
+            "NH1": 50.584045290980825,
+            "NH2": 49.83800648099801
+          },
+          "min_N_to_O_A": 49.83800648099801,
+          "raw_hard_overlap": false,
+          "N_O_vdw_penetration_A": -46.76800648099801,
+          "arg_donor_geometry": {
+            "NH1:HH11": {
+              "H_to_O_A": 50.46914784301395,
+              "N_H_O_degrees": 97.19406329500714
+            },
+            "NH1:HH12": {
+              "H_to_O_A": 51.35210019074195,
+              "N_H_O_degrees": 26.486025969384283
+            },
+            "NH2:HH21": {
+              "H_to_O_A": 49.225585420592,
+              "N_H_O_degrees": 135.06711585037044
+            },
+            "NH2:HH22": {
+              "H_to_O_A": 50.61941890223553,
+              "N_H_O_degrees": 24.47355076298745
+            }
+          },
+          "site_probe_dots": []
+        },
+        "C": {
+          "CA_distance_A": 55.825919750596135,
+          "N_to_O_A": {
+            "NH1": 50.28253010738421,
+            "NH2": 48.37508662524544
+          },
+          "min_N_to_O_A": 48.37508662524544,
+          "raw_hard_overlap": false,
+          "N_O_vdw_penetration_A": -45.30508662524544,
+          "arg_donor_geometry": {
+            "NH1:HH11": {
+              "H_to_O_A": 50.85238877378328,
+              "N_H_O_degrees": 48.13678829363359
+            },
+            "NH1:HH12": {
+              "H_to_O_A": 50.41763253069307,
+              "N_H_O_degrees": 80.4761425869158
+            },
+            "NH2:HH21": {
+              "H_to_O_A": 47.69128478034535,
+              "N_H_O_degrees": 142.36710811897822
+            },
+            "NH2:HH22": {
+              "H_to_O_A": 48.52041988688886,
+              "N_H_O_degrees": 79.76938413453492
+            }
+          },
+          "site_probe_dots": []
+        }
+      }
+    },
+    "history_seed84": {
+      "model": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-paired-codesign-20261126/TL1A/history/inference/seed84/tl_dualmotif69_2_variant1_tail72/model.pdb",
+      "model_sha256": "90261ad5d8500ce7110b5417efdf4336e9a858d0dd6392546ac270f3e80df50d",
+      "status": "complete",
+      "closest_backbone_protomer": "B",
+      "chains": {
+        "A": {
+          "CA_distance_A": 46.898672443897595,
+          "N_to_O_A": {
+            "NH1": 50.61960148005909,
+            "NH2": 50.50594280874281
+          },
+          "min_N_to_O_A": 50.50594280874281,
+          "raw_hard_overlap": false,
+          "N_O_vdw_penetration_A": -47.43594280874281,
+          "arg_donor_geometry": {
+            "NH1:HH11": {
+              "H_to_O_A": 50.31491367378066,
+              "N_H_O_degrees": 110.29636867910166
+            },
+            "NH1:HH12": {
+              "H_to_O_A": 51.34195610804092,
+              "N_H_O_degrees": 32.57661660250204
+            },
+            "NH2:HH21": {
+              "H_to_O_A": 50.1275360455708,
+              "N_H_O_degrees": 115.6617445390652
+            },
+            "NH2:HH22": {
+              "H_to_O_A": 51.22981989037245,
+              "N_H_O_degrees": 32.38978406231136
+            }
+          },
+          "site_probe_dots": []
+        },
+        "B": {
+          "CA_distance_A": 12.354719462618323,
+          "N_to_O_A": {
+            "NH1": 3.488918886990638,
+            "NH2": 4.0414593898739115
+          },
+          "min_N_to_O_A": 3.488918886990638,
+          "raw_hard_overlap": false,
+          "N_O_vdw_penetration_A": -0.41891888699063795,
+          "arg_donor_geometry": {
+            "NH1:HH11": {
+              "H_to_O_A": 3.4389383536201987,
+              "N_H_O_degrees": 86.18883527229457
+            },
+            "NH1:HH12": {
+              "H_to_O_A": 3.959288572458442,
+              "N_H_O_degrees": 51.45088933627354
+            },
+            "NH2:HH21": {
+              "H_to_O_A": 4.325516500951072,
+              "N_H_O_degrees": 65.23815555297081
+            },
+            "NH2:HH22": {
+              "H_to_O_A": 4.4529303834666,
+              "N_H_O_degrees": 56.42505589146937
+            }
+          },
+          "site_probe_dots": [
+            {
+              "type": "wc",
+              "source": "CD",
+              "target": "OH",
+              "minimum_gap_A": 0.242,
+              "representative_gap_A": 0.276
+            },
+            {
+              "type": "wc",
+              "source": "CZ",
+              "target": "CE1",
+              "minimum_gap_A": 0.086,
+              "representative_gap_A": 0.275
+            },
+            {
+              "type": "wc",
+              "source": "CZ",
+              "target": "HE1",
+              "minimum_gap_A": 0.091,
+              "representative_gap_A": 0.315
+            },
+            {
+              "type": "wc",
+              "source": "CZ",
+              "target": "OH",
+              "minimum_gap_A": 0.268,
+              "representative_gap_A": 0.277
+            },
+            {
+              "type": "wc",
+              "source": "HD2",
+              "target": "OH",
+              "minimum_gap_A": 0.213,
+              "representative_gap_A": 0.257
+            },
+            {
+              "type": "cc",
+              "source": "CD",
+              "target": "OH",
+              "minimum_gap_A": 0.242,
+              "representative_gap_A": 0.243
+            },
+            {
+              "type": "cc",
+              "source": "CZ",
+              "target": "CE1",
+              "minimum_gap_A": 0.086,
+              "representative_gap_A": 0.086
+            },
+            {
+              "type": "cc",
+              "source": "CZ",
+              "target": "HE1",
+              "minimum_gap_A": 0.091,
+              "representative_gap_A": 0.099
+            },
+            {
+              "type": "cc",
+              "source": "HD2",
+              "target": "OH",
+              "minimum_gap_A": 0.213,
+              "representative_gap_A": 0.219
+            },
+            {
+              "type": "wc",
+              "source": "NE",
+              "target": "CE1",
+              "minimum_gap_A": 0.374,
+              "representative_gap_A": 0.441
+            },
+            {
+              "type": "wc",
+              "source": "NE",
+              "target": "HE1",
+              "minimum_gap_A": 0.307,
+              "representative_gap_A": 0.333
+            },
+            {
+              "type": "wc",
+              "source": "NE",
+              "target": "OH",
+              "minimum_gap_A": 0.307,
+              "representative_gap_A": 0.308
+            },
+            {
+              "type": "wc",
+              "source": "NH2",
+              "target": "CE1",
+              "minimum_gap_A": 0.077,
+              "representative_gap_A": 0.303
+            },
+            {
+              "type": "wc",
+              "source": "NH2",
+              "target": "HE1",
+              "minimum_gap_A": 0.045,
+              "representative_gap_A": 0.273
+            },
+            {
+              "type": "cc",
+              "source": "NH2",
+              "target": "CE1",
+              "minimum_gap_A": 0.077,
+              "representative_gap_A": 0.086
+            },
+            {
+              "type": "cc",
+              "source": "NH2",
+              "target": "HE1",
+              "minimum_gap_A": 0.045,
+              "representative_gap_A": 0.058
+            }
+          ]
+        },
+        "C": {
+          "CA_distance_A": 55.940323220374765,
+          "N_to_O_A": {
+            "NH1": 50.75131183526195,
+            "NH2": 50.88236981509411
+          },
+          "min_N_to_O_A": 50.75131183526195,
+          "raw_hard_overlap": false,
+          "N_O_vdw_penetration_A": -47.68131183526195,
+          "arg_donor_geometry": {
+            "NH1:HH11": {
+              "H_to_O_A": 50.7129715260307,
+              "N_H_O_degrees": 92.07046041761632
+            },
+            "NH1:HH12": {
+              "H_to_O_A": 50.78417062431954,
+              "N_H_O_degrees": 87.32491678147379
+            },
+            "NH2:HH21": {
+              "H_to_O_A": 50.92913856526537,
+              "N_H_O_degrees": 86.39962689718969
+            },
+            "NH2:HH22": {
+              "H_to_O_A": 50.91506334082282,
+              "N_H_O_degrees": 87.33718175869342
+            }
+          },
+          "site_probe_dots": []
+        }
+      }
+    },
+    "history_seed85": {
+      "model": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-paired-codesign-20261126/TL1A/history/inference/seed85/tl_dualmotif69_2_variant1_tail72/model.pdb",
+      "model_sha256": "872bfc93e757a2f8245681bf9be94509a627d5c2bc2a28e488714f0719eed977",
+      "status": "complete",
+      "closest_backbone_protomer": "C",
+      "chains": {
+        "A": {
+          "CA_distance_A": 57.220494318032586,
+          "N_to_O_A": {
+            "NH1": 49.08058420597701,
+            "NH2": 48.77446698837415
+          },
+          "min_N_to_O_A": 48.77446698837415,
+          "raw_hard_overlap": false,
+          "N_O_vdw_penetration_A": -45.70446698837415,
+          "arg_donor_geometry": {
+            "NH1:HH11": {
+              "H_to_O_A": 49.60345791373823,
+              "N_H_O_degrees": 52.13836871695714
+            },
+            "NH1:HH12": {
+              "H_to_O_A": 48.25935921663279,
+              "N_H_O_degrees": 162.53243347691298
+            },
+            "NH2:HH21": {
+              "H_to_O_A": 49.104331132803345,
+              "N_H_O_degrees": 66.9921402425952
+            },
+            "NH2:HH22": {
+              "H_to_O_A": 47.951250390370426,
+              "N_H_O_degrees": 163.05415773061512
+            }
+          },
+          "site_probe_dots": []
+        },
+        "B": {
+          "CA_distance_A": 46.195021961246,
+          "N_to_O_A": {
+            "NH1": 46.325478464879346,
+            "NH2": 47.794673814139585
+          },
+          "min_N_to_O_A": 46.325478464879346,
+          "raw_hard_overlap": false,
+          "N_O_vdw_penetration_A": -43.255478464879346,
+          "arg_donor_geometry": {
+            "NH1:HH11": {
+              "H_to_O_A": 46.14990103998057,
+              "N_H_O_degrees": 101.26448094322181
+            },
+            "NH1:HH12": {
+              "H_to_O_A": 45.736456323156474,
+              "N_H_O_degrees": 132.82374286439145
+            },
+            "NH2:HH21": {
+              "H_to_O_A": 48.577487553392466,
+              "N_H_O_degrees": 24.307499972508595
+            },
+            "NH2:HH22": {
+              "H_to_O_A": 47.21137423333491,
+              "N_H_O_degrees": 132.3308175926646
+            }
+          },
+          "site_probe_dots": []
+        },
+        "C": {
+          "CA_distance_A": 13.898873263685802,
+          "N_to_O_A": {
+            "NH1": 3.3271269888599075,
+            "NH2": 3.70312975738091
+          },
+          "min_N_to_O_A": 3.3271269888599075,
+          "raw_hard_overlap": false,
+          "N_O_vdw_penetration_A": -0.2571269888599077,
+          "arg_donor_geometry": {
+            "NH1:HH11": {
+              "H_to_O_A": 3.495592796651235,
+              "N_H_O_degrees": 71.68648155844299
+            },
+            "NH1:HH12": {
+              "H_to_O_A": 3.5620364961633966,
+              "N_H_O_degrees": 67.36707989020705
+            },
+            "NH2:HH21": {
+              "H_to_O_A": 4.07422434335666,
+              "N_H_O_degrees": 58.85185717387303
+            },
+            "NH2:HH22": {
+              "H_to_O_A": 3.914727321283055,
+              "N_H_O_degrees": 69.55858614315196
+            }
+          },
+          "site_probe_dots": [
+            {
+              "type": "wc",
+              "source": "CZ",
+              "target": "HH",
+              "minimum_gap_A": 0.041,
+              "representative_gap_A": 0.254
+            },
+            {
+              "type": "wc",
+              "source": "CZ",
+              "target": "OH",
+              "minimum_gap_A": 0.19,
+              "representative_gap_A": 0.264
+            },
+            {
+              "type": "cc",
+              "source": "CZ",
+              "target": "HH",
+              "minimum_gap_A": 0.041,
+              "representative_gap_A": 0.043
+            },
+            {
+              "type": "cc",
+              "source": "CZ",
+              "target": "OH",
+              "minimum_gap_A": 0.19,
+              "representative_gap_A": 0.215
+            },
+            {
+              "type": "wc",
+              "source": "NH1",
+              "target": "HH",
+              "minimum_gap_A": 0.251,
+              "representative_gap_A": 0.252
+            },
+            {
+              "type": "wc",
+              "source": "NH1",
+              "target": "OH",
+              "minimum_gap_A": 0.377,
+              "representative_gap_A": 0.415
+            }
+          ]
+        }
+      }
+    },
+    "new_75": {
+      "model": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-clash-pose-20261126/TL1A/inference/seed75/tl_dualmotif69_2_variant1_tail72/model.pdb",
+      "model_sha256": "ea834d2f9274b7e53d231b1b55f3448e58a72ae9ed721dc9b1ee8272f8f9640e",
+      "status": "complete",
+      "closest_backbone_protomer": "B",
+      "chains": {
+        "A": {
+          "CA_distance_A": 56.55376317275447,
+          "N_to_O_A": {
+            "NH1": 48.4008726574222,
+            "NH2": 47.87051917412219
+          },
+          "min_N_to_O_A": 47.87051917412219,
+          "raw_hard_overlap": false,
+          "N_O_vdw_penetration_A": -44.800519174122186,
+          "arg_donor_geometry": {
+            "NH1:HH11": {
+              "H_to_O_A": 48.993679694425886,
+              "N_H_O_degrees": 46.0649918085395
+            },
+            "NH2:HH21": {
+              "H_to_O_A": 48.12099857650504,
+              "N_H_O_degrees": 72.57066765692805
+            },
+            "NH2:HH22": {
+              "H_to_O_A": 47.050083666238045,
+              "N_H_O_degrees": 162.31988637580733
+            }
+          },
+          "site_probe_dots": []
+        },
+        "B": {
+          "CA_distance_A": 12.944761141094878,
+          "N_to_O_A": {
+            "NH1": 0.8756317719224214,
+            "NH2": 2.3550212313268006
+          },
+          "min_N_to_O_A": 0.8756317719224214,
+          "raw_hard_overlap": true,
+          "N_O_vdw_penetration_A": 2.1943682280775785,
+          "arg_donor_geometry": {
+            "NH1:HH11": {
+              "H_to_O_A": 1.5398866841426995,
+              "N_H_O_degrees": 27.748078187699722
+            },
+            "NH2:HH21": {
+              "H_to_O_A": 3.20918198299816,
+              "N_H_O_degrees": 5.573521090204649
+            },
+            "NH2:HH22": {
+              "H_to_O_A": 2.177533007786564,
+              "N_H_O_degrees": 90.98261355651428
+            }
+          },
+          "site_probe_dots": [
+            {
+              "type": "wc",
+              "source": "HH22",
+              "target": "CZ",
+              "minimum_gap_A": 0.391,
+              "representative_gap_A": 0.43
+            }
+          ]
+        },
+        "C": {
+          "CA_distance_A": 46.56956059487785,
+          "N_to_O_A": {
+            "NH1": 47.79807930241549,
+            "NH2": 45.90296124434675
+          },
+          "min_N_to_O_A": 45.90296124434675,
+          "raw_hard_overlap": false,
+          "N_O_vdw_penetration_A": -42.83296124434675,
+          "arg_donor_geometry": {
+            "NH1:HH11": {
+              "H_to_O_A": 48.59519779772483,
+              "N_H_O_degrees": 21.870568417418983
+            },
+            "NH2:HH21": {
+              "H_to_O_A": 45.46258110798374,
+              "N_H_O_degrees": 120.34934767043649
+            },
+            "NH2:HH22": {
+              "H_to_O_A": 45.56976703912364,
+              "N_H_O_degrees": 112.28716465488564
+            }
+          },
+          "site_probe_dots": []
+        }
+      }
+    },
+    "original_75": {
+      "model": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-surface-direction-20261126/TL1A/property-pair/inference/seed75/tl_dualmotif69_2_variant1_tail72/model.pdb",
+      "model_sha256": "c9575149fa6cb1a5d28724e0408bb0dcc53e05fcdde252f75b8efd1f14e76df0",
+      "status": "complete",
+      "closest_backbone_protomer": "B",
+      "chains": {
+        "A": {
+          "CA_distance_A": 56.54747487730995,
+          "N_to_O_A": {
+            "NH1": 48.388831531666476,
+            "NH2": 47.860908161045174
+          },
+          "min_N_to_O_A": 47.860908161045174,
+          "raw_hard_overlap": false,
+          "N_O_vdw_penetration_A": -44.790908161045174,
+          "arg_donor_geometry": {
+            "NH1:HH11": {
+              "H_to_O_A": 48.98171289369125,
+              "N_H_O_degrees": 46.07036308150587
+            },
+            "NH2:HH21": {
+              "H_to_O_A": 48.113793147079974,
+              "N_H_O_degrees": 72.41097610254997
+            },
+            "NH2:HH22": {
+              "H_to_O_A": 47.03909298657873,
+              "N_H_O_degrees": 162.60308968607038
+            }
+          },
+          "site_probe_dots": []
+        },
+        "B": {
+          "CA_distance_A": 12.94379237318028,
+          "N_to_O_A": {
+            "NH1": 0.8841792804629599,
+            "NH2": 2.3553764030404993
+          },
+          "min_N_to_O_A": 0.8841792804629599,
+          "raw_hard_overlap": true,
+          "N_O_vdw_penetration_A": 2.18582071953704,
+          "arg_donor_geometry": {
+            "NH1:HH11": {
+              "H_to_O_A": 1.5479883720493488,
+              "N_H_O_degrees": 27.866061518493378
+            },
+            "NH2:HH21": {
+              "H_to_O_A": 3.2100014018688534,
+              "N_H_O_degrees": 5.5311252624963645
+            },
+            "NH2:HH22": {
+              "H_to_O_A": 2.175578313920233,
+              "N_H_O_degrees": 91.13588809410062
+            }
+          },
+          "site_probe_dots": []
+        },
+        "C": {
+          "CA_distance_A": 46.57016350626225,
+          "N_to_O_A": {
+            "NH1": 47.79501576524481,
+            "NH2": 45.90259470879615
+          },
+          "min_N_to_O_A": 45.90259470879615,
+          "raw_hard_overlap": false,
+          "N_O_vdw_penetration_A": -42.83259470879615,
+          "arg_donor_geometry": {
+            "NH1:HH11": {
+              "H_to_O_A": 48.59112203890748,
+              "N_H_O_degrees": 22.079491275929563
+            },
+            "NH2:HH21": {
+              "H_to_O_A": 45.4626604368904,
+              "N_H_O_degrees": 120.29910434106225
+            },
+            "NH2:HH22": {
+              "H_to_O_A": 45.56985747179817,
+              "N_H_O_degrees": 112.25045001409923
+            }
+          },
+          "site_probe_dots": []
+        }
+      }
+    },
+    "paper_schedule_seed84": {
+      "model": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-paired-codesign-20261126/TL1A/paper_schedule/inference/seed84/tl_dualmotif69_2_variant1_tail72/model.pdb",
+      "model_sha256": "99c2c212044662d10f1331a20b81bd2a9bd228af88d1cbb9bffb747561cf74ad",
+      "status": "complete",
+      "closest_backbone_protomer": "B",
+      "chains": {
+        "A": {
+          "CA_distance_A": 46.33109584285699,
+          "N_to_O_A": {
+            "NH1": 48.3653391076709,
+            "NH2": 50.03200337783807
+          },
+          "min_N_to_O_A": 48.3653391076709,
+          "raw_hard_overlap": false,
+          "N_O_vdw_penetration_A": -45.2953391076709,
+          "arg_donor_geometry": {
+            "NH1:HH11": {
+              "H_to_O_A": 47.86723953812252,
+              "N_H_O_degrees": 124.98255249655868
+            },
+            "NH1:HH12": {
+              "H_to_O_A": 48.31840251912308,
+              "N_H_O_degrees": 92.62151483522237
+            },
+            "NH2:HH21": {
+              "H_to_O_A": 50.62466389024228,
+              "N_H_O_degrees": 46.06340181827557
+            },
+            "NH2:HH22": {
+              "H_to_O_A": 49.98184019221382,
+              "N_H_O_degrees": 92.85078304818951
+            }
+          },
+          "site_probe_dots": []
+        },
+        "B": {
+          "CA_distance_A": 13.240659726765882,
+          "N_to_O_A": {
+            "NH1": 2.8456412282647294,
+            "NH2": 4.984836306239153
+          },
+          "min_N_to_O_A": 2.8456412282647294,
+          "raw_hard_overlap": false,
+          "N_O_vdw_penetration_A": 0.2243587717352704,
+          "arg_donor_geometry": {
+            "NH1:HH11": {
+              "H_to_O_A": 2.4049199570879676,
+              "N_H_O_degrees": 112.38089615422983
+            },
+            "NH1:HH12": {
+              "H_to_O_A": 2.719421078097323,
+              "N_H_O_degrees": 89.55390385506598
+            },
+            "NH2:HH21": {
+              "H_to_O_A": 5.789886095598082,
+              "N_H_O_degrees": 18.985627326206913
+            },
+            "NH2:HH22": {
+              "H_to_O_A": 4.908879912974038,
+              "N_H_O_degrees": 90.07760783372706
+            }
+          },
+          "site_probe_dots": [
+            {
+              "type": "wc",
+              "source": "NH1",
+              "target": "CE1",
+              "minimum_gap_A": -0.201,
+              "representative_gap_A": 0.293
+            },
+            {
+              "type": "wc",
+              "source": "NH1",
+              "target": "CZ",
+              "minimum_gap_A": -0.046,
+              "representative_gap_A": 0.271
+            },
+            {
+              "type": "wc",
+              "source": "NH1",
+              "target": "HE1",
+              "minimum_gap_A": 0.017,
+              "representative_gap_A": 0.325
+            },
+            {
+              "type": "wc",
+              "source": "NH1",
+              "target": "OH",
+              "minimum_gap_A": -0.104,
+              "representative_gap_A": 0.28
+            },
+            {
+              "type": "wc",
+              "source": "HH11",
+              "target": "OH",
+              "minimum_gap_A": -0.045,
+              "representative_gap_A": 0.255
+            },
+            {
+              "type": "cc",
+              "source": "NH1",
+              "target": "CE1",
+              "minimum_gap_A": -0.201,
+              "representative_gap_A": 0.003
+            },
+            {
+              "type": "cc",
+              "source": "NH1",
+              "target": "CZ",
+              "minimum_gap_A": -0.046,
+              "representative_gap_A": 0.027
+            },
+            {
+              "type": "cc",
+              "source": "NH1",
+              "target": "HE1",
+              "minimum_gap_A": 0.017,
+              "representative_gap_A": 0.239
+            },
+            {
+              "type": "cc",
+              "source": "NH1",
+              "target": "OH",
+              "minimum_gap_A": -0.104,
+              "representative_gap_A": 0.031
+            },
+            {
+              "type": "cc",
+              "source": "HH11",
+              "target": "OH",
+              "minimum_gap_A": -0.045,
+              "representative_gap_A": 0.031
+            },
+            {
+              "type": "cc",
+              "source": "HH12",
+              "target": "CE1",
+              "minimum_gap_A": -0.442,
+              "representative_gap_A": 0.018
+            },
+            {
+              "type": "cc",
+              "source": "HH12",
+              "target": "HE1",
+              "minimum_gap_A": -0.209,
+              "representative_gap_A": 0.003
+            },
+            {
+              "type": "so",
+              "source": "NH1",
+              "target": "CE1",
+              "minimum_gap_A": -0.201,
+              "representative_gap_A": -0.021
+            },
+            {
+              "type": "so",
+              "source": "NH1",
+              "target": "CZ",
+              "minimum_gap_A": -0.046,
+              "representative_gap_A": -0.046
+            },
+            {
+              "type": "so",
+              "source": "NH1",
+              "target": "OH",
+              "minimum_gap_A": -0.104,
+              "representative_gap_A": -0.093
+            },
+            {
+              "type": "so",
+              "source": "HH12",
+              "target": "HE1",
+              "minimum_gap_A": -0.209,
+              "representative_gap_A": -0.054
+            },
+            {
+              "type": "hb",
+              "source": "HH11",
+              "target": "OH",
+              "minimum_gap_A": -0.045,
+              "representative_gap_A": -0.039
+            },
+            {
+              "type": "hb",
+              "source": "HH12",
+              "target": "CE1",
+              "minimum_gap_A": -0.442,
+              "representative_gap_A": -0.438
+            }
+          ]
+        },
+        "C": {
+          "CA_distance_A": 56.86613158110898,
+          "N_to_O_A": {
+            "NH1": 48.688187119670005,
+            "NH2": 50.56038308794743
+          },
+          "min_N_to_O_A": 48.688187119670005,
+          "raw_hard_overlap": false,
+          "N_O_vdw_penetration_A": -45.618187119670004,
+          "arg_donor_geometry": {
+            "NH1:HH11": {
+              "H_to_O_A": 48.32591533535604,
+              "N_H_O_degrees": 114.45688780243802
+            },
+            "NH1:HH12": {
+              "H_to_O_A": 48.209987948556886,
+              "N_H_O_degrees": 123.37958106422106
+            },
+            "NH2:HH21": {
+              "H_to_O_A": 51.411434661950445,
+              "N_H_O_degrees": 8.050714828169756
+            },
+            "NH2:HH22": {
+              "H_to_O_A": 50.09391812386011,
+              "N_H_O_degrees": 122.42355928116426
+            }
+          },
+          "site_probe_dots": []
+        }
+      }
+    },
+    "paper_schedule_seed85": {
+      "model": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-paired-codesign-20261126/TL1A/paper_schedule/inference/seed85/tl_dualmotif69_2_variant1_tail72/model.pdb",
+      "model_sha256": "faf8db67db9f8fb13db8385316cfa5c8ffe12180c6837731449daa10d358c5e1",
+      "status": "complete",
+      "closest_backbone_protomer": "C",
+      "chains": {
+        "A": {
+          "CA_distance_A": 46.3260283102275,
+          "N_to_O_A": {
+            "NH1": 48.854447463869654,
+            "NH2": 50.505810210311445
+          },
+          "min_N_to_O_A": 48.854447463869654,
+          "raw_hard_overlap": false,
+          "N_O_vdw_penetration_A": -45.784447463869654,
+          "arg_donor_geometry": {
+            "NH1:HH11": {
+              "H_to_O_A": 48.458726778568995,
+              "N_H_O_degrees": 116.94658163133514
+            },
+            "NH1:HH12": {
+              "H_to_O_A": 48.60089967274269,
+              "N_H_O_degrees": 106.6589689354515
+            },
+            "NH2:HH21": {
+              "H_to_O_A": 51.19188308706762,
+              "N_H_O_degrees": 36.7956755382899
+            },
+            "NH2:HH22": {
+              "H_to_O_A": 50.252127646498714,
+              "N_H_O_degrees": 106.68507958290658
+            }
+          },
+          "site_probe_dots": []
+        },
+        "B": {
+          "CA_distance_A": 57.37445720876146,
+          "N_to_O_A": {
+            "NH1": 50.72012206215596,
+            "NH2": 52.16254132996206
+          },
+          "min_N_to_O_A": 50.72012206215596,
+          "raw_hard_overlap": false,
+          "N_O_vdw_penetration_A": -47.65012206215596,
+          "arg_donor_geometry": {
+            "NH1:HH11": {
+              "H_to_O_A": 50.57702460604024,
+              "N_H_O_degrees": 99.09843538172979
+            },
+            "NH1:HH12": {
+              "H_to_O_A": 50.084289852208144,
+              "N_H_O_degrees": 137.33040494798487
+            },
+            "NH2:HH21": {
+              "H_to_O_A": 52.95638621545092,
+              "N_H_O_degrees": 22.44682674217706
+            },
+            "NH2:HH22": {
+              "H_to_O_A": 51.53721183766154,
+              "N_H_O_degrees": 136.30754637909845
+            }
+          },
+          "site_probe_dots": []
+        },
+        "C": {
+          "CA_distance_A": 14.823622836540332,
+          "N_to_O_A": {
+            "NH1": 8.939402384947218,
+            "NH2": 8.31653118794128
+          },
+          "min_N_to_O_A": 8.31653118794128,
+          "raw_hard_overlap": false,
+          "N_O_vdw_penetration_A": -5.2465311879412795,
+          "arg_donor_geometry": {
+            "NH1:HH11": {
+              "H_to_O_A": 9.620859992744931,
+              "N_H_O_degrees": 35.99722684242772
+            },
+            "NH1:HH12": {
+              "H_to_O_A": 8.197544205431283,
+              "N_H_O_degrees": 148.1014010860427
+            },
+            "NH2:HH21": {
+              "H_to_O_A": 8.642985942369686,
+              "N_H_O_degrees": 65.02859413946602
+            },
+            "NH2:HH22": {
+              "H_to_O_A": 7.516955567249283,
+              "N_H_O_degrees": 157.18935675362746
+            }
+          },
+          "site_probe_dots": []
+        }
+      }
+    },
+    "previous_seed75": {
+      "model": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-clash-pose-20261126/TL1A/inference/seed75/tl_dualmotif69_2_variant1_tail72/model.pdb",
+      "model_sha256": "ea834d2f9274b7e53d231b1b55f3448e58a72ae9ed721dc9b1ee8272f8f9640e",
+      "status": "complete",
+      "closest_backbone_protomer": "B",
+      "chains": {
+        "A": {
+          "CA_distance_A": 56.55376317275447,
+          "N_to_O_A": {
+            "NH1": 48.4008726574222,
+            "NH2": 47.87051917412219
+          },
+          "min_N_to_O_A": 47.87051917412219,
+          "raw_hard_overlap": false,
+          "N_O_vdw_penetration_A": -44.800519174122186,
+          "arg_donor_geometry": {
+            "NH1:HH11": {
+              "H_to_O_A": 48.993679694425886,
+              "N_H_O_degrees": 46.0649918085395
+            },
+            "NH2:HH21": {
+              "H_to_O_A": 48.12099857650504,
+              "N_H_O_degrees": 72.57066765692805
+            },
+            "NH2:HH22": {
+              "H_to_O_A": 47.050083666238045,
+              "N_H_O_degrees": 162.31988637580733
+            }
+          },
+          "site_probe_dots": []
+        },
+        "B": {
+          "CA_distance_A": 12.944761141094878,
+          "N_to_O_A": {
+            "NH1": 0.8756317719224214,
+            "NH2": 2.3550212313268006
+          },
+          "min_N_to_O_A": 0.8756317719224214,
+          "raw_hard_overlap": true,
+          "N_O_vdw_penetration_A": 2.1943682280775785,
+          "arg_donor_geometry": {
+            "NH1:HH11": {
+              "H_to_O_A": 1.5398866841426995,
+              "N_H_O_degrees": 27.748078187699722
+            },
+            "NH2:HH21": {
+              "H_to_O_A": 3.20918198299816,
+              "N_H_O_degrees": 5.573521090204649
+            },
+            "NH2:HH22": {
+              "H_to_O_A": 2.177533007786564,
+              "N_H_O_degrees": 90.98261355651428
+            }
+          },
+          "site_probe_dots": [
+            {
+              "type": "wc",
+              "source": "HH22",
+              "target": "CZ",
+              "minimum_gap_A": 0.391,
+              "representative_gap_A": 0.43
+            }
+          ]
+        },
+        "C": {
+          "CA_distance_A": 46.56956059487785,
+          "N_to_O_A": {
+            "NH1": 47.79807930241549,
+            "NH2": 45.90296124434675
+          },
+          "min_N_to_O_A": 45.90296124434675,
+          "raw_hard_overlap": false,
+          "N_O_vdw_penetration_A": -42.83296124434675,
+          "arg_donor_geometry": {
+            "NH1:HH11": {
+              "H_to_O_A": 48.59519779772483,
+              "N_H_O_degrees": 21.870568417418983
+            },
+            "NH2:HH21": {
+              "H_to_O_A": 45.46258110798374,
+              "N_H_O_degrees": 120.34934767043649
+            },
+            "NH2:HH22": {
+              "H_to_O_A": 45.56976703912364,
+              "N_H_O_degrees": 112.28716465488564
+            }
+          },
+          "site_probe_dots": []
+        }
+      }
+    },
+    "previous_seed78": {
+      "model": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-clash-pose-20261126/TL1A/inference/seed78/tl_dualmotif69_2_variant1_tail72/model.pdb",
+      "model_sha256": "690c61026a67286b751fe38df33b5c4e226592c74d012a555d9a342cc70e52fe",
+      "status": "complete",
+      "closest_backbone_protomer": "C",
+      "chains": {
+        "A": {
+          "CA_distance_A": 46.461650562587636,
+          "N_to_O_A": {
+            "NH1": 46.95368280550526,
+            "NH2": 48.12655547616098
+          },
+          "min_N_to_O_A": 46.95368280550526,
+          "raw_hard_overlap": false,
+          "N_O_vdw_penetration_A": -43.88368280550526,
+          "arg_donor_geometry": {
+            "NH1:HH11": {
+              "H_to_O_A": 46.76140931366376,
+              "N_H_O_degrees": 102.40403579752262
+            },
+            "NH1:HH12": {
+              "H_to_O_A": 46.62443457029801,
+              "N_H_O_degrees": 112.02384439388742
+            },
+            "NH2:HH21": {
+              "H_to_O_A": 48.696427281680535,
+              "N_H_O_degrees": 48.11175672871611
+            },
+            "NH2:HH22": {
+              "H_to_O_A": 47.79928491096912,
+              "N_H_O_degrees": 111.88413812621559
+            }
+          },
+          "site_probe_dots": []
+        },
+        "B": {
+          "CA_distance_A": 57.23081962544307,
+          "N_to_O_A": {
+            "NH1": 48.31440279047233,
+            "NH2": 48.10465004549977
+          },
+          "min_N_to_O_A": 48.10465004549977,
+          "raw_hard_overlap": false,
+          "N_O_vdw_penetration_A": -45.03465004549977,
+          "arg_donor_geometry": {
+            "NH1:HH11": {
+              "H_to_O_A": 48.81474815053336,
+              "N_H_O_degrees": 54.01725233211476
+            },
+            "NH1:HH12": {
+              "H_to_O_A": 47.48967657291424,
+              "N_H_O_degrees": 163.3949450427134
+            },
+            "NH2:HH21": {
+              "H_to_O_A": 48.470734531261236,
+              "N_H_O_degrees": 64.34203338674865
+            },
+            "NH2:HH22": {
+              "H_to_O_A": 47.27705039445672,
+              "N_H_O_degrees": 164.01716210464505
+            }
+          },
+          "site_probe_dots": []
+        },
+        "C": {
+          "CA_distance_A": 14.018534481178838,
+          "N_to_O_A": {
+            "NH1": 1.7869252922268462,
+            "NH2": 2.9151197230988632
+          },
+          "min_N_to_O_A": 1.7869252922268462,
+          "raw_hard_overlap": false,
+          "N_O_vdw_penetration_A": 1.2830747077731537,
+          "arg_donor_geometry": {
+            "NH1:HH11": {
+              "H_to_O_A": 2.273858834668503,
+              "N_H_O_degrees": 46.00166459622232
+            },
+            "NH1:HH12": {
+              "H_to_O_A": 1.1546557928664287,
+              "N_H_O_degrees": 124.34239799842415
+            },
+            "NH2:HH21": {
+              "H_to_O_A": 3.73567838551447,
+              "N_H_O_degrees": 15.301566447142195
+            },
+            "NH2:HH22": {
+              "H_to_O_A": 2.5719076577513422,
+              "N_H_O_degrees": 104.97124108094188
+            }
+          },
+          "site_probe_dots": [
+            {
+              "type": "cc",
+              "source": "CZ",
+              "target": "HH",
+              "minimum_gap_A": -0.344,
+              "representative_gap_A": 0.185
+            },
+            {
+              "type": "cc",
+              "source": "CZ",
+              "target": "OH",
+              "minimum_gap_A": -0.45,
+              "representative_gap_A": 0.083
+            },
+            {
+              "type": "so",
+              "source": "CZ",
+              "target": "OH",
+              "minimum_gap_A": -0.45,
+              "representative_gap_A": -0.012
+            },
+            {
+              "type": "wc",
+              "source": "NH2",
+              "target": "OH",
+              "minimum_gap_A": -0.035,
+              "representative_gap_A": 0.251
+            },
+            {
+              "type": "wc",
+              "source": "HH22",
+              "target": "OH",
+              "minimum_gap_A": 0.122,
+              "representative_gap_A": 0.335
+            },
+            {
+              "type": "cc",
+              "source": "NH1",
+              "target": "HH",
+              "minimum_gap_A": -1.009,
+              "representative_gap_A": 0.014
+            },
+            {
+              "type": "cc",
+              "source": "NH1",
+              "target": "OH",
+              "minimum_gap_A": -1.163,
+              "representative_gap_A": 0.067
+            },
+            {
+              "type": "cc",
+              "source": "NH2",
+              "target": "OH",
+              "minimum_gap_A": -0.035,
+              "representative_gap_A": 0.007
+            },
+            {
+              "type": "cc",
+              "source": "HH12",
+              "target": "OH",
+              "minimum_gap_A": -1.295,
+              "representative_gap_A": 0.005
+            },
+            {
+              "type": "cc",
+              "source": "HH22",
+              "target": "OH",
+              "minimum_gap_A": 0.122,
+              "representative_gap_A": 0.183
+            },
+            {
+              "type": "so",
+              "source": "NH1",
+              "target": "HH",
+              "minimum_gap_A": -1.009,
+              "representative_gap_A": -0.381
+            },
+            {
+              "type": "so",
+              "source": "NH1",
+              "target": "OH",
+              "minimum_gap_A": -1.163,
+              "representative_gap_A": -0.366
+            },
+            {
+              "type": "so",
+              "source": "HH12",
+              "target": "OH",
+              "minimum_gap_A": -1.295,
+              "representative_gap_A": -0.37
+            },
+            {
+              "type": "bo",
+              "source": "NH1",
+              "target": "HH",
+              "minimum_gap_A": -1.009,
+              "representative_gap_A": -0.973
+            },
+            {
+              "type": "bo",
+              "source": "NH1",
+              "target": "OH",
+              "minimum_gap_A": -1.163,
+              "representative_gap_A": -0.999
+            },
+            {
+              "type": "bo",
+              "source": "HH12",
+              "target": "OH",
+              "minimum_gap_A": -1.295,
+              "representative_gap_A": -0.606
+            },
+            {
+              "type": "hb",
+              "source": "HH12",
+              "target": "OH",
+              "minimum_gap_A": -1.295,
+              "representative_gap_A": -0.542
+            }
+          ]
+        }
+      }
+    },
+    "previous_seed79": {
+      "model": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-clash-pose-20261126/TL1A/inference/seed79/tl_dualmotif69_2_variant1_tail72/model.pdb",
+      "model_sha256": "c27bcf8344787351b68a50fd102cf270f5bc351b0452b3f1ad593a03b51cbba3",
+      "status": "complete",
+      "closest_backbone_protomer": "B",
+      "chains": {
+        "A": {
+          "CA_distance_A": 46.23092619664893,
+          "N_to_O_A": {
+            "NH1": 47.23918286761531,
+            "NH2": 48.417671495023384
+          },
+          "min_N_to_O_A": 47.23918286761531,
+          "raw_hard_overlap": false,
+          "N_O_vdw_penetration_A": -44.16918286761531,
+          "arg_donor_geometry": {
+            "NH1:HH11": {
+              "H_to_O_A": 47.06815616741322,
+              "N_H_O_degrees": 100.96009611502384
+            },
+            "NH1:HH12": {
+              "H_to_O_A": 46.84204462873072,
+              "N_H_O_degrees": 117.01824258476009
+            },
+            "NH2:HH21": {
+              "H_to_O_A": 49.01586009650346,
+              "N_H_O_degrees": 45.56599682611455
+            },
+            "NH2:HH22": {
+              "H_to_O_A": 48.02278015692136,
+              "N_H_O_degrees": 116.8694774393421
+            }
+          },
+          "site_probe_dots": []
+        },
+        "B": {
+          "CA_distance_A": 13.444829080356506,
+          "N_to_O_A": {
+            "NH1": 1.9066672494171606,
+            "NH2": 2.7079532861554316
+          },
+          "min_N_to_O_A": 1.9066672494171606,
+          "raw_hard_overlap": false,
+          "N_O_vdw_penetration_A": 1.1633327505828392,
+          "arg_donor_geometry": {
+            "NH1:HH11": {
+              "H_to_O_A": 2.253540547671599,
+              "N_H_O_degrees": 55.72695135138576
+            },
+            "NH1:HH12": {
+              "H_to_O_A": 1.9885700892852645,
+              "N_H_O_degrees": 71.96568830466016
+            },
+            "NH2:HH21": {
+              "H_to_O_A": 3.348079300136124,
+              "N_H_O_degrees": 36.71666047574733
+            },
+            "NH2:HH22": {
+              "H_to_O_A": 2.7615050244386663,
+              "N_H_O_degrees": 77.44316466217096
+            }
+          },
+          "site_probe_dots": [
+            {
+              "type": "cc",
+              "source": "CZ",
+              "target": "HH",
+              "minimum_gap_A": -0.374,
+              "representative_gap_A": 0.079
+            },
+            {
+              "type": "cc",
+              "source": "CZ",
+              "target": "OH",
+              "minimum_gap_A": -0.877,
+              "representative_gap_A": 0.009
+            },
+            {
+              "type": "so",
+              "source": "CZ",
+              "target": "HH",
+              "minimum_gap_A": -0.374,
+              "representative_gap_A": -0.275
+            },
+            {
+              "type": "so",
+              "source": "CZ",
+              "target": "OH",
+              "minimum_gap_A": -0.877,
+              "representative_gap_A": -0.386
+            },
+            {
+              "type": "bo",
+              "source": "CZ",
+              "target": "OH",
+              "minimum_gap_A": -0.877,
+              "representative_gap_A": -0.822
+            },
+            {
+              "type": "wc",
+              "source": "NE",
+              "target": "HH",
+              "minimum_gap_A": 0.221,
+              "representative_gap_A": 0.382
+            },
+            {
+              "type": "wc",
+              "source": "NH1",
+              "target": "CZ",
+              "minimum_gap_A": -0.281,
+              "representative_gap_A": 0.28
+            },
+            {
+              "type": "wc",
+              "source": "NH2",
+              "target": "OH",
+              "minimum_gap_A": -0.242,
+              "representative_gap_A": 0.279
+            },
+            {
+              "type": "wc",
+              "source": "HH12",
+              "target": "CE2",
+              "minimum_gap_A": 0.332,
+              "representative_gap_A": 0.407
+            },
+            {
+              "type": "wc",
+              "source": "HH12",
+              "target": "CZ",
+              "minimum_gap_A": -0.024,
+              "representative_gap_A": 0.299
+            },
+            {
+              "type": "cc",
+              "source": "NH1",
+              "target": "OH",
+              "minimum_gap_A": -1.043,
+              "representative_gap_A": 0.002
+            },
+            {
+              "type": "cc",
+              "source": "NH2",
+              "target": "OH",
+              "minimum_gap_A": -0.242,
+              "representative_gap_A": 0.039
+            },
+            {
+              "type": "cc",
+              "source": "HH12",
+              "target": "CZ",
+              "minimum_gap_A": -0.024,
+              "representative_gap_A": 0.114
+            },
+            {
+              "type": "cc",
+              "source": "HH12",
+              "target": "OH",
+              "minimum_gap_A": -0.461,
+              "representative_gap_A": 0.139
+            },
+            {
+              "type": "so",
+              "source": "NH1",
+              "target": "OH",
+              "minimum_gap_A": -1.043,
+              "representative_gap_A": -0.398
+            },
+            {
+              "type": "so",
+              "source": "NH2",
+              "target": "OH",
+              "minimum_gap_A": -0.242,
+              "representative_gap_A": -0.033
+            },
+            {
+              "type": "bo",
+              "source": "NH1",
+              "target": "OH",
+              "minimum_gap_A": -1.043,
+              "representative_gap_A": -1.03
+            },
+            {
+              "type": "hb",
+              "source": "HH12",
+              "target": "OH",
+              "minimum_gap_A": -0.461,
+              "representative_gap_A": -0.007
+            }
+          ]
+        },
+        "C": {
+          "CA_distance_A": 56.6863374897338,
+          "N_to_O_A": {
+            "NH1": 48.24321163645721,
+            "NH2": 48.07314117051225
+          },
+          "min_N_to_O_A": 48.07314117051225,
+          "raw_hard_overlap": false,
+          "N_O_vdw_penetration_A": -45.00314117051225,
+          "arg_donor_geometry": {
+            "NH1:HH11": {
+              "H_to_O_A": 48.74023528872219,
+              "N_H_O_degrees": 54.27500537403214
+            },
+            "NH1:HH12": {
+              "H_to_O_A": 47.38947581478403,
+              "N_H_O_degrees": 172.72949770531557
+            },
+            "NH2:HH21": {
+              "H_to_O_A": 48.461969935197644,
+              "N_H_O_degrees": 62.665815661784286
+            },
+            "NH2:HH22": {
+              "H_to_O_A": 47.21789449986096,
+              "N_H_O_degrees": 173.74605781084477
+            }
+          },
+          "site_probe_dots": []
+        }
+      }
+    },
+    "prior_72": {
+      "model": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-dual-glycan-20261126/TL1A/tail-contrast/inference/seed72/tl_dualmotif69_2_variant1_tail72/model.pdb",
+      "model_sha256": "77b4f98ed032a84378a2c4444a8faef68832b38a79c8374f6a5500a9d151abee",
+      "status": "complete",
+      "closest_backbone_protomer": "C",
+      "chains": {
+        "A": {
+          "CA_distance_A": 46.340507388245115,
+          "N_to_O_A": {
+            "NH1": 48.3851071508579,
+            "NH2": 46.33413701581157
+          },
+          "min_N_to_O_A": 46.33413701581157,
+          "raw_hard_overlap": false,
+          "N_O_vdw_penetration_A": -43.26413701581157,
+          "arg_donor_geometry": {
+            "NH1:HH11": {
+              "H_to_O_A": 49.181001758809266,
+              "N_H_O_degrees": 22.12213575754257
+            },
+            "NH1:HH12": {
+              "H_to_O_A": 48.15296087469596,
+              "N_H_O_degrees": 105.17215441545748
+            },
+            "NH2:HH21": {
+              "H_to_O_A": 45.777247230474664,
+              "N_H_O_degrees": 129.95795871009656
+            },
+            "NH2:HH22": {
+              "H_to_O_A": 46.11893294515822,
+              "N_H_O_degrees": 103.97845697675615
+            }
+          },
+          "site_probe_dots": []
+        },
+        "B": {
+          "CA_distance_A": 58.09657322080193,
+          "N_to_O_A": {
+            "NH1": 50.408723858078375,
+            "NH2": 49.597214417747296
+          },
+          "min_N_to_O_A": 49.597214417747296,
+          "raw_hard_overlap": false,
+          "N_O_vdw_penetration_A": -46.527214417747295,
+          "arg_donor_geometry": {
+            "NH1:HH11": {
+              "H_to_O_A": 51.070790095709306,
+              "N_H_O_degrees": 39.37601985992853
+            },
+            "NH1:HH12": {
+              "H_to_O_A": 49.63326781504518,
+              "N_H_O_degrees": 154.1944093843749
+            },
+            "NH2:HH21": {
+              "H_to_O_A": 49.72969192544832,
+              "N_H_O_degrees": 80.64712094745708
+            },
+            "NH2:HH22": {
+              "H_to_O_A": 48.81966369200017,
+              "N_H_O_degrees": 154.51950646530355
+            }
+          },
+          "site_probe_dots": []
+        },
+        "C": {
+          "CA_distance_A": 14.636786635050743,
+          "N_to_O_A": {
+            "NH1": 3.2478605265620626,
+            "NH2": 3.6203117269097143
+          },
+          "min_N_to_O_A": 3.2478605265620626,
+          "raw_hard_overlap": false,
+          "N_O_vdw_penetration_A": -0.17786052656206275,
+          "arg_donor_geometry": {
+            "NH1:HH11": {
+              "H_to_O_A": 3.590491052767016,
+              "N_H_O_degrees": 60.06187030511174
+            },
+            "NH1:HH12": {
+              "H_to_O_A": 3.1150892443074563,
+              "N_H_O_degrees": 91.12896732761115
+            },
+            "NH2:HH21": {
+              "H_to_O_A": 4.140601647103956,
+              "N_H_O_degrees": 47.86177528403857
+            },
+            "NH2:HH22": {
+              "H_to_O_A": 3.496077516303093,
+              "N_H_O_degrees": 91.3805025915544
+            }
+          },
+          "site_probe_dots": [
+            {
+              "type": "wc",
+              "source": "CZ",
+              "target": "OH",
+              "minimum_gap_A": 0.404,
+              "representative_gap_A": 0.408
+            },
+            {
+              "type": "wc",
+              "source": "NH1",
+              "target": "HH",
+              "minimum_gap_A": 0.393,
+              "representative_gap_A": 0.397
+            },
+            {
+              "type": "wc",
+              "source": "NH1",
+              "target": "OH",
+              "minimum_gap_A": 0.298,
+              "representative_gap_A": 0.304
+            }
+          ]
+        }
+      }
+    },
+    "prior_73": {
+      "model": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-dual-glycan-20261126/TL1A/tail-contrast/inference/seed73/tl_dualmotif69_2_variant1_tail72/model.pdb",
+      "model_sha256": "a5c762a1e57210185e42c2cf296ac6373784658e4f208cd4a55a108047bfaeeb",
+      "status": "complete",
+      "closest_backbone_protomer": "C",
+      "chains": {
+        "A": {
+          "CA_distance_A": 56.26424878197522,
+          "N_to_O_A": {
+            "NH1": 50.43890547979804,
+            "NH2": 50.756816458481715
+          },
+          "min_N_to_O_A": 50.43890547979804,
+          "raw_hard_overlap": false,
+          "N_O_vdw_penetration_A": -47.36890547979804,
+          "arg_donor_geometry": {
+            "NH1:HH11": {
+              "H_to_O_A": 50.292411495174896,
+              "N_H_O_degrees": 99.32196159369512
+            },
+            "NH1:HH12": {
+              "H_to_O_A": 50.580095393346184,
+              "N_H_O_degrees": 80.071797246394
+            },
+            "NH2:HH21": {
+              "H_to_O_A": 50.81902764713233,
+              "N_H_O_degrees": 85.36963559648426
+            },
+            "NH2:HH22": {
+              "H_to_O_A": 50.89696223744596,
+              "N_H_O_degrees": 80.13988127344263
+            }
+          },
+          "site_probe_dots": []
+        },
+        "B": {
+          "CA_distance_A": 46.82297066611643,
+          "N_to_O_A": {
+            "NH1": 50.91887684346543,
+            "NH2": 50.779832256516954
+          },
+          "min_N_to_O_A": 50.779832256516954,
+          "raw_hard_overlap": false,
+          "N_O_vdw_penetration_A": -47.709832256516954,
+          "arg_donor_geometry": {
+            "NH1:HH11": {
+              "H_to_O_A": 50.60414185617616,
+              "N_H_O_degrees": 111.00751253424231
+            },
+            "NH1:HH12": {
+              "H_to_O_A": 51.68667523646689,
+              "N_H_O_degrees": 26.582219254060725
+            },
+            "NH2:HH21": {
+              "H_to_O_A": 50.37585046428497,
+              "N_H_O_degrees": 117.57305457156487
+            },
+            "NH2:HH22": {
+              "H_to_O_A": 51.549577825623366,
+              "N_H_O_degrees": 26.22717425673606
+            }
+          },
+          "site_probe_dots": []
+        },
+        "C": {
+          "CA_distance_A": 12.598830302849544,
+          "N_to_O_A": {
+            "NH1": 4.169422621898624,
+            "NH2": 4.348330944166966
+          },
+          "min_N_to_O_A": 4.169422621898624,
+          "raw_hard_overlap": false,
+          "N_O_vdw_penetration_A": -1.0994226218986243,
+          "arg_donor_geometry": {
+            "NH1:HH11": {
+              "H_to_O_A": 4.131828771863615,
+              "N_H_O_degrees": 86.54840298396482
+            },
+            "NH1:HH12": {
+              "H_to_O_A": 4.758458889178301,
+              "N_H_O_degrees": 42.87978046119927
+            },
+            "NH2:HH21": {
+              "H_to_O_A": 4.428895347600799,
+              "N_H_O_degrees": 79.05193744328078
+            },
+            "NH2:HH22": {
+              "H_to_O_A": 4.914847301798905,
+              "N_H_O_degrees": 44.889525158784615
+            }
+          },
+          "site_probe_dots": [
+            {
+              "type": "wc",
+              "source": "CD",
+              "target": "OH",
+              "minimum_gap_A": 0.149,
+              "representative_gap_A": 0.256
+            },
+            {
+              "type": "wc",
+              "source": "HD2",
+              "target": "OH",
+              "minimum_gap_A": 0.335,
+              "representative_gap_A": 0.36
+            },
+            {
+              "type": "wc",
+              "source": "HD3",
+              "target": "OH",
+              "minimum_gap_A": 0.429,
+              "representative_gap_A": 0.48
+            },
+            {
+              "type": "cc",
+              "source": "CD",
+              "target": "OH",
+              "minimum_gap_A": 0.149,
+              "representative_gap_A": 0.157
+            },
+            {
+              "type": "wc",
+              "source": "NE",
+              "target": "OH",
+              "minimum_gap_A": 0.27,
+              "representative_gap_A": 0.27
+            }
+          ]
+        }
+      }
+    },
+    "prior_74": {
+      "model": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-dual-glycan-20261126/TL1A/tail-contrast/inference/seed74/tl_dualmotif69_2_variant1_tail72/model.pdb",
+      "model_sha256": "b2a38d8e58cd6a7d982277c26ea88375ad9ea7d90ab852f831165fea829d9da0",
+      "status": "complete",
+      "closest_backbone_protomer": "B",
+      "chains": {
+        "A": {
+          "CA_distance_A": 56.86852917035924,
+          "N_to_O_A": {
+            "NH1": 46.68135038749415,
+            "NH2": 46.89245599240884
+          },
+          "min_N_to_O_A": 46.68135038749415,
+          "raw_hard_overlap": false,
+          "N_O_vdw_penetration_A": -43.61135038749415,
+          "arg_donor_geometry": {
+            "NH1:HH11": {
+              "H_to_O_A": 47.01958267573203,
+              "N_H_O_degrees": 66.3492623010184
+            },
+            "NH1:HH12": {
+              "H_to_O_A": 45.90584814596066,
+              "N_H_O_degrees": 154.12124187340265
+            },
+            "NH2:HH21": {
+              "H_to_O_A": 47.36865003354011,
+              "N_H_O_degrees": 55.939179542613324
+            },
+            "NH2:HH22": {
+              "H_to_O_A": 46.118735867324034,
+              "N_H_O_degrees": 153.82470946525137
+            }
+          },
+          "site_probe_dots": []
+        },
+        "B": {
+          "CA_distance_A": 13.487148141842292,
+          "N_to_O_A": {
+            "NH1": 9.640465808248063,
+            "NH2": 10.936051755546881
+          },
+          "min_N_to_O_A": 9.640465808248063,
+          "raw_hard_overlap": false,
+          "N_O_vdw_penetration_A": -6.570465808248063,
+          "arg_donor_geometry": {
+            "NH1:HH11": {
+              "H_to_O_A": 9.324434460062445,
+              "N_H_O_degrees": 109.13165980590007
+            },
+            "NH1:HH12": {
+              "H_to_O_A": 9.65273562260979,
+              "N_H_O_degrees": 86.62824603251656
+            },
+            "NH2:HH21": {
+              "H_to_O_A": 11.452151631898698,
+              "N_H_O_degrees": 51.376045134560165
+            },
+            "NH2:HH22": {
+              "H_to_O_A": 10.938444359231344,
+              "N_H_O_degrees": 87.58652755268986
+            }
+          },
+          "site_probe_dots": []
+        },
+        "C": {
+          "CA_distance_A": 46.67586413768898,
+          "N_to_O_A": {
+            "NH1": 46.35720120973655,
+            "NH2": 48.2118332881047
+          },
+          "min_N_to_O_A": 46.35720120973655,
+          "raw_hard_overlap": false,
+          "N_O_vdw_penetration_A": -43.28720120973655,
+          "arg_donor_geometry": {
+            "NH1:HH11": {
+              "H_to_O_A": 46.007207663582456,
+              "N_H_O_degrees": 113.53566351165641
+            },
+            "NH1:HH12": {
+              "H_to_O_A": 45.863699218445085,
+              "N_H_O_degrees": 124.56734585298886
+            },
+            "NH2:HH21": {
+              "H_to_O_A": 49.06778645914242,
+              "N_H_O_degrees": 5.442205203582587
+            },
+            "NH2:HH22": {
+              "H_to_O_A": 47.72494155051424,
+              "N_H_O_degrees": 124.03837646752402
+            }
+          },
+          "site_probe_dots": []
+        }
+      }
+    }
+  }
+}

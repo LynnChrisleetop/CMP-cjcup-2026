@@ -1,0 +1,52 @@
+{
+  "generator": "RFD3 pinned weights, no fixed binder motifs",
+  "paired_arms": {
+    "coverage": "matched local target partial-burial and selected sidechain/backbone atom contacts",
+    "coverage_polar": "same partial burial plus known-contact target acceptors"
+  },
+  "epitopes": {
+    "A": [
+      51,
+      56,
+      168,
+      170
+    ],
+    "C": [
+      112,
+      117,
+      148
+    ]
+  },
+  "seed": 103220,
+  "prototype_count": 4,
+  "budget_seconds": 900,
+  "backbone_lengths": [
+    76,
+    88
+  ],
+  "source_target_sha256": "de20c57c60abc7673e97fa715201177003b4afc9cd22fb95256458bf3d0f2e3d",
+  "prospective_candidate_cap": 2,
+  "predictors": {
+    "screen_seed": 103,
+    "holdouts": [
+      104,
+      105
+    ],
+    "matched_control": "tl_prospective_fixed_2",
+    "profile": "history"
+  },
+  "historical_cause": "Prior Shared84 retained its pose but lacked low-PAE support on both contacting protomers. Test interface contact packing and polar orientation before full prediction.",
+  "geometry": {
+    "max_hard_1_5_A": 0,
+    "max_CN_A": 1.8,
+    "min_distinct_target_residue_contacts": 9,
+    "min_distinct_binder_residue_contacts": 7,
+    "min_hotspot_residues": 3,
+    "min_hotspot_separation_A": 7.0,
+    "min_primary_contacts_same_face": 5,
+    "min_distinct_secondary_protomer_contacts": 2,
+    "maximum_v13_fold_similarity_rmsd_A": 2.0,
+    "minimum_v13_fold_similarity_aligned_fraction": 0.8,
+    "min_glycan_attachment_A": 7.0
+  }
+}

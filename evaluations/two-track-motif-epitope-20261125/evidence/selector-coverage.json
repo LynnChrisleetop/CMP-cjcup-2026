@@ -1,0 +1,76 @@
+{
+  "feature_rows": 61,
+  "proxy_label_rows": 17,
+  "observed_candidates": 11,
+  "coverage": [
+    {
+      "track": "TL1A",
+      "feature_candidates": 32,
+      "labelled_candidates": 5,
+      "labelled_fold_families": 4,
+      "labelled_footprint_groups": 4,
+      "labelled_candidates_missing_pre_refold_features": []
+    },
+    {
+      "track": "IL7RA",
+      "feature_candidates": 29,
+      "labelled_candidates": 6,
+      "labelled_fold_families": 4,
+      "labelled_footprint_groups": 2,
+      "labelled_candidates_missing_pre_refold_features": []
+    }
+  ],
+  "state_counts": [
+    {
+      "track": "IL7RA",
+      "geometry": "",
+      "monomer": "not_run",
+      "n": 10
+    },
+    {
+      "track": "IL7RA",
+      "geometry": "",
+      "monomer": "passed",
+      "n": 4
+    },
+    {
+      "track": "IL7RA",
+      "geometry": "False",
+      "monomer": "not_run",
+      "n": 2
+    },
+    {
+      "track": "IL7RA",
+      "geometry": "True",
+      "monomer": "passed",
+      "n": 13
+    },
+    {
+      "track": "TL1A",
+      "geometry": "",
+      "monomer": "passed",
+      "n": 4
+    },
+    {
+      "track": "TL1A",
+      "geometry": "False",
+      "monomer": "not_run",
+      "n": 23
+    },
+    {
+      "track": "TL1A",
+      "geometry": "False",
+      "monomer": "passed",
+      "n": 1
+    },
+    {
+      "track": "TL1A",
+      "geometry": "True",
+      "monomer": "passed",
+      "n": 4
+    }
+  ],
+  "training": "deferred",
+  "why": "Only selected observations; outcome missingness is not failure. Same-target fold families are insufficient for a balanced, independent grouped holdout.",
+  "recommendation": "Freeze features before the complex prediction; reserve a small stratified exploration slot in future rounds."
+}

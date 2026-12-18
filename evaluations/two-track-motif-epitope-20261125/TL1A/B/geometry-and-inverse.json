@@ -1,0 +1,1077 @@
+[
+  {
+    "prototype": "motif_early",
+    "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-motif-epitope-20261125/TL1A/B/raw/design_motif_early_0_model_0.cif.gz",
+    "accepted": true,
+    "target_fit_CA_RMSD_A": 0.06331240681314546,
+    "motif_fit_common_heavy_RMSD_A": 0.016904117239394043,
+    "motif_heavy_atom_count": 70,
+    "raw_binder_chain": "A",
+    "raw_target_output_to_canonical": {
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "raw_generation_aligned_to_input_core": {
+      "contacts_4p5A": {
+        "A": {
+          "binder_target_pairs": 26,
+          "target_residues": [
+            31,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57
+          ]
+        },
+        "B": {
+          "binder_target_pairs": 0,
+          "target_residues": []
+        },
+        "C": {
+          "binder_target_pairs": 9,
+          "target_residues": [
+            112,
+            114,
+            116,
+            117,
+            148,
+            150
+          ]
+        }
+      },
+      "hard_clashes_lt_1p5A": 0,
+      "maximum_C_N_A": 1.4008978605270386
+    },
+    "raw_generation_motif_contacts": {
+      "n": 23,
+      "N": 23,
+      "fraction": 1.0,
+      "target_residues_by_chain": {
+        "A": [
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57
+        ],
+        "B": [],
+        "C": [
+          112,
+          114,
+          116,
+          117,
+          148,
+          150
+        ]
+      },
+      "pairs": [
+        [
+          "A",
+          50,
+          58
+        ],
+        [
+          "A",
+          51,
+          56
+        ],
+        [
+          "A",
+          51,
+          57
+        ],
+        [
+          "A",
+          51,
+          58
+        ],
+        [
+          "A",
+          51,
+          60
+        ],
+        [
+          "A",
+          51,
+          61
+        ],
+        [
+          "A",
+          52,
+          56
+        ],
+        [
+          "A",
+          52,
+          61
+        ],
+        [
+          "A",
+          53,
+          55
+        ],
+        [
+          "A",
+          53,
+          56
+        ],
+        [
+          "A",
+          53,
+          57
+        ],
+        [
+          "A",
+          54,
+          57
+        ],
+        [
+          "A",
+          55,
+          57
+        ],
+        [
+          "A",
+          55,
+          58
+        ],
+        [
+          "A",
+          56,
+          57
+        ],
+        [
+          "A",
+          56,
+          58
+        ],
+        [
+          "A",
+          57,
+          59
+        ],
+        [
+          "C",
+          112,
+          57
+        ],
+        [
+          "C",
+          114,
+          55
+        ],
+        [
+          "C",
+          116,
+          55
+        ],
+        [
+          "C",
+          117,
+          53
+        ],
+        [
+          "C",
+          148,
+          57
+        ],
+        [
+          "C",
+          150,
+          55
+        ]
+      ]
+    },
+    "matched_atom_geometry": {
+      "common_atom_counts": {
+        "A": 1316,
+        "B": 1316,
+        "C": 1316,
+        "D": 354
+      },
+      "raw": {
+        "contacts_4p5A": {
+          "A": {
+            "binder_target_pairs": 24,
+            "target_residues": [
+              31,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57
+            ]
+          },
+          "B": {
+            "binder_target_pairs": 0,
+            "target_residues": []
+          },
+          "C": {
+            "binder_target_pairs": 6,
+            "target_residues": [
+              112,
+              114,
+              116,
+              117,
+              148,
+              150
+            ]
+          }
+        },
+        "hard_clashes_lt_1p5A": 0,
+        "maximum_C_N_A": 1.4008978605270386
+      },
+      "normalized": {
+        "contacts_4p5A": {
+          "A": {
+            "binder_target_pairs": 24,
+            "target_residues": [
+              31,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57
+            ]
+          },
+          "B": {
+            "binder_target_pairs": 0,
+            "target_residues": []
+          },
+          "C": {
+            "binder_target_pairs": 6,
+            "target_residues": [
+              112,
+              114,
+              116,
+              117,
+              148,
+              150
+            ]
+          }
+        },
+        "hard_clashes_lt_1p5A": 0,
+        "maximum_C_N_A": 1.4008978605270386
+      },
+      "buried_area_raw_A2": {
+        "receptor_A2": 549.2227027439912,
+        "binder_A2": 540.6393689595816
+      },
+      "buried_area_normalized_A2": {
+        "receptor_A2": 553.7808772241951,
+        "binder_A2": 540.6393689595816
+      },
+      "comparison_atom_scope": "intersection of heavy atom IDs on same indexed residues; target is cropped consistently"
+    },
+    "normalized_before_inverse": {
+      "contacts_4p5A": {
+        "A": {
+          "binder_target_pairs": 24,
+          "target_residues": [
+            31,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57
+          ]
+        },
+        "B": {
+          "binder_target_pairs": 0,
+          "target_residues": []
+        },
+        "C": {
+          "binder_target_pairs": 6,
+          "target_residues": [
+            112,
+            114,
+            116,
+            117,
+            148,
+            150
+          ]
+        }
+      },
+      "hard_clashes_lt_1p5A": 0,
+      "maximum_C_N_A": 1.4008978605270386
+    },
+    "normalized_motif_contacts": {
+      "n": 23,
+      "N": 23,
+      "fraction": 1.0,
+      "target_residues_by_chain": {
+        "A": [
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57
+        ],
+        "B": [],
+        "C": [
+          112,
+          114,
+          116,
+          117,
+          148,
+          150
+        ]
+      },
+      "pairs": [
+        [
+          "A",
+          50,
+          58
+        ],
+        [
+          "A",
+          51,
+          56
+        ],
+        [
+          "A",
+          51,
+          57
+        ],
+        [
+          "A",
+          51,
+          58
+        ],
+        [
+          "A",
+          51,
+          60
+        ],
+        [
+          "A",
+          51,
+          61
+        ],
+        [
+          "A",
+          52,
+          56
+        ],
+        [
+          "A",
+          52,
+          61
+        ],
+        [
+          "A",
+          53,
+          55
+        ],
+        [
+          "A",
+          53,
+          56
+        ],
+        [
+          "A",
+          53,
+          57
+        ],
+        [
+          "A",
+          54,
+          57
+        ],
+        [
+          "A",
+          55,
+          57
+        ],
+        [
+          "A",
+          55,
+          58
+        ],
+        [
+          "A",
+          56,
+          57
+        ],
+        [
+          "A",
+          56,
+          58
+        ],
+        [
+          "A",
+          57,
+          59
+        ],
+        [
+          "C",
+          112,
+          57
+        ],
+        [
+          "C",
+          114,
+          55
+        ],
+        [
+          "C",
+          116,
+          55
+        ],
+        [
+          "C",
+          117,
+          53
+        ],
+        [
+          "C",
+          148,
+          57
+        ],
+        [
+          "C",
+          150,
+          55
+        ]
+      ]
+    },
+    "CE_structural_lineage": {
+      "tl_prospective_fixed_2": {
+        "aligned_fraction": 0.6,
+        "rmsd_A": 3.9758920310397157
+      },
+      "tl1a_c25_boltz_design_0_1": {
+        "aligned_fraction": 0.6,
+        "rmsd_A": 4.8178679715371695
+      },
+      "tl1a_c25_boltz_design_3_1": {
+        "aligned_fraction": 0.4,
+        "rmsd_A": 5.113210984604477
+      }
+    },
+    "inverse_unique_qualifying_sequences": 10,
+    "inverse_common_atom_contacts": {
+      "contacts_4p5A": {
+        "A": {
+          "binder_target_pairs": 24,
+          "target_residues": [
+            31,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57
+          ]
+        },
+        "B": {
+          "binder_target_pairs": 0,
+          "target_residues": []
+        },
+        "C": {
+          "binder_target_pairs": 6,
+          "target_residues": [
+            112,
+            114,
+            116,
+            117,
+            148,
+            150
+          ]
+        }
+      },
+      "hard_clashes_lt_1p5A": 0,
+      "maximum_C_N_A": 1.4008978605270386
+    },
+    "inverse_contact_caveat": "Backbone plus fixed motif heavy atoms only; variable side-chain geometry requires an untemplated refold.",
+    "stop": "ready_for_monomer"
+  },
+  {
+    "prototype": "motif_late",
+    "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-motif-epitope-20261125/TL1A/B/raw/design_motif_late_0_model_0.cif.gz",
+    "accepted": true,
+    "target_fit_CA_RMSD_A": 0.06331240681314546,
+    "motif_fit_common_heavy_RMSD_A": 0.016904117239394043,
+    "motif_heavy_atom_count": 70,
+    "raw_binder_chain": "A",
+    "raw_target_output_to_canonical": {
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "raw_generation_aligned_to_input_core": {
+      "contacts_4p5A": {
+        "A": {
+          "binder_target_pairs": 43,
+          "target_residues": [
+            29,
+            30,
+            31,
+            32,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            167,
+            168,
+            169,
+            170
+          ]
+        },
+        "B": {
+          "binder_target_pairs": 0,
+          "target_residues": []
+        },
+        "C": {
+          "binder_target_pairs": 14,
+          "target_residues": [
+            112,
+            114,
+            116,
+            117,
+            118,
+            119,
+            120,
+            122,
+            148,
+            150
+          ]
+        }
+      },
+      "hard_clashes_lt_1p5A": 0,
+      "maximum_C_N_A": 1.3631818294525146
+    },
+    "raw_generation_motif_contacts": {
+      "n": 23,
+      "N": 23,
+      "fraction": 1.0,
+      "target_residues_by_chain": {
+        "A": [
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57
+        ],
+        "B": [],
+        "C": [
+          112,
+          114,
+          116,
+          117,
+          148,
+          150
+        ]
+      },
+      "pairs": [
+        [
+          "A",
+          50,
+          58
+        ],
+        [
+          "A",
+          51,
+          56
+        ],
+        [
+          "A",
+          51,
+          57
+        ],
+        [
+          "A",
+          51,
+          58
+        ],
+        [
+          "A",
+          51,
+          60
+        ],
+        [
+          "A",
+          51,
+          61
+        ],
+        [
+          "A",
+          52,
+          56
+        ],
+        [
+          "A",
+          52,
+          61
+        ],
+        [
+          "A",
+          53,
+          55
+        ],
+        [
+          "A",
+          53,
+          56
+        ],
+        [
+          "A",
+          53,
+          57
+        ],
+        [
+          "A",
+          54,
+          57
+        ],
+        [
+          "A",
+          55,
+          57
+        ],
+        [
+          "A",
+          55,
+          58
+        ],
+        [
+          "A",
+          56,
+          57
+        ],
+        [
+          "A",
+          56,
+          58
+        ],
+        [
+          "A",
+          57,
+          59
+        ],
+        [
+          "C",
+          112,
+          57
+        ],
+        [
+          "C",
+          114,
+          55
+        ],
+        [
+          "C",
+          116,
+          55
+        ],
+        [
+          "C",
+          117,
+          53
+        ],
+        [
+          "C",
+          148,
+          57
+        ],
+        [
+          "C",
+          150,
+          55
+        ]
+      ]
+    },
+    "matched_atom_geometry": {
+      "common_atom_counts": {
+        "A": 1316,
+        "B": 1316,
+        "C": 1316,
+        "D": 354
+      },
+      "raw": {
+        "contacts_4p5A": {
+          "A": {
+            "binder_target_pairs": 36,
+            "target_residues": [
+              30,
+              31,
+              32,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              167,
+              168,
+              169,
+              170
+            ]
+          },
+          "B": {
+            "binder_target_pairs": 0,
+            "target_residues": []
+          },
+          "C": {
+            "binder_target_pairs": 12,
+            "target_residues": [
+              112,
+              114,
+              116,
+              117,
+              118,
+              119,
+              148,
+              150
+            ]
+          }
+        },
+        "hard_clashes_lt_1p5A": 0,
+        "maximum_C_N_A": 1.3631818294525146
+      },
+      "normalized": {
+        "contacts_4p5A": {
+          "A": {
+            "binder_target_pairs": 37,
+            "target_residues": [
+              30,
+              31,
+              32,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              167,
+              168,
+              169,
+              170
+            ]
+          },
+          "B": {
+            "binder_target_pairs": 0,
+            "target_residues": []
+          },
+          "C": {
+            "binder_target_pairs": 12,
+            "target_residues": [
+              112,
+              114,
+              116,
+              117,
+              118,
+              119,
+              148,
+              150
+            ]
+          }
+        },
+        "hard_clashes_lt_1p5A": 0,
+        "maximum_C_N_A": 1.3631818294525146
+      },
+      "buried_area_raw_A2": {
+        "receptor_A2": 793.3351333429382,
+        "binder_A2": 799.9207911908261
+      },
+      "buried_area_normalized_A2": {
+        "receptor_A2": 799.7638874873192,
+        "binder_A2": 797.5055347587459
+      },
+      "comparison_atom_scope": "intersection of heavy atom IDs on same indexed residues; target is cropped consistently"
+    },
+    "normalized_before_inverse": {
+      "contacts_4p5A": {
+        "A": {
+          "binder_target_pairs": 37,
+          "target_residues": [
+            30,
+            31,
+            32,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            167,
+            168,
+            169,
+            170
+          ]
+        },
+        "B": {
+          "binder_target_pairs": 0,
+          "target_residues": []
+        },
+        "C": {
+          "binder_target_pairs": 12,
+          "target_residues": [
+            112,
+            114,
+            116,
+            117,
+            118,
+            119,
+            148,
+            150
+          ]
+        }
+      },
+      "hard_clashes_lt_1p5A": 0,
+      "maximum_C_N_A": 1.3631818294525146
+    },
+    "normalized_motif_contacts": {
+      "n": 23,
+      "N": 23,
+      "fraction": 1.0,
+      "target_residues_by_chain": {
+        "A": [
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57
+        ],
+        "B": [],
+        "C": [
+          112,
+          114,
+          116,
+          117,
+          148,
+          150
+        ]
+      },
+      "pairs": [
+        [
+          "A",
+          50,
+          58
+        ],
+        [
+          "A",
+          51,
+          56
+        ],
+        [
+          "A",
+          51,
+          57
+        ],
+        [
+          "A",
+          51,
+          58
+        ],
+        [
+          "A",
+          51,
+          60
+        ],
+        [
+          "A",
+          51,
+          61
+        ],
+        [
+          "A",
+          52,
+          56
+        ],
+        [
+          "A",
+          52,
+          61
+        ],
+        [
+          "A",
+          53,
+          55
+        ],
+        [
+          "A",
+          53,
+          56
+        ],
+        [
+          "A",
+          53,
+          57
+        ],
+        [
+          "A",
+          54,
+          57
+        ],
+        [
+          "A",
+          55,
+          57
+        ],
+        [
+          "A",
+          55,
+          58
+        ],
+        [
+          "A",
+          56,
+          57
+        ],
+        [
+          "A",
+          56,
+          58
+        ],
+        [
+          "A",
+          57,
+          59
+        ],
+        [
+          "C",
+          112,
+          57
+        ],
+        [
+          "C",
+          114,
+          55
+        ],
+        [
+          "C",
+          116,
+          55
+        ],
+        [
+          "C",
+          117,
+          53
+        ],
+        [
+          "C",
+          148,
+          57
+        ],
+        [
+          "C",
+          150,
+          55
+        ]
+      ]
+    },
+    "CE_structural_lineage": {
+      "tl_prospective_fixed_2": {
+        "aligned_fraction": 0.8,
+        "rmsd_A": 3.6307967634626466
+      },
+      "tl1a_c25_boltz_design_0_1": {
+        "aligned_fraction": 0.5,
+        "rmsd_A": 5.19157680954059
+      },
+      "tl1a_c25_boltz_design_3_1": {
+        "aligned_fraction": 0.4,
+        "rmsd_A": 4.87450570649516
+      },
+      "tl_motif53_61_early_1": {
+        "aligned_fraction": 0.7,
+        "rmsd_A": 5.636606138519134
+      }
+    },
+    "inverse_unique_qualifying_sequences": 12,
+    "inverse_common_atom_contacts": {
+      "contacts_4p5A": {
+        "A": {
+          "binder_target_pairs": 37,
+          "target_residues": [
+            30,
+            31,
+            32,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            167,
+            168,
+            169,
+            170
+          ]
+        },
+        "B": {
+          "binder_target_pairs": 0,
+          "target_residues": []
+        },
+        "C": {
+          "binder_target_pairs": 12,
+          "target_residues": [
+            112,
+            114,
+            116,
+            117,
+            118,
+            119,
+            148,
+            150
+          ]
+        }
+      },
+      "hard_clashes_lt_1p5A": 0,
+      "maximum_C_N_A": 1.3631818294525146
+    },
+    "inverse_contact_caveat": "Backbone plus fixed motif heavy atoms only; variable side-chain geometry requires an untemplated refold.",
+    "stop": "ready_for_monomer"
+  }
+]

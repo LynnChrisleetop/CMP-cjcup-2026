@@ -1,0 +1,42 @@
+[
+  {
+    "id": "tl_switch_coverage_88",
+    "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-mechanism-switch-20261127/TL1A/conditioned/inverse/coverage_88/design.pdb",
+    "binder_chain": "D",
+    "sequence": "MKEKLEKLIEQTKKIVFDPSVSQEEKFQAVKNLILALKKALEDGANLEDIKEALEKAKKIIEESDLEEKDKELALEEIEILEKKIEEE",
+    "design_reference_sha256": "d89d380b49ecf9d7b1a8d035ece8d05ed4116804fe84e834d527ae93d2338ee6",
+    "sequence_sha256": "5d408f584d261d98e0ba9851fb597575045112859027b2bf0b5021243e83a905",
+    "inverse_score": 0.9557,
+    "qualified_inverse_sequence_count": 3,
+    "arm": "coverage",
+    "prior_postchecks": [
+      "single-chain fold",
+      "full-target fixed MSA",
+      "holdouts",
+      "glycan",
+      "properties",
+      "novelty"
+    ],
+    "parent": "tl_prospective_fixed_2"
+  },
+  {
+    "id": "tl_switch_coverage_polar_88",
+    "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-mechanism-switch-20261127/TL1A/conditioned/inverse/coverage_polar_88/design.pdb",
+    "binder_chain": "D",
+    "sequence": "ELMAKITELEIPEEVKVGETAVIRFKSSKPGVKVTVTITDPDGTVTTSVVEAGEGEYRFTPTKAGTYRVFLRTEDGGVAGPYEIKVLE",
+    "design_reference_sha256": "d1b086aaf64efc688e300f9160be0e048d30b2eee7ca1de02496eee0752789f5",
+    "sequence_sha256": "31146804069e7af97d87211c8782f249467741dec8cdaeb59847c1b378c2aaee",
+    "inverse_score": 0.7554,
+    "qualified_inverse_sequence_count": 4,
+    "arm": "coverage_polar",
+    "prior_postchecks": [
+      "single-chain fold",
+      "full-target fixed MSA",
+      "holdouts",
+      "glycan",
+      "properties",
+      "novelty"
+    ],
+    "parent": "tl_prospective_fixed_2"
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "status": "complete",
+  "generated_prototypes": 2,
+  "geometry_pass": 2,
+  "family_gate_pass": 2,
+  "inverse_samples": 24,
+  "inverse_unique_raw_sequences": 24,
+  "inverse_admissible_familywise_unique": 22,
+  "sent_to_monomer": 2,
+  "monomer_pass": 1,
+  "new_complex_candidates": 1,
+  "new_predictions_by_seed": {
+    "64": 1
+  },
+  "stable_new_families_after_holdouts": 0,
+  "measured_gpu_command_wall_seconds": {
+    "RFD3": 93.0,
+    "ESMFold2_complex": 251.0,
+    "ESMFold2_monomer": null
+  },
+  "promoted_count": 0,
+  "reason_by_id": {
+    "tl_motif53_61_early_1": "Single-chain pLDDT below 70; geometry generation and inverse folding passed.",
+    "tl_motif53_61_late_1": "Single-chain and generated geometry passed. All 23 fixed-motif contacts were absent in full target ESMFold2 screen; did not proceed to holdouts."
+  },
+  "next_evidence_target": "Distinguish keeping the local motif fold from maintaining complex docking geometry. For further experiments, compare a route that jointly selects extended nonmotif interface contacts during design at the same full-target refold budget."
+}

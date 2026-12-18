@@ -1,0 +1,878 @@
+{
+  "history:80": {
+    "raw": {
+      "chains": {
+        "A": {
+          "arg30_CA_to_Tyr117_CA_A": 13.89177131652832,
+          "arg30_NH1_to_Tyr117_OH_A": 2.7692439556121826,
+          "arg30_sidechain_to_Tyr117_min_A": 2.7692438325082582,
+          "all_atoms_min_A": 2.6445318301992837,
+          "hard_overlaps": [],
+          "short_heavy_below_2_2A": [],
+          "arg30_tyr117_point_pair_PAE_A": [
+            5.178308963775635,
+            9.153200149536133
+          ],
+          "whole_chain_actual_contacts": 6,
+          "local_contact_pae": [
+            {
+              "direction": "D\u2192A",
+              "count": 2,
+              "below10": 2,
+              "median_A": 4.783080101013184,
+              "p90_A": 5.0992631912231445
+            },
+            {
+              "direction": "A\u2192D",
+              "count": 2,
+              "below10": 2,
+              "median_A": 8.047890663146973,
+              "p90_A": 8.932138442993164
+            }
+          ]
+        },
+        "B": {
+          "arg30_CA_to_Tyr117_CA_A": 56.991939544677734,
+          "arg30_NH1_to_Tyr117_OH_A": 49.134090423583984,
+          "arg30_sidechain_to_Tyr117_min_A": 48.14114752637178,
+          "all_atoms_min_A": 11.963214829843025,
+          "hard_overlaps": [],
+          "short_heavy_below_2_2A": [],
+          "arg30_tyr117_point_pair_PAE_A": [
+            8.544254302978516,
+            23.232036590576172
+          ],
+          "whole_chain_actual_contacts": 0,
+          "local_contact_pae": [
+            {
+              "direction": "D\u2192B",
+              "count": 0,
+              "below10": 0
+            },
+            {
+              "direction": "B\u2192D",
+              "count": 0,
+              "below10": 0
+            }
+          ]
+        },
+        "C": {
+          "arg30_CA_to_Tyr117_CA_A": 46.38517379760742,
+          "arg30_NH1_to_Tyr117_OH_A": 47.499176025390625,
+          "arg30_sidechain_to_Tyr117_min_A": 42.846032771383406,
+          "all_atoms_min_A": 2.192562739425848,
+          "hard_overlaps": [],
+          "short_heavy_below_2_2A": [
+            {
+              "binder": [
+                "D",
+                21,
+                "GLU",
+                "O"
+              ],
+              "target": [
+                "C",
+                32,
+                "ARG",
+                "N"
+              ],
+              "distance_A": 2.192562739425848
+            }
+          ],
+          "arg30_tyr117_point_pair_PAE_A": [
+            6.757519721984863,
+            20.978816986083984
+          ],
+          "whole_chain_actual_contacts": 56,
+          "local_contact_pae": [
+            {
+              "direction": "D\u2192C",
+              "count": 0,
+              "below10": 0
+            },
+            {
+              "direction": "C\u2192D",
+              "count": 0,
+              "below10": 0
+            }
+          ]
+        }
+      },
+      "physical_neighbor": "A",
+      "sidechain_torsion_degrees": {
+        "arg": [
+          -66.78918075540467,
+          173.37423636401394,
+          -172.47336644692666,
+          166.3117039691578
+        ],
+        "tyr": [
+          -166.07374892264855,
+          70.63300027705314
+        ]
+      }
+    },
+    "mapped_hard_overlaps": [],
+    "focal_raw_min_A": 2.7692439556121826,
+    "predicted_asset": "evaluations/two-track-paired-codesign-20261126/TL1A/history/inference/seed80/tl_dualmotif69_2_variant1_tail72/model.pdb",
+    "mapped_B_raw_chain": "A",
+    "mapped_B_N_O_min_A": 2.769243579030201,
+    "mapped_B_raw_hard": false,
+    "mapped_B_probe_severe": [],
+    "mapped_B_robust_severe": false
+  },
+  "history:81": {
+    "raw": {
+      "chains": {
+        "A": {
+          "arg30_CA_to_Tyr117_CA_A": 46.67277526855469,
+          "arg30_NH1_to_Tyr117_OH_A": 48.22307205200195,
+          "arg30_sidechain_to_Tyr117_min_A": 42.00913457392949,
+          "all_atoms_min_A": 2.431270587328396,
+          "hard_overlaps": [],
+          "short_heavy_below_2_2A": [],
+          "arg30_tyr117_point_pair_PAE_A": [
+            6.337244987487793,
+            21.159515380859375
+          ],
+          "whole_chain_actual_contacts": 51,
+          "local_contact_pae": [
+            {
+              "direction": "D\u2192A",
+              "count": 0,
+              "below10": 0
+            },
+            {
+              "direction": "A\u2192D",
+              "count": 0,
+              "below10": 0
+            }
+          ]
+        },
+        "B": {
+          "arg30_CA_to_Tyr117_CA_A": 14.41700267791748,
+          "arg30_NH1_to_Tyr117_OH_A": 3.8222765922546387,
+          "arg30_sidechain_to_Tyr117_min_A": 3.786275810295324,
+          "all_atoms_min_A": 2.7379644154918,
+          "hard_overlaps": [],
+          "short_heavy_below_2_2A": [],
+          "arg30_tyr117_point_pair_PAE_A": [
+            4.686896324157715,
+            9.374956130981445
+          ],
+          "whole_chain_actual_contacts": 2,
+          "local_contact_pae": [
+            {
+              "direction": "D\u2192B",
+              "count": 1,
+              "below10": 1,
+              "median_A": 4.686896324157715,
+              "p90_A": 4.686896324157715
+            },
+            {
+              "direction": "B\u2192D",
+              "count": 1,
+              "below10": 1,
+              "median_A": 9.374956130981445,
+              "p90_A": 9.374956130981445
+            }
+          ]
+        },
+        "C": {
+          "arg30_CA_to_Tyr117_CA_A": 56.83209991455078,
+          "arg30_NH1_to_Tyr117_OH_A": 49.52685546875,
+          "arg30_sidechain_to_Tyr117_min_A": 48.305212076864066,
+          "all_atoms_min_A": 14.028828267658817,
+          "hard_overlaps": [],
+          "short_heavy_below_2_2A": [],
+          "arg30_tyr117_point_pair_PAE_A": [
+            7.56038761138916,
+            24.09885597229004
+          ],
+          "whole_chain_actual_contacts": 0,
+          "local_contact_pae": [
+            {
+              "direction": "D\u2192C",
+              "count": 0,
+              "below10": 0
+            },
+            {
+              "direction": "C\u2192D",
+              "count": 0,
+              "below10": 0
+            }
+          ]
+        }
+      },
+      "physical_neighbor": "B",
+      "sidechain_torsion_degrees": {
+        "arg": [
+          -72.08730623599726,
+          -167.96230536352783,
+          -72.45473214965239,
+          -90.52622389292463
+        ],
+        "tyr": [
+          -165.6712523198899,
+          71.96753213171145
+        ]
+      }
+    },
+    "mapped_hard_overlaps": [],
+    "focal_raw_min_A": 3.8222765922546387,
+    "predicted_asset": "evaluations/two-track-paired-codesign-20261126/TL1A/history/inference/seed81/tl_dualmotif69_2_variant1_tail72/model.pdb",
+    "mapped_B_raw_chain": "B",
+    "mapped_B_N_O_min_A": 3.822276415959474,
+    "mapped_B_raw_hard": false,
+    "mapped_B_probe_severe": [],
+    "mapped_B_robust_severe": false
+  },
+  "history:82": {
+    "raw": {
+      "chains": {
+        "A": {
+          "arg30_CA_to_Tyr117_CA_A": 46.61066818237305,
+          "arg30_NH1_to_Tyr117_OH_A": 47.1495361328125,
+          "arg30_sidechain_to_Tyr117_min_A": 43.27664881556715,
+          "all_atoms_min_A": 2.1822796871540833,
+          "hard_overlaps": [],
+          "short_heavy_below_2_2A": [
+            {
+              "binder": [
+                "D",
+                21,
+                "GLU",
+                "O"
+              ],
+              "target": [
+                "A",
+                32,
+                "ARG",
+                "N"
+              ],
+              "distance_A": 2.1822796871540833
+            }
+          ],
+          "arg30_tyr117_point_pair_PAE_A": [
+            6.287154197692871,
+            20.47231101989746
+          ],
+          "whole_chain_actual_contacts": 52,
+          "local_contact_pae": [
+            {
+              "direction": "D\u2192A",
+              "count": 0,
+              "below10": 0
+            },
+            {
+              "direction": "A\u2192D",
+              "count": 0,
+              "below10": 0
+            }
+          ]
+        },
+        "B": {
+          "arg30_CA_to_Tyr117_CA_A": 13.959766387939453,
+          "arg30_NH1_to_Tyr117_OH_A": 2.656172513961792,
+          "arg30_sidechain_to_Tyr117_min_A": 2.6561726347074637,
+          "all_atoms_min_A": 2.6561726347074637,
+          "hard_overlaps": [],
+          "short_heavy_below_2_2A": [],
+          "arg30_tyr117_point_pair_PAE_A": [
+            4.579014778137207,
+            8.683961868286133
+          ],
+          "whole_chain_actual_contacts": 2,
+          "local_contact_pae": [
+            {
+              "direction": "D\u2192B",
+              "count": 2,
+              "below10": 2,
+              "median_A": 4.223362922668457,
+              "p90_A": 4.507884502410889
+            },
+            {
+              "direction": "B\u2192D",
+              "count": 2,
+              "below10": 2,
+              "median_A": 7.813764572143555,
+              "p90_A": 8.50992202758789
+            }
+          ]
+        },
+        "C": {
+          "arg30_CA_to_Tyr117_CA_A": 56.49593734741211,
+          "arg30_NH1_to_Tyr117_OH_A": 47.839866638183594,
+          "arg30_sidechain_to_Tyr117_min_A": 47.37729100435995,
+          "all_atoms_min_A": 20.45259430552033,
+          "hard_overlaps": [],
+          "short_heavy_below_2_2A": [],
+          "arg30_tyr117_point_pair_PAE_A": [
+            8.083642959594727,
+            24.032560348510742
+          ],
+          "whole_chain_actual_contacts": 0,
+          "local_contact_pae": [
+            {
+              "direction": "D\u2192C",
+              "count": 0,
+              "below10": 0
+            },
+            {
+              "direction": "C\u2192D",
+              "count": 0,
+              "below10": 0
+            }
+          ]
+        }
+      },
+      "physical_neighbor": "B",
+      "sidechain_torsion_degrees": {
+        "arg": [
+          -67.0451170679853,
+          173.02503230433976,
+          -177.7239905430527,
+          167.89773871418075
+        ],
+        "tyr": [
+          -168.20190481853777,
+          63.9209212335715
+        ]
+      }
+    },
+    "mapped_hard_overlaps": [],
+    "focal_raw_min_A": 2.656172513961792,
+    "predicted_asset": "evaluations/two-track-paired-codesign-20261126/TL1A/history/inference/seed82/tl_dualmotif69_2_variant1_tail72/model.pdb",
+    "mapped_B_raw_chain": "B",
+    "mapped_B_N_O_min_A": 2.6561726224023934,
+    "mapped_B_raw_hard": false,
+    "mapped_B_probe_severe": [],
+    "mapped_B_robust_severe": false
+  },
+  "history:83": {
+    "raw": {
+      "chains": {
+        "A": {
+          "arg30_CA_to_Tyr117_CA_A": 12.533330917358398,
+          "arg30_NH1_to_Tyr117_OH_A": 4.91470193862915,
+          "arg30_sidechain_to_Tyr117_min_A": 3.37452565363264,
+          "all_atoms_min_A": 2.651456000641708,
+          "hard_overlaps": [],
+          "short_heavy_below_2_2A": [],
+          "arg30_tyr117_point_pair_PAE_A": [
+            5.356640815734863,
+            9.793739318847656
+          ],
+          "whole_chain_actual_contacts": 5,
+          "local_contact_pae": [
+            {
+              "direction": "D\u2192A",
+              "count": 3,
+              "below10": 3,
+              "median_A": 5.356640815734863,
+              "p90_A": 6.751283645629883
+            },
+            {
+              "direction": "A\u2192D",
+              "count": 3,
+              "below10": 2,
+              "median_A": 9.793739318847656,
+              "p90_A": 10.035612106323242
+            }
+          ]
+        },
+        "B": {
+          "arg30_CA_to_Tyr117_CA_A": 46.540489196777344,
+          "arg30_NH1_to_Tyr117_OH_A": 50.584041595458984,
+          "arg30_sidechain_to_Tyr117_min_A": 44.57251945381179,
+          "all_atoms_min_A": 2.4929956504105117,
+          "hard_overlaps": [],
+          "short_heavy_below_2_2A": [],
+          "arg30_tyr117_point_pair_PAE_A": [
+            7.017514705657959,
+            23.3397216796875
+          ],
+          "whole_chain_actual_contacts": 52,
+          "local_contact_pae": [
+            {
+              "direction": "D\u2192B",
+              "count": 0,
+              "below10": 0
+            },
+            {
+              "direction": "B\u2192D",
+              "count": 0,
+              "below10": 0
+            }
+          ]
+        },
+        "C": {
+          "arg30_CA_to_Tyr117_CA_A": 55.82592010498047,
+          "arg30_NH1_to_Tyr117_OH_A": 50.282527923583984,
+          "arg30_sidechain_to_Tyr117_min_A": 48.37508627904098,
+          "all_atoms_min_A": 10.522713331835442,
+          "hard_overlaps": [],
+          "short_heavy_below_2_2A": [],
+          "arg30_tyr117_point_pair_PAE_A": [
+            8.595842361450195,
+            24.343055725097656
+          ],
+          "whole_chain_actual_contacts": 0,
+          "local_contact_pae": [
+            {
+              "direction": "D\u2192C",
+              "count": 0,
+              "below10": 0
+            },
+            {
+              "direction": "C\u2192D",
+              "count": 0,
+              "below10": 0
+            }
+          ]
+        }
+      },
+      "physical_neighbor": "A",
+      "sidechain_torsion_degrees": {
+        "arg": [
+          -69.00206723675711,
+          -179.35896318380517,
+          179.14086451905743,
+          -84.23850276310411
+        ],
+        "tyr": [
+          -164.32812108641957,
+          75.18619853751926
+        ]
+      }
+    },
+    "mapped_hard_overlaps": [],
+    "focal_raw_min_A": 4.91470193862915,
+    "predicted_asset": "evaluations/two-track-paired-codesign-20261126/TL1A/history/inference/seed83/tl_dualmotif69_2_variant1_tail72/model.pdb",
+    "mapped_B_raw_chain": "A",
+    "mapped_B_N_O_min_A": 4.553242690654651,
+    "mapped_B_raw_hard": false,
+    "mapped_B_probe_severe": [],
+    "mapped_B_robust_severe": false
+  },
+  "history:84": {
+    "raw": {
+      "chains": {
+        "A": {
+          "arg30_CA_to_Tyr117_CA_A": 46.8986701965332,
+          "arg30_NH1_to_Tyr117_OH_A": 50.619598388671875,
+          "arg30_sidechain_to_Tyr117_min_A": 44.37900031626792,
+          "all_atoms_min_A": 2.589841962685351,
+          "hard_overlaps": [],
+          "short_heavy_below_2_2A": [],
+          "arg30_tyr117_point_pair_PAE_A": [
+            6.364554405212402,
+            21.978778839111328
+          ],
+          "whole_chain_actual_contacts": 50,
+          "local_contact_pae": [
+            {
+              "direction": "D\u2192A",
+              "count": 0,
+              "below10": 0
+            },
+            {
+              "direction": "A\u2192D",
+              "count": 0,
+              "below10": 0
+            }
+          ]
+        },
+        "B": {
+          "arg30_CA_to_Tyr117_CA_A": 12.354719161987305,
+          "arg30_NH1_to_Tyr117_OH_A": 3.4889190196990967,
+          "arg30_sidechain_to_Tyr117_min_A": 3.2573327998852957,
+          "all_atoms_min_A": 2.7006790356984984,
+          "hard_overlaps": [],
+          "short_heavy_below_2_2A": [],
+          "arg30_tyr117_point_pair_PAE_A": [
+            4.682038307189941,
+            9.136346817016602
+          ],
+          "whole_chain_actual_contacts": 4,
+          "local_contact_pae": [
+            {
+              "direction": "D\u2192B",
+              "count": 1,
+              "below10": 1,
+              "median_A": 4.682038307189941,
+              "p90_A": 4.682038307189941
+            },
+            {
+              "direction": "B\u2192D",
+              "count": 1,
+              "below10": 1,
+              "median_A": 9.136346817016602,
+              "p90_A": 9.136346817016602
+            }
+          ]
+        },
+        "C": {
+          "arg30_CA_to_Tyr117_CA_A": 55.94032287597656,
+          "arg30_NH1_to_Tyr117_OH_A": 50.751312255859375,
+          "arg30_sidechain_to_Tyr117_min_A": 50.371868254444074,
+          "all_atoms_min_A": 20.354731477946917,
+          "hard_overlaps": [],
+          "short_heavy_below_2_2A": [],
+          "arg30_tyr117_point_pair_PAE_A": [
+            7.941825866699219,
+            24.745555877685547
+          ],
+          "whole_chain_actual_contacts": 0,
+          "local_contact_pae": [
+            {
+              "direction": "D\u2192C",
+              "count": 0,
+              "below10": 0
+            },
+            {
+              "direction": "C\u2192D",
+              "count": 0,
+              "below10": 0
+            }
+          ]
+        }
+      },
+      "physical_neighbor": "B",
+      "sidechain_torsion_degrees": {
+        "arg": [
+          -63.191398800381556,
+          166.7180867243361,
+          67.86805032804999,
+          83.6470335536507
+        ],
+        "tyr": [
+          -168.13517084500387,
+          68.59815942098224
+        ]
+      }
+    },
+    "mapped_hard_overlaps": [],
+    "focal_raw_min_A": 3.4889190196990967,
+    "predicted_asset": "evaluations/two-track-paired-codesign-20261126/TL1A/history/inference/seed84/tl_dualmotif69_2_variant1_tail72/model.pdb",
+    "mapped_B_raw_chain": "B",
+    "mapped_B_N_O_min_A": 3.488918886990638,
+    "mapped_B_raw_hard": false,
+    "mapped_B_probe_severe": [],
+    "mapped_B_robust_severe": false
+  },
+  "history:85": {
+    "raw": {
+      "chains": {
+        "A": {
+          "arg30_CA_to_Tyr117_CA_A": 57.22049331665039,
+          "arg30_NH1_to_Tyr117_OH_A": 49.08058547973633,
+          "arg30_sidechain_to_Tyr117_min_A": 48.441977462609046,
+          "all_atoms_min_A": 20.287099097607207,
+          "hard_overlaps": [],
+          "short_heavy_below_2_2A": [],
+          "arg30_tyr117_point_pair_PAE_A": [
+            8.459538459777832,
+            22.82623291015625
+          ],
+          "whole_chain_actual_contacts": 0,
+          "local_contact_pae": [
+            {
+              "direction": "D\u2192A",
+              "count": 0,
+              "below10": 0
+            },
+            {
+              "direction": "A\u2192D",
+              "count": 0,
+              "below10": 0
+            }
+          ]
+        },
+        "B": {
+          "arg30_CA_to_Tyr117_CA_A": 46.19502258300781,
+          "arg30_NH1_to_Tyr117_OH_A": 46.325477600097656,
+          "arg30_sidechain_to_Tyr117_min_A": 42.32396736474641,
+          "all_atoms_min_A": 2.282478667249259,
+          "hard_overlaps": [],
+          "short_heavy_below_2_2A": [],
+          "arg30_tyr117_point_pair_PAE_A": [
+            6.341739654541016,
+            19.997705459594727
+          ],
+          "whole_chain_actual_contacts": 56,
+          "local_contact_pae": [
+            {
+              "direction": "D\u2192B",
+              "count": 0,
+              "below10": 0
+            },
+            {
+              "direction": "B\u2192D",
+              "count": 0,
+              "below10": 0
+            }
+          ]
+        },
+        "C": {
+          "arg30_CA_to_Tyr117_CA_A": 13.898874282836914,
+          "arg30_NH1_to_Tyr117_OH_A": 3.327127456665039,
+          "arg30_sidechain_to_Tyr117_min_A": 3.2900369586556,
+          "all_atoms_min_A": 2.300665826925018,
+          "hard_overlaps": [],
+          "short_heavy_below_2_2A": [],
+          "arg30_tyr117_point_pair_PAE_A": [
+            4.597761154174805,
+            8.776809692382812
+          ],
+          "whole_chain_actual_contacts": 2,
+          "local_contact_pae": [
+            {
+              "direction": "D\u2192C",
+              "count": 1,
+              "below10": 1,
+              "median_A": 4.597761154174805,
+              "p90_A": 4.597761154174805
+            },
+            {
+              "direction": "C\u2192D",
+              "count": 1,
+              "below10": 1,
+              "median_A": 8.776809692382812,
+              "p90_A": 8.776809692382812
+            }
+          ]
+        }
+      },
+      "physical_neighbor": "C",
+      "sidechain_torsion_degrees": {
+        "arg": [
+          -65.42086010959656,
+          -179.41438334916754,
+          -168.6873295114303,
+          121.93050965580177
+        ],
+        "tyr": [
+          -166.3122408878544,
+          73.2845511568374
+        ]
+      }
+    },
+    "mapped_hard_overlaps": [],
+    "focal_raw_min_A": 3.327127456665039,
+    "predicted_asset": "evaluations/two-track-paired-codesign-20261126/TL1A/history/inference/seed85/tl_dualmotif69_2_variant1_tail72/model.pdb",
+    "mapped_B_raw_chain": "C",
+    "mapped_B_N_O_min_A": 3.3271269888599075,
+    "mapped_B_raw_hard": false,
+    "mapped_B_probe_severe": [],
+    "mapped_B_robust_severe": false
+  },
+  "paper_schedule:84": {
+    "raw": {
+      "chains": {
+        "A": {
+          "arg30_CA_to_Tyr117_CA_A": 46.331092834472656,
+          "arg30_NH1_to_Tyr117_OH_A": 48.36533737182617,
+          "arg30_sidechain_to_Tyr117_min_A": 44.029895825789616,
+          "all_atoms_min_A": 2.476418495243779,
+          "hard_overlaps": [],
+          "short_heavy_below_2_2A": [],
+          "arg30_tyr117_point_pair_PAE_A": [
+            6.132193088531494,
+            20.4240665435791
+          ],
+          "whole_chain_actual_contacts": 50,
+          "local_contact_pae": [
+            {
+              "direction": "D\u2192A",
+              "count": 0,
+              "below10": 0
+            },
+            {
+              "direction": "A\u2192D",
+              "count": 0,
+              "below10": 0
+            }
+          ]
+        },
+        "B": {
+          "arg30_CA_to_Tyr117_CA_A": 13.240659713745117,
+          "arg30_NH1_to_Tyr117_OH_A": 2.8456408977508545,
+          "arg30_sidechain_to_Tyr117_min_A": 2.845641022751856,
+          "all_atoms_min_A": 2.8195304413948983,
+          "hard_overlaps": [],
+          "short_heavy_below_2_2A": [],
+          "arg30_tyr117_point_pair_PAE_A": [
+            4.489479064941406,
+            9.11614990234375
+          ],
+          "whole_chain_actual_contacts": 3,
+          "local_contact_pae": [
+            {
+              "direction": "D\u2192B",
+              "count": 1,
+              "below10": 1,
+              "median_A": 4.489479064941406,
+              "p90_A": 4.489479064941406
+            },
+            {
+              "direction": "B\u2192D",
+              "count": 1,
+              "below10": 1,
+              "median_A": 9.11614990234375,
+              "p90_A": 9.11614990234375
+            }
+          ]
+        },
+        "C": {
+          "arg30_CA_to_Tyr117_CA_A": 56.86613082885742,
+          "arg30_NH1_to_Tyr117_OH_A": 48.68818664550781,
+          "arg30_sidechain_to_Tyr117_min_A": 48.56946617938623,
+          "all_atoms_min_A": 11.010670699790515,
+          "hard_overlaps": [],
+          "short_heavy_below_2_2A": [],
+          "arg30_tyr117_point_pair_PAE_A": [
+            7.6807942390441895,
+            24.440399169921875
+          ],
+          "whole_chain_actual_contacts": 0,
+          "local_contact_pae": [
+            {
+              "direction": "D\u2192C",
+              "count": 0,
+              "below10": 0
+            },
+            {
+              "direction": "C\u2192D",
+              "count": 0,
+              "below10": 0
+            }
+          ]
+        }
+      },
+      "physical_neighbor": "B",
+      "sidechain_torsion_degrees": {
+        "arg": [
+          -65.85002931468925,
+          -173.97593555238393,
+          67.66878468311155,
+          -178.0760077346229
+        ],
+        "tyr": [
+          -158.65895518256934,
+          57.99112680563395
+        ]
+      }
+    },
+    "mapped_hard_overlaps": [],
+    "focal_raw_min_A": 2.8456408977508545,
+    "predicted_asset": "evaluations/two-track-paired-codesign-20261126/TL1A/paper_schedule/inference/seed84/tl_dualmotif69_2_variant1_tail72/model.pdb",
+    "mapped_B_raw_chain": "B",
+    "mapped_B_N_O_min_A": 2.8456412282647294,
+    "mapped_B_raw_hard": false,
+    "mapped_B_probe_severe": [],
+    "mapped_B_robust_severe": false
+  },
+  "paper_schedule:85": {
+    "raw": {
+      "chains": {
+        "A": {
+          "arg30_CA_to_Tyr117_CA_A": 46.326026916503906,
+          "arg30_NH1_to_Tyr117_OH_A": 48.85444641113281,
+          "arg30_sidechain_to_Tyr117_min_A": 43.31459756603948,
+          "all_atoms_min_A": 2.426125852176059,
+          "hard_overlaps": [],
+          "short_heavy_below_2_2A": [],
+          "arg30_tyr117_point_pair_PAE_A": [
+            5.857483863830566,
+            20.459047317504883
+          ],
+          "whole_chain_actual_contacts": 52,
+          "local_contact_pae": [
+            {
+              "direction": "D\u2192A",
+              "count": 0,
+              "below10": 0
+            },
+            {
+              "direction": "A\u2192D",
+              "count": 0,
+              "below10": 0
+            }
+          ]
+        },
+        "B": {
+          "arg30_CA_to_Tyr117_CA_A": 57.37445831298828,
+          "arg30_NH1_to_Tyr117_OH_A": 50.72011947631836,
+          "arg30_sidechain_to_Tyr117_min_A": 50.16304827281469,
+          "all_atoms_min_A": 20.833112776509136,
+          "hard_overlaps": [],
+          "short_heavy_below_2_2A": [],
+          "arg30_tyr117_point_pair_PAE_A": [
+            7.183315753936768,
+            23.461868286132812
+          ],
+          "whole_chain_actual_contacts": 0,
+          "local_contact_pae": [
+            {
+              "direction": "D\u2192B",
+              "count": 0,
+              "below10": 0
+            },
+            {
+              "direction": "B\u2192D",
+              "count": 0,
+              "below10": 0
+            }
+          ]
+        },
+        "C": {
+          "arg30_CA_to_Tyr117_CA_A": 14.823623657226562,
+          "arg30_NH1_to_Tyr117_OH_A": 8.93940258026123,
+          "arg30_sidechain_to_Tyr117_min_A": 6.467269686462258,
+          "all_atoms_min_A": 3.0229521772295307,
+          "hard_overlaps": [],
+          "short_heavy_below_2_2A": [],
+          "arg30_tyr117_point_pair_PAE_A": [
+            4.5387701988220215,
+            9.267570495605469
+          ],
+          "whole_chain_actual_contacts": 1,
+          "local_contact_pae": [
+            {
+              "direction": "D\u2192C",
+              "count": 0,
+              "below10": 0
+            },
+            {
+              "direction": "C\u2192D",
+              "count": 0,
+              "below10": 0
+            }
+          ]
+        }
+      },
+      "physical_neighbor": "C",
+      "sidechain_torsion_degrees": {
+        "arg": [
+          -64.59482104364426,
+          174.0812104925878,
+          68.63529737552591,
+          -170.2057494387259
+        ],
+        "tyr": [
+          -62.26736178824767,
+          -84.39147693709538
+        ]
+      }
+    },
+    "mapped_hard_overlaps": [],
+    "focal_raw_min_A": 8.93940258026123,
+    "predicted_asset": "evaluations/two-track-paired-codesign-20261126/TL1A/paper_schedule/inference/seed85/tl_dualmotif69_2_variant1_tail72/model.pdb",
+    "mapped_B_raw_chain": "C",
+    "mapped_B_N_O_min_A": 8.31653118794128,
+    "mapped_B_raw_hard": false,
+    "mapped_B_probe_severe": [],
+    "mapped_B_robust_severe": false
+  }
+}

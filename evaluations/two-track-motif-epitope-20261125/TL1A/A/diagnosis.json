@@ -1,0 +1,787 @@
+{
+  "schema": "TL1A-local-geometric-diagnostic-v1",
+  "score_scope": "in-model sensitivity only; distances use complete heavy atoms, no binding inference",
+  "ros_version": "\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n\u2502                                  PyRosetta-4                                  \u2502\n\u2502               Created in JHU by Sergey Lyskov and PyRosetta Team              \u2502\n\u2502               (C) Copyright Rosetta Commons Member Institutions               \u2502\n\u2502                                                                               \u2502\n\u2502 NOTE: USE OF PyRosetta FOR COMMERCIAL PURPOSES REQUIRES PURCHASE OF A LICENSE \u2502\n\u2502          See LICENSE.PyRosetta.md or email license@uw.edu for details         \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\nPyRosetta-4 2026 [Rosetta PyRosetta4.Release.python310.ubuntu.cxx11thread.serialization 2026.29+releasequarterly.80a0635615099e1b918474a63acba7b1de6fd107 2026-07-14T16:24:11] retrieved from: http://www.pyrosetta.org",
+  "sources": {
+    "fixed_2": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-20261125/TL1A-interface/inference/seed62/tl_prospective_fixed_2/model.pdb",
+    "a53e": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-20261125/TL1A-interface/inference/seed62/tl_fixed2_next_a53e/model.pdb",
+    "a53q": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-20261125/TL1A-interface/inference/seed62/tl_fixed2_next_a53q/model.pdb",
+    "followup_1": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-symmetry-review-20261125/TL1A/refold/seed59/tl1a_surface_followup_1/model.pdb"
+  },
+  "results": [
+    {
+      "pair_C117OH_D55CB_A": 6.812834578939958,
+      "target_residue_contacts_5A": {
+        "A": 17,
+        "B": 0,
+        "C": 7
+      },
+      "hard_clashes_lt_1p5A": [],
+      "fa_rep": 4462.820351821668,
+      "model": "fixed_2",
+      "mode": "raw",
+      "total_REU": 898.882117604771,
+      "modified_bb_CA_max_A": 0.0,
+      "CA_rmsd_A": 0.0,
+      "sidechain_neighborhood": [],
+      "original_sequence_unchanged": true
+    },
+    {
+      "pair_C117OH_D55CB_A": 7.57380363138868,
+      "target_residue_contacts_5A": {
+        "A": 17,
+        "B": 0,
+        "C": 5
+      },
+      "hard_clashes_lt_1p5A": [],
+      "fa_rep": 4462.841594038975,
+      "model": "fixed_2",
+      "mode": "repack",
+      "total_REU": 886.6336792749808,
+      "modified_bb_CA_max_A": 0.0,
+      "CA_rmsd_A": 0.0,
+      "sidechain_neighborhood": [
+        [
+          "C",
+          114
+        ],
+        [
+          "C",
+          115
+        ],
+        [
+          "C",
+          116
+        ],
+        [
+          "C",
+          117
+        ],
+        [
+          "C",
+          118
+        ],
+        [
+          "C",
+          119
+        ],
+        [
+          "C",
+          120
+        ],
+        [
+          "D",
+          50
+        ],
+        [
+          "D",
+          51
+        ],
+        [
+          "D",
+          52
+        ],
+        [
+          "D",
+          53
+        ],
+        [
+          "D",
+          54
+        ],
+        [
+          "D",
+          55
+        ],
+        [
+          "D",
+          56
+        ],
+        [
+          "D",
+          57
+        ],
+        [
+          "D",
+          58
+        ],
+        [
+          "D",
+          59
+        ]
+      ],
+      "original_sequence_unchanged": true
+    },
+    {
+      "pair_C117OH_D55CB_A": 7.008534830650629,
+      "target_residue_contacts_5A": {
+        "A": 17,
+        "B": 0,
+        "C": 5
+      },
+      "hard_clashes_lt_1p5A": [],
+      "fa_rep": 4269.588630839817,
+      "model": "fixed_2",
+      "mode": "backbone",
+      "total_REU": 774.6290871180942,
+      "modified_bb_CA_max_A": 0.1679535986875775,
+      "CA_rmsd_A": 0.08067079789196287,
+      "sidechain_neighborhood": [
+        [
+          "C",
+          114
+        ],
+        [
+          "C",
+          115
+        ],
+        [
+          "C",
+          116
+        ],
+        [
+          "C",
+          117
+        ],
+        [
+          "C",
+          118
+        ],
+        [
+          "C",
+          119
+        ],
+        [
+          "C",
+          120
+        ],
+        [
+          "D",
+          50
+        ],
+        [
+          "D",
+          51
+        ],
+        [
+          "D",
+          52
+        ],
+        [
+          "D",
+          53
+        ],
+        [
+          "D",
+          54
+        ],
+        [
+          "D",
+          55
+        ],
+        [
+          "D",
+          56
+        ],
+        [
+          "D",
+          57
+        ],
+        [
+          "D",
+          58
+        ],
+        [
+          "D",
+          59
+        ]
+      ],
+      "original_sequence_unchanged": true
+    },
+    {
+      "pair_C117OH_D55CB_A": 1.0749069727190348,
+      "target_residue_contacts_5A": {
+        "A": 18,
+        "B": 0,
+        "C": 8
+      },
+      "hard_clashes_lt_1p5A": [
+        {
+          "binder_res": 55,
+          "binder_atom": "CB",
+          "target_chain": "C",
+          "target_res": 117,
+          "target_atom": "OH",
+          "A": 1.0749
+        }
+      ],
+      "fa_rep": 4112.800212027408,
+      "model": "a53e",
+      "mode": "raw",
+      "total_REU": 824.3935069569253,
+      "modified_bb_CA_max_A": 0.0,
+      "CA_rmsd_A": 0.0,
+      "sidechain_neighborhood": [],
+      "original_sequence_unchanged": true
+    },
+    {
+      "pair_C117OH_D55CB_A": 3.5299106185988958,
+      "target_residue_contacts_5A": {
+        "A": 18,
+        "B": 0,
+        "C": 5
+      },
+      "hard_clashes_lt_1p5A": [],
+      "fa_rep": 2963.3811822778944,
+      "model": "a53e",
+      "mode": "repack",
+      "total_REU": 179.24444415617992,
+      "modified_bb_CA_max_A": 0.0,
+      "CA_rmsd_A": 0.0,
+      "sidechain_neighborhood": [
+        [
+          "C",
+          114
+        ],
+        [
+          "C",
+          115
+        ],
+        [
+          "C",
+          116
+        ],
+        [
+          "C",
+          117
+        ],
+        [
+          "C",
+          118
+        ],
+        [
+          "C",
+          119
+        ],
+        [
+          "C",
+          120
+        ],
+        [
+          "D",
+          50
+        ],
+        [
+          "D",
+          51
+        ],
+        [
+          "D",
+          52
+        ],
+        [
+          "D",
+          53
+        ],
+        [
+          "D",
+          54
+        ],
+        [
+          "D",
+          55
+        ],
+        [
+          "D",
+          56
+        ],
+        [
+          "D",
+          57
+        ],
+        [
+          "D",
+          58
+        ],
+        [
+          "D",
+          59
+        ]
+      ],
+      "original_sequence_unchanged": true
+    },
+    {
+      "pair_C117OH_D55CB_A": 2.9183388961544576,
+      "target_residue_contacts_5A": {
+        "A": 18,
+        "B": 0,
+        "C": 5
+      },
+      "hard_clashes_lt_1p5A": [],
+      "fa_rep": 2724.199091569489,
+      "model": "a53e",
+      "mode": "backbone",
+      "total_REU": 22.43496071164038,
+      "modified_bb_CA_max_A": 0.3345189903695805,
+      "CA_rmsd_A": 0.08518898392361762,
+      "sidechain_neighborhood": [
+        [
+          "C",
+          114
+        ],
+        [
+          "C",
+          115
+        ],
+        [
+          "C",
+          116
+        ],
+        [
+          "C",
+          117
+        ],
+        [
+          "C",
+          118
+        ],
+        [
+          "C",
+          119
+        ],
+        [
+          "C",
+          120
+        ],
+        [
+          "D",
+          50
+        ],
+        [
+          "D",
+          51
+        ],
+        [
+          "D",
+          52
+        ],
+        [
+          "D",
+          53
+        ],
+        [
+          "D",
+          54
+        ],
+        [
+          "D",
+          55
+        ],
+        [
+          "D",
+          56
+        ],
+        [
+          "D",
+          57
+        ],
+        [
+          "D",
+          58
+        ],
+        [
+          "D",
+          59
+        ]
+      ],
+      "original_sequence_unchanged": true
+    },
+    {
+      "pair_C117OH_D55CB_A": 1.3385768562170797,
+      "target_residue_contacts_5A": {
+        "A": 18,
+        "B": 0,
+        "C": 8
+      },
+      "hard_clashes_lt_1p5A": [
+        {
+          "binder_res": 55,
+          "binder_atom": "CB",
+          "target_chain": "C",
+          "target_res": 117,
+          "target_atom": "OH",
+          "A": 1.3386
+        }
+      ],
+      "fa_rep": 6346.079148608816,
+      "model": "a53q",
+      "mode": "raw",
+      "total_REU": 1993.6395282550689,
+      "modified_bb_CA_max_A": 0.0,
+      "CA_rmsd_A": 0.0,
+      "sidechain_neighborhood": [],
+      "original_sequence_unchanged": true
+    },
+    {
+      "pair_C117OH_D55CB_A": 3.1956680590719175,
+      "target_residue_contacts_5A": {
+        "A": 18,
+        "B": 0,
+        "C": 5
+      },
+      "hard_clashes_lt_1p5A": [],
+      "fa_rep": 5316.056511825754,
+      "model": "a53q",
+      "mode": "repack",
+      "total_REU": 1419.618159314651,
+      "modified_bb_CA_max_A": 0.0,
+      "CA_rmsd_A": 0.0,
+      "sidechain_neighborhood": [
+        [
+          "C",
+          114
+        ],
+        [
+          "C",
+          115
+        ],
+        [
+          "C",
+          116
+        ],
+        [
+          "C",
+          117
+        ],
+        [
+          "C",
+          118
+        ],
+        [
+          "C",
+          119
+        ],
+        [
+          "C",
+          120
+        ],
+        [
+          "D",
+          50
+        ],
+        [
+          "D",
+          51
+        ],
+        [
+          "D",
+          52
+        ],
+        [
+          "D",
+          53
+        ],
+        [
+          "D",
+          54
+        ],
+        [
+          "D",
+          55
+        ],
+        [
+          "D",
+          56
+        ],
+        [
+          "D",
+          57
+        ],
+        [
+          "D",
+          58
+        ],
+        [
+          "D",
+          59
+        ]
+      ],
+      "original_sequence_unchanged": true
+    },
+    {
+      "pair_C117OH_D55CB_A": 2.946525416118598,
+      "target_residue_contacts_5A": {
+        "A": 18,
+        "B": 0,
+        "C": 5
+      },
+      "hard_clashes_lt_1p5A": [],
+      "fa_rep": 5036.806085612039,
+      "model": "a53q",
+      "mode": "backbone",
+      "total_REU": 1254.9861953227144,
+      "modified_bb_CA_max_A": 0.30486919096159776,
+      "CA_rmsd_A": 0.08842505254102623,
+      "sidechain_neighborhood": [
+        [
+          "C",
+          114
+        ],
+        [
+          "C",
+          115
+        ],
+        [
+          "C",
+          116
+        ],
+        [
+          "C",
+          117
+        ],
+        [
+          "C",
+          118
+        ],
+        [
+          "C",
+          119
+        ],
+        [
+          "C",
+          120
+        ],
+        [
+          "D",
+          50
+        ],
+        [
+          "D",
+          51
+        ],
+        [
+          "D",
+          52
+        ],
+        [
+          "D",
+          53
+        ],
+        [
+          "D",
+          54
+        ],
+        [
+          "D",
+          55
+        ],
+        [
+          "D",
+          56
+        ],
+        [
+          "D",
+          57
+        ],
+        [
+          "D",
+          58
+        ],
+        [
+          "D",
+          59
+        ]
+      ],
+      "original_sequence_unchanged": true
+    },
+    {
+      "pair_C117OH_D55CB_A": 9.754388191988259,
+      "target_residue_contacts_5A": {
+        "A": 17,
+        "B": 0,
+        "C": 4
+      },
+      "hard_clashes_lt_1p5A": [],
+      "fa_rep": 4900.869410048753,
+      "model": "followup_1",
+      "mode": "raw",
+      "total_REU": 1172.745160682917,
+      "modified_bb_CA_max_A": 0.0,
+      "CA_rmsd_A": 0.0,
+      "sidechain_neighborhood": [],
+      "original_sequence_unchanged": true
+    },
+    {
+      "pair_C117OH_D55CB_A": 5.065032042738325,
+      "target_residue_contacts_5A": {
+        "A": 17,
+        "B": 0,
+        "C": 4
+      },
+      "hard_clashes_lt_1p5A": [],
+      "fa_rep": 4892.130619787839,
+      "model": "followup_1",
+      "mode": "repack",
+      "total_REU": 1158.6244271906437,
+      "modified_bb_CA_max_A": 0.0,
+      "CA_rmsd_A": 0.0,
+      "sidechain_neighborhood": [
+        [
+          "C",
+          114
+        ],
+        [
+          "C",
+          115
+        ],
+        [
+          "C",
+          116
+        ],
+        [
+          "C",
+          117
+        ],
+        [
+          "C",
+          118
+        ],
+        [
+          "C",
+          119
+        ],
+        [
+          "C",
+          120
+        ],
+        [
+          "D",
+          50
+        ],
+        [
+          "D",
+          51
+        ],
+        [
+          "D",
+          52
+        ],
+        [
+          "D",
+          53
+        ],
+        [
+          "D",
+          54
+        ],
+        [
+          "D",
+          55
+        ],
+        [
+          "D",
+          56
+        ],
+        [
+          "D",
+          57
+        ],
+        [
+          "D",
+          58
+        ],
+        [
+          "D",
+          59
+        ]
+      ],
+      "original_sequence_unchanged": true
+    },
+    {
+      "pair_C117OH_D55CB_A": 4.595012026496549,
+      "target_residue_contacts_5A": {
+        "A": 17,
+        "B": 0,
+        "C": 4
+      },
+      "hard_clashes_lt_1p5A": [],
+      "fa_rep": 4743.857996700443,
+      "model": "followup_1",
+      "mode": "backbone",
+      "total_REU": 1091.4649711551212,
+      "modified_bb_CA_max_A": 0.1664807639558298,
+      "CA_rmsd_A": 0.06471455125675141,
+      "sidechain_neighborhood": [
+        [
+          "C",
+          114
+        ],
+        [
+          "C",
+          115
+        ],
+        [
+          "C",
+          116
+        ],
+        [
+          "C",
+          117
+        ],
+        [
+          "C",
+          118
+        ],
+        [
+          "C",
+          119
+        ],
+        [
+          "C",
+          120
+        ],
+        [
+          "D",
+          50
+        ],
+        [
+          "D",
+          51
+        ],
+        [
+          "D",
+          52
+        ],
+        [
+          "D",
+          53
+        ],
+        [
+          "D",
+          54
+        ],
+        [
+          "D",
+          55
+        ],
+        [
+          "D",
+          56
+        ],
+        [
+          "D",
+          57
+        ],
+        [
+          "D",
+          58
+        ],
+        [
+          "D",
+          59
+        ]
+      ],
+      "original_sequence_unchanged": true
+    }
+  ]
+}
