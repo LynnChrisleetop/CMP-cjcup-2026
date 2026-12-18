@@ -1,0 +1,115 @@
+{
+  "representatives": {
+    "A": {
+      "seed": 55,
+      "chain": "A",
+      "template": "3SGK",
+      "source_ASN": [
+        "ASN",
+        "B",
+        297,
+        " "
+      ],
+      "sugars": [
+        "NAG",
+        "NAG",
+        "BMA",
+        "MAN",
+        "MAN",
+        "NAG",
+        "NAG",
+        "NAG"
+      ],
+      "amide_axis_twist_deg": -20,
+      "root_link_twist_deg": -45,
+      "distal_link_twist_deg": -20,
+      "ASN_chi1_shift_deg": 0,
+      "ASN_chi2_shift_deg": 0,
+      "ASN_sidechain_environment_clashes": 0,
+      "C1_ND2_bond_A": 1.427466079218858,
+      "target_clashes": 0,
+      "binder_clashes": 0,
+      "first_sugar_binder_clashes": 0,
+      "nearest_binder_A": 11.306378948216455,
+      "nearest_pair": [
+        "NAG",
+        "C1",
+        59,
+        "CG"
+      ]
+    },
+    "B": {
+      "seed": 55,
+      "chain": "B",
+      "template": "5FJI",
+      "source_ASN": [
+        "ASN",
+        "A",
+        443,
+        " "
+      ],
+      "sugars": [
+        "NAG",
+        "NAG",
+        "BMA",
+        "MAN"
+      ],
+      "amide_axis_twist_deg": -35,
+      "root_link_twist_deg": 0,
+      "distal_link_twist_deg": 0,
+      "ASN_chi1_shift_deg": 0,
+      "ASN_chi2_shift_deg": 0,
+      "ASN_sidechain_environment_clashes": 0,
+      "C1_ND2_bond_A": 1.4673779758971592,
+      "target_clashes": 0,
+      "binder_clashes": 0,
+      "first_sugar_binder_clashes": 0,
+      "nearest_binder_A": 38.900397561693204,
+      "nearest_pair": [
+        "NAG",
+        "O6",
+        57,
+        "CB"
+      ]
+    },
+    "C": {
+      "seed": 55,
+      "chain": "C",
+      "template": "5FJI",
+      "source_ASN": [
+        "ASN",
+        "A",
+        443,
+        " "
+      ],
+      "sugars": [
+        "NAG",
+        "NAG",
+        "BMA",
+        "MAN"
+      ],
+      "amide_axis_twist_deg": -35,
+      "root_link_twist_deg": 0,
+      "distal_link_twist_deg": 0,
+      "ASN_chi1_shift_deg": 0,
+      "ASN_chi2_shift_deg": 0,
+      "ASN_sidechain_environment_clashes": 0,
+      "C1_ND2_bond_A": 1.4673779758971612,
+      "target_clashes": 0,
+      "binder_clashes": 0,
+      "first_sugar_binder_clashes": 0,
+      "nearest_binder_A": 21.891367905156525,
+      "nearest_pair": [
+        "NAG",
+        "C1",
+        57,
+        "OH"
+      ]
+    }
+  },
+  "glycan_glycan_min_distance_A": {
+    "AB": 31.485285847160345,
+    "AC": 37.31615802324035,
+    "BC": 35.904498569993045
+  }
+}

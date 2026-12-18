@@ -1,0 +1,63 @@
+{
+  "what": "ipSAE for every promoted TL1A candidate, on its own verification-stage complex",
+  "why": "the contract metric is ipSAE and none of this session's promotions had ever been measured on it; all of them were promoted on OF3 binder ipTM, a proxy",
+  "method": {
+    "script": "vendor/tnfa-vhh/ipsae/ipsae-pinned.py, cutoff 10/10, both directions, best taken",
+    "complex_selection": "BY SEQUENCE, never by name - r03 and r05 both contain a design called pt10_d_12 and they are different sequences (identity 0.375)",
+    "stage_preference": "verify/confirm/G2/G3 first, then funnel, then the rest. A screen-stage complex understates a candidate and must not win",
+    "scope": "complexes inside the project only; the shared service's output tree was excluded because its files carry no stage provenance"
+  },
+  "validation": {
+    "evidence": "tl1a_r03B_pt10_d_12 measures 0.2705 here, pair C-B, on .../TL1A_d12_G3/seed_201/... . The project's own CROSSCHECK.json records TL1A_d12 as ipsae 0.27047, pair C-B, on the same file.",
+    "reading": "the pipeline reproduces a value the project recorded earlier, on the same structure. This was not a designed test, which makes it stronger."
+  },
+  "results": {
+    "alt80_design_3_0": 0.553209,
+    "alt80_R60K": 0.203802,
+    "tl_prospective_fixed_2": 0.17288,
+    "tl1a_surface_followup_1": 0.191217,
+    "tl1a_r03B_pt10_d_12": 0.27047,
+    "tl1a_r03B_pt10_d_5": 0.302109,
+    "tl1a_r05_pt10_d_12": 0.437989,
+    "tl1a_r05_pt10_d_15": 0.667696,
+    "tl1a_r05_pt6_d_12": 0.305716,
+    "tl1a_r06_pt10_d_15_T12_d_10": 0.59804,
+    "tl1a_r06_pt10_d_12_T8_d_0": 0.285518
+  },
+  "statistics": {
+    "n": 11,
+    "min": 0.17288,
+    "median": 0.302109,
+    "max": 0.667696,
+    "project_pool_n": 51,
+    "project_pool_median": 0.0544,
+    "project_pool_max": 0.4873,
+    "above_pool_median": 11
+  },
+  "corrections_made_while_measuring": [
+    "the first attempt wrote every candidate's working files into one directory named after the complex parent (seed_101), then read the result with sorted(...)[0]. Three unrelated candidates reported the identical 0.5595. The whole run was discarded.",
+    "the chain-sequence parser deduped residues on the first atom, which is normally N, and only then tested for CA - so it extracted zero sequences from 1572 complexes.",
+    "name-based complex matching scored tl1a_r03B_pt10_d_12 against r05's same-named design.",
+    "without a stage preference, tl1a_r03B_pt10_d_5 was scored on its screen1 structure and came back 0.0116; on its confirm structure it is 0.3021."
+  ],
+  "pipeline": {
+    "IL7RA": 22,
+    "TL1A": 10,
+    "registry": 332,
+    "r05_scored": "76/98",
+    "r05_passes": [
+      "pt10_d_10",
+      "pt10_d_12",
+      "pt10_d_15",
+      "pt14_d_15",
+      "pt6_d_12",
+      "pt6_d_16",
+      "pt6_d_38"
+    ],
+    "r06_scored": 27,
+    "r06_passes": [
+      "pt10_d_15_T12_d_10"
+    ]
+  },
+  "note_round41": "refreshed after the draft widened to 11 rows. The newest candidate scores 0.2855, still well above the project pool median."
+}
