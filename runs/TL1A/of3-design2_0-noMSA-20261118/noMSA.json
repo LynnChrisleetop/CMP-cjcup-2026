@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "name": "TL1A_design2_0_noMSA",
+  "chains": [
+    {
+      "chain_id": "A",
+      "role": "target",
+      "sequence": "LRADGDKPRAHLTVVRQTPTQHFKNQFPALHWEHELGLAFTKNRMNYTNKFLLIPESGDYFIYSQVTFRGMTSECSEIRQAGRPNKPDSITVVITKVTDSYPEPTQLLMGTKSVCEVGSNWFQPIYLGAMFSLQEGDKLMVNVSDISLVDYTKEDKTFFGAFLL",
+      "msa_mode": "single_sequence"
+    },
+    {
+      "chain_id": "B",
+      "role": "target",
+      "sequence": "LRADGDKPRAHLTVVRQTPTQHFKNQFPALHWEHELGLAFTKNRMNYTNKFLLIPESGDYFIYSQVTFRGMTSECSEIRQAGRPNKPDSITVVITKVTDSYPEPTQLLMGTKSVCEVGSNWFQPIYLGAMFSLQEGDKLMVNVSDISLVDYTKEDKTFFGAFLL",
+      "msa_mode": "single_sequence"
+    },
+    {
+      "chain_id": "C",
+      "role": "target",
+      "sequence": "LRADGDKPRAHLTVVRQTPTQHFKNQFPALHWEHELGLAFTKNRMNYTNKFLLIPESGDYFIYSQVTFRGMTSECSEIRQAGRPNKPDSITVVITKVTDSYPEPTQLLMGTKSVCEVGSNWFQPIYLGAMFSLQEGDKLMVNVSDISLVDYTKEDKTFFGAFLL",
+      "msa_mode": "single_sequence"
+    },
+    {
+      "chain_id": "D",
+      "role": "binder",
+      "sequence": "DEKVKKEIERLEEEIELLEELIEEGLISKQEALEQLKDIKHRLERIKKKIEEGEANKEEAEAKIKELEEKIKKLEKKLEE",
+      "msa_mode": "single_sequence"
+    }
+  ],
+  "seeds": [
+    42,
+    43
+  ],
+  "num_samples": 1
+}

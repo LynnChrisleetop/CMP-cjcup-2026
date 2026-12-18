@@ -1,0 +1,115 @@
+{
+  "job_id": "dd9718439df2",
+  "batch_id": null,
+  "status": "completed",
+  "query_summary": {
+    "queries": {
+      "TL1A_design2_0_noMSA": {
+        "chains": [
+          {
+            "molecule_type": "protein",
+            "chain_ids": [
+              "A"
+            ],
+            "sequence": "LRADGDKPRAHLTVVRQTPTQHFKNQFPALHWEHELGLAFTKNRMNYTNKFLLIPESGDYFIYSQVTFRGMTSECSEIRQAGRPNKPDSITVVITKVTDSYPEPTQLLMGTKSVCEVGSNWFQPIYLGAMFSLQEGDKLMVNVSDISLVDYTKEDKTFFGAFLL",
+            "main_msa_file_paths": [
+              "/tmp/of3-service/outputs/complex_msa/2105f08ac6e52bfaa3bba5397b0741797a66b4e976692af987f298d811995b37/mmseqs_colabfold.a3m"
+            ]
+          },
+          {
+            "molecule_type": "protein",
+            "chain_ids": [
+              "B"
+            ],
+            "sequence": "LRADGDKPRAHLTVVRQTPTQHFKNQFPALHWEHELGLAFTKNRMNYTNKFLLIPESGDYFIYSQVTFRGMTSECSEIRQAGRPNKPDSITVVITKVTDSYPEPTQLLMGTKSVCEVGSNWFQPIYLGAMFSLQEGDKLMVNVSDISLVDYTKEDKTFFGAFLL",
+            "main_msa_file_paths": [
+              "/tmp/of3-service/outputs/complex_msa/2105f08ac6e52bfaa3bba5397b0741797a66b4e976692af987f298d811995b37/mmseqs_colabfold.a3m"
+            ]
+          },
+          {
+            "molecule_type": "protein",
+            "chain_ids": [
+              "C"
+            ],
+            "sequence": "LRADGDKPRAHLTVVRQTPTQHFKNQFPALHWEHELGLAFTKNRMNYTNKFLLIPESGDYFIYSQVTFRGMTSECSEIRQAGRPNKPDSITVVITKVTDSYPEPTQLLMGTKSVCEVGSNWFQPIYLGAMFSLQEGDKLMVNVSDISLVDYTKEDKTFFGAFLL",
+            "main_msa_file_paths": [
+              "/tmp/of3-service/outputs/complex_msa/2105f08ac6e52bfaa3bba5397b0741797a66b4e976692af987f298d811995b37/mmseqs_colabfold.a3m"
+            ]
+          },
+          {
+            "molecule_type": "protein",
+            "chain_ids": [
+              "D"
+            ],
+            "sequence": "DEKVKKEIERLEEEIELLEELIEEGLISKQEALEQLKDIKHRLERIKKKIEEGEANKEEAEAKIKELEEKIKKLEKKLEE",
+            "main_msa_file_paths": [
+              "/tmp/of3-service/outputs/complex_msa/90e526ffaff852572a33a7af5b6eae1654a1b90bf3f20931c64a32fc24420e24/mmseqs_colabfold.a3m"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "options": {
+    "use_msa_server": false,
+    "use_templates": false,
+    "num_diffusion_samples": 1,
+    "seeds": [
+      42,
+      43
+    ],
+    "preset": null,
+    "output_structure_format": "cif",
+    "output_confidence_format": "json",
+    "write_output_mapping": true,
+    "complex_metadata": {
+      "schema_version": "1.0",
+      "chains": [
+        {
+          "chain_id": "A",
+          "role": "target",
+          "msa_mode": "single_sequence"
+        },
+        {
+          "chain_id": "B",
+          "role": "target",
+          "msa_mode": "single_sequence"
+        },
+        {
+          "chain_id": "C",
+          "role": "target",
+          "msa_mode": "single_sequence"
+        },
+        {
+          "chain_id": "D",
+          "role": "binder",
+          "msa_mode": "single_sequence"
+        }
+      ]
+    },
+    "use_local_msa": false,
+    "msa_db": null
+  },
+  "created_at": "2026-11-18T05:43:36.012940+00:00",
+  "started_at": "2026-11-18T05:43:36.014762+00:00",
+  "completed_at": "2026-11-18T05:44:46.314362+00:00",
+  "progress": "cleanup",
+  "error_message": null,
+  "output_files": [
+    "TL1A_design2_0_noMSA/seed_42/TL1A_design2_0_noMSA_seed_42_sample_1_confidences.json",
+    "TL1A_design2_0_noMSA/seed_42/TL1A_design2_0_noMSA_seed_42_sample_1_confidences_aggregated.json",
+    "TL1A_design2_0_noMSA/seed_42/TL1A_design2_0_noMSA_seed_42_sample_1_mapping.json",
+    "TL1A_design2_0_noMSA/seed_42/TL1A_design2_0_noMSA_seed_42_sample_1_model.cif",
+    "TL1A_design2_0_noMSA/seed_42/timing.json",
+    "TL1A_design2_0_noMSA/seed_43/TL1A_design2_0_noMSA_seed_43_sample_1_confidences.json",
+    "TL1A_design2_0_noMSA/seed_43/TL1A_design2_0_noMSA_seed_43_sample_1_confidences_aggregated.json",
+    "TL1A_design2_0_noMSA/seed_43/TL1A_design2_0_noMSA_seed_43_sample_1_mapping.json",
+    "TL1A_design2_0_noMSA/seed_43/TL1A_design2_0_noMSA_seed_43_sample_1_model.cif",
+    "TL1A_design2_0_noMSA/seed_43/timing.json",
+    "complex_metadata.json",
+    "experiment_config.json",
+    "inference_query_set.json",
+    "model_config.json",
+    "summary.txt"
+  ]
+}
