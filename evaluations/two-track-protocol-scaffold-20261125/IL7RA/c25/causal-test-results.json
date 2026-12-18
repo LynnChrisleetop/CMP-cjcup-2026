@@ -1,0 +1,331 @@
+{
+  "candidate": "il7ra_c25_3_1_e80q",
+  "parent": "il7ra_c25_boltz_design_3_1",
+  "control": "il7_long_design_7_1",
+  "locked_edge": [
+    [
+      211,
+      79
+    ],
+    [
+      212,
+      80
+    ],
+    [
+      213,
+      79
+    ]
+  ],
+  "hypothesis": "Neutralizing the side chain may improve positional support at the archived weak receptor 211\u2013213 / binder 79\u201380 edge. A single test cannot determine a general charge mechanism.",
+  "runs": [
+    {
+      "seed": 69,
+      "models": {
+        "il7ra_c25_3_1_e80q": {
+          "minimum_direction_score": 0.4960540167752723,
+          "directional_scores": {
+            "A_to_D": 0.4960540167752723,
+            "D_to_A": 0.5000444150495055
+          },
+          "all_contact_PAE": {
+            "A_to_D": {
+              "contact_pairs": 38,
+              "below10_on_contacts": 38,
+              "below10_all_pairs": 14177,
+              "all_pairs": 17520,
+              "contact_PAE_median_A": 3.0105299949645996,
+              "contact_PAE_P90_A": 3.911735773086548
+            },
+            "D_to_A": {
+              "contact_pairs": 38,
+              "below10_on_contacts": 38,
+              "below10_all_pairs": 12997,
+              "all_pairs": 17520,
+              "contact_PAE_median_A": 2.979926586151123,
+              "contact_PAE_P90_A": 4.490348815917969
+            }
+          },
+          "locked_edge_pairs": [
+            {
+              "target_uniprot": 211,
+              "binder_position": 79,
+              "ca_A": 8.609556198120117,
+              "recovered": false,
+              "A_to_D": 4.4810309410095215,
+              "D_to_A": 5.40606689453125
+            },
+            {
+              "target_uniprot": 212,
+              "binder_position": 80,
+              "ca_A": 8.060760498046875,
+              "recovered": false,
+              "A_to_D": 4.4386677742004395,
+              "D_to_A": 5.023404598236084
+            },
+            {
+              "target_uniprot": 213,
+              "binder_position": 79,
+              "ca_A": 7.828933238983154,
+              "recovered": true,
+              "A_to_D": 3.00329852104187,
+              "D_to_A": 4.885145664215088
+            }
+          ],
+          "locked_edge_contact_count": 1,
+          "locked_edge_median_PAE_A": {
+            "A_to_D": 4.4386677742004395,
+            "D_to_A": 5.023404598236084
+          }
+        },
+        "il7ra_c25_boltz_design_3_1": {
+          "minimum_direction_score": 0.4488738863039261,
+          "directional_scores": {
+            "A_to_D": 0.4488738863039261,
+            "D_to_A": 0.4829420037694521
+          },
+          "all_contact_PAE": {
+            "A_to_D": {
+              "contact_pairs": 36,
+              "below10_on_contacts": 36,
+              "below10_all_pairs": 14009,
+              "all_pairs": 17520,
+              "contact_PAE_median_A": 3.0560014247894287,
+              "contact_PAE_P90_A": 3.8948254585266113
+            },
+            "D_to_A": {
+              "contact_pairs": 36,
+              "below10_on_contacts": 36,
+              "below10_all_pairs": 12894,
+              "all_pairs": 17520,
+              "contact_PAE_median_A": 3.197707176208496,
+              "contact_PAE_P90_A": 4.130698204040527
+            }
+          },
+          "locked_edge_pairs": [
+            {
+              "target_uniprot": 211,
+              "binder_position": 79,
+              "ca_A": 8.59206771850586,
+              "recovered": false,
+              "A_to_D": 5.142577171325684,
+              "D_to_A": 6.251541614532471
+            },
+            {
+              "target_uniprot": 212,
+              "binder_position": 80,
+              "ca_A": 8.278727531433105,
+              "recovered": false,
+              "A_to_D": 5.389594078063965,
+              "D_to_A": 6.406161308288574
+            },
+            {
+              "target_uniprot": 213,
+              "binder_position": 79,
+              "ca_A": 8.30394172668457,
+              "recovered": false,
+              "A_to_D": 3.446781635284424,
+              "D_to_A": 6.1134185791015625
+            }
+          ],
+          "locked_edge_contact_count": 0,
+          "locked_edge_median_PAE_A": {
+            "A_to_D": 5.142577171325684,
+            "D_to_A": 6.251541614532471
+          }
+        },
+        "il7_long_design_7_1": {
+          "minimum_direction_score": 0.7340483203069768,
+          "directional_scores": {
+            "A_to_D": 0.7616323146404401,
+            "D_to_A": 0.7340483203069768
+          },
+          "all_contact_PAE": {
+            "A_to_D": {
+              "contact_pairs": 54,
+              "below10_on_contacts": 54,
+              "below10_all_pairs": 16610,
+              "all_pairs": 20367,
+              "contact_PAE_median_A": 1.2686424255371094,
+              "contact_PAE_P90_A": 1.9683979749679565
+            },
+            "D_to_A": {
+              "contact_pairs": 54,
+              "below10_on_contacts": 54,
+              "below10_all_pairs": 17276,
+              "all_pairs": 20367,
+              "contact_PAE_median_A": 1.344697117805481,
+              "contact_PAE_P90_A": 2.564469814300537
+            }
+          }
+        }
+      },
+      "paired_delta_ipSAE_min": 0.04718013047134617,
+      "delta_locked_edge_PAE_A": {
+        "A_to_D": -0.7039093971252441,
+        "D_to_A": -1.2281370162963867
+      },
+      "locked_edge_increased_recovery": true,
+      "pose_stable": true,
+      "formal_floor": 0.6840483203069767,
+      "formal_floor_pass": false
+    },
+    {
+      "seed": 70,
+      "models": {
+        "il7ra_c25_3_1_e80q": {
+          "minimum_direction_score": 0.4503946761003016,
+          "directional_scores": {
+            "A_to_D": 0.4503946761003016,
+            "D_to_A": 0.4759912075092036
+          },
+          "all_contact_PAE": {
+            "A_to_D": {
+              "contact_pairs": 37,
+              "below10_on_contacts": 37,
+              "below10_all_pairs": 13858,
+              "all_pairs": 17520,
+              "contact_PAE_median_A": 3.019315719604492,
+              "contact_PAE_P90_A": 4.273038864135742
+            },
+            "D_to_A": {
+              "contact_pairs": 37,
+              "below10_on_contacts": 37,
+              "below10_all_pairs": 12215,
+              "all_pairs": 17520,
+              "contact_PAE_median_A": 3.511004686355591,
+              "contact_PAE_P90_A": 4.403360366821289
+            }
+          },
+          "locked_edge_pairs": [
+            {
+              "target_uniprot": 211,
+              "binder_position": 79,
+              "ca_A": 9.282598495483398,
+              "recovered": false,
+              "A_to_D": 5.635519027709961,
+              "D_to_A": 6.52960205078125
+            },
+            {
+              "target_uniprot": 212,
+              "binder_position": 80,
+              "ca_A": 8.480917930603027,
+              "recovered": false,
+              "A_to_D": 5.89581298828125,
+              "D_to_A": 6.521170616149902
+            },
+            {
+              "target_uniprot": 213,
+              "binder_position": 79,
+              "ca_A": 8.129135131835938,
+              "recovered": false,
+              "A_to_D": 3.6159427165985107,
+              "D_to_A": 5.731987953186035
+            }
+          ],
+          "locked_edge_contact_count": 0,
+          "locked_edge_median_PAE_A": {
+            "A_to_D": 5.635519027709961,
+            "D_to_A": 6.521170616149902
+          }
+        },
+        "il7ra_c25_boltz_design_3_1": {
+          "minimum_direction_score": 0.4491259731654977,
+          "directional_scores": {
+            "A_to_D": 0.4491259731654977,
+            "D_to_A": 0.4832449505596453
+          },
+          "all_contact_PAE": {
+            "A_to_D": {
+              "contact_pairs": 34,
+              "below10_on_contacts": 34,
+              "below10_all_pairs": 13819,
+              "all_pairs": 17520,
+              "contact_PAE_median_A": 2.930037021636963,
+              "contact_PAE_P90_A": 4.022976398468018
+            },
+            "D_to_A": {
+              "contact_pairs": 34,
+              "below10_on_contacts": 34,
+              "below10_all_pairs": 12863,
+              "all_pairs": 17520,
+              "contact_PAE_median_A": 3.205906629562378,
+              "contact_PAE_P90_A": 4.078082084655762
+            }
+          },
+          "locked_edge_pairs": [
+            {
+              "target_uniprot": 211,
+              "binder_position": 79,
+              "ca_A": 8.629919052124023,
+              "recovered": false,
+              "A_to_D": 5.325033187866211,
+              "D_to_A": 6.548877716064453
+            },
+            {
+              "target_uniprot": 212,
+              "binder_position": 80,
+              "ca_A": 9.154056549072266,
+              "recovered": false,
+              "A_to_D": 5.787765026092529,
+              "D_to_A": 6.894077301025391
+            },
+            {
+              "target_uniprot": 213,
+              "binder_position": 79,
+              "ca_A": 8.665379524230957,
+              "recovered": false,
+              "A_to_D": 3.4928090572357178,
+              "D_to_A": 5.995082855224609
+            }
+          ],
+          "locked_edge_contact_count": 0,
+          "locked_edge_median_PAE_A": {
+            "A_to_D": 5.325033187866211,
+            "D_to_A": 6.548877716064453
+          }
+        },
+        "il7_long_design_7_1": {
+          "minimum_direction_score": 0.7313117762319906,
+          "directional_scores": {
+            "A_to_D": 0.7609435030612356,
+            "D_to_A": 0.7313117762319906
+          },
+          "all_contact_PAE": {
+            "A_to_D": {
+              "contact_pairs": 53,
+              "below10_on_contacts": 53,
+              "below10_all_pairs": 16706,
+              "all_pairs": 20367,
+              "contact_PAE_median_A": 1.2521696090698242,
+              "contact_PAE_P90_A": 1.6954963207244873
+            },
+            "D_to_A": {
+              "contact_pairs": 53,
+              "below10_on_contacts": 53,
+              "below10_all_pairs": 17278,
+              "all_pairs": 20367,
+              "contact_PAE_median_A": 1.2741405963897705,
+              "contact_PAE_P90_A": 2.2544164657592773
+            }
+          }
+        }
+      },
+      "paired_delta_ipSAE_min": 0.0012687029348039114,
+      "delta_locked_edge_PAE_A": {
+        "A_to_D": 0.31048583984375,
+        "D_to_A": -0.02770709991455078
+      },
+      "locked_edge_increased_recovery": false,
+      "pose_stable": true,
+      "formal_floor": 0.6813117762319906,
+      "formal_floor_pass": false
+    }
+  ],
+  "both_formal_holdouts_passed": false,
+  "pilot_outcome": "paired_holdout_sampled",
+  "scheduled_cofolds": [
+    69,
+    70
+  ],
+  "common_qualified": []
+}

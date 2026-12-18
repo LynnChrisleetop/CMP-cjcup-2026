@@ -1,0 +1,52 @@
+{
+  "stage": "complete",
+  "track": "IL7RA",
+  "mode": "independent",
+  "profile": "paper_schedule",
+  "draft_promotion_requires_additional_properties": true,
+  "planned": 1,
+  "nominated": 1,
+  "ran_seeds": [
+    75
+  ],
+  "observations": [
+    {
+      "candidate": "il7ra_fixed75_scan000_3",
+      "parent": "il7_long_design_7_1",
+      "seed": 75,
+      "delta": {
+        "best_pair_min": -0.7074980107753803,
+        "worst_pair_min": -0.7074980107753803,
+        "merged_min": -0.7074980107753803
+      },
+      "pose_to_source": {
+        "chain_map": "A",
+        "target_rmsd_A": 0.435614109536388,
+        "binder_rmsd_A": 58.561060627266286,
+        "jaccard": 0.0,
+        "all_maps": [
+          {
+            "chain_map": "A",
+            "target_rmsd_A": 0.435614109536388,
+            "binder_rmsd_A": 58.561060627266286,
+            "jaccard": 0.0
+          }
+        ],
+        "passed": false
+      },
+      "pose_to_screen": null,
+      "target_chain_contradiction": false,
+      "hard_overlaps": 0,
+      "candidate_props": {
+        "pct": 8.172158487415603,
+        "patch_area_A2": 197.52563532914152
+      },
+      "parent_props": {
+        "pct": 21.626187680371046,
+        "patch_area_A2": 661.5116090941024
+      },
+      "remaining_lanes": []
+    }
+  ],
+  "qualified": []
+}

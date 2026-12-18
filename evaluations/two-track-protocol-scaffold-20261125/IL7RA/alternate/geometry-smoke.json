@@ -1,0 +1,127 @@
+{
+  "id": "il7ra_px69_archiveD2_sample_0",
+  "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-protocol-scaffold-20261125/IL7RA/alternate/smoke/lead/seed_693103/predictions/archiveD2_sample_0.cif",
+  "source_backbone": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-protocol-scaffold-20261125/IL7RA/alternate/smoke/lead/seed_693103/predictions/archiveD2_sample_0.cif",
+  "backbone": "il7ra_px69_archiveD2_sample_0",
+  "generator": "PXDesign plus SolubleMPNN",
+  "parent": "il7_long_design_7_1",
+  "source_conformer": "lead62",
+  "reference_target_core_rmsd_A": 0.33633719673081913,
+  "max_peptide_CN_A": 1.4338096734688264,
+  "interface_geometry": {
+    "target_residues": 5,
+    "binder_residues": 3,
+    "ca_pairs": 35,
+    "backbone_clashes": 0,
+    "binder_backbone_burial_A2": 88.98478253247049,
+    "target_backbone_burial_A2": 78.80808321962104
+  },
+  "geometry_across_frames": {
+    "independent62": {
+      "footprint": [
+        43,
+        49,
+        56,
+        58,
+        86,
+        88,
+        89,
+        91,
+        93,
+        95,
+        131,
+        219,
+        220,
+        221,
+        222
+      ],
+      "anchor_hits": [],
+      "anchor_binder_contacts": {},
+      "min_heavy_A": 2.1107545735172963,
+      "min_glycan_attachment_A": 4.69184444236546,
+      "min_tail_attachment_A": 43.766897404652156,
+      "D2_core_fit_A": 0.4306157061290172,
+      "fraction_home_contacts_retained": 0.9,
+      "both_independently_contacted_clusters": false
+    },
+    "independent63": {
+      "footprint": [
+        43,
+        49,
+        58,
+        88,
+        91,
+        93,
+        95,
+        131,
+        219,
+        220,
+        221,
+        222
+      ],
+      "anchor_hits": [],
+      "anchor_binder_contacts": {},
+      "min_heavy_A": 2.4098260105984437,
+      "min_glycan_attachment_A": 4.464891246710731,
+      "min_tail_attachment_A": 54.83346310745799,
+      "D2_core_fit_A": 0.3083646164560038,
+      "fraction_home_contacts_retained": 0.9,
+      "both_independently_contacted_clusters": false
+    },
+    "lead62": {
+      "footprint": [
+        49,
+        91,
+        93,
+        95,
+        131,
+        132,
+        219,
+        220,
+        221,
+        222
+      ],
+      "anchor_hits": [],
+      "anchor_binder_contacts": {},
+      "min_heavy_A": 2.4916646219863425,
+      "min_glycan_attachment_A": 3.601150032703106,
+      "min_tail_attachment_A": 37.67125928764249,
+      "D2_core_fit_A": 7.499902208289901e-07,
+      "fraction_home_contacts_retained": 1.0,
+      "both_independently_contacted_clusters": false
+    },
+    "lead63": {
+      "footprint": [
+        49,
+        86,
+        88,
+        91,
+        93,
+        95,
+        131,
+        219,
+        220,
+        221,
+        222
+      ],
+      "anchor_hits": [],
+      "anchor_binder_contacts": {},
+      "min_heavy_A": 2.4803706849016853,
+      "min_glycan_attachment_A": 3.1832070500339706,
+      "min_tail_attachment_A": 52.32488053062776,
+      "D2_core_fit_A": 0.21548936241735525,
+      "fraction_home_contacts_retained": 0.9,
+      "both_independently_contacted_clusters": false
+    }
+  },
+  "robust_frames": [],
+  "previous_max_footprint_jaccard": 0.3333333333333333,
+  "rejection_reasons": [
+    "insufficient_distributed_anchor_contacts",
+    "insufficient_backbone_interface",
+    "known_footprint",
+    "glycan_attachment_proximity",
+    "surface_not_maintained_across_conformers"
+  ],
+  "geometry_pass": false
+}

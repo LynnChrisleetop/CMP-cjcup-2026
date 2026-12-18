@@ -1,0 +1,25 @@
+Usage: mol json [OPTIONS]
+
+  Convert PDB or CIF files to JSON files for Mol-1 inference.
+
+  Args:     input (str): Input PDB/CIF file or directory.     out_dir (str):
+  Output directory for JSON files.     altloc (str): Alternate location
+  conformation selection.     assembly_id (Optional[str]): Assembly ID for
+  structure extension.     include_discont_poly_poly_bonds (bool): Whether to
+  include discontinuous polymer-polymer bonds.
+
+  Returns:     List[str]: List of generated JSON file paths.
+
+Options:
+  -i, --input TEXT                PDB/CIF files or directory to generate
+                                  inference JSONs.  [required]
+  -o, --out_dir TEXT              Output directory.  [default: ./output]
+  --altloc TEXT                   Select the first altloc conformation of each
+                                  residue, or specify the altloc letter ('A',
+                                  'B', etc.).  [default: first]
+  --assembly_id TEXT              Assembly ID for structure extension
+                                  (default: no extension).
+  --include_discont_poly_poly_bonds
+                                  Whether to include discontinuous polymer-
+                                  polymer bonds.
+  -h, --help                      Show this message and exit.

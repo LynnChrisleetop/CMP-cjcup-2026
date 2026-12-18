@@ -1,0 +1,144 @@
+[
+  {
+    "route": "rfd3",
+    "generation_status": {
+      "stage": "complete",
+      "status_code": 0,
+      "updated_utc": "2026-11-25T13:31:27+00:00"
+    },
+    "generation_limit_each_arm_seconds": 1800,
+    "generation_command_wall_seconds": 154.0,
+    "max_complete_generator_prototypes": 4,
+    "generated_completed": 4,
+    "raw_filenames": [
+      "design_dual_1_0_model_0.cif.gz",
+      "design_dual_2_0_model_0.cif.gz",
+      "design_dual_3_0_model_0.cif.gz",
+      "design_dual_4_0_model_0.cif.gz"
+    ],
+    "generator_and_geometry_decisions": [
+      {
+        "prototype": "dual_1",
+        "accepted": false,
+        "stop": "lineage",
+        "reason": "CA family already represented by tl_prospective_fixed_2"
+      },
+      {
+        "prototype": "dual_2",
+        "accepted": true,
+        "stop": "ready_for_monomer"
+      },
+      {
+        "prototype": "dual_3",
+        "accepted": false,
+        "stop": "lineage",
+        "reason": "CA family already represented by tl_dualmotif69_2_1"
+      },
+      {
+        "prototype": "dual_4",
+        "accepted": false,
+        "stop": "lineage",
+        "reason": "CA family already represented by tl_prospective_fixed_2, tl_dualmotif69_2_1"
+      }
+    ],
+    "monomer_evaluated": 1,
+    "monomer_pass": 1,
+    "full_complex_families": 1,
+    "full_complex_gpu_wall_seconds": 474.89,
+    "new_predictions": 2,
+    "holdout_qualifiers": [],
+    "exploration": {
+      "seed": 69007,
+      "strata": "newly generated intervening spacer <=25 or >25 residues",
+      "eligible_pool": [],
+      "draw_pool": [],
+      "priority_ids": [
+        "tl_dualmotif69_2_1"
+      ],
+      "monomer_panel_order": [
+        "tl_dualmotif69_2_1"
+      ],
+      "reason": "two or fewer qualifying families; no selection conflict, transfer reserved slot to ranks where available",
+      "bypassed_geometry_gate": false,
+      "reserved_slots": 1,
+      "branch_total_slot_cap": 2,
+      "actual_full_complex_ids": [
+        "tl_dualmotif69_2_1"
+      ],
+      "actual_exploration_ids": [],
+      "transferred_or_unfilled": true,
+      "monomer_results": {
+        "tl_dualmotif69_2_1": true
+      }
+    },
+    "refold_contact_diagnostics": [
+      {
+        "id": "tl_dualmotif69_2_1",
+        "seed": 69,
+        "parent": "tl_prospective_fixed_2",
+        "design_aligned_binder_RMSD_A": 2.256231615572065,
+        "design_aligned_CA_Jaccard": 0.7083333333333334,
+        "cross_chain_hard_overlaps": 0,
+        "direction_score_delta": {
+          "best_pair_min": -0.34356108721884465,
+          "worst_pair_min": -0.2662923223054065,
+          "merged_min": -0.34356108721884465
+        },
+        "common_heavy_atom_design_to_full_refold_contacts": {
+          "B": {
+            "refold_target_chain": "A",
+            "common_binder_heavy_atoms": 368,
+            "common_target_heavy_atoms": 1443,
+            "design_contact_pairs": 0,
+            "refold_contact_pairs": 0,
+            "intersection": 0,
+            "contact_Jaccard": null
+          },
+          "A": {
+            "refold_target_chain": "B",
+            "common_binder_heavy_atoms": 368,
+            "common_target_heavy_atoms": 1443,
+            "design_contact_pairs": 37,
+            "refold_contact_pairs": 38,
+            "intersection": 31,
+            "contact_Jaccard": 0.7045454545454546
+          },
+          "C": {
+            "refold_target_chain": "C",
+            "common_binder_heavy_atoms": 368,
+            "common_target_heavy_atoms": 1443,
+            "design_contact_pairs": 8,
+            "refold_contact_pairs": 9,
+            "intersection": 5,
+            "contact_Jaccard": 0.4166666666666667
+          }
+        },
+        "remaining_lanes": []
+      }
+    ],
+    "limits": "Identical upper bounds on GPU generation time and full-target slots. Actual spent time and produced counts are recorded by arm."
+  },
+  {
+    "route": "bindcraft",
+    "generation_status": {
+      "stage": "budget_exhausted",
+      "status_code": 124,
+      "updated_utc": "2026-11-25T14:12:34+00:00"
+    },
+    "generation_limit_each_arm_seconds": 1800,
+    "generation_command_wall_seconds": 1801.0,
+    "max_complete_generator_prototypes": 4,
+    "generated_completed": 0,
+    "raw_filenames": [],
+    "generator_and_geometry_decisions": [],
+    "monomer_evaluated": 0,
+    "monomer_pass": 0,
+    "full_complex_families": 0,
+    "full_complex_gpu_wall_seconds": 0,
+    "new_predictions": 0,
+    "holdout_qualifiers": [],
+    "exploration": {},
+    "refold_contact_diagnostics": [],
+    "limits": "Identical upper bounds on GPU generation time and full-target slots. Actual spent time and produced counts are recorded by arm."
+  }
+]

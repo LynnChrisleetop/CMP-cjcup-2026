@@ -1,0 +1,74 @@
+{
+  "id": "tl_prospective_fixed_2",
+  "seed": 90,
+  "profile": "history",
+  "scores": {
+    "A_to_D": 0.5704690760639698,
+    "D_to_A": 0.6428040971123277,
+    "AD_min": 0.5704690760639698,
+    "B_to_D": 0.4315917129069742,
+    "D_to_B": 0.5485683792008873,
+    "BD_min": 0.4315917129069742,
+    "C_to_D": 0.38141813568719857,
+    "D_to_C": 0.4265266860247614,
+    "CD_min": 0.38141813568719857,
+    "best_pair_min": 0.5704690760639698,
+    "worst_pair_min": 0.38141813568719857,
+    "merged_min": 0.5704690760639698
+  },
+  "contact_PAE": {
+    "A_to_D": {
+      "contact_pairs": 53,
+      "below10_on_contacts": 53,
+      "below10_all_pairs": 8973,
+      "all_pairs": 14400,
+      "contact_PAE_median_A": 1.5867953300476074,
+      "contact_PAE_P90_A": 2.1160900592803955
+    },
+    "D_to_A": {
+      "contact_pairs": 53,
+      "below10_on_contacts": 53,
+      "below10_all_pairs": 10679,
+      "all_pairs": 14400,
+      "contact_PAE_median_A": 2.147582530975342,
+      "contact_PAE_P90_A": 2.877030372619629
+    },
+    "B_to_D": {
+      "contact_pairs": 2,
+      "below10_on_contacts": 2,
+      "below10_all_pairs": 8709,
+      "all_pairs": 14400,
+      "contact_PAE_median_A": 5.058228492736816,
+      "contact_PAE_P90_A": 7.468294620513916
+    },
+    "D_to_B": {
+      "contact_pairs": 2,
+      "below10_on_contacts": 2,
+      "below10_all_pairs": 10415,
+      "all_pairs": 14400,
+      "contact_PAE_median_A": 4.412229537963867,
+      "contact_PAE_P90_A": 5.487957954406738
+    },
+    "C_to_D": {
+      "contact_pairs": 0,
+      "below10_on_contacts": 0,
+      "below10_all_pairs": 8295,
+      "all_pairs": 14400,
+      "contact_PAE_median_A": null,
+      "contact_PAE_P90_A": null
+    },
+    "D_to_C": {
+      "contact_pairs": 0,
+      "below10_on_contacts": 0,
+      "below10_all_pairs": 8836,
+      "all_pairs": 14400,
+      "contact_PAE_median_A": null,
+      "contact_PAE_P90_A": null
+    }
+  },
+  "hydrophobic_SASA_pct": 19.40532090421204,
+  "hard_overlaps": 0,
+  "source": "two-track-portfolio-20261126/TL1A/independent/complex/inference/seed90/tl_prospective_fixed_2",
+  "raw_confidence_sha256": "4034f0aa84d77da11d07b0cfeb5b93fc758c857188861b7b6a8a39c5a114ed49",
+  "model_sha256": "671891a1559fd8bca876a23a5d5e044820acb6058fad684ecaebd14091f98574"
+}

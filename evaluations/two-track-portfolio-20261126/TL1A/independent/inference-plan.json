@@ -1,0 +1,14 @@
+{
+  "screen_seed": 90,
+  "holdout_seeds": [91, 92],
+  "independent_absolute_floor": 0.35,
+  "minimum_contact_jaccard": 0.6,
+  "maximum_binder_rmsd_A": 3.0,
+  "monomer_plddt_min": 70,
+  "monomer_own_design_rmsd_max_A": 4,
+  "control": "tl_prospective_fixed_2",
+  "profile": "history",
+  "maximum_candidates_per_generation_arm": 1,
+  "target": "three complete TL1A chains, standard target-only MSA, binder query only, no template or coordinate initialization",
+  "transition": "send only complete and distinct geometry/monomer passes to ESMFold2 complex screen; require the two holdouts and properties/novelty before draft"
+}

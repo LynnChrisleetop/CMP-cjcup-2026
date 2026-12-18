@@ -1,0 +1,41 @@
+{
+  "screen_seed": 69,
+  "holdout_seeds": [
+    70,
+    71
+  ],
+  "gain_each_holdout": 0.02,
+  "score_tolerance_each_holdout": 0.02,
+  "pose_RMSD_A": 3.0,
+  "contact_Jaccard": 0.6,
+  "hard_overlap_A": 1.5,
+  "primary_profile": {
+    "TL1A": "history",
+    "IL7RA": "paper_schedule"
+  },
+  "archive_bridge_manifest_sha256": "70c0655f51283beb6ab0bd22fe45f4404a20c48af144b61d0775a93c8ea7a809",
+  "official_profile_verified": false,
+  "crossover_seeds": [
+    67,
+    68
+  ],
+  "crossover_profiles": [
+    "paper_schedule",
+    "history"
+  ],
+  "crossover_candidate_ids": [
+    "tl_prospective_fixed_2",
+    "tl_fixed2_next_a53n",
+    "tl1a_surface_followup_1"
+  ],
+  "rules": {
+    "independent_primary_min": {
+      "TL1A": 0.35,
+      "IL7RA": 0.55
+    },
+    "independent_parent_max_loss": 0.05,
+    "full_complex_representatives_per_independent_route": 2
+  },
+  "archived_evaluations_sha256": "3d1a5c0b554c658f0d76706b05469fabfe7c97597d9b3267009a2cb5acb99712",
+  "gpu": "NVIDIA A100-SXM4-80GB"
+}

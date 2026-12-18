@@ -1,0 +1,13 @@
+{
+  "baseline": "20261125_v08",
+  "max_per_track": 20,
+  "IL7RA_archive_exclusions": {
+    "shared_face_03": "internal_control",
+    "il7_long_design_3_1": "conditional_reserve",
+    "il7_exp_design_0_1": "low_evidence_reserve",
+    "il7_exp_design_2_1": "low_evidence_reserve"
+  },
+  "IL7RA_c25_submission_gate": "Both holdouts also need a score within 0.05 of matched 7_1 and at least 0.55, with matched open pose and the ordinary property and novelty checks",
+  "TL1A_A53N_paper_collision_gate": "Both paper repeats require no new hard overlaps, reference pose, retained property benefit and score within tolerance",
+  "unresolved_risk": "Moved into a local reserve list when a hard collision is reproduced, or into the conditional list where evidence remains mixed."
+}

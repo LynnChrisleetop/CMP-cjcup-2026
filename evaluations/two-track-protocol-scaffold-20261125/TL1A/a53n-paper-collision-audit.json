@@ -1,0 +1,208 @@
+{
+  "reference_model": {
+    "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-20261125/TL1A-interface/inference/seed62/tl_prospective_fixed_2/model.pdb",
+    "sha256": "36a6b40462b0423abc1f191edeb2927f4af3c6566ec77b78d050a1885ceb8559"
+  },
+  "numbering": "Assay-local Tyr117 is O95150 Tyr188. D31 binder-local.",
+  "results": [
+    {
+      "profile": "history",
+      "id": "tl_prospective_fixed_2",
+      "seed": 66,
+      "sources": [
+        {
+          "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-motif-epitope-20261125/TL1A/A/inference/seed66/tl_prospective_fixed_2/model.pdb",
+          "sha256": "7f37ce11b900bb4dfac8ad0d65e53b913cef635d7b231eab60589111cfbccd51"
+        },
+        {
+          "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-motif-epitope-20261125/TL1A/A/inference/seed66/tl_prospective_fixed_2/model.cif",
+          "sha256": "1a11665a00b1d3c5a3f22dedfaddf6b63818a77aa6764353e3f1b5ff8e415749"
+        }
+      ],
+      "fit_core_RMSD_A": 1.5515342273619777,
+      "fit_binder_RMSD_A": 0.83823006190061,
+      "target_chain_map": {
+        "A": "C",
+        "B": "A",
+        "C": "B"
+      },
+      "has_hard_overlap": false,
+      "atom_pairs_lt_1p5A": [],
+      "D31_NH1_to_Tyr117_OH_distance_by_protomer": [
+        {
+          "raw_chain": "A",
+          "mapped_chain": "C",
+          "distance_A": 2.4262993335723877
+        },
+        {
+          "raw_chain": "B",
+          "mapped_chain": "A",
+          "distance_A": 47.27362823486328
+        },
+        {
+          "raw_chain": "C",
+          "mapped_chain": "B",
+          "distance_A": 49.608558654785156
+        }
+      ]
+    },
+    {
+      "profile": "history",
+      "id": "tl_fixed2_next_a53n",
+      "seed": 66,
+      "sources": [
+        {
+          "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-motif-epitope-20261125/TL1A/A/inference/seed66/tl_fixed2_next_a53n/model.pdb",
+          "sha256": "7b26636ba1a553237b8e3011b28e9737e262dd222533d47f1735a0b49daf7bf2"
+        },
+        {
+          "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-motif-epitope-20261125/TL1A/A/inference/seed66/tl_fixed2_next_a53n/model.cif",
+          "sha256": "457a7063ef1c009f82ee3f1759de30f9402bbb104d6e852af41f84a01c6c9ba0"
+        }
+      ],
+      "fit_core_RMSD_A": 1.5501344377367072,
+      "fit_binder_RMSD_A": 1.159724145687201,
+      "target_chain_map": {
+        "A": "C",
+        "B": "A",
+        "C": "B"
+      },
+      "has_hard_overlap": false,
+      "atom_pairs_lt_1p5A": [],
+      "D31_NH1_to_Tyr117_OH_distance_by_protomer": [
+        {
+          "raw_chain": "A",
+          "mapped_chain": "C",
+          "distance_A": 2.1937713623046875
+        },
+        {
+          "raw_chain": "B",
+          "mapped_chain": "A",
+          "distance_A": 47.17341613769531
+        },
+        {
+          "raw_chain": "C",
+          "mapped_chain": "B",
+          "distance_A": 49.28794860839844
+        }
+      ]
+    },
+    {
+      "profile": "paper",
+      "id": "tl_prospective_fixed_2",
+      "seed": 66,
+      "sources": [
+        {
+          "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-motif-epitope-20261125/sensitivity/inference/seed66/tl_prospective_fixed_2/model.pdb",
+          "sha256": "60d10919ac5b7ba7b21cfc7801aef6979d5dab4a7c7a9a72f3b922e8133d5124"
+        },
+        {
+          "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-motif-epitope-20261125/sensitivity/inference/seed66/tl_prospective_fixed_2/model.cif",
+          "sha256": "140c3f1e46d52d3bc6407f95bd02036bdb7ee3b5ac3ba667cf5d4e508a9c48b1"
+        }
+      ],
+      "fit_core_RMSD_A": 1.0233345803350034,
+      "fit_binder_RMSD_A": 1.8130973479607762,
+      "target_chain_map": {
+        "A": "C",
+        "B": "A",
+        "C": "B"
+      },
+      "has_hard_overlap": false,
+      "atom_pairs_lt_1p5A": [],
+      "D31_NH1_to_Tyr117_OH_distance_by_protomer": [
+        {
+          "raw_chain": "A",
+          "mapped_chain": "C",
+          "distance_A": 2.847560167312622
+        },
+        {
+          "raw_chain": "B",
+          "mapped_chain": "A",
+          "distance_A": 50.484344482421875
+        },
+        {
+          "raw_chain": "C",
+          "mapped_chain": "B",
+          "distance_A": 49.19576644897461
+        }
+      ]
+    },
+    {
+      "profile": "paper",
+      "id": "tl_fixed2_next_a53n",
+      "seed": 66,
+      "sources": [
+        {
+          "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-motif-epitope-20261125/sensitivity/inference/seed66/tl_fixed2_next_a53n/model.pdb",
+          "sha256": "c027644808a7cbf70b7c48455932692fed90d4e0303e261b70839e43ad209540"
+        },
+        {
+          "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-motif-epitope-20261125/sensitivity/inference/seed66/tl_fixed2_next_a53n/model.cif",
+          "sha256": "7f536eb54248a60ef87f59e86aff2ed0d39161d24ea465cfc27b5d1f0e0397f4"
+        }
+      ],
+      "fit_core_RMSD_A": 1.0158745891005772,
+      "fit_binder_RMSD_A": 1.5615861876218133,
+      "target_chain_map": {
+        "A": "C",
+        "B": "A",
+        "C": "B"
+      },
+      "has_hard_overlap": true,
+      "atom_pairs_lt_1p5A": [
+        {
+          "distance_A": 0.6418804679685718,
+          "binder": {
+            "chain": "D",
+            "local": 31,
+            "residue": "ARG",
+            "atom": "NH1",
+            "occupancy": 1.0,
+            "alt_loc": " ",
+            "bf": 77.99,
+            "coordinate": [
+              -2.111999988555908,
+              7.771999835968018,
+              21.347999572753906
+            ]
+          },
+          "target": {
+            "chain": "A",
+            "local": 117,
+            "residue": "TYR",
+            "atom": "OH",
+            "occupancy": 1.0,
+            "alt_loc": " ",
+            "bf": 60.57,
+            "coordinate": [
+              -1.5210000276565552,
+              7.565000057220459,
+              21.207000732421875
+            ],
+            "source_mapped_chain": "C",
+            "UniProt_position": 188
+          },
+          "mmCIF_confirmed_distance_A": 0.641880452632904
+        }
+      ],
+      "D31_NH1_to_Tyr117_OH_distance_by_protomer": [
+        {
+          "raw_chain": "A",
+          "mapped_chain": "C",
+          "distance_A": 0.641880452632904
+        },
+        {
+          "raw_chain": "B",
+          "mapped_chain": "A",
+          "distance_A": 48.16630554199219
+        },
+        {
+          "raw_chain": "C",
+          "mapped_chain": "B",
+          "distance_A": 48.035255432128906
+        }
+      ]
+    }
+  ]
+}

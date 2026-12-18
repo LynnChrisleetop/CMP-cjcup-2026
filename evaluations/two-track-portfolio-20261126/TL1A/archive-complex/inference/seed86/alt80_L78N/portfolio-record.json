@@ -1,0 +1,149 @@
+{
+  "id": "alt80_L78N",
+  "seed": 86,
+  "profile": "history",
+  "scores": {
+    "A_to_D": 0.35100883769808267,
+    "D_to_A": 0.445134833362535,
+    "AD_min": 0.35100883769808267,
+    "B_to_D": 0.2977353917676796,
+    "D_to_B": 0.34176650053972346,
+    "BD_min": 0.2977353917676796,
+    "C_to_D": 0.4407136045258618,
+    "D_to_C": 0.5762309758179927,
+    "CD_min": 0.4407136045258618,
+    "best_pair_min": 0.4407136045258618,
+    "worst_pair_min": 0.2977353917676796,
+    "merged_min": 0.4407136045258618
+  },
+  "contact_PAE": {
+    "A_to_D": {
+      "contact_pairs": 1,
+      "below10_on_contacts": 1,
+      "below10_all_pairs": 8485,
+      "all_pairs": 14400,
+      "contact_PAE_median_A": 3.2067179679870605,
+      "contact_PAE_P90_A": 3.2067179679870605
+    },
+    "D_to_A": {
+      "contact_pairs": 1,
+      "below10_on_contacts": 1,
+      "below10_all_pairs": 10184,
+      "all_pairs": 14400,
+      "contact_PAE_median_A": 5.071251392364502,
+      "contact_PAE_P90_A": 5.071251392364502
+    },
+    "B_to_D": {
+      "contact_pairs": 0,
+      "below10_on_contacts": 0,
+      "below10_all_pairs": 7755,
+      "all_pairs": 14400,
+      "contact_PAE_median_A": null,
+      "contact_PAE_P90_A": null
+    },
+    "D_to_B": {
+      "contact_pairs": 0,
+      "below10_on_contacts": 0,
+      "below10_all_pairs": 8342,
+      "all_pairs": 14400,
+      "contact_PAE_median_A": null,
+      "contact_PAE_P90_A": null
+    },
+    "C_to_D": {
+      "contact_pairs": 50,
+      "below10_on_contacts": 50,
+      "below10_all_pairs": 8966,
+      "all_pairs": 14400,
+      "contact_PAE_median_A": 2.0540237426757812,
+      "contact_PAE_P90_A": 2.5572938919067383
+    },
+    "D_to_C": {
+      "contact_pairs": 50,
+      "below10_on_contacts": 50,
+      "below10_all_pairs": 10980,
+      "all_pairs": 14400,
+      "contact_PAE_median_A": 2.750189781188965,
+      "contact_PAE_P90_A": 3.812697410583496
+    }
+  },
+  "hydrophobic_SASA_pct": 13.118380412463718,
+  "hard_overlaps": 0,
+  "source": "two-track-portfolio-20261126/TL1A/archive-complex/inference/seed86/alt80_L78N",
+  "raw_confidence_sha256": "8a6582d876f555ac3f9607c1d68e00b76e1ce77e469d2b6af561fb01b11c6511",
+  "model_sha256": "b2be157e8f5ded5b138a56e4449c451b8caf1e7003e1b1b1d53e6badbec197a7",
+  "properties": {
+    "pct": 13.189301743376335,
+    "patch_A2": 435.80335868017426
+  },
+  "observation": {
+    "id": "alt80_L78N",
+    "seed": 86,
+    "comparison": "alt80_design_3_0",
+    "lane": "property",
+    "design_pose": {
+      "chain_map": "CBA",
+      "target_rmsd_A": 0.8430981280174894,
+      "binder_rmsd_A": 1.1729056449084176,
+      "jaccard": 0.875,
+      "all_maps": [
+        {
+          "chain_map": "ABC",
+          "target_rmsd_A": 22.71319419567827,
+          "binder_rmsd_A": 74.18082688295009,
+          "jaccard": 0.0
+        },
+        {
+          "chain_map": "ACB",
+          "target_rmsd_A": 0.8606840508675188,
+          "binder_rmsd_A": 64.2502303750981,
+          "jaccard": 0.0
+        },
+        {
+          "chain_map": "BAC",
+          "target_rmsd_A": 0.8596223809671806,
+          "binder_rmsd_A": 64.40104971161608,
+          "jaccard": 0.0
+        },
+        {
+          "chain_map": "BCA",
+          "target_rmsd_A": 22.696118033947535,
+          "binder_rmsd_A": 12.742613215338006,
+          "jaccard": 0.8421052631578947
+        },
+        {
+          "chain_map": "CAB",
+          "target_rmsd_A": 22.727998961317653,
+          "binder_rmsd_A": 69.66940056227878,
+          "jaccard": 0.009615384615384616
+        },
+        {
+          "chain_map": "CBA",
+          "target_rmsd_A": 0.8430981280174894,
+          "binder_rmsd_A": 1.1729056449084176,
+          "jaccard": 0.875
+        }
+      ],
+      "passed": true
+    },
+    "repeat_pose": null,
+    "score_delta": {
+      "best_pair_min": 0.0031657145658219865,
+      "worst_pair_min": 0.0032030088009533664,
+      "merged_min": 0.0031657145658219865
+    },
+    "property_delta": {
+      "pct": -2.0934943750576718,
+      "patch_A2": -50.912501318425086
+    },
+    "passed": true,
+    "pose_pass": true,
+    "merit_pass": true,
+    "hard_overlap": 0
+  },
+  "candidate_id": "alt80_L78N",
+  "config_path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-portfolio-20261126/TL1A/archive-plan.json",
+  "config_sha256": "3d4c1ca6b70201f048c73ba16eda7bc805e182e1af6b234048825127622d62e9",
+  "exit_status": 0,
+  "version": "42fc6babbfe499aeb42beaba232376d4e811bd71",
+  "summary_path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-portfolio-20261126/TL1A/archive-complex/inference/seed86/alt80_L78N/portfolio-record.json"
+}

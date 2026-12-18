@@ -1,0 +1,42 @@
+{
+  "seed_block": {
+    "screen": 69,
+    "holdout": [
+      70,
+      71
+    ]
+  },
+  "primary_profile": "paper_schedule",
+  "factor": "E80Q neutralizes the terminal side-chain carboxylate at the same side-chain length",
+  "unchanged": "all other residues, free terminal carboxylate, full target, standard target MSA, no template, query-only binder and one sample",
+  "parent": "il7ra_c25_boltz_design_3_1",
+  "positive_control": "il7_long_design_7_1",
+  "archived_parent_selection": "3_1 modestly higher score and separated weak secondary contact cluster",
+  "hypothesis": "Neutralizing the side chain may improve positional support at the archived weak receptor 211–213 / binder 79–80 edge. A single test cannot determine a general charge mechanism.",
+  "contrast": "E80Q against paired 3_1 on each preselected seed. 7_1 calibrates run integrity only.",
+  "primary_endpoints": [
+    "directional ipSAE and ipSAE_min",
+    "fixed archived receptor 211–213/binder 79–80 PAE and contact status",
+    "own design pose and seed-repeat RMSD/Jaccard"
+  ],
+  "supports_mechanism": "lower weaker-direction median PAE and coordinate recovery in the locked edge subset with stable overall pose; compare overall interface PAE separately",
+  "holdout_gate": {
+    "delta_ipSAE_min_min": 0.02,
+    "pose_RMSD_max_A": 3,
+    "contact_pair_Jaccard_min": 0.6,
+    "raw_hard_overlap_min_A": 1.5,
+    "pass_each_of_two_blind_holdouts": true
+  },
+  "precheck_hashes": {
+    "archive-contact-diagnostics.json": "22ffe5eb415e076624e3a35b07af29ceedb83539db7230c707517ae2b07511c7",
+    "c25-E80Q-backbone.cif": "d1adc34f39ba83ef58c1bdebc92e6233d185f2e96aa19c7fa3be38b9099f4260",
+    "panel.json": "0debb4ae85b11bc908ccebc66e0a2913ba5858eda04c16fc4c9bf8226bff10f8",
+    "extra-controls.json": "102a8464bd215ac2b25bf64699f9f504d8b8a1c4241d223f208f1d62e2b14f64"
+  },
+  "final_property_checks": [
+    "N182 and nearby glycosite over conformers",
+    "C-terminal His tag geometry",
+    "local novelty check"
+  ],
+  "pipeline_profiles_are_internal": true
+}

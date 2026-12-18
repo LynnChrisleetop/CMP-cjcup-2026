@@ -1,0 +1,106 @@
+{
+  "stage": "complete",
+  "track": "IL7RA",
+  "mode": "interface",
+  "profile": "paper_schedule",
+  "draft_promotion_requires_additional_properties": true,
+  "planned": 1,
+  "nominated": 1,
+  "ran_seeds": [
+    69,
+    70
+  ],
+  "observations": [
+    {
+      "candidate": "il7ra_c25_3_1_e80q",
+      "parent": "il7ra_c25_boltz_design_3_1",
+      "seed": 69,
+      "delta": {
+        "best_pair_min": 0.04718013047134617,
+        "worst_pair_min": 0.04718013047134617,
+        "merged_min": 0.04718013047134617
+      },
+      "pose_to_source": {
+        "chain_map": "A",
+        "target_rmsd_A": 0.6332403959723852,
+        "binder_rmsd_A": 1.478842845906462,
+        "jaccard": 0.6363636363636364,
+        "all_maps": [
+          {
+            "chain_map": "A",
+            "target_rmsd_A": 0.6332403959723852,
+            "binder_rmsd_A": 1.478842845906462,
+            "jaccard": 0.6363636363636364
+          }
+        ],
+        "passed": true
+      },
+      "pose_to_screen": null,
+      "target_chain_contradiction": false,
+      "hard_overlaps": 0,
+      "candidate_props": {
+        "pct": 20.080986433837932,
+        "patch_area_A2": 550.8514426057085
+      },
+      "parent_props": {
+        "pct": 19.67587107462929,
+        "patch_area_A2": 693.7449387685562
+      },
+      "remaining_lanes": [
+        "score"
+      ]
+    },
+    {
+      "candidate": "il7ra_c25_3_1_e80q",
+      "parent": "il7ra_c25_boltz_design_3_1",
+      "seed": 70,
+      "delta": {
+        "best_pair_min": 0.0012687029348039114,
+        "worst_pair_min": 0.0012687029348039114,
+        "merged_min": 0.0012687029348039114
+      },
+      "pose_to_source": {
+        "chain_map": "A",
+        "target_rmsd_A": 0.5644838829996257,
+        "binder_rmsd_A": 1.3576217720034751,
+        "jaccard": 0.6511627906976745,
+        "all_maps": [
+          {
+            "chain_map": "A",
+            "target_rmsd_A": 0.5644838829996257,
+            "binder_rmsd_A": 1.3576217720034751,
+            "jaccard": 0.6511627906976745
+          }
+        ],
+        "passed": true
+      },
+      "pose_to_screen": {
+        "chain_map": "A",
+        "target_rmsd_A": 0.2855348420171782,
+        "binder_rmsd_A": 0.8402129733157437,
+        "jaccard": 0.7441860465116279,
+        "all_maps": [
+          {
+            "chain_map": "A",
+            "target_rmsd_A": 0.2855348420171782,
+            "binder_rmsd_A": 0.8402129733157437,
+            "jaccard": 0.7441860465116279
+          }
+        ],
+        "passed": true
+      },
+      "target_chain_contradiction": false,
+      "hard_overlaps": 0,
+      "candidate_props": {
+        "pct": 19.512949039883807,
+        "patch_area_A2": 773.4673291229285
+      },
+      "parent_props": {
+        "pct": 19.649012429108044,
+        "patch_area_A2": 775.3773781864029
+      },
+      "remaining_lanes": []
+    }
+  ],
+  "qualified": []
+}

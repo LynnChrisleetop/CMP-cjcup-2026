@@ -1,0 +1,461 @@
+[
+  {
+    "id": "il7ra_boltz_n182_compensation_no_exclusion",
+    "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-protocol-scaffold-20261125/IL7RA/alternate-boltz/normalized/no_exclusion/seed_693113/predictions/no_exclusion_sample_0.cif",
+    "source_backbone": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-protocol-scaffold-20261125/IL7RA/alternate-boltz/no_exclusion/raw/intermediate_designs/design.cif",
+    "backbone": "il7ra_boltz_n182_compensation_no_exclusion",
+    "generator": "BoltzGen paired",
+    "parent": "il7_long_design_7_1",
+    "source_conformer": "lead62",
+    "reference_target_core_rmsd_A": 0.04742415206517229,
+    "max_peptide_CN_A": 1.3395625571236587,
+    "interface_geometry": {
+      "target_residues": 5,
+      "binder_residues": 6,
+      "ca_pairs": 30,
+      "backbone_clashes": 0,
+      "binder_backbone_burial_A2": 104.14698832463728,
+      "target_backbone_burial_A2": 101.46786324239656
+    },
+    "geometry_across_frames": {
+      "independent62": {
+        "footprint": [
+          149,
+          150,
+          181,
+          186,
+          187,
+          188,
+          189,
+          190,
+          191,
+          194
+        ],
+        "anchor_hits": [
+          191,
+          194
+        ],
+        "anchor_binder_contacts": {
+          "191": [
+            46
+          ],
+          "194": [
+            46
+          ]
+        },
+        "min_heavy_A": 2.2301007956079553,
+        "min_glycan_attachment_A": 5.146700034824182,
+        "min_tail_attachment_A": 22.14226168690774,
+        "D2_core_fit_A": 0.4306157061290172,
+        "fraction_home_contacts_retained": 0.8333333333333334,
+        "both_independently_contacted_clusters": false
+      },
+      "independent63": {
+        "footprint": [
+          140,
+          149,
+          150,
+          181,
+          186,
+          187,
+          188,
+          189,
+          190,
+          191
+        ],
+        "anchor_hits": [
+          140,
+          191
+        ],
+        "anchor_binder_contacts": {
+          "140": [
+            7
+          ],
+          "191": [
+            46,
+            47
+          ]
+        },
+        "min_heavy_A": 2.211951519962389,
+        "min_glycan_attachment_A": 5.213658968272146,
+        "min_tail_attachment_A": 32.435845069514784,
+        "D2_core_fit_A": 0.3083646164560038,
+        "fraction_home_contacts_retained": 0.8333333333333334,
+        "both_independently_contacted_clusters": true
+      },
+      "lead62": {
+        "footprint": [
+          140,
+          149,
+          150,
+          155,
+          181,
+          186,
+          187,
+          188,
+          189,
+          190,
+          191,
+          194
+        ],
+        "anchor_hits": [
+          140,
+          191,
+          194
+        ],
+        "anchor_binder_contacts": {
+          "140": [
+            7
+          ],
+          "191": [
+            46
+          ],
+          "194": [
+            46,
+            47
+          ]
+        },
+        "min_heavy_A": 2.0061543250704306,
+        "min_glycan_attachment_A": 5.272897672793311,
+        "min_tail_attachment_A": 36.04597194155985,
+        "D2_core_fit_A": 7.499902208289901e-07,
+        "fraction_home_contacts_retained": 1.0,
+        "both_independently_contacted_clusters": true
+      },
+      "lead63": {
+        "footprint": [
+          140,
+          149,
+          150,
+          155,
+          181,
+          186,
+          187,
+          188,
+          189,
+          190,
+          191,
+          194
+        ],
+        "anchor_hits": [
+          140,
+          191,
+          194
+        ],
+        "anchor_binder_contacts": {
+          "140": [
+            7
+          ],
+          "191": [
+            46,
+            47
+          ],
+          "194": [
+            46
+          ]
+        },
+        "min_heavy_A": 2.2285628209914154,
+        "min_glycan_attachment_A": 5.295912541135415,
+        "min_tail_attachment_A": 24.063211161291974,
+        "D2_core_fit_A": 0.21548936241735525,
+        "fraction_home_contacts_retained": 1.0,
+        "both_independently_contacted_clusters": true
+      }
+    },
+    "robust_frames": [
+      "lead62",
+      "lead63"
+    ],
+    "previous_max_footprint_jaccard": 0.0,
+    "rejection_reasons": [
+      "surface_not_maintained_across_conformers"
+    ],
+    "geometry_pass": false,
+    "arm": "no_exclusion",
+    "raw_seed": 693113,
+    "glycan_attachment_sites_A": {
+      "independent62": {
+        "49": 24.357339683470293,
+        "65": 48.28578185991727,
+        "151": 5.146700034824182,
+        "182": 10.829827812087908,
+        "232": 21.359224168041486
+      },
+      "independent63": {
+        "49": 24.45889814899936,
+        "65": 48.842209909408446,
+        "151": 5.213658968272146,
+        "182": 10.719388176912064,
+        "232": 22.685081097795184
+      },
+      "lead62": {
+        "49": 25.3663550803846,
+        "65": 49.71516771211491,
+        "151": 5.272897672793311,
+        "182": 10.706154979294238,
+        "232": 17.350323653158924
+      },
+      "lead63": {
+        "49": 25.01818006747384,
+        "65": 49.15941209175651,
+        "151": 5.295912541135415,
+        "182": 10.637754568620872,
+        "232": 19.575783627932385
+      }
+    }
+  },
+  {
+    "id": "il7ra_boltz_n182_compensation_exclude_n182_neighborhood",
+    "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-protocol-scaffold-20261125/IL7RA/alternate-boltz/normalized/exclude_n182_neighborhood/seed_693113/predictions/exclude_n182_neighborhood_sample_0.cif",
+    "source_backbone": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-protocol-scaffold-20261125/IL7RA/alternate-boltz/exclude_n182_neighborhood/raw/intermediate_designs/design.cif",
+    "backbone": "il7ra_boltz_n182_compensation_exclude_n182_neighborhood",
+    "generator": "BoltzGen paired",
+    "parent": "il7_long_design_7_1",
+    "source_conformer": "lead62",
+    "reference_target_core_rmsd_A": 0.05373011495212808,
+    "max_peptide_CN_A": 1.3540416026680628,
+    "interface_geometry": {
+      "target_residues": 6,
+      "binder_residues": 3,
+      "ca_pairs": 28,
+      "backbone_clashes": 0,
+      "binder_backbone_burial_A2": 96.03826122556893,
+      "target_backbone_burial_A2": 93.62468868715223
+    },
+    "geometry_across_frames": {
+      "independent62": {
+        "footprint": [
+          133,
+          134,
+          140,
+          142,
+          143,
+          150,
+          151,
+          155,
+          181,
+          186,
+          187,
+          188,
+          189,
+          191,
+          193,
+          194
+        ],
+        "anchor_hits": [
+          140,
+          191,
+          194
+        ],
+        "anchor_binder_contacts": {
+          "140": [
+            7,
+            8,
+            9,
+            69
+          ],
+          "191": [
+            45,
+            46,
+            47
+          ],
+          "194": [
+            45,
+            46,
+            47
+          ]
+        },
+        "min_heavy_A": 2.6367296743124706,
+        "min_glycan_attachment_A": 2.8338543792492974,
+        "min_tail_attachment_A": 21.5065689079736,
+        "D2_core_fit_A": 0.4306157061290172,
+        "fraction_home_contacts_retained": 0.9333333333333333,
+        "both_independently_contacted_clusters": true
+      },
+      "independent63": {
+        "footprint": [
+          133,
+          134,
+          140,
+          142,
+          143,
+          150,
+          151,
+          155,
+          181,
+          186,
+          187,
+          188,
+          189,
+          191,
+          193,
+          194
+        ],
+        "anchor_hits": [
+          140,
+          191,
+          194
+        ],
+        "anchor_binder_contacts": {
+          "140": [
+            7,
+            8,
+            9,
+            69
+          ],
+          "191": [
+            45,
+            46,
+            47
+          ],
+          "194": [
+            46
+          ]
+        },
+        "min_heavy_A": 2.6846225809664244,
+        "min_glycan_attachment_A": 2.87385384247602,
+        "min_tail_attachment_A": 31.75461280016663,
+        "D2_core_fit_A": 0.3083646164560038,
+        "fraction_home_contacts_retained": 0.9333333333333333,
+        "both_independently_contacted_clusters": true
+      },
+      "lead62": {
+        "footprint": [
+          134,
+          140,
+          142,
+          143,
+          150,
+          151,
+          155,
+          181,
+          186,
+          187,
+          188,
+          189,
+          190,
+          191,
+          194
+        ],
+        "anchor_hits": [
+          140,
+          191,
+          194
+        ],
+        "anchor_binder_contacts": {
+          "140": [
+            7,
+            8,
+            9,
+            69
+          ],
+          "191": [
+            46,
+            47
+          ],
+          "194": [
+            45,
+            46,
+            47,
+            48
+          ]
+        },
+        "min_heavy_A": 1.5439563643305259,
+        "min_glycan_attachment_A": 2.740446641380256,
+        "min_tail_attachment_A": 35.511285259638825,
+        "D2_core_fit_A": 7.499902208289901e-07,
+        "fraction_home_contacts_retained": 1.0,
+        "both_independently_contacted_clusters": true
+      },
+      "lead63": {
+        "footprint": [
+          133,
+          134,
+          140,
+          142,
+          143,
+          150,
+          151,
+          155,
+          181,
+          186,
+          187,
+          188,
+          189,
+          191,
+          193,
+          194
+        ],
+        "anchor_hits": [
+          140,
+          191,
+          194
+        ],
+        "anchor_binder_contacts": {
+          "140": [
+            7,
+            8,
+            9,
+            69
+          ],
+          "191": [
+            45,
+            46,
+            47
+          ],
+          "194": [
+            45,
+            46,
+            47
+          ]
+        },
+        "min_heavy_A": 2.2769801308312445,
+        "min_glycan_attachment_A": 2.75087646581386,
+        "min_tail_attachment_A": 23.442539027790243,
+        "D2_core_fit_A": 0.21548936241735525,
+        "fraction_home_contacts_retained": 0.9333333333333333,
+        "both_independently_contacted_clusters": true
+      }
+    },
+    "robust_frames": [],
+    "previous_max_footprint_jaccard": 0.0,
+    "rejection_reasons": [
+      "insufficient_backbone_interface",
+      "glycan_attachment_proximity",
+      "surface_not_maintained_across_conformers"
+    ],
+    "geometry_pass": false,
+    "arm": "exclude_n182_neighborhood",
+    "raw_seed": 693113,
+    "glycan_attachment_sites_A": {
+      "independent62": {
+        "49": 19.947254324719594,
+        "65": 45.69851114179571,
+        "151": 2.8338543792492974,
+        "182": 11.726658835847726,
+        "232": 21.016774405868468
+      },
+      "independent63": {
+        "49": 20.060605991999747,
+        "65": 46.40937751439045,
+        "151": 2.87385384247602,
+        "182": 11.617507031757368,
+        "232": 19.6045197324152
+      },
+      "lead62": {
+        "49": 21.097766908616958,
+        "65": 47.36817859882116,
+        "151": 2.740446641380256,
+        "182": 11.620726170559106,
+        "232": 16.392191512079176
+      },
+      "lead63": {
+        "49": 20.659746917911974,
+        "65": 46.664976827731984,
+        "151": 2.75087646581386,
+        "182": 11.521620392238693,
+        "232": 17.12204252342765
+      }
+    }
+  }
+]

@@ -1,0 +1,465 @@
+{
+  "reference_manifest_SHA256": "8bcd3a00105bca82720a96b2298e24f494598f022ce4ef9a08e7e65abaad5359",
+  "reference_sources": [
+    "rules",
+    "PDB",
+    "UniProtKB_reviewed",
+    "TL1A_patents",
+    "IL7RA_patents",
+    "RFdiffusion_IL7RA",
+    "AlphaProteo2024_IL7RA",
+    "Cao2022_IL7RA",
+    "Maksymenko2025_IL7RA"
+  ],
+  "source_hashes_verified": 11,
+  "reference_counts": {
+    "broad_exact_record_counts": {
+      "pdb-proteins": {
+        "total": 1120028,
+        "too_long_to_cover": 931745,
+        "exact_scanned": 162702,
+        "shorter_than_16": 25581
+      },
+      "swissprot": {
+        "total": 576073,
+        "too_long_to_cover": 513077,
+        "exact_scanned": 60225,
+        "shorter_than_16": 2771
+      }
+    },
+    "broad_mmseqs_hit_rows": {
+      "pdb-proteins": 16250,
+      "swissprot": 6881
+    },
+    "targeted_records": {
+      "TL1A": {
+        "TL1A_patents_mixed_extractions": 592
+      },
+      "IL7RA": {
+        "IL7RA_patents_mixed_extractions": 177,
+        "IL7RA_Watson2023_RFdiffusion": 95,
+        "IL7RA_Cao2022_PDB_7OPB": 1,
+        "IL7RA_Maksymenko2025_FigS20": 8,
+        "IL7RA_AlphaProteo2024_TableS7": 3
+      }
+    },
+    "excluded_targeted_records": {
+      "IL7RA_patents_mixed_extractions": 128
+    }
+  },
+  "public_coverage_gaps": {
+    "TL1A": "No identified public known-positive TL1A minibinder in pinned reference set.",
+    "IL7RA": "Protein CREATE has two published validated variants, but no corresponding reference sequences verified in the pinned set.",
+    "both": "No access to frozen organizer reference database, prospective cross-team submissions or exact cutoff implementation."
+  },
+  "tracks": {
+    "TL1A": {
+      "path": "submissions/TL1A/20261125_v08",
+      "rows": 5,
+      "draft_checksums_pass": true,
+      "official_novelty": "unverified",
+      "server_validation": "not run",
+      "submitted": false,
+      "rule_duplicate_scan": {
+        "method": "longest exact contiguous segment covers >90% of earlier candidate",
+        "hits": []
+      },
+      "all_rows_families": {
+        "sequence_group": {
+          "TL1A_seq_056": 3,
+          "TL1A_seq_057": 2
+        },
+        "fold_group": {
+          "TL1A_fold_016": 5
+        },
+        "footprint_group": {
+          "TL1A_footprint_015": 5
+        }
+      },
+      "core_rows": 4,
+      "core_rows_families": {
+        "sequence_group": {
+          "TL1A_seq_056": 2,
+          "TL1A_seq_057": 2
+        },
+        "fold_group": {
+          "TL1A_fold_016": 4
+        },
+        "footprint_group": {
+          "TL1A_footprint_015": 4
+        }
+      },
+      "candidates": [
+        {
+          "candidate": "alt80_design_3_0",
+          "track": "TL1A",
+          "role": "additional_candidate",
+          "candidate_SHA256": "ef13d386a79d8f56fba4c414a1a200bbb55be033dbd14103ce1b6d3e90ce4885",
+          "novelty": "no_conflict_with_available_local_refs",
+          "novelty_document": "submissions/TL1A/20261125_v08/NOVELTY_PREFLIGHT.tsv",
+          "sequence_group": "TL1A_seq_057",
+          "fold_group": "TL1A_fold_016",
+          "footprint_group": "TL1A_footprint_015",
+          "archive_decision": "retain_draft_for_master_review",
+          "archive_reason": "already_in_retained_draft; local_candidate_check_when_nominate",
+          "representative_path": "runs/TL1A/esmfold2-calibration-20261120/predictions/alt80_design_3_0/result.json",
+          "group_evidence": "archived representative"
+        },
+        {
+          "candidate": "alt80_R60K",
+          "track": "TL1A",
+          "role": "alt80_single_site",
+          "candidate_SHA256": "6e4aa1f21657262df6ec31ec355576f388a98fe921e8c92887f57d86ccf83dad",
+          "novelty": "no_conflict_with_available_local_refs",
+          "novelty_document": "submissions/TL1A/20261125_v08/NOVELTY_PREFLIGHT.tsv",
+          "sequence_group": "TL1A_seq_057",
+          "fold_group": "TL1A_fold_016",
+          "footprint_group": "TL1A_footprint_015",
+          "archive_decision": "retain_draft_for_master_review",
+          "archive_reason": "already_in_retained_draft; local_candidate_check_when_nominate",
+          "representative_path": "evaluations/competition-expansion-20261122/TL1A/seed46/alt80_R60K/result.json",
+          "group_evidence": "archived representative"
+        },
+        {
+          "candidate": "tl_prospective_fixed_2",
+          "track": "TL1A",
+          "role": "priority_candidate",
+          "candidate_SHA256": "e8242d7f81269946321b03e874eccaea89992e94ba6205696c9f7590a2a2da76",
+          "novelty": "no_conflict_with_available_local_refs",
+          "novelty_document": "submissions/TL1A/20261125_v08/NOVELTY_PREFLIGHT.tsv",
+          "sequence_group": "TL1A_seq_056",
+          "fold_group": "TL1A_fold_016",
+          "footprint_group": "TL1A_footprint_015",
+          "archive_decision": "paired_control",
+          "archive_reason": "current_primary",
+          "representative_path": "evaluations/tl1a-prospective-20261123/seed46/tl_prospective_fixed_2/result.json",
+          "group_evidence": "archived representative"
+        },
+        {
+          "candidate": "tl1a_surface_followup_1",
+          "track": "TL1A",
+          "role": "developability_backup",
+          "candidate_SHA256": "67c076ffcacec0af8ea26213e1ec5ce03e4c89de93761584070ff4f71de58b75",
+          "novelty": "no_conflict_with_available_local_refs",
+          "novelty_document": "submissions/TL1A/20261125_v08/NOVELTY_PREFLIGHT.tsv",
+          "sequence_group": "TL1A_seq_056",
+          "fold_group": "TL1A_fold_016",
+          "footprint_group": "TL1A_footprint_015",
+          "archive_decision": "retain_verified_backup",
+          "archive_reason": "reusable_evidence; property_or_structure_recheck_only",
+          "representative_path": "evaluations/two-track-surface-followup-20261125/TL1A/refold/seed56/tl1a_surface_followup_1/result.json",
+          "group_evidence": "archived representative"
+        },
+        {
+          "candidate": "tl_fixed2_next_a53n",
+          "track": "TL1A",
+          "role": "conditional_property_backup",
+          "candidate_SHA256": "d104e4a7e38a521f5da997e1b5ed7946816684929109b63ac64c21d9a3403779",
+          "novelty": "no_conflict_with_available_local_refs",
+          "novelty_document": "evaluations/two-track-calibration-20261125/novelty/preflights/motif-epitope-tl1a-A.json",
+          "sequence_group": "TL1A_seq_056",
+          "fold_group": "TL1A_fold_016",
+          "footprint_group": "TL1A_footprint_015",
+          "archive_decision": "conditional_property_backup",
+          "archive_reason": "retained proximity to existing fold/face with open alternate-profile hard clash review",
+          "representative_path": "",
+          "group_evidence": "holdout seeds 65/66 compared with four retained representatives"
+        }
+      ],
+      "additional_group_evidence": [
+        {
+          "seed": 65,
+          "candidate": "tl_fixed2_next_a53n",
+          "comparison": "alt80_design_3_0",
+          "aligned_RMSD_A": 1.9088048717574353,
+          "reciprocal_coverage": 0.9,
+          "method": "CE",
+          "max_footprint_Jaccard": 0.95,
+          "candidate_structure": "evaluations/two-track-motif-epitope-20261125/TL1A/A/inference/seed65/tl_fixed2_next_a53n/model.pdb",
+          "candidate_structure_SHA256": "7de4bef21039f5179d9ed9b8ffb534037e901321ac2e58e9702c712f001dad5a",
+          "comparison_structure": "runs/TL1A/esmfold2-calibration-20261120/predictions/alt80_design_3_0/model.pdb",
+          "comparison_structure_SHA256": "f853ec4a960aed3177c66464b9e3f2040a7cfd0bcc683c3f10a4a541b773b895"
+        },
+        {
+          "seed": 65,
+          "candidate": "tl_fixed2_next_a53n",
+          "comparison": "alt80_R60K",
+          "aligned_RMSD_A": 1.8895939921722835,
+          "reciprocal_coverage": 0.9,
+          "method": "CE",
+          "max_footprint_Jaccard": 0.9047619047619048,
+          "candidate_structure": "evaluations/two-track-motif-epitope-20261125/TL1A/A/inference/seed65/tl_fixed2_next_a53n/model.pdb",
+          "candidate_structure_SHA256": "7de4bef21039f5179d9ed9b8ffb534037e901321ac2e58e9702c712f001dad5a",
+          "comparison_structure": "evaluations/competition-expansion-20261122/TL1A/seed46/alt80_R60K/model.pdb",
+          "comparison_structure_SHA256": "8ff099f4f5b30d82e0b541b4962985680e09dc58c78a7625b0959424f58c1483"
+        },
+        {
+          "seed": 65,
+          "candidate": "tl_fixed2_next_a53n",
+          "comparison": "tl_prospective_fixed_2",
+          "aligned_RMSD_A": 0.4712899487069112,
+          "reciprocal_coverage": 1.0,
+          "method": "ordered_CA",
+          "max_footprint_Jaccard": 0.9,
+          "candidate_structure": "evaluations/two-track-motif-epitope-20261125/TL1A/A/inference/seed65/tl_fixed2_next_a53n/model.pdb",
+          "candidate_structure_SHA256": "7de4bef21039f5179d9ed9b8ffb534037e901321ac2e58e9702c712f001dad5a",
+          "comparison_structure": "evaluations/tl1a-prospective-20261123/seed46/tl_prospective_fixed_2/model.pdb",
+          "comparison_structure_SHA256": "1dfbf6695d3fab0cc85b47ce9cf91d0d5e4d4e3caf9243e90febd492ea95afbb"
+        },
+        {
+          "seed": 65,
+          "candidate": "tl_fixed2_next_a53n",
+          "comparison": "tl1a_surface_followup_1",
+          "aligned_RMSD_A": 0.6561987585650445,
+          "reciprocal_coverage": 1.0,
+          "method": "ordered_CA",
+          "max_footprint_Jaccard": 0.9047619047619048,
+          "candidate_structure": "evaluations/two-track-motif-epitope-20261125/TL1A/A/inference/seed65/tl_fixed2_next_a53n/model.pdb",
+          "candidate_structure_SHA256": "7de4bef21039f5179d9ed9b8ffb534037e901321ac2e58e9702c712f001dad5a",
+          "comparison_structure": "evaluations/two-track-surface-followup-20261125/TL1A/refold/seed56/tl1a_surface_followup_1/model.pdb",
+          "comparison_structure_SHA256": "127ae40b0b117cccdd5fd9ff40e775766c299b217dc3cd0b464c57a293a1232b"
+        },
+        {
+          "seed": 66,
+          "candidate": "tl_fixed2_next_a53n",
+          "comparison": "alt80_design_3_0",
+          "aligned_RMSD_A": 1.8928797289144683,
+          "reciprocal_coverage": 0.9,
+          "method": "CE",
+          "max_footprint_Jaccard": 0.8181818181818182,
+          "candidate_structure": "evaluations/two-track-motif-epitope-20261125/TL1A/A/inference/seed66/tl_fixed2_next_a53n/model.pdb",
+          "candidate_structure_SHA256": "7b26636ba1a553237b8e3011b28e9737e262dd222533d47f1735a0b49daf7bf2",
+          "comparison_structure": "runs/TL1A/esmfold2-calibration-20261120/predictions/alt80_design_3_0/model.pdb",
+          "comparison_structure_SHA256": "f853ec4a960aed3177c66464b9e3f2040a7cfd0bcc683c3f10a4a541b773b895"
+        },
+        {
+          "seed": 66,
+          "candidate": "tl_fixed2_next_a53n",
+          "comparison": "alt80_R60K",
+          "aligned_RMSD_A": 1.873599530761561,
+          "reciprocal_coverage": 0.9,
+          "method": "CE",
+          "max_footprint_Jaccard": 0.8636363636363636,
+          "candidate_structure": "evaluations/two-track-motif-epitope-20261125/TL1A/A/inference/seed66/tl_fixed2_next_a53n/model.pdb",
+          "candidate_structure_SHA256": "7b26636ba1a553237b8e3011b28e9737e262dd222533d47f1735a0b49daf7bf2",
+          "comparison_structure": "evaluations/competition-expansion-20261122/TL1A/seed46/alt80_R60K/model.pdb",
+          "comparison_structure_SHA256": "8ff099f4f5b30d82e0b541b4962985680e09dc58c78a7625b0959424f58c1483"
+        },
+        {
+          "seed": 66,
+          "candidate": "tl_fixed2_next_a53n",
+          "comparison": "tl_prospective_fixed_2",
+          "aligned_RMSD_A": 0.2194723047867147,
+          "reciprocal_coverage": 1.0,
+          "method": "ordered_CA",
+          "max_footprint_Jaccard": 0.8571428571428571,
+          "candidate_structure": "evaluations/two-track-motif-epitope-20261125/TL1A/A/inference/seed66/tl_fixed2_next_a53n/model.pdb",
+          "candidate_structure_SHA256": "7b26636ba1a553237b8e3011b28e9737e262dd222533d47f1735a0b49daf7bf2",
+          "comparison_structure": "evaluations/tl1a-prospective-20261123/seed46/tl_prospective_fixed_2/model.pdb",
+          "comparison_structure_SHA256": "1dfbf6695d3fab0cc85b47ce9cf91d0d5e4d4e3caf9243e90febd492ea95afbb"
+        },
+        {
+          "seed": 66,
+          "candidate": "tl_fixed2_next_a53n",
+          "comparison": "tl1a_surface_followup_1",
+          "aligned_RMSD_A": 0.36404953860802286,
+          "reciprocal_coverage": 1.0,
+          "method": "ordered_CA",
+          "max_footprint_Jaccard": 0.8636363636363636,
+          "candidate_structure": "evaluations/two-track-motif-epitope-20261125/TL1A/A/inference/seed66/tl_fixed2_next_a53n/model.pdb",
+          "candidate_structure_SHA256": "7b26636ba1a553237b8e3011b28e9737e262dd222533d47f1735a0b49daf7bf2",
+          "comparison_structure": "evaluations/two-track-surface-followup-20261125/TL1A/refold/seed56/tl1a_surface_followup_1/model.pdb",
+          "comparison_structure_SHA256": "127ae40b0b117cccdd5fd9ff40e775766c299b217dc3cd0b464c57a293a1232b"
+        }
+      ],
+      "input_files": {
+        "evaluations/two-track-calibration-20261125/novelty/preflights/motif-epitope-tl1a-A.json": "01547513ce6e9db4ae4556f105eccbfaf8c7e5cbe1942a2492cff4a72086af93",
+        "submissions/TL1A/20261125_v08/FINAL_PREFLIGHT.json": "f9da69ee6cb35a54c87472c48479000a5688af44daeaabcf3128913fbf1fb000",
+        "submissions/TL1A/20261125_v08/NOVELTY_PREFLIGHT.tsv": "5cdd979f8885168e16e1b1c7005a165bfd8b35a1d011bee903bc293a7e045f69",
+        "submissions/TL1A/20261125_v08/SHA256SUMS": "161c9c7f82506988f5f5494c0c3fb29f19bf22bba9c4e2977ce6c15fec154004",
+        "submissions/TL1A/20261125_v08/candidate_mapping.tsv": "7b6d4d4a13aa3cdb5f42236ab969272219e3fcdd3e29026ee25800fdd5171281",
+        "submissions/TL1A/20261125_v08/sequences.csv": "41bb0520970ed7a7e2153035e05089a4f17ee48ea7e32da7f5581bf7e91ff6d7"
+      }
+    },
+    "IL7RA": {
+      "path": "submissions/IL7RA/20261125_v08",
+      "rows": 8,
+      "draft_checksums_pass": true,
+      "official_novelty": "unverified",
+      "server_validation": "not run",
+      "submitted": false,
+      "rule_duplicate_scan": {
+        "method": "longest exact contiguous segment covers >90% of earlier candidate",
+        "hits": []
+      },
+      "all_rows_families": {
+        "sequence_group": {
+          "IL7RA_seq_001": 2,
+          "IL7RA_seq_002": 2,
+          "IL7RA_seq_003": 1,
+          "IL7RA_seq_004": 1,
+          "IL7RA_seq_005": 1,
+          "IL7RA_seq_006": 1
+        },
+        "fold_group": {
+          "IL7RA_fold_001": 2,
+          "IL7RA_fold_002": 2,
+          "IL7RA_fold_003": 1,
+          "IL7RA_fold_004": 1,
+          "IL7RA_fold_005": 1,
+          "IL7RA_fold_006": 1
+        },
+        "footprint_group": {
+          "IL7RA_footprint_001": 6,
+          "IL7RA_footprint_002": 1,
+          "IL7RA_footprint_003": 1
+        }
+      },
+      "core_rows": 4,
+      "core_rows_families": {
+        "sequence_group": {
+          "IL7RA_seq_001": 2,
+          "IL7RA_seq_002": 2
+        },
+        "fold_group": {
+          "IL7RA_fold_001": 2,
+          "IL7RA_fold_002": 2
+        },
+        "footprint_group": {
+          "IL7RA_footprint_001": 4
+        }
+      },
+      "candidates": [
+        {
+          "candidate": "il7_exp_design_2_1",
+          "track": "IL7RA",
+          "role": "independent_backbone_candidate",
+          "candidate_SHA256": "824a4f8de87892be0f128d7457cca14cfd03e33ee4a97eb890af9510cbac6ccc",
+          "novelty": "no_conflict_with_available_local_refs",
+          "novelty_document": "submissions/IL7RA/20261125_v08/NOVELTY_PREFLIGHT.tsv",
+          "sequence_group": "IL7RA_seq_006",
+          "fold_group": "IL7RA_fold_006",
+          "footprint_group": "IL7RA_footprint_001",
+          "archive_decision": "low_evidence_reserve",
+          "archive_reason": "archived_directional_min_far_below_same_era_primary",
+          "representative_path": "evaluations/competition-expansion-20261122/IL7RA/fold/il7_exp_design_2_1/seed46/il7_exp_design_2_1/result.json",
+          "group_evidence": "archived representative"
+        },
+        {
+          "candidate": "il7_exp_design_0_1",
+          "track": "IL7RA",
+          "role": "independent_backbone_candidate",
+          "candidate_SHA256": "8930d6fdf6072f3e84b576f713082d5137f352e80b00d1f14596a6854affbd73",
+          "novelty": "no_conflict_with_available_local_refs",
+          "novelty_document": "submissions/IL7RA/20261125_v08/NOVELTY_PREFLIGHT.tsv",
+          "sequence_group": "IL7RA_seq_005",
+          "fold_group": "IL7RA_fold_005",
+          "footprint_group": "IL7RA_footprint_003",
+          "archive_decision": "low_evidence_reserve",
+          "archive_reason": "archived_directional_min_far_below_same_era_primary",
+          "representative_path": "evaluations/competition-expansion-20261122/IL7RA/fold/il7_exp_design_0_1/seed46/il7_exp_design_0_1/result.json",
+          "group_evidence": "archived representative"
+        },
+        {
+          "candidate": "shared_face_03",
+          "track": "IL7RA",
+          "role": "previous_primary_control",
+          "candidate_SHA256": "76e90c948ee6182e44aede914ea2a76e31e0667351e9d0f000db3b59b35c738e",
+          "novelty": "no_conflict_with_available_local_refs",
+          "novelty_document": "submissions/IL7RA/20261125_v08/NOVELTY_PREFLIGHT.tsv",
+          "sequence_group": "IL7RA_seq_004",
+          "fold_group": "IL7RA_fold_004",
+          "footprint_group": "IL7RA_footprint_002",
+          "archive_decision": "internal_control",
+          "archive_reason": "two_available_seed_pairs_with_weak_direction_confidence",
+          "representative_path": "runs/IL7RA/interface-consensus-20261122/esmfold2-complex/predictions/shared_face_03/result.json",
+          "group_evidence": "archived representative"
+        },
+        {
+          "candidate": "il7_long_design_7_1",
+          "track": "IL7RA",
+          "role": "primary",
+          "candidate_SHA256": "b8457337ee35c8ba16e45679e066fecca63d5467aa360f9e5debc0473ab2cbbb",
+          "novelty": "no_conflict_with_available_local_refs",
+          "novelty_document": "submissions/IL7RA/20261125_v08/NOVELTY_PREFLIGHT.tsv",
+          "sequence_group": "IL7RA_seq_001",
+          "fold_group": "IL7RA_fold_001",
+          "footprint_group": "IL7RA_footprint_001",
+          "archive_decision": "paired_control",
+          "archive_reason": "current_primary",
+          "representative_path": "evaluations/two-track-calibration-20261125/bridge/IL7RA/seed59/il7_long_design_7_1/result.json",
+          "group_evidence": "archived representative"
+        },
+        {
+          "candidate": "il7_long_design_3_1",
+          "track": "IL7RA",
+          "role": "conditional_backup",
+          "candidate_SHA256": "0a7888329477dd8b30a082f6de7bf1d2303f8d2e9b4001bef95df700dca1a995",
+          "novelty": "no_conflict_with_available_local_refs",
+          "novelty_document": "submissions/IL7RA/20261125_v08/NOVELTY_PREFLIGHT.tsv",
+          "sequence_group": "IL7RA_seq_003",
+          "fold_group": "IL7RA_fold_003",
+          "footprint_group": "IL7RA_footprint_001",
+          "archive_decision": "conditional_reserve",
+          "archive_reason": "earlier_score_and_pose_but_archived_seed55_interface_loss",
+          "representative_path": "evaluations/il7ra-holdout-20261125/seed54/il7_long_design_3_1/result.json",
+          "group_evidence": "archived representative"
+        },
+        {
+          "candidate": "il7ra_surface_followup_1",
+          "track": "IL7RA",
+          "role": "developability_backup",
+          "candidate_SHA256": "9ad463b66dcdaa73be8e3afb51d64cfcc4e0064d55b33f2ca3091f50833d0b25",
+          "novelty": "no_conflict_with_available_local_refs",
+          "novelty_document": "submissions/IL7RA/20261125_v08/NOVELTY_PREFLIGHT.tsv",
+          "sequence_group": "IL7RA_seq_001",
+          "fold_group": "IL7RA_fold_001",
+          "footprint_group": "IL7RA_footprint_001",
+          "archive_decision": "retain_verified_backup",
+          "archive_reason": "reusable_evidence; property_or_structure_recheck_only",
+          "representative_path": "evaluations/two-track-calibration-20261125/bridge/IL7RA/seed59/il7ra_surface_followup_1/result.json",
+          "group_evidence": "archived representative"
+        },
+        {
+          "candidate": "il7_boltz_independent_design_3_0",
+          "track": "IL7RA",
+          "role": "independent_backbone_backup",
+          "candidate_SHA256": "a5aec24871096f17d455de77f4868762b1f31aa0e0814572b2f796543308994d",
+          "novelty": "no_conflict_with_available_local_refs",
+          "novelty_document": "submissions/IL7RA/20261125_v08/NOVELTY_PREFLIGHT.tsv",
+          "sequence_group": "IL7RA_seq_002",
+          "fold_group": "IL7RA_fold_002",
+          "footprint_group": "IL7RA_footprint_001",
+          "archive_decision": "retain_verified_backup",
+          "archive_reason": "reusable_evidence; property_or_structure_recheck_only",
+          "representative_path": "evaluations/two-track-calibration-20261125/IL7RA-surface/inference/seed61/il7_boltz_independent_design_3_0/result.json",
+          "group_evidence": "archived representative"
+        },
+        {
+          "candidate": "il7_independent_surface_f847376e8d",
+          "track": "IL7RA",
+          "role": "independent_family_property_backup",
+          "candidate_SHA256": "f847376e8d9a9fc372387561941e9345b9d2c02a2e26c7b18fc534c7e9b0e6e9",
+          "novelty": "no_conflict_with_available_local_refs",
+          "novelty_document": "submissions/IL7RA/20261125_v08/NEW_CANDIDATE_NOVELTY.json",
+          "sequence_group": "IL7RA_seq_002",
+          "fold_group": "IL7RA_fold_002",
+          "footprint_group": "IL7RA_footprint_001",
+          "archive_decision": "retain_verified_backup",
+          "archive_reason": "reusable_evidence; property_or_structure_recheck_only",
+          "representative_path": "evaluations/two-track-calibration-20261125/IL7RA-surface/inference/seed61/il7_independent_surface_f847376e8d/result.json",
+          "group_evidence": "archived representative"
+        }
+      ],
+      "additional_group_evidence": [],
+      "input_files": {
+        "submissions/IL7RA/20261125_v08/FINAL_PREFLIGHT.json": "f374d76d3015fc1bcff4d032353583e5bd6da97c540a015559f7479eb105f76e",
+        "submissions/IL7RA/20261125_v08/NEW_CANDIDATE_NOVELTY.json": "903246817cdc1413997678bd0f88ad57efad569f9130b043f12a69e9646bb63c",
+        "submissions/IL7RA/20261125_v08/NOVELTY_PREFLIGHT.tsv": "f7cd3e79cab9471882a424521f2f06ae34ec1e88260052d797375ddc91c4f81e",
+        "submissions/IL7RA/20261125_v08/SHA256SUMS": "08b6177b39435842ebd0f40fd60c0241f145a5b82ab715dca9cf6aec7cd912dd",
+        "submissions/IL7RA/20261125_v08/candidate_mapping.tsv": "0d972abb851e0d00b49c61ef710bdd2b714a30cb73886e31b8fb32be2911b292",
+        "submissions/IL7RA/20261125_v08/sequences.csv": "1740764205ec81e21d00feb3373da3dc5e1a9be2730b02a533e783544f6018b9"
+      }
+    }
+  }
+}

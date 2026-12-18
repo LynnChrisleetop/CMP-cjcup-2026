@@ -1,0 +1,1119 @@
+{
+  "seed": 61,
+  "common_target_numbering": "UniProt P16871-1, Glu21–Asp239",
+  "contact_cutoff_A": 8,
+  "PAE_cutoff_A": 10,
+  "candidates": [
+    {
+      "id": "il7ra_c25_boltz_design_2_1",
+      "source_structure": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-20261125/independent/IL7RA/outputs/intermediate_designs_inverse_folded/design_2_1.cif",
+      "source_sha256": "65b0d868eb75b2d58ddf6a0e9417c07cc1d4a07ebc91c147e92a1b73e2d5ed4d",
+      "model_sha256": "a6be8abf1bb2ff8aea7493213c28a3b0adc7399aa00bac6a45a22b02fe0dfd39",
+      "pae_sha256": "bb2abf2073510e91c816a919bdb63bf1acea1ed16593446119d61b523bb1ab92",
+      "contact_pair_Jaccard": 0.7321428571428571,
+      "whole_below10": {
+        "A_to_D": 13714,
+        "D_to_A": 11552,
+        "all_pairs_per_direction": 18177
+      },
+      "contact_partitions": {
+        "retained": {
+          "A_to_D": {
+            "count": 41,
+            "under10": 41,
+            "median_A": 3.5844719409942627,
+            "p90_A": 4.551789283752441
+          },
+          "D_to_A": {
+            "count": 41,
+            "under10": 41,
+            "median_A": 3.7531466484069824,
+            "p90_A": 4.730003356933594
+          },
+          "pairs": [
+            {
+              "target_uniprot": 75,
+              "binder_position": 37,
+              "target_AA": "G",
+              "binder_AA": "E",
+              "design_Ca_A": 5.023870688698887,
+              "refold_Ca_A": 5.0407933999882815,
+              "A_to_D_PAE_A": 3.921231746673584,
+              "D_to_A_PAE_A": 4.451150894165039
+            },
+            {
+              "target_uniprot": 75,
+              "binder_position": 38,
+              "target_AA": "G",
+              "binder_AA": "Y",
+              "design_Ca_A": 4.020588542999569,
+              "refold_Ca_A": 5.031892152644188,
+              "A_to_D_PAE_A": 3.055418014526367,
+              "D_to_A_PAE_A": 3.6042985916137695
+            },
+            {
+              "target_uniprot": 75,
+              "binder_position": 39,
+              "target_AA": "G",
+              "binder_AA": "G",
+              "design_Ca_A": 5.805098121292355,
+              "refold_Ca_A": 7.312534050765693,
+              "A_to_D_PAE_A": 3.4102511405944824,
+              "D_to_A_PAE_A": 4.536021709442139
+            },
+            {
+              "target_uniprot": 76,
+              "binder_position": 37,
+              "target_AA": "A",
+              "binder_AA": "E",
+              "design_Ca_A": 7.305647731803535,
+              "refold_Ca_A": 6.645476386183873,
+              "A_to_D_PAE_A": 4.117456912994385,
+              "D_to_A_PAE_A": 3.724911689758301
+            },
+            {
+              "target_uniprot": 76,
+              "binder_position": 38,
+              "target_AA": "A",
+              "binder_AA": "Y",
+              "design_Ca_A": 4.372875885292536,
+              "refold_Ca_A": 4.328489515863017,
+              "A_to_D_PAE_A": 3.232969284057617,
+              "D_to_A_PAE_A": 2.7316372394561768
+            },
+            {
+              "target_uniprot": 76,
+              "binder_position": 39,
+              "target_AA": "A",
+              "binder_AA": "G",
+              "design_Ca_A": 6.571155364516275,
+              "refold_Ca_A": 7.06654100212942,
+              "A_to_D_PAE_A": 3.290119171142578,
+              "D_to_A_PAE_A": 3.7531466484069824
+            },
+            {
+              "target_uniprot": 77,
+              "binder_position": 7,
+              "target_AA": "L",
+              "binder_AA": "A",
+              "design_Ca_A": 7.910627438581254,
+              "refold_Ca_A": 7.522957588752697,
+              "A_to_D_PAE_A": 3.8480732440948486,
+              "D_to_A_PAE_A": 4.120908737182617
+            },
+            {
+              "target_uniprot": 77,
+              "binder_position": 38,
+              "target_AA": "L",
+              "binder_AA": "Y",
+              "design_Ca_A": 6.946960744227598,
+              "refold_Ca_A": 7.804469964189011,
+              "A_to_D_PAE_A": 3.088512659072876,
+              "D_to_A_PAE_A": 3.8182296752929688
+            },
+            {
+              "target_uniprot": 78,
+              "binder_position": 6,
+              "target_AA": "V",
+              "binder_AA": "A",
+              "design_Ca_A": 6.134292516713356,
+              "refold_Ca_A": 5.930384350914273,
+              "A_to_D_PAE_A": 4.4313530921936035,
+              "D_to_A_PAE_A": 3.500782012939453
+            },
+            {
+              "target_uniprot": 78,
+              "binder_position": 7,
+              "target_AA": "V",
+              "binder_AA": "A",
+              "design_Ca_A": 5.2937158663984105,
+              "refold_Ca_A": 4.879618146369669,
+              "A_to_D_PAE_A": 4.22352933883667,
+              "D_to_A_PAE_A": 3.9741029739379883
+            },
+            {
+              "target_uniprot": 78,
+              "binder_position": 10,
+              "target_AA": "V",
+              "binder_AA": "G",
+              "design_Ca_A": 5.046470174289142,
+              "refold_Ca_A": 6.392648371520346,
+              "A_to_D_PAE_A": 5.134546279907227,
+              "D_to_A_PAE_A": 3.650466203689575
+            },
+            {
+              "target_uniprot": 79,
+              "binder_position": 6,
+              "target_AA": "E",
+              "binder_AA": "A",
+              "design_Ca_A": 6.839140228749644,
+              "refold_Ca_A": 5.912128622604958,
+              "A_to_D_PAE_A": 4.722447395324707,
+              "D_to_A_PAE_A": 4.214833736419678
+            },
+            {
+              "target_uniprot": 79,
+              "binder_position": 7,
+              "target_AA": "E",
+              "binder_AA": "A",
+              "design_Ca_A": 7.640220901035123,
+              "refold_Ca_A": 5.998381382899523,
+              "A_to_D_PAE_A": 4.551789283752441,
+              "D_to_A_PAE_A": 4.7549872398376465
+            },
+            {
+              "target_uniprot": 79,
+              "binder_position": 9,
+              "target_AA": "E",
+              "binder_AA": "K",
+              "design_Ca_A": 7.516109971766075,
+              "refold_Ca_A": 6.617381134552359,
+              "A_to_D_PAE_A": 5.736870765686035,
+              "D_to_A_PAE_A": 4.292090892791748
+            },
+            {
+              "target_uniprot": 79,
+              "binder_position": 10,
+              "target_AA": "E",
+              "binder_AA": "G",
+              "design_Ca_A": 5.323345156998086,
+              "refold_Ca_A": 4.399510609332082,
+              "A_to_D_PAE_A": 5.202095985412598,
+              "D_to_A_PAE_A": 4.9658966064453125
+            },
+            {
+              "target_uniprot": 80,
+              "binder_position": 10,
+              "target_AA": "V",
+              "binder_AA": "G",
+              "design_Ca_A": 7.602208241024188,
+              "refold_Ca_A": 6.84412609785819,
+              "A_to_D_PAE_A": 3.937526226043701,
+              "D_to_A_PAE_A": 4.730003356933594
+            },
+            {
+              "target_uniprot": 100,
+              "binder_position": 3,
+              "target_AA": "L",
+              "binder_AA": "E",
+              "design_Ca_A": 6.997955111035788,
+              "refold_Ca_A": 7.759183709430575,
+              "A_to_D_PAE_A": 4.134734630584717,
+              "D_to_A_PAE_A": 3.7058072090148926
+            },
+            {
+              "target_uniprot": 100,
+              "binder_position": 7,
+              "target_AA": "L",
+              "binder_AA": "A",
+              "design_Ca_A": 6.6667808303739955,
+              "refold_Ca_A": 7.222620701784289,
+              "A_to_D_PAE_A": 3.533080577850342,
+              "D_to_A_PAE_A": 3.4680070877075195
+            },
+            {
+              "target_uniprot": 102,
+              "binder_position": 38,
+              "target_AA": "I",
+              "binder_AA": "Y",
+              "design_Ca_A": 7.897402214836342,
+              "refold_Ca_A": 7.6307797260936265,
+              "A_to_D_PAE_A": 2.970881223678589,
+              "D_to_A_PAE_A": 2.7457733154296875
+            },
+            {
+              "target_uniprot": 102,
+              "binder_position": 40,
+              "target_AA": "I",
+              "binder_AA": "L",
+              "design_Ca_A": 7.030410014028159,
+              "refold_Ca_A": 7.388526555077332,
+              "A_to_D_PAE_A": 3.5844719409942627,
+              "D_to_A_PAE_A": 2.7450475692749023
+            },
+            {
+              "target_uniprot": 102,
+              "binder_position": 75,
+              "target_AA": "I",
+              "binder_AA": "F",
+              "design_Ca_A": 7.744650939984107,
+              "refold_Ca_A": 7.824158503357649,
+              "A_to_D_PAE_A": 3.236793279647827,
+              "D_to_A_PAE_A": 2.2826409339904785
+            },
+            {
+              "target_uniprot": 102,
+              "binder_position": 78,
+              "target_AA": "I",
+              "binder_AA": "E",
+              "design_Ca_A": 7.110514603985453,
+              "refold_Ca_A": 7.014372996732542,
+              "A_to_D_PAE_A": 2.7886829376220703,
+              "D_to_A_PAE_A": 2.4195380210876465
+            },
+            {
+              "target_uniprot": 102,
+              "binder_position": 79,
+              "target_AA": "I",
+              "binder_AA": "L",
+              "design_Ca_A": 7.807301766711312,
+              "refold_Ca_A": 7.267614371783354,
+              "A_to_D_PAE_A": 3.6118686199188232,
+              "D_to_A_PAE_A": 2.0747179985046387
+            },
+            {
+              "target_uniprot": 103,
+              "binder_position": 38,
+              "target_AA": "G",
+              "binder_AA": "Y",
+              "design_Ca_A": 6.513560323727802,
+              "refold_Ca_A": 5.434780155892302,
+              "A_to_D_PAE_A": 3.479018211364746,
+              "D_to_A_PAE_A": 2.7603533267974854
+            },
+            {
+              "target_uniprot": 103,
+              "binder_position": 39,
+              "target_AA": "G",
+              "binder_AA": "G",
+              "design_Ca_A": 5.596048141353055,
+              "refold_Ca_A": 4.969436643914186,
+              "A_to_D_PAE_A": 3.089664936065674,
+              "D_to_A_PAE_A": 3.063586711883545
+            },
+            {
+              "target_uniprot": 103,
+              "binder_position": 40,
+              "target_AA": "G",
+              "binder_AA": "L",
+              "design_Ca_A": 4.1559621818773005,
+              "refold_Ca_A": 4.392606582362027,
+              "A_to_D_PAE_A": 3.3777618408203125,
+              "D_to_A_PAE_A": 2.900876522064209
+            },
+            {
+              "target_uniprot": 103,
+              "binder_position": 41,
+              "target_AA": "G",
+              "binder_AA": "T",
+              "design_Ca_A": 5.757107888332401,
+              "refold_Ca_A": 6.917082910424112,
+              "A_to_D_PAE_A": 4.208132266998291,
+              "D_to_A_PAE_A": 3.1642754077911377
+            },
+            {
+              "target_uniprot": 104,
+              "binder_position": 38,
+              "target_AA": "K",
+              "binder_AA": "Y",
+              "design_Ca_A": 6.710858884484625,
+              "refold_Ca_A": 5.870675909852256,
+              "A_to_D_PAE_A": 2.7596628665924072,
+              "D_to_A_PAE_A": 3.968686103820801
+            },
+            {
+              "target_uniprot": 104,
+              "binder_position": 39,
+              "target_AA": "K",
+              "binder_AA": "G",
+              "design_Ca_A": 4.683049532129743,
+              "refold_Ca_A": 4.513174825268961,
+              "A_to_D_PAE_A": 2.6128554344177246,
+              "D_to_A_PAE_A": 3.4377505779266357
+            },
+            {
+              "target_uniprot": 104,
+              "binder_position": 40,
+              "target_AA": "K",
+              "binder_AA": "L",
+              "design_Ca_A": 5.724747504226173,
+              "refold_Ca_A": 6.410677385598285,
+              "A_to_D_PAE_A": 3.1305975914001465,
+              "D_to_A_PAE_A": 4.0217719078063965
+            },
+            {
+              "target_uniprot": 105,
+              "binder_position": 38,
+              "target_AA": "S",
+              "binder_AA": "Y",
+              "design_Ca_A": 6.323646156847319,
+              "refold_Ca_A": 6.644942688700991,
+              "A_to_D_PAE_A": 2.601470947265625,
+              "D_to_A_PAE_A": 3.429619789123535
+            },
+            {
+              "target_uniprot": 105,
+              "binder_position": 39,
+              "target_AA": "S",
+              "binder_AA": "G",
+              "design_Ca_A": 5.42293204761927,
+              "refold_Ca_A": 6.626263226306027,
+              "A_to_D_PAE_A": 2.7692103385925293,
+              "D_to_A_PAE_A": 4.413710594177246
+            },
+            {
+              "target_uniprot": 120,
+              "binder_position": 39,
+              "target_AA": "K",
+              "binder_AA": "G",
+              "design_Ca_A": 7.846893864430995,
+              "refold_Ca_A": 7.668846266904979,
+              "A_to_D_PAE_A": 2.756138563156128,
+              "D_to_A_PAE_A": 4.474030494689941
+            },
+            {
+              "target_uniprot": 158,
+              "binder_position": 83,
+              "target_AA": "K",
+              "binder_AA": "K",
+              "design_Ca_A": 5.728624484321934,
+              "refold_Ca_A": 5.234965348918215,
+              "A_to_D_PAE_A": 3.8202548027038574,
+              "D_to_A_PAE_A": 4.701074123382568
+            },
+            {
+              "target_uniprot": 159,
+              "binder_position": 82,
+              "target_AA": "Y",
+              "binder_AA": "L",
+              "design_Ca_A": 6.072728717079028,
+              "refold_Ca_A": 5.973256758338538,
+              "A_to_D_PAE_A": 3.7445216178894043,
+              "D_to_A_PAE_A": 3.2188560962677
+            },
+            {
+              "target_uniprot": 159,
+              "binder_position": 83,
+              "target_AA": "Y",
+              "binder_AA": "K",
+              "design_Ca_A": 4.507692617175961,
+              "refold_Ca_A": 5.005370276860424,
+              "A_to_D_PAE_A": 3.833310604095459,
+              "D_to_A_PAE_A": 3.9871888160705566
+            },
+            {
+              "target_uniprot": 160,
+              "binder_position": 82,
+              "target_AA": "V",
+              "binder_AA": "L",
+              "design_Ca_A": 7.842772548442794,
+              "refold_Ca_A": 7.6513232248268395,
+              "A_to_D_PAE_A": 3.4057459831237793,
+              "D_to_A_PAE_A": 3.8786559104919434
+            },
+            {
+              "target_uniprot": 160,
+              "binder_position": 83,
+              "target_AA": "V",
+              "binder_AA": "K",
+              "design_Ca_A": 6.9795292060293015,
+              "refold_Ca_A": 7.371054845939953,
+              "A_to_D_PAE_A": 4.344539642333984,
+              "D_to_A_PAE_A": 5.530678749084473
+            },
+            {
+              "target_uniprot": 161,
+              "binder_position": 83,
+              "target_AA": "K",
+              "binder_AA": "K",
+              "design_Ca_A": 7.397462154774913,
+              "refold_Ca_A": 7.632719076398514,
+              "A_to_D_PAE_A": 3.7159228324890137,
+              "D_to_A_PAE_A": 5.98581075668335
+            },
+            {
+              "target_uniprot": 212,
+              "binder_position": 82,
+              "target_AA": "Y",
+              "binder_AA": "L",
+              "design_Ca_A": 5.942027738879578,
+              "refold_Ca_A": 6.79770541114181,
+              "A_to_D_PAE_A": 3.820493698120117,
+              "D_to_A_PAE_A": 3.80975341796875
+            },
+            {
+              "target_uniprot": 213,
+              "binder_position": 82,
+              "target_AA": "F",
+              "binder_AA": "L",
+              "design_Ca_A": 7.011634399980742,
+              "refold_Ca_A": 7.8068039229847495,
+              "A_to_D_PAE_A": 2.8016016483306885,
+              "D_to_A_PAE_A": 3.7432732582092285
+            }
+          ]
+        },
+        "lost": {
+          "A_to_D": {
+            "count": 11,
+            "under10": 11,
+            "median_A": 3.7676515579223633,
+            "p90_A": 5.1723432540893555
+          },
+          "D_to_A": {
+            "count": 11,
+            "under10": 11,
+            "median_A": 4.064518451690674,
+            "p90_A": 4.751688003540039
+          },
+          "pairs": [
+            {
+              "target_uniprot": 74,
+              "binder_position": 37,
+              "target_AA": "C",
+              "binder_AA": "E",
+              "design_Ca_A": 7.489056540780042,
+              "refold_Ca_A": 8.05206389398786,
+              "A_to_D_PAE_A": 3.4047884941101074,
+              "D_to_A_PAE_A": 4.509696960449219
+            },
+            {
+              "target_uniprot": 74,
+              "binder_position": 38,
+              "target_AA": "C",
+              "binder_AA": "Y",
+              "design_Ca_A": 7.678395879715017,
+              "refold_Ca_A": 8.683117144444473,
+              "A_to_D_PAE_A": 2.993675947189331,
+              "D_to_A_PAE_A": 4.064518451690674
+            },
+            {
+              "target_uniprot": 75,
+              "binder_position": 36,
+              "target_AA": "G",
+              "binder_AA": "E",
+              "design_Ca_A": 7.743105754754923,
+              "refold_Ca_A": 8.113240959378034,
+              "A_to_D_PAE_A": 4.460877418518066,
+              "D_to_A_PAE_A": 4.498498916625977
+            },
+            {
+              "target_uniprot": 76,
+              "binder_position": 40,
+              "target_AA": "A",
+              "binder_AA": "L",
+              "design_Ca_A": 7.883071142648723,
+              "refold_Ca_A": 8.718565759891245,
+              "A_to_D_PAE_A": 3.5921971797943115,
+              "D_to_A_PAE_A": 3.656266450881958
+            },
+            {
+              "target_uniprot": 78,
+              "binder_position": 9,
+              "target_AA": "V",
+              "binder_AA": "K",
+              "design_Ca_A": 7.742271869257119,
+              "refold_Ca_A": 8.447780941771438,
+              "A_to_D_PAE_A": 5.455928325653076,
+              "D_to_A_PAE_A": 3.78275203704834
+            },
+            {
+              "target_uniprot": 78,
+              "binder_position": 11,
+              "target_AA": "V",
+              "binder_AA": "V",
+              "design_Ca_A": 7.707049398913428,
+              "refold_Ca_A": 9.000433900446863,
+              "A_to_D_PAE_A": 5.1723432540893555,
+              "D_to_A_PAE_A": 3.926670551300049
+            },
+            {
+              "target_uniprot": 81,
+              "binder_position": 37,
+              "target_AA": "K",
+              "binder_AA": "E",
+              "design_Ca_A": 7.376389458344322,
+              "refold_Ca_A": 8.246753385917525,
+              "A_to_D_PAE_A": 3.7676515579223633,
+              "D_to_A_PAE_A": 4.751688003540039
+            },
+            {
+              "target_uniprot": 103,
+              "binder_position": 44,
+              "target_AA": "G",
+              "binder_AA": "E",
+              "design_Ca_A": 7.455768063130164,
+              "refold_Ca_A": 8.445296598072206,
+              "A_to_D_PAE_A": 4.182712554931641,
+              "D_to_A_PAE_A": 3.2356314659118652
+            },
+            {
+              "target_uniprot": 104,
+              "binder_position": 41,
+              "target_AA": "K",
+              "binder_AA": "T",
+              "design_Ca_A": 6.856983152519491,
+              "refold_Ca_A": 8.416099488465807,
+              "A_to_D_PAE_A": 3.3967485427856445,
+              "D_to_A_PAE_A": 3.6926212310791016
+            },
+            {
+              "target_uniprot": 106,
+              "binder_position": 39,
+              "target_AA": "N",
+              "binder_AA": "G",
+              "design_Ca_A": 7.5592902374961986,
+              "refold_Ca_A": 8.248129079977433,
+              "A_to_D_PAE_A": 2.526432514190674,
+              "D_to_A_PAE_A": 4.844305038452148
+            },
+            {
+              "target_uniprot": 212,
+              "binder_position": 81,
+              "target_AA": "Y",
+              "binder_AA": "K",
+              "design_Ca_A": 7.3355928908564305,
+              "refold_Ca_A": 8.060992627765044,
+              "A_to_D_PAE_A": 4.481620788574219,
+              "D_to_A_PAE_A": 4.22407865524292
+            }
+          ]
+        },
+        "gained": {
+          "A_to_D": {
+            "count": 4,
+            "under10": 4,
+            "median_A": 4.348852634429932,
+            "p90_A": 5.399249172210693
+          },
+          "D_to_A": {
+            "count": 4,
+            "under10": 4,
+            "median_A": 4.005139350891113,
+            "p90_A": 4.573550367355347
+          },
+          "pairs": [
+            {
+              "target_uniprot": 78,
+              "binder_position": 3,
+              "target_AA": "V",
+              "binder_AA": "E",
+              "design_Ca_A": 8.737557217182855,
+              "refold_Ca_A": 7.466495850685223,
+              "A_to_D_PAE_A": 5.272852420806885,
+              "D_to_A_PAE_A": 3.7678236961364746
+            },
+            {
+              "target_uniprot": 79,
+              "binder_position": 11,
+              "target_AA": "E",
+              "binder_AA": "V",
+              "design_Ca_A": 8.933076775293294,
+              "refold_Ca_A": 7.989100309826705,
+              "A_to_D_PAE_A": 5.453419208526611,
+              "D_to_A_PAE_A": 4.715448379516602
+            },
+            {
+              "target_uniprot": 101,
+              "binder_position": 79,
+              "target_AA": "L",
+              "binder_AA": "L",
+              "design_Ca_A": 8.06959590118359,
+              "refold_Ca_A": 7.5602701152825045,
+              "A_to_D_PAE_A": 3.4248528480529785,
+              "D_to_A_PAE_A": 2.5519235134124756
+            },
+            {
+              "target_uniprot": 158,
+              "binder_position": 82,
+              "target_AA": "K",
+              "binder_AA": "L",
+              "design_Ca_A": 8.742615760343671,
+              "refold_Ca_A": 7.9896266182379065,
+              "A_to_D_PAE_A": 3.388004779815674,
+              "D_to_A_PAE_A": 4.242455005645752
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "il7ra_c25_boltz_design_3_1",
+      "source_structure": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-20261125/independent/IL7RA/outputs/intermediate_designs_inverse_folded/design_3_1.cif",
+      "source_sha256": "aef9af2701f2457af8adfd6130727860a1ba4d785360ed19199ec1d10566b370",
+      "model_sha256": "b7515d3f4f4df9710c268bea3124eb972b9884a2de7f6997ea1478d948cde875",
+      "pae_sha256": "11a877fec13fb602560eaf470678eb32c560cbe03bc61e87b471b157a54f5bbb",
+      "contact_pair_Jaccard": 0.7,
+      "whole_below10": {
+        "A_to_D": 13540,
+        "D_to_A": 11519,
+        "all_pairs_per_direction": 17520
+      },
+      "contact_partitions": {
+        "retained": {
+          "A_to_D": {
+            "count": 28,
+            "under10": 28,
+            "median_A": 3.660233736038208,
+            "p90_A": 4.533472061157227
+          },
+          "D_to_A": {
+            "count": 28,
+            "under10": 28,
+            "median_A": 3.759612202644348,
+            "p90_A": 4.983444547653199
+          },
+          "pairs": [
+            {
+              "target_uniprot": 77,
+              "binder_position": 62,
+              "target_AA": "L",
+              "binder_AA": "P",
+              "design_Ca_A": 6.725804891669592,
+              "refold_Ca_A": 7.3111188451160105,
+              "A_to_D_PAE_A": 3.638583183288574,
+              "D_to_A_PAE_A": 4.399158954620361
+            },
+            {
+              "target_uniprot": 77,
+              "binder_position": 63,
+              "target_AA": "L",
+              "binder_AA": "L",
+              "design_Ca_A": 7.924988940534071,
+              "refold_Ca_A": 7.638664783565922,
+              "A_to_D_PAE_A": 3.6592254638671875,
+              "D_to_A_PAE_A": 3.7415382862091064
+            },
+            {
+              "target_uniprot": 78,
+              "binder_position": 62,
+              "target_AA": "V",
+              "binder_AA": "P",
+              "design_Ca_A": 5.035477818422481,
+              "refold_Ca_A": 7.101147139414638,
+              "A_to_D_PAE_A": 3.831627607345581,
+              "D_to_A_PAE_A": 4.400763511657715
+            },
+            {
+              "target_uniprot": 78,
+              "binder_position": 63,
+              "target_AA": "V",
+              "binder_AA": "L",
+              "design_Ca_A": 5.382314634088465,
+              "refold_Ca_A": 6.505462318560618,
+              "A_to_D_PAE_A": 3.573986530303955,
+              "D_to_A_PAE_A": 3.8347325325012207
+            },
+            {
+              "target_uniprot": 78,
+              "binder_position": 64,
+              "target_AA": "V",
+              "binder_AA": "P",
+              "design_Ca_A": 6.984018698383336,
+              "refold_Ca_A": 7.532690870960873,
+              "A_to_D_PAE_A": 4.439943313598633,
+              "D_to_A_PAE_A": 4.642234802246094
+            },
+            {
+              "target_uniprot": 78,
+              "binder_position": 65,
+              "target_AA": "V",
+              "binder_AA": "E",
+              "design_Ca_A": 6.63638153712267,
+              "refold_Ca_A": 6.233123790805257,
+              "A_to_D_PAE_A": 4.579115390777588,
+              "D_to_A_PAE_A": 3.68196964263916
+            },
+            {
+              "target_uniprot": 78,
+              "binder_position": 68,
+              "target_AA": "V",
+              "binder_AA": "A",
+              "design_Ca_A": 6.617493446571104,
+              "refold_Ca_A": 6.112382564705031,
+              "A_to_D_PAE_A": 3.219484806060791,
+              "D_to_A_PAE_A": 3.411607503890991
+            },
+            {
+              "target_uniprot": 79,
+              "binder_position": 62,
+              "target_AA": "E",
+              "binder_AA": "P",
+              "design_Ca_A": 5.677546525285009,
+              "refold_Ca_A": 5.800373034461732,
+              "A_to_D_PAE_A": 3.640333652496338,
+              "D_to_A_PAE_A": 5.326389312744141
+            },
+            {
+              "target_uniprot": 79,
+              "binder_position": 63,
+              "target_AA": "E",
+              "binder_AA": "L",
+              "design_Ca_A": 6.84924378529598,
+              "refold_Ca_A": 6.2629361009041284,
+              "A_to_D_PAE_A": 3.827446937561035,
+              "D_to_A_PAE_A": 4.738173961639404
+            },
+            {
+              "target_uniprot": 79,
+              "binder_position": 64,
+              "target_AA": "E",
+              "binder_AA": "P",
+              "design_Ca_A": 7.034832947271836,
+              "refold_Ca_A": 6.273982488651606,
+              "A_to_D_PAE_A": 4.841976165771484,
+              "D_to_A_PAE_A": 5.34478235244751
+            },
+            {
+              "target_uniprot": 79,
+              "binder_position": 65,
+              "target_AA": "E",
+              "binder_AA": "E",
+              "design_Ca_A": 6.674248927628181,
+              "refold_Ca_A": 5.706503817270497,
+              "A_to_D_PAE_A": 4.531274795532227,
+              "D_to_A_PAE_A": 4.511391639709473
+            },
+            {
+              "target_uniprot": 80,
+              "binder_position": 62,
+              "target_AA": "V",
+              "binder_AA": "P",
+              "design_Ca_A": 5.761689543096449,
+              "refold_Ca_A": 5.497855634032011,
+              "A_to_D_PAE_A": 3.446845054626465,
+              "D_to_A_PAE_A": 4.83646821975708
+            },
+            {
+              "target_uniprot": 81,
+              "binder_position": 61,
+              "target_AA": "K",
+              "binder_AA": "W",
+              "design_Ca_A": 6.634888149254268,
+              "refold_Ca_A": 6.579422471226973,
+              "A_to_D_PAE_A": 3.689702033996582,
+              "D_to_A_PAE_A": 3.77768611907959
+            },
+            {
+              "target_uniprot": 81,
+              "binder_position": 62,
+              "target_AA": "K",
+              "binder_AA": "P",
+              "design_Ca_A": 5.351734501358535,
+              "refold_Ca_A": 5.095996963028562,
+              "A_to_D_PAE_A": 3.6612420082092285,
+              "D_to_A_PAE_A": 4.1194658279418945
+            },
+            {
+              "target_uniprot": 100,
+              "binder_position": 68,
+              "target_AA": "L",
+              "binder_AA": "A",
+              "design_Ca_A": 6.517268305741493,
+              "refold_Ca_A": 6.983069835132283,
+              "A_to_D_PAE_A": 3.262157917022705,
+              "D_to_A_PAE_A": 2.5598843097686768
+            },
+            {
+              "target_uniprot": 100,
+              "binder_position": 72,
+              "target_AA": "L",
+              "binder_AA": "K",
+              "design_Ca_A": 6.418505431687113,
+              "refold_Ca_A": 6.51518738427404,
+              "A_to_D_PAE_A": 3.2297825813293457,
+              "D_to_A_PAE_A": 2.749539852142334
+            },
+            {
+              "target_uniprot": 101,
+              "binder_position": 72,
+              "target_AA": "L",
+              "binder_AA": "K",
+              "design_Ca_A": 6.9818809817326155,
+              "refold_Ca_A": 7.539000173867559,
+              "A_to_D_PAE_A": 3.0783355236053467,
+              "D_to_A_PAE_A": 2.573124647140503
+            },
+            {
+              "target_uniprot": 102,
+              "binder_position": 49,
+              "target_AA": "I",
+              "binder_AA": "L",
+              "design_Ca_A": 7.903895473743747,
+              "refold_Ca_A": 7.359188005614118,
+              "A_to_D_PAE_A": 2.9018311500549316,
+              "D_to_A_PAE_A": 2.9816887378692627
+            },
+            {
+              "target_uniprot": 102,
+              "binder_position": 50,
+              "target_AA": "I",
+              "binder_AA": "E",
+              "design_Ca_A": 6.100552497861071,
+              "refold_Ca_A": 5.84821243833842,
+              "A_to_D_PAE_A": 3.505711555480957,
+              "D_to_A_PAE_A": 2.251126289367676
+            },
+            {
+              "target_uniprot": 102,
+              "binder_position": 53,
+              "target_AA": "I",
+              "binder_AA": "V",
+              "design_Ca_A": 7.08998760269738,
+              "refold_Ca_A": 7.403581824786144,
+              "A_to_D_PAE_A": 2.9562618732452393,
+              "D_to_A_PAE_A": 2.325911283493042
+            },
+            {
+              "target_uniprot": 102,
+              "binder_position": 72,
+              "target_AA": "I",
+              "binder_AA": "K",
+              "design_Ca_A": 7.418195091381707,
+              "refold_Ca_A": 7.599769220653496,
+              "A_to_D_PAE_A": 4.054560661315918,
+              "D_to_A_PAE_A": 2.4129767417907715
+            },
+            {
+              "target_uniprot": 102,
+              "binder_position": 75,
+              "target_AA": "I",
+              "binder_AA": "N",
+              "design_Ca_A": 7.32836071917838,
+              "refold_Ca_A": 7.284973080531539,
+              "A_to_D_PAE_A": 3.328890800476074,
+              "D_to_A_PAE_A": 1.9542739391326904
+            },
+            {
+              "target_uniprot": 103,
+              "binder_position": 50,
+              "target_AA": "G",
+              "binder_AA": "E",
+              "design_Ca_A": 5.517350296776844,
+              "refold_Ca_A": 4.650145344998225,
+              "A_to_D_PAE_A": 3.7984447479248047,
+              "D_to_A_PAE_A": 2.523939609527588
+            },
+            {
+              "target_uniprot": 103,
+              "binder_position": 53,
+              "target_AA": "G",
+              "binder_AA": "V",
+              "design_Ca_A": 7.270457511346371,
+              "refold_Ca_A": 7.120467966206298,
+              "A_to_D_PAE_A": 2.884005069732666,
+              "D_to_A_PAE_A": 2.7893781661987305
+            },
+            {
+              "target_uniprot": 103,
+              "binder_position": 54,
+              "target_AA": "G",
+              "binder_AA": "E",
+              "design_Ca_A": 7.557201246278273,
+              "refold_Ca_A": 7.5782240955133195,
+              "A_to_D_PAE_A": 4.284578800201416,
+              "D_to_A_PAE_A": 3.078641414642334
+            },
+            {
+              "target_uniprot": 158,
+              "binder_position": 76,
+              "target_AA": "K",
+              "binder_AA": "L",
+              "design_Ca_A": 7.472959428538929,
+              "refold_Ca_A": 7.579986840216957,
+              "A_to_D_PAE_A": 4.224485874176025,
+              "D_to_A_PAE_A": 4.5596208572387695
+            },
+            {
+              "target_uniprot": 159,
+              "binder_position": 76,
+              "target_AA": "Y",
+              "binder_AA": "L",
+              "design_Ca_A": 6.207653470484076,
+              "refold_Ca_A": 7.500887573568386,
+              "A_to_D_PAE_A": 4.148593902587891,
+              "D_to_A_PAE_A": 4.467775821685791
+            },
+            {
+              "target_uniprot": 212,
+              "binder_position": 79,
+              "target_AA": "Y",
+              "binder_AA": "G",
+              "design_Ca_A": 5.2458953851421555,
+              "refold_Ca_A": 6.456254434754446,
+              "A_to_D_PAE_A": 4.538599014282227,
+              "D_to_A_PAE_A": 5.541160583496094
+            }
+          ]
+        },
+        "lost": {
+          "A_to_D": {
+            "count": 6,
+            "under10": 6,
+            "median_A": 4.181055903434753,
+            "p90_A": 5.767329454421997
+          },
+          "D_to_A": {
+            "count": 6,
+            "under10": 6,
+            "median_A": 5.8071112632751465,
+            "p90_A": 7.346914768218994
+          },
+          "pairs": [
+            {
+              "target_uniprot": 78,
+              "binder_position": 61,
+              "target_AA": "V",
+              "binder_AA": "W",
+              "design_Ca_A": 7.7565244344009425,
+              "refold_Ca_A": 9.870577328539405,
+              "A_to_D_PAE_A": 4.462103366851807,
+              "D_to_A_PAE_A": 4.8589701652526855
+            },
+            {
+              "target_uniprot": 100,
+              "binder_position": 71,
+              "target_AA": "L",
+              "binder_AA": "L",
+              "design_Ca_A": 7.7809653083685815,
+              "refold_Ca_A": 8.141099603934881,
+              "A_to_D_PAE_A": 2.7495627403259277,
+              "D_to_A_PAE_A": 2.7738327980041504
+            },
+            {
+              "target_uniprot": 102,
+              "binder_position": 71,
+              "target_AA": "I",
+              "binder_AA": "L",
+              "design_Ca_A": 7.637341986107484,
+              "refold_Ca_A": 8.111746256326482,
+              "A_to_D_PAE_A": 2.8498034477233887,
+              "D_to_A_PAE_A": 2.391726493835449
+            },
+            {
+              "target_uniprot": 211,
+              "binder_position": 79,
+              "target_AA": "H",
+              "binder_AA": "G",
+              "design_Ca_A": 7.494489532220671,
+              "refold_Ca_A": 8.823468562368198,
+              "A_to_D_PAE_A": 5.495763301849365,
+              "D_to_A_PAE_A": 7.216790199279785
+            },
+            {
+              "target_uniprot": 212,
+              "binder_position": 80,
+              "target_AA": "Y",
+              "binder_AA": "E",
+              "design_Ca_A": 7.5561711758614205,
+              "refold_Ca_A": 8.93725426200291,
+              "A_to_D_PAE_A": 6.038895606994629,
+              "D_to_A_PAE_A": 7.477039337158203
+            },
+            {
+              "target_uniprot": 213,
+              "binder_position": 79,
+              "target_AA": "F",
+              "binder_AA": "G",
+              "design_Ca_A": 7.909447079774391,
+              "refold_Ca_A": 8.559575902593505,
+              "A_to_D_PAE_A": 3.9000084400177,
+              "D_to_A_PAE_A": 6.755252361297607
+            }
+          ]
+        },
+        "gained": {
+          "A_to_D": {
+            "count": 6,
+            "under10": 6,
+            "median_A": 3.928616762161255,
+            "p90_A": 4.445470094680786
+          },
+          "D_to_A": {
+            "count": 6,
+            "under10": 6,
+            "median_A": 3.38520884513855,
+            "p90_A": 4.801197528839111
+          },
+          "pairs": [
+            {
+              "target_uniprot": 75,
+              "binder_position": 57,
+              "target_AA": "G",
+              "binder_AA": "E",
+              "design_Ca_A": 8.359051307143258,
+              "refold_Ca_A": 7.854454864965319,
+              "A_to_D_PAE_A": 4.037341117858887,
+              "D_to_A_PAE_A": 3.7453789710998535
+            },
+            {
+              "target_uniprot": 75,
+              "binder_position": 62,
+              "target_AA": "G",
+              "binder_AA": "P",
+              "design_Ca_A": 8.184728609129657,
+              "refold_Ca_A": 7.589056281869973,
+              "A_to_D_PAE_A": 4.169588088989258,
+              "D_to_A_PAE_A": 4.800777435302734
+            },
+            {
+              "target_uniprot": 76,
+              "binder_position": 53,
+              "target_AA": "A",
+              "binder_AA": "V",
+              "design_Ca_A": 8.48995363807893,
+              "refold_Ca_A": 7.4835647750730585,
+              "A_to_D_PAE_A": 3.0115509033203125,
+              "D_to_A_PAE_A": 2.577669620513916
+            },
+            {
+              "target_uniprot": 80,
+              "binder_position": 63,
+              "target_AA": "V",
+              "binder_AA": "L",
+              "design_Ca_A": 8.602020110447809,
+              "refold_Ca_A": 7.883238805457974,
+              "A_to_D_PAE_A": 3.4798030853271484,
+              "D_to_A_PAE_A": 4.801617622375488
+            },
+            {
+              "target_uniprot": 103,
+              "binder_position": 49,
+              "target_AA": "G",
+              "binder_AA": "L",
+              "design_Ca_A": 8.781815019607778,
+              "refold_Ca_A": 7.8795086916847685,
+              "A_to_D_PAE_A": 3.819892406463623,
+              "D_to_A_PAE_A": 2.9567923545837402
+            },
+            {
+              "target_uniprot": 103,
+              "binder_position": 51,
+              "target_AA": "G",
+              "binder_AA": "E",
+              "design_Ca_A": 8.310864468328296,
+              "refold_Ca_A": 7.6935739994061665,
+              "A_to_D_PAE_A": 4.7213521003723145,
+              "D_to_A_PAE_A": 3.025038719177246
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "archived_7_1": {
+    "candidate": "il7_long_design_7_1",
+    "predicted_contacts": {
+      "A_to_D": {
+        "n": 53,
+        "support_below_10": 53,
+        "median_A": 1.2506647109985352,
+        "p90_A": 1.9147886037826538
+      },
+      "D_to_A": {
+        "n": 53,
+        "support_below_10": 53,
+        "median_A": 1.2938235998153687,
+        "p90_A": 2.367142677307129
+      }
+    },
+    "whole_support": {
+      "A_to_D": 16682,
+      "D_to_A": 17366,
+      "total_per_direction": 20367
+    },
+    "model_sha256": "73566c6648a2cb23513675ab69c9f15d8f56f693943de0ffb474b2a362534a5b",
+    "pae_sha256": "16e73ae26915b93e6f8e99af9ec5683356ddb9c26a53fd1c54b1fbd2bc7bd638"
+  },
+  "archived_paired_metrics_source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-20261125/independent/IL7RA/complex-observations.json"
+}

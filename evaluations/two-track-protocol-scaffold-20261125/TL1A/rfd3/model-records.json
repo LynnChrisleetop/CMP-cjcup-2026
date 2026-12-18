@@ -1,0 +1,150 @@
+[
+  {
+    "id": "tl_prospective_fixed_2",
+    "seed": 69,
+    "profile": "history",
+    "scores": {
+      "A_to_D": 0.5181808678266498,
+      "D_to_A": 0.6277179977603445,
+      "AD_min": 0.5181808678266498,
+      "B_to_D": 0.3971376961006631,
+      "D_to_B": 0.5173101604871417,
+      "BD_min": 0.3971376961006631,
+      "C_to_D": 0.34329588311542913,
+      "D_to_C": 0.3941382226351156,
+      "CD_min": 0.34329588311542913,
+      "best_pair_min": 0.5181808678266498,
+      "worst_pair_min": 0.34329588311542913,
+      "merged_min": 0.5181808678266498
+    },
+    "contact_PAE": {
+      "A_to_D": {
+        "contact_pairs": 52,
+        "below10_on_contacts": 52,
+        "below10_all_pairs": 9059,
+        "all_pairs": 14400,
+        "contact_PAE_median_A": 1.7534128427505493,
+        "contact_PAE_P90_A": 2.3520667552948
+      },
+      "D_to_A": {
+        "contact_pairs": 52,
+        "below10_on_contacts": 52,
+        "below10_all_pairs": 10488,
+        "all_pairs": 14400,
+        "contact_PAE_median_A": 2.4395995140075684,
+        "contact_PAE_P90_A": 3.4683890342712402
+      },
+      "B_to_D": {
+        "contact_pairs": 1,
+        "below10_on_contacts": 1,
+        "below10_all_pairs": 8795,
+        "all_pairs": 14400,
+        "contact_PAE_median_A": 2.510528564453125,
+        "contact_PAE_P90_A": 2.510528564453125
+      },
+      "D_to_B": {
+        "contact_pairs": 1,
+        "below10_on_contacts": 1,
+        "below10_all_pairs": 10010,
+        "all_pairs": 14400,
+        "contact_PAE_median_A": 3.6630892753601074,
+        "contact_PAE_P90_A": 3.6630892753601074
+      },
+      "C_to_D": {
+        "contact_pairs": 0,
+        "below10_on_contacts": 0,
+        "below10_all_pairs": 8305,
+        "all_pairs": 14400,
+        "contact_PAE_median_A": null,
+        "contact_PAE_P90_A": null
+      },
+      "D_to_C": {
+        "contact_pairs": 0,
+        "below10_on_contacts": 0,
+        "below10_all_pairs": 8007,
+        "all_pairs": 14400,
+        "contact_PAE_median_A": null,
+        "contact_PAE_P90_A": null
+      }
+    },
+    "hydrophobic_SASA_pct": 22.13755635580386,
+    "hard_overlaps": 0,
+    "source": "two-track-protocol-scaffold-20261125/TL1A/rfd3/inference/seed69/tl_prospective_fixed_2",
+    "raw_confidence_sha256": "cbd34a73896b0c2c858a9916e04bd5236978aabbacfa05c56acc3907933a2f90",
+    "model_sha256": "30abd51cdd8daa247a3b3569be84be56c8fb98031bf6f5d20878a3dab42b26f2"
+  },
+  {
+    "id": "tl_dualmotif69_2_1",
+    "seed": 69,
+    "profile": "history",
+    "scores": {
+      "A_to_D": 0.13448238674166413,
+      "D_to_A": 0.07700356081002264,
+      "AD_min": 0.07700356081002264,
+      "B_to_D": 0.17291193915861597,
+      "D_to_B": 0.32651480214340206,
+      "BD_min": 0.17291193915861597,
+      "C_to_D": 0.1746197806078052,
+      "D_to_C": 0.22157191914712426,
+      "CD_min": 0.1746197806078052,
+      "best_pair_min": 0.1746197806078052,
+      "worst_pair_min": 0.07700356081002264,
+      "merged_min": 0.1746197806078052
+    },
+    "contact_PAE": {
+      "A_to_D": {
+        "contact_pairs": 0,
+        "below10_on_contacts": 0,
+        "below10_all_pairs": 4685,
+        "all_pairs": 14400,
+        "contact_PAE_median_A": null,
+        "contact_PAE_P90_A": null
+      },
+      "D_to_A": {
+        "contact_pairs": 0,
+        "below10_on_contacts": 0,
+        "below10_all_pairs": 1159,
+        "all_pairs": 14400,
+        "contact_PAE_median_A": null,
+        "contact_PAE_P90_A": null
+      },
+      "B_to_D": {
+        "contact_pairs": 54,
+        "below10_on_contacts": 54,
+        "below10_all_pairs": 6588,
+        "all_pairs": 14400,
+        "contact_PAE_median_A": 4.506575584411621,
+        "contact_PAE_P90_A": 5.501430034637451
+      },
+      "D_to_B": {
+        "contact_pairs": 54,
+        "below10_on_contacts": 54,
+        "below10_all_pairs": 7126,
+        "all_pairs": 14400,
+        "contact_PAE_median_A": 5.45684814453125,
+        "contact_PAE_P90_A": 7.406754016876221
+      },
+      "C_to_D": {
+        "contact_pairs": 8,
+        "below10_on_contacts": 1,
+        "below10_all_pairs": 6209,
+        "all_pairs": 14400,
+        "contact_PAE_median_A": 16.104604721069336,
+        "contact_PAE_P90_A": 16.968563079833984
+      },
+      "D_to_C": {
+        "contact_pairs": 8,
+        "below10_on_contacts": 1,
+        "below10_all_pairs": 4717,
+        "all_pairs": 14400,
+        "contact_PAE_median_A": 19.58627700805664,
+        "contact_PAE_P90_A": 20.54600715637207
+      }
+    },
+    "hydrophobic_SASA_pct": 23.34774803852738,
+    "hard_overlaps": 0,
+    "source": "two-track-protocol-scaffold-20261125/TL1A/rfd3/inference/seed69/tl_dualmotif69_2_1",
+    "raw_confidence_sha256": "7bf5170ccabb57abe929fe359938f6aa4374dd0db7bd64feb30b1d631722f08d",
+    "model_sha256": "c17f9b91433964f67aef54ffb32bdcb15ee6b5774cc6df1d4f683993952cdd6a"
+  }
+]

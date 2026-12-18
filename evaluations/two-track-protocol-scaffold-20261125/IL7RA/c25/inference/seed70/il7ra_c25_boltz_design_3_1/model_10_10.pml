@@ -1,0 +1,8 @@
+# Chn1 Chn2  PAE Dist  Type   ipSAE    ipSAE_d0chn ipSAE_d0dom  ipTM_af  ipTM_d0chn     pDockQ     pDockQ2    LIS      n0res  n0chn  n0dom   d0res   d0chn   d0dom  nres1   nres2   dist1   dist2  Model
+# A    D     10   10   asym  0.449126    0.756284    0.736027    -1.000    0.756284      0.0183     0.0073     0.5095      80    299    265    3.19    6.35    6.01    185      80      25      27   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-protocol-scaffold-20261125/IL7RA/c25/inference/seed70/il7ra_c25_boltz_design_3_1/model
+alias color_A_D, color gray80, all; color magenta, chain  A and resi 18-121+123-151+158-209; color orange, chain  D and resi 1-80
+
+# D    A     10   10   asym  0.483245    0.577099    0.558521    -1.000    0.519772      0.0183     0.0073     0.4200     189    299    272    5.12    6.35    6.08     79     193      27      25   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-protocol-scaffold-20261125/IL7RA/c25/inference/seed70/il7ra_c25_boltz_design_3_1/model
+# A    D     10   10   max   0.483245    0.756284    0.736027    -1.000    0.756284      0.0183     0.0073     0.4647     189    299    265    5.12    6.35    6.01    193      80      25      27   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-protocol-scaffold-20261125/IL7RA/c25/inference/seed70/il7ra_c25_boltz_design_3_1/model
+alias color_D_A, color gray80, all; color orange, chain  D and resi 2-80; color magenta, chain  A and resi 15-155+157-177+179-209
+

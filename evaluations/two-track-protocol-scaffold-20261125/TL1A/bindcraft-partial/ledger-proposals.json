@@ -1,0 +1,247 @@
+[
+  {
+    "id": "tl_bc69_6901_logits_diagnostic",
+    "parent": "tl_prospective_fixed_2",
+    "backbone": "tl_bc69_6901_logits_diagnostic",
+    "sequence": "VNAEVEGEVKSIVMPIFEEMKSEPNKTRWERRTKMYDILDEYEGNPNYDEIYRRVMRVERAIWHMRTPNGPPVTEEWIMM",
+    "sequence_sha256": "9dfc28cb9f9fe49ca8cdf0392fafa576d5e50b729375dc46cdf36f4ae9458f9d",
+    "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-protocol-scaffold-20261125/TL1A/bindcraft-partial/normalized/tl_bc69_6901_logits_diagnostic.pdb",
+    "binder_chain": "D",
+    "own_design": true,
+    "raw_source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-protocol-scaffold-20261125/TL1A/bindcraft/raw/tl_bc69_6901.design_logits.partial.pdb",
+    "stage": "incomplete_native_bindcraft_logits_intermediate",
+    "role": "diagnostic_only_no_nomination_no_holdout",
+    "raw_source_sha256": "0b042def8ec7f22d2e6197ac567168843a321c10e769306c44c95e7501228cbe",
+    "exported_discrete_sequence_basis": "The 80 canonical PDB residue names resolve the coordinate export atom types; underlying optimization was soft logits, was not hard one-hot final.",
+    "source_model": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-protocol-scaffold-20261125/TL1A/bindcraft-partial/normalized/tl_bc69_6901_logits_diagnostic.pdb",
+    "target_output_to_canonical": {
+      "A": "A",
+      "B": "B",
+      "C": "C"
+    },
+    "geometry": {
+      "target_core_RMSD_A": 1.3410821179556895,
+      "raw_native_geometry": {
+        "contact_scope": "heavy",
+        "contacts_4p5A": {
+          "A": {
+            "contacted_target_residues": [
+              30,
+              31,
+              32,
+              34,
+              49,
+              50,
+              51,
+              52,
+              167,
+              168,
+              169,
+              170
+            ],
+            "pair_count": 20,
+            "detected_hotspots": [
+              51,
+              168,
+              170
+            ]
+          },
+          "B": {
+            "contacted_target_residues": [],
+            "pair_count": 0,
+            "detected_hotspots": []
+          },
+          "C": {
+            "contacted_target_residues": [
+              115,
+              116,
+              117,
+              118,
+              121
+            ],
+            "pair_count": 9,
+            "detected_hotspots": [
+              117
+            ]
+          }
+        },
+        "hard_clashes_lt_1p5A": 0,
+        "max_peptide_CN_A": 1.4908294677734375
+      },
+      "normalized_native_geometry": {
+        "contact_scope": "heavy",
+        "contacts_4p5A": {
+          "A": {
+            "contacted_target_residues": [
+              31,
+              32,
+              34,
+              49,
+              50,
+              51,
+              52,
+              53,
+              168,
+              169,
+              170
+            ],
+            "pair_count": 17,
+            "detected_hotspots": [
+              51,
+              168,
+              170
+            ]
+          },
+          "B": {
+            "contacted_target_residues": [],
+            "pair_count": 0,
+            "detected_hotspots": []
+          },
+          "C": {
+            "contacted_target_residues": [
+              116,
+              117,
+              118
+            ],
+            "pair_count": 9,
+            "detected_hotspots": [
+              117
+            ]
+          }
+        },
+        "hard_clashes_lt_1p5A": 6,
+        "max_peptide_CN_A": 1.4908294677734375
+      },
+      "common_atom_geometry": {
+        "atom_counts": {
+          "A": 1443,
+          "B": 1443,
+          "C": 1443,
+          "D": 681
+        },
+        "raw": {
+          "contact_scope": "heavy",
+          "contacts_4p5A": {
+            "A": {
+              "contacted_target_residues": [
+                30,
+                31,
+                32,
+                34,
+                49,
+                50,
+                51,
+                52,
+                167,
+                168,
+                169,
+                170
+              ],
+              "pair_count": 20,
+              "detected_hotspots": [
+                51,
+                168,
+                170
+              ]
+            },
+            "B": {
+              "contacted_target_residues": [],
+              "pair_count": 0,
+              "detected_hotspots": []
+            },
+            "C": {
+              "contacted_target_residues": [
+                115,
+                116,
+                117,
+                118,
+                121
+              ],
+              "pair_count": 9,
+              "detected_hotspots": [
+                117
+              ]
+            }
+          },
+          "hard_clashes_lt_1p5A": 0,
+          "max_peptide_CN_A": 1.4908294677734375
+        },
+        "normalized": {
+          "contact_scope": "heavy",
+          "contacts_4p5A": {
+            "A": {
+              "contacted_target_residues": [
+                31,
+                32,
+                34,
+                49,
+                50,
+                51,
+                52,
+                53,
+                168,
+                169,
+                170
+              ],
+              "pair_count": 17,
+              "detected_hotspots": [
+                51,
+                168,
+                170
+              ]
+            },
+            "B": {
+              "contacted_target_residues": [],
+              "pair_count": 0,
+              "detected_hotspots": []
+            },
+            "C": {
+              "contacted_target_residues": [
+                116,
+                117,
+                118
+              ],
+              "pair_count": 9,
+              "detected_hotspots": [
+                117
+              ]
+            }
+          },
+          "hard_clashes_lt_1p5A": 6,
+          "max_peptide_CN_A": 1.4908294677734375
+        },
+        "buried_area_raw_A2": {
+          "receptor_A2": 736.2389488106419,
+          "binder_A2": 731.5618713317272
+        },
+        "buried_area_normalized_A2": {
+          "receptor_A2": 625.4334428213515,
+          "binder_A2": 583.8585355551731
+        }
+      }
+    },
+    "family_alignments": {
+      "tl_prospective_fixed_2": {
+        "aligned_fraction": 0.8,
+        "rmsd_A": 8.255793974353551
+      },
+      "tl1a_c25_boltz_design_0_1": {
+        "aligned_fraction": 0.5,
+        "rmsd_A": 6.585736928840203
+      },
+      "tl1a_c25_boltz_design_3_1": {
+        "aligned_fraction": 0.4,
+        "rmsd_A": 5.636514121678037
+      },
+      "tl_dualmotif69_2_1": {
+        "aligned_fraction": 0.8,
+        "rmsd_A": 8.734165729814164
+      }
+    },
+    "geometry_pass": false,
+    "rejection_reasons": [
+      "normalized_hard_clashes",
+      "sequence_prefilter"
+    ]
+  }
+]

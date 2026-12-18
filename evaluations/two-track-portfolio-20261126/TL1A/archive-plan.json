@@ -1,0 +1,60 @@
+{
+  "screen_seed": 86,
+  "holdout_seeds": [
+    87,
+    88
+  ],
+  "profile": "history",
+  "candidates": [
+    {
+      "id": "tl1a_c25_boltz_design_3_0",
+      "family": "c25_boltz_design_3",
+      "lane": "independent",
+      "comparator": "tl_prospective_fixed_2",
+      "binder_chain": "A",
+      "source": "evaluations/two-track-calibration-20261125/independent/TL1A/outputs/intermediate_designs_inverse_folded/design_3_0.cif",
+      "design_reference_sha256": "c6f4e90c89d42796e9f0db6255330dbec6e280b81c9372f2a07e35f352639f6f",
+      "rationale": "Historical geometry and monomer passed. Evaluated counterpart had partial own-design contact recovery despite true zero; 14 amino acid differences and separate archive nominal sequence. Sole c25 trial; record N18 NTT sequon if advanced."
+    },
+    {
+      "id": "tl_solmpnn_a11e_a14r",
+      "family": "fixed_2",
+      "lane": "property",
+      "comparator": "tl_prospective_fixed_2",
+      "binder_chain": "D",
+      "source": "evaluations/tl1a-solublempnn-surface-20261123/contact_retained/ESM/seed46/tl_solmpnn_a11e_a14r/model.pdb",
+      "design_reference_sha256": "e8faa2fd57e1423841a7eccc2ee7bdc2523350b3295837fc8891d797cb1004dc",
+      "rationale": "Relative to archived G53A on 46/47, total hydrophobic exposure improved -2.00/-3.83 pp with best-pair increases; maximum patch changed +107.96/-399.65 A2. Contrast against current fixed_2 to test distinct present-day developability, not a family expansion."
+    },
+    {
+      "id": "alt80_L78N",
+      "family": "alt80",
+      "lane": "property",
+      "comparator": "alt80_design_3_0",
+      "binder_chain": "D",
+      "source": "evaluations/competition-expansion-20261122/TL1A/seed46/alt80_L78N/model.pdb",
+      "design_reference_sha256": "c44fd388ce4f5eac8a25764a484df8feb6eec344410d8420e166665f63d2f6f8",
+      "rationale": "Historical 46/47 retained pose and -1.78/-1.67 pp total hydrophobic SASA vs alt80; max patch -29.18/+69.16 A2. No new NXS/T sequon. Matched contemporary test for repeatable benefit; same family."
+    }
+  ],
+  "controls": [
+    "tl_prospective_fixed_2",
+    "alt80_design_3_0"
+  ],
+  "protein": "full standard TL1A trimer",
+  "target_MSA": "standard shared target MSA; binder query-only, no template or starting coordinates",
+  "sample_per_seed": 1,
+  "max_binder_RMSD_A": 3.0,
+  "min_contact_jaccard": 0.6,
+  "independent_absolute_floor": 0.35,
+  "property_max_score_loss": 0.02,
+  "overlap_cutoff_A": 1.5,
+  "runtime_commit": "42fc6babbfe499aeb42beaba232376d4e811bd71",
+  "checkpoint_config_sha256": "72054c1af92f432ac2d8e0628ba08b377d04c6a8679b5128b798dbc7f644ddc8",
+  "promotion_requires_postchecks": [
+    "N133 and other relevant glycan compatibility",
+    "developability",
+    "novelty",
+    "family and pose confirmation"
+  ]
+}

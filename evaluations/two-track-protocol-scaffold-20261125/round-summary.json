@@ -1,0 +1,783 @@
+{
+  "status": "complete",
+  "preregister": {
+    "screen_seed": 69,
+    "holdout_seeds": [
+      70,
+      71
+    ],
+    "gain_each_holdout": 0.02,
+    "score_tolerance_each_holdout": 0.02,
+    "pose_RMSD_A": 3.0,
+    "contact_Jaccard": 0.6,
+    "hard_overlap_A": 1.5,
+    "primary_profile": {
+      "TL1A": "history",
+      "IL7RA": "paper_schedule"
+    },
+    "archive_bridge_manifest_sha256": "70c0655f51283beb6ab0bd22fe45f4404a20c48af144b61d0775a93c8ea7a809",
+    "official_profile_verified": false,
+    "crossover_seeds": [
+      67,
+      68
+    ],
+    "crossover_profiles": [
+      "paper_schedule",
+      "history"
+    ],
+    "crossover_candidate_ids": [
+      "tl_prospective_fixed_2",
+      "tl_fixed2_next_a53n",
+      "tl1a_surface_followup_1"
+    ],
+    "rules": {
+      "independent_primary_min": {
+        "TL1A": 0.35,
+        "IL7RA": 0.55
+      },
+      "independent_parent_max_loss": 0.05,
+      "full_complex_representatives_per_independent_route": 2
+    },
+    "archived_evaluations_sha256": "3d1a5c0b554c658f0d76706b05469fabfe7c97597d9b3267009a2cb5acb99712",
+    "gpu": "NVIDIA A100-SXM4-80GB"
+  },
+  "gpu": "NVIDIA A100-SXM4-80GB on authorized OpenFold3 host",
+  "used_trisol": false,
+  "used_volcano": false,
+  "queue": {
+    "crossover/paper_schedule": [
+      {
+        "time": "2026-11-25T12:49:01+00:00",
+        "state": "started"
+      },
+      {
+        "time": "2026-11-25T13:02:17+00:00",
+        "state": "0"
+      }
+    ],
+    "IL7RA/c25": [
+      {
+        "time": "2026-11-25T13:02:18+00:00",
+        "state": "started"
+      },
+      {
+        "time": "2026-11-25T13:05:21+00:00",
+        "state": "0"
+      }
+    ],
+    "crossover/history": [
+      {
+        "time": "2026-11-25T13:05:21+00:00",
+        "state": "started"
+      },
+      {
+        "time": "2026-11-25T13:28:51+00:00",
+        "state": "0"
+      }
+    ],
+    "TL1A/rfd3": [
+      {
+        "time": "2026-11-25T13:28:53+00:00",
+        "state": "started"
+      },
+      {
+        "time": "2026-11-25T13:40:50+00:00",
+        "state": "0"
+      }
+    ],
+    "IL7RA/alternate": [
+      {
+        "time": "2026-11-25T13:40:50+00:00",
+        "state": "started"
+      },
+      {
+        "time": "2026-11-25T13:42:33+00:00",
+        "state": "0"
+      }
+    ],
+    "TL1A/bindcraft": [
+      {
+        "time": "2026-11-25T13:42:33+00:00",
+        "state": "started"
+      },
+      {
+        "time": "2026-11-25T14:12:37+00:00",
+        "state": "0"
+      }
+    ],
+    "IL7RA/alternate-boltz": [
+      {
+        "time": "2026-11-25T14:12:41+00:00",
+        "state": "started"
+      },
+      {
+        "time": "2026-11-25T14:15:03+00:00",
+        "state": "0"
+      }
+    ]
+  },
+  "crossover": {
+    "stage": "complete",
+    "n_predictions": 12,
+    "a53n": {
+      "id": "tl_fixed2_next_a53n",
+      "role": "qualified_for_property_preflight",
+      "prior_reported_arg31_tyr117_distance_A": 0.6418804679685718,
+      "hard_collision_reappeared": false,
+      "paper_holds": [
+        {
+          "seed": 67,
+          "clashes": 0,
+          "pose_ok": true,
+          "hydrophobic_benefit": true,
+          "patch_not_larger": true,
+          "delta_acceptable": true
+        },
+        {
+          "seed": 68,
+          "clashes": 0,
+          "pose_ok": true,
+          "hydrophobic_benefit": true,
+          "patch_not_larger": true,
+          "delta_acceptable": true
+        }
+      ],
+      "needs_geometry_condition": false,
+      "both_history_property_scores_within_tolerance": false
+    },
+    "profile_pairs": [
+      {
+        "candidate": "tl_fixed2_next_a53n",
+        "seed": 67,
+        "profile_delta": {
+          "paper_schedule": {
+            "best_pair_min": 0.051121515379089044,
+            "worst_pair_min": 0.03812421803391386,
+            "merged_min": 0.051121515379089044
+          },
+          "history": {
+            "best_pair_min": 0.10321002562220694,
+            "worst_pair_min": 0.06716829117989609,
+            "merged_min": 0.10321002562220694
+          }
+        },
+        "rank_reversal": false
+      },
+      {
+        "candidate": "tl_fixed2_next_a53n",
+        "seed": 68,
+        "profile_delta": {
+          "paper_schedule": {
+            "best_pair_min": 0.054453312498733086,
+            "worst_pair_min": 0.050022203738446236,
+            "merged_min": 0.054453312498733086
+          },
+          "history": {
+            "best_pair_min": -0.07301752224891878,
+            "worst_pair_min": -0.0035349836979430282,
+            "merged_min": -0.07301752224891878
+          }
+        },
+        "rank_reversal": true
+      },
+      {
+        "candidate": "tl1a_surface_followup_1",
+        "seed": 67,
+        "profile_delta": {
+          "paper_schedule": {
+            "best_pair_min": 0.023951960731311728,
+            "worst_pair_min": 0.026777912467979115,
+            "merged_min": 0.023951960731311728
+          },
+          "history": {
+            "best_pair_min": 0.08172401213444336,
+            "worst_pair_min": 0.08192626495315664,
+            "merged_min": 0.08172401213444336
+          }
+        },
+        "rank_reversal": false
+      },
+      {
+        "candidate": "tl1a_surface_followup_1",
+        "seed": 68,
+        "profile_delta": {
+          "paper_schedule": {
+            "best_pair_min": 0.007427320801178083,
+            "worst_pair_min": 0.011854775211527613,
+            "merged_min": 0.007427320801178083
+          },
+          "history": {
+            "best_pair_min": -0.10547593736755645,
+            "worst_pair_min": -0.024019289409445033,
+            "merged_min": -0.10547593736755645
+          }
+        },
+        "rank_reversal": true
+      }
+    ],
+    "score_names": {
+      "legacy_producer_best_direction_max_10A": "diagnostic legacy field",
+      "best_pair_min": "used for local selection"
+    },
+    "score_priority_gate_all_cells": false,
+    "new_priority": null,
+    "official_protocol_confirmed": false
+  },
+  "branches": {
+    "TL1A/rfd3": {
+      "registered_proposals": 1,
+      "geometry_passed": 1,
+      "geometry_qualified_family_count": 1,
+      "monomer_evaluated": 1,
+      "monomer_passed": 1,
+      "nominated": 1,
+      "full_screen": 1,
+      "model_records": 2,
+      "heldout_qualifiers": [],
+      "property_qualifiers": [],
+      "decision": {
+        "stage": "complete",
+        "track": "TL1A",
+        "mode": "independent",
+        "profile": "history",
+        "draft_promotion_requires_additional_properties": true,
+        "planned": 1,
+        "nominated": 1,
+        "ran_seeds": [
+          69
+        ],
+        "observations": [
+          {
+            "candidate": "tl_dualmotif69_2_1",
+            "parent": "tl_prospective_fixed_2",
+            "seed": 69,
+            "delta": {
+              "best_pair_min": -0.34356108721884465,
+              "worst_pair_min": -0.2662923223054065,
+              "merged_min": -0.34356108721884465
+            },
+            "pose_to_source": {
+              "chain_map": "BAC",
+              "target_rmsd_A": 1.5637391808139915,
+              "binder_rmsd_A": 2.256231615572065,
+              "jaccard": 0.7083333333333334,
+              "all_maps": [
+                {
+                  "chain_map": "ABC",
+                  "target_rmsd_A": 22.828831318260647,
+                  "binder_rmsd_A": 3.3381722985604485,
+                  "jaccard": 0.025
+                },
+                {
+                  "chain_map": "ACB",
+                  "target_rmsd_A": 1.5829777662533864,
+                  "binder_rmsd_A": 60.2170872321892,
+                  "jaccard": 0.0
+                },
+                {
+                  "chain_map": "BAC",
+                  "target_rmsd_A": 1.5637391808139915,
+                  "binder_rmsd_A": 2.256231615572065,
+                  "jaccard": 0.7083333333333334
+                },
+                {
+                  "chain_map": "BCA",
+                  "target_rmsd_A": 22.814264933886257,
+                  "binder_rmsd_A": 69.70275491131778,
+                  "jaccard": 0.0
+                },
+                {
+                  "chain_map": "CAB",
+                  "target_rmsd_A": 22.886843748554515,
+                  "binder_rmsd_A": 4.188647960775901,
+                  "jaccard": 0.64
+                },
+                {
+                  "chain_map": "CBA",
+                  "target_rmsd_A": 1.5599729629595278,
+                  "binder_rmsd_A": 60.697337731318704,
+                  "jaccard": 0.0
+                }
+              ],
+              "passed": true
+            },
+            "pose_to_screen": null,
+            "target_chain_contradiction": true,
+            "hard_overlaps": 0,
+            "candidate_props": {
+              "pct": 23.20543587051879,
+              "patch_area_A2": 554.8236252330177
+            },
+            "parent_props": {
+              "pct": 22.29826043532121,
+              "patch_area_A2": 629.4493312856549
+            },
+            "remaining_lanes": []
+          }
+        ],
+        "qualified": []
+      },
+      "stage_counts": null,
+      "wall_seconds": 717.0,
+      "wall_time_includes_cpu": true
+    },
+    "TL1A/bindcraft": {
+      "registered_proposals": 0,
+      "geometry_passed": 0,
+      "geometry_qualified_family_count": 0,
+      "monomer_evaluated": 0,
+      "monomer_passed": 0,
+      "nominated": 0,
+      "full_screen": 0,
+      "model_records": 0,
+      "heldout_qualifiers": [],
+      "property_qualifiers": [],
+      "decision": {
+        "stage": "complete",
+        "status": "no_geometry_nominees",
+        "planned": 0,
+        "observations": [],
+        "qualified": []
+      },
+      "stage_counts": null,
+      "wall_seconds": 1804.0,
+      "wall_time_includes_cpu": true
+    },
+    "IL7RA/c25": {
+      "registered_proposals": 1,
+      "geometry_passed": 1,
+      "geometry_qualified_family_count": 1,
+      "monomer_evaluated": 1,
+      "monomer_passed": 1,
+      "nominated": 1,
+      "full_screen": 1,
+      "model_records": 6,
+      "heldout_qualifiers": [],
+      "property_qualifiers": [],
+      "decision": {
+        "stage": "complete",
+        "track": "IL7RA",
+        "mode": "interface",
+        "profile": "paper_schedule",
+        "draft_promotion_requires_additional_properties": true,
+        "planned": 1,
+        "nominated": 1,
+        "ran_seeds": [
+          69,
+          70
+        ],
+        "observations": [
+          {
+            "candidate": "il7ra_c25_3_1_e80q",
+            "parent": "il7ra_c25_boltz_design_3_1",
+            "seed": 69,
+            "delta": {
+              "best_pair_min": 0.04718013047134617,
+              "worst_pair_min": 0.04718013047134617,
+              "merged_min": 0.04718013047134617
+            },
+            "pose_to_source": {
+              "chain_map": "A",
+              "target_rmsd_A": 0.6332403959723852,
+              "binder_rmsd_A": 1.478842845906462,
+              "jaccard": 0.6363636363636364,
+              "all_maps": [
+                {
+                  "chain_map": "A",
+                  "target_rmsd_A": 0.6332403959723852,
+                  "binder_rmsd_A": 1.478842845906462,
+                  "jaccard": 0.6363636363636364
+                }
+              ],
+              "passed": true
+            },
+            "pose_to_screen": null,
+            "target_chain_contradiction": false,
+            "hard_overlaps": 0,
+            "candidate_props": {
+              "pct": 20.080986433837932,
+              "patch_area_A2": 550.8514426057085
+            },
+            "parent_props": {
+              "pct": 19.67587107462929,
+              "patch_area_A2": 693.7449387685562
+            },
+            "remaining_lanes": [
+              "score"
+            ]
+          },
+          {
+            "candidate": "il7ra_c25_3_1_e80q",
+            "parent": "il7ra_c25_boltz_design_3_1",
+            "seed": 70,
+            "delta": {
+              "best_pair_min": 0.0012687029348039114,
+              "worst_pair_min": 0.0012687029348039114,
+              "merged_min": 0.0012687029348039114
+            },
+            "pose_to_source": {
+              "chain_map": "A",
+              "target_rmsd_A": 0.5644838829996257,
+              "binder_rmsd_A": 1.3576217720034751,
+              "jaccard": 0.6511627906976745,
+              "all_maps": [
+                {
+                  "chain_map": "A",
+                  "target_rmsd_A": 0.5644838829996257,
+                  "binder_rmsd_A": 1.3576217720034751,
+                  "jaccard": 0.6511627906976745
+                }
+              ],
+              "passed": true
+            },
+            "pose_to_screen": {
+              "chain_map": "A",
+              "target_rmsd_A": 0.2855348420171782,
+              "binder_rmsd_A": 0.8402129733157437,
+              "jaccard": 0.7441860465116279,
+              "all_maps": [
+                {
+                  "chain_map": "A",
+                  "target_rmsd_A": 0.2855348420171782,
+                  "binder_rmsd_A": 0.8402129733157437,
+                  "jaccard": 0.7441860465116279
+                }
+              ],
+              "passed": true
+            },
+            "target_chain_contradiction": false,
+            "hard_overlaps": 0,
+            "candidate_props": {
+              "pct": 19.512949039883807,
+              "patch_area_A2": 773.4673291229285
+            },
+            "parent_props": {
+              "pct": 19.649012429108044,
+              "patch_area_A2": 775.3773781864029
+            },
+            "remaining_lanes": []
+          }
+        ],
+        "qualified": []
+      },
+      "stage_counts": {
+        "geometry_proposals": 1,
+        "monomer_nominated": 1,
+        "full_screened": 1,
+        "full_holdout_seeds": 1,
+        "pairwise_qualified": 0,
+        "formal_shortlist_passed": 0
+      },
+      "wall_seconds": 183.0,
+      "wall_time_includes_cpu": true
+    },
+    "IL7RA/alternate": {
+      "registered_proposals": 0,
+      "geometry_passed": 0,
+      "geometry_qualified_family_count": 0,
+      "monomer_evaluated": 0,
+      "monomer_passed": 0,
+      "nominated": 0,
+      "full_screen": 0,
+      "model_records": 0,
+      "heldout_qualifiers": [],
+      "property_qualifiers": [],
+      "decision": {
+        "stage": "complete",
+        "status": "no_geometry_nominees",
+        "planned": 0,
+        "observations": [],
+        "qualified": []
+      },
+      "stage_counts": {
+        "raw_backbones": 4,
+        "geometry_pass_backbone_families": 0,
+        "generated_sequences": 0,
+        "passed_sequence_dedup": 0,
+        "representatives_sent_for_monomer": 0,
+        "stage": "stopped_at_geometry",
+        "full_screened": 0,
+        "full_holdout_candidate_count": 0,
+        "robust_alternate_for_property": 0,
+        "geometry_rejection_counts": {
+          "insufficient_distributed_anchor_contacts": 2,
+          "insufficient_backbone_interface": 2,
+          "glycan_attachment_proximity": 3,
+          "surface_not_maintained_across_conformers": 3
+        }
+      },
+      "wall_seconds": 103.0,
+      "wall_time_includes_cpu": true
+    },
+    "IL7RA/alternate-boltz": {
+      "registered_proposals": 0,
+      "geometry_passed": 0,
+      "geometry_qualified_family_count": 0,
+      "monomer_evaluated": 0,
+      "monomer_passed": 0,
+      "nominated": 0,
+      "full_screen": 0,
+      "model_records": 0,
+      "heldout_qualifiers": [],
+      "property_qualifiers": [],
+      "decision": {
+        "stage": "complete",
+        "status": "no_geometry_nominees",
+        "planned": 0,
+        "observations": [],
+        "qualified": []
+      },
+      "stage_counts": {
+        "stage": "stopped_at_geometry",
+        "raw_backbones": 2,
+        "geometry_pass_backbone_families": 0,
+        "generated_sequences": 0,
+        "passed_sequence_dedup": 0,
+        "representatives_sent_for_monomer": 0,
+        "wall_s": 139.78355191275477,
+        "paired_arms": [
+          "no_exclusion",
+          "exclude_n182_neighborhood"
+        ],
+        "home_N182_min_distance_A": {
+          "no_exclusion": 10.706154979294238,
+          "exclude_n182_neighborhood": 11.620726170559106
+        },
+        "full_screened": 0,
+        "full_holdout_candidate_count": 0,
+        "robust_alternate_for_property": 0,
+        "geometry_rejection_counts": {
+          "surface_not_maintained_across_conformers": 2,
+          "insufficient_backbone_interface": 1,
+          "glycan_attachment_proximity": 1
+        }
+      },
+      "wall_seconds": 142.0,
+      "wall_time_includes_cpu": true
+    }
+  },
+  "local_controls": [
+    "evidence/score-contract-report.json",
+    "evidence/draft-coverage-report.json",
+    "TL1A/a53n-paper-collision-audit.json",
+    "TL1A/rfd4-native-archive-audit.json",
+    "TL1A/collision-repack/mechanism-summary.json",
+    "TL1A/matched-input-audit.json",
+    "IL7RA/alternate/surface-audit.json",
+    "TL1A/scaffold-arm-comparison.json",
+    "TL1A/bindcraft-partial/partial-rejection-detail.json",
+    "TL1A/rfd3/dual-motif-full-reproduction.json",
+    "IL7RA/alternate-boltz/mechanism-summary.json",
+    "evidence/optional-tool-readiness.json"
+  ],
+  "ledger": {
+    "mode": "apply",
+    "new_candidates": 3,
+    "new_evaluations": 20,
+    "updated_candidates": [
+      "tl_fixed2_next_a53n"
+    ],
+    "candidate_statuses": {
+      "complex_failed": 1,
+      "geometry_failed": 1,
+      "holdout_failed": 1
+    },
+    "provenance_rows": 3,
+    "observation_rows": 20,
+    "uploaded": false,
+    "submitted": false
+  },
+  "selector": {
+    "total_features": 71,
+    "matched_unique_proxy_candidates": 17,
+    "proxy_observations": 29,
+    "trained": false,
+    "reason": "Existing proxy data remain insufficient for grouped prospective validation",
+    "crossover_excluded_from_selector_labels": true,
+    "distinct_families_by_target": {
+      "TL1A": 6,
+      "IL7RA": 7
+    }
+  },
+  "runtime_evidence": "runtime/environment.txt",
+  "weight_checksums": "runtime/checkpoint-files.sha256",
+  "draft_outputs": {
+    "TL1A": {
+      "draft": "submissions/TL1A/20261125_v09",
+      "count": 5,
+      "added": [],
+      "excluded": [],
+      "roles_updated": [
+        {
+          "id": "tl_fixed2_next_a53n",
+          "role": "conditional_protocol_backup",
+          "evidence": "crossover/decision.json"
+        }
+      ],
+      "uploaded": false,
+      "submitted": false
+    },
+    "IL7RA": {
+      "draft": "submissions/IL7RA/20261125_v09",
+      "count": 4,
+      "added": [],
+      "excluded": [
+        "il7_exp_design_2_1",
+        "il7_exp_design_0_1",
+        "shared_face_03",
+        "il7_long_design_3_1"
+      ],
+      "roles_updated": [],
+      "uploaded": false,
+      "submitted": false
+    }
+  },
+  "official_profile_verified": false,
+  "official_novelty_verified": false,
+  "scaffold_budget_evidence": [
+    {
+      "route": "rfd3",
+      "generation_status": {
+        "stage": "complete",
+        "status_code": 0,
+        "updated_utc": "2026-11-25T13:31:27+00:00"
+      },
+      "generation_limit_each_arm_seconds": 1800,
+      "generation_command_wall_seconds": 154.0,
+      "max_complete_generator_prototypes": 4,
+      "generated_completed": 4,
+      "raw_filenames": [
+        "design_dual_1_0_model_0.cif.gz",
+        "design_dual_2_0_model_0.cif.gz",
+        "design_dual_3_0_model_0.cif.gz",
+        "design_dual_4_0_model_0.cif.gz"
+      ],
+      "generator_and_geometry_decisions": [
+        {
+          "prototype": "dual_1",
+          "accepted": false,
+          "stop": "lineage",
+          "reason": "CA family already represented by tl_prospective_fixed_2"
+        },
+        {
+          "prototype": "dual_2",
+          "accepted": true,
+          "stop": "ready_for_monomer"
+        },
+        {
+          "prototype": "dual_3",
+          "accepted": false,
+          "stop": "lineage",
+          "reason": "CA family already represented by tl_dualmotif69_2_1"
+        },
+        {
+          "prototype": "dual_4",
+          "accepted": false,
+          "stop": "lineage",
+          "reason": "CA family already represented by tl_prospective_fixed_2, tl_dualmotif69_2_1"
+        }
+      ],
+      "monomer_evaluated": 1,
+      "monomer_pass": 1,
+      "full_complex_families": 1,
+      "full_complex_gpu_wall_seconds": 474.89,
+      "new_predictions": 2,
+      "holdout_qualifiers": [],
+      "exploration": {
+        "seed": 69007,
+        "strata": "newly generated intervening spacer <=25 or >25 residues",
+        "eligible_pool": [],
+        "draw_pool": [],
+        "priority_ids": [
+          "tl_dualmotif69_2_1"
+        ],
+        "monomer_panel_order": [
+          "tl_dualmotif69_2_1"
+        ],
+        "reason": "two or fewer qualifying families; no selection conflict, transfer reserved slot to ranks where available",
+        "bypassed_geometry_gate": false,
+        "reserved_slots": 1,
+        "branch_total_slot_cap": 2,
+        "actual_full_complex_ids": [
+          "tl_dualmotif69_2_1"
+        ],
+        "actual_exploration_ids": [],
+        "transferred_or_unfilled": true,
+        "monomer_results": {
+          "tl_dualmotif69_2_1": true
+        }
+      },
+      "refold_contact_diagnostics": [
+        {
+          "id": "tl_dualmotif69_2_1",
+          "seed": 69,
+          "parent": "tl_prospective_fixed_2",
+          "design_aligned_binder_RMSD_A": 2.256231615572065,
+          "design_aligned_CA_Jaccard": 0.7083333333333334,
+          "cross_chain_hard_overlaps": 0,
+          "direction_score_delta": {
+            "best_pair_min": -0.34356108721884465,
+            "worst_pair_min": -0.2662923223054065,
+            "merged_min": -0.34356108721884465
+          },
+          "common_heavy_atom_design_to_full_refold_contacts": {
+            "B": {
+              "refold_target_chain": "A",
+              "common_binder_heavy_atoms": 368,
+              "common_target_heavy_atoms": 1443,
+              "design_contact_pairs": 0,
+              "refold_contact_pairs": 0,
+              "intersection": 0,
+              "contact_Jaccard": null
+            },
+            "A": {
+              "refold_target_chain": "B",
+              "common_binder_heavy_atoms": 368,
+              "common_target_heavy_atoms": 1443,
+              "design_contact_pairs": 37,
+              "refold_contact_pairs": 38,
+              "intersection": 31,
+              "contact_Jaccard": 0.7045454545454546
+            },
+            "C": {
+              "refold_target_chain": "C",
+              "common_binder_heavy_atoms": 368,
+              "common_target_heavy_atoms": 1443,
+              "design_contact_pairs": 8,
+              "refold_contact_pairs": 9,
+              "intersection": 5,
+              "contact_Jaccard": 0.4166666666666667
+            }
+          },
+          "remaining_lanes": []
+        }
+      ],
+      "limits": "Identical upper bounds on GPU generation time and full-target slots. Actual spent time and produced counts are recorded by arm."
+    },
+    {
+      "route": "bindcraft",
+      "generation_status": {
+        "stage": "budget_exhausted",
+        "status_code": 124,
+        "updated_utc": "2026-11-25T14:12:34+00:00"
+      },
+      "generation_limit_each_arm_seconds": 1800,
+      "generation_command_wall_seconds": 1801.0,
+      "max_complete_generator_prototypes": 4,
+      "generated_completed": 0,
+      "raw_filenames": [],
+      "generator_and_geometry_decisions": [],
+      "monomer_evaluated": 0,
+      "monomer_pass": 0,
+      "full_complex_families": 0,
+      "full_complex_gpu_wall_seconds": 0,
+      "new_predictions": 0,
+      "holdout_qualifiers": [],
+      "exploration": {},
+      "refold_contact_diagnostics": [],
+      "limits": "Identical upper bounds on GPU generation time and full-target slots. Actual spent time and produced counts are recorded by arm."
+    }
+  ],
+  "uploaded": false,
+  "submitted": false
+}

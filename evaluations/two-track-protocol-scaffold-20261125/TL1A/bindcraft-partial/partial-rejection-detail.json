@@ -1,0 +1,107 @@
+{
+  "id": "tl_bc69_6901_logits_diagnostic",
+  "source_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-protocol-scaffold-20261125/TL1A/bindcraft/raw/tl_bc69_6901.design_logits.partial.pdb",
+  "risk": {
+    "cysteines": [],
+    "NXS_T": [
+      25
+    ]
+  },
+  "raw_hard_clashes": 0,
+  "normalized_hard_clashes": [
+    {
+      "distance_A": 1.4131700537160334,
+      "binder": {
+        "chain": "D",
+        "residue_name": "MET",
+        "position": 56,
+        "atom": "CB"
+      },
+      "target": {
+        "chain": "A",
+        "residue_name": "LEU",
+        "position": 52,
+        "atom": "CD1"
+      }
+    },
+    {
+      "distance_A": 1.4738562276593092,
+      "binder": {
+        "chain": "D",
+        "residue_name": "TRP",
+        "position": 63,
+        "atom": "CE2"
+      },
+      "target": {
+        "chain": "C",
+        "residue_name": "TYR",
+        "position": 117,
+        "atom": "CD1"
+      }
+    },
+    {
+      "distance_A": 0.9884416613194028,
+      "binder": {
+        "chain": "D",
+        "residue_name": "TRP",
+        "position": 63,
+        "atom": "CE2"
+      },
+      "target": {
+        "chain": "C",
+        "residue_name": "TYR",
+        "position": 117,
+        "atom": "CE1"
+      }
+    },
+    {
+      "distance_A": 0.847940867440971,
+      "binder": {
+        "chain": "D",
+        "residue_name": "TRP",
+        "position": 63,
+        "atom": "NE1"
+      },
+      "target": {
+        "chain": "C",
+        "residue_name": "TYR",
+        "position": 117,
+        "atom": "CE1"
+      }
+    },
+    {
+      "distance_A": 1.3420422200188777,
+      "binder": {
+        "chain": "D",
+        "residue_name": "TRP",
+        "position": 63,
+        "atom": "NE1"
+      },
+      "target": {
+        "chain": "C",
+        "residue_name": "TYR",
+        "position": 117,
+        "atom": "CZ"
+      }
+    },
+    {
+      "distance_A": 1.0057373138586365,
+      "binder": {
+        "chain": "D",
+        "residue_name": "TRP",
+        "position": 63,
+        "atom": "CZ2"
+      },
+      "target": {
+        "chain": "C",
+        "residue_name": "TYR",
+        "position": 117,
+        "atom": "CD1"
+      }
+    }
+  ],
+  "kept_as": "internal_diagnostic_only",
+  "novelty_preflight_run": false,
+  "monomer_launched": false,
+  "full_complex_launched": false
+}

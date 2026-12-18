@@ -1,0 +1,303 @@
+[
+  {
+    "name": "shared_two_protomer_72",
+    "arm": "shared_two_protomer",
+    "target_RMSD_A": 0.06371467086565152,
+    "contacts": {
+      "A": [
+        29,
+        30,
+        32,
+        49,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        170,
+        171
+      ],
+      "B": [],
+      "C": [
+        116,
+        117,
+        119,
+        122
+      ]
+    },
+    "binder_residues": 15,
+    "total_contact_pairs": 33,
+    "hotspots": [
+      [
+        "A",
+        51
+      ],
+      [
+        "A",
+        56
+      ],
+      [
+        "A",
+        170
+      ],
+      [
+        "C",
+        117
+      ]
+    ],
+    "hotspot_span_A": 18.352233330439432,
+    "max_CN_A": 1.3609102964401245,
+    "hard_overlaps": 0,
+    "glycan_attachment_distances_A": {
+      "A:133": 10.972112739687892,
+      "A:229": 18.44066135753061,
+      "B:133": 38.51033097040564,
+      "B:229": 38.302115827317,
+      "C:133": 22.840645439561843,
+      "C:229": 13.463689606823152
+    },
+    "v13_footprint_jaccard": {
+      "alt80": null,
+      "fixed_2": 0.0,
+      "tail72": null
+    },
+    "v13_binder_alignment": {
+      "alt80": {
+        "aligned_fraction": 0.6,
+        "rmsd_A": 5.2829648793818915
+      },
+      "fixed_2": {
+        "aligned_fraction": 0.7,
+        "rmsd_A": 6.01873877248704
+      },
+      "tail72": {
+        "aligned_fraction": 0.6666666666666666,
+        "rmsd_A": 7.48939141779213
+      }
+    },
+    "rejections": []
+  },
+  {
+    "name": "shared_two_protomer_84",
+    "arm": "shared_two_protomer",
+    "target_RMSD_A": 0.06371467086565152,
+    "contacts": {
+      "A": [
+        30,
+        31,
+        32,
+        49,
+        51,
+        52,
+        53,
+        54,
+        167,
+        168,
+        169,
+        170,
+        171
+      ],
+      "B": [],
+      "C": [
+        116,
+        117,
+        118,
+        119,
+        120,
+        122
+      ]
+    },
+    "binder_residues": 21,
+    "total_contact_pairs": 39,
+    "hotspots": [
+      [
+        "A",
+        51
+      ],
+      [
+        "A",
+        168
+      ],
+      [
+        "A",
+        170
+      ],
+      [
+        "C",
+        117
+      ]
+    ],
+    "hotspot_span_A": 22.010581589047863,
+    "max_CN_A": 1.3597978353500366,
+    "hard_overlaps": 0,
+    "glycan_attachment_distances_A": {
+      "A:133": 13.549392418679659,
+      "A:229": 19.6446129068991,
+      "B:133": 42.39412663907156,
+      "B:229": 38.34590728410919,
+      "C:133": 21.792539071715346,
+      "C:229": 12.502539021125951
+    },
+    "v13_footprint_jaccard": {
+      "alt80": null,
+      "fixed_2": 0.0,
+      "tail72": null
+    },
+    "v13_binder_alignment": {
+      "alt80": {
+        "aligned_fraction": 0.8571428571428571,
+        "rmsd_A": 10.244101467905004
+      },
+      "fixed_2": {
+        "aligned_fraction": 0.8571428571428571,
+        "rmsd_A": 9.635861493620741
+      },
+      "tail72": {
+        "aligned_fraction": 0.7619047619047619,
+        "rmsd_A": 9.655339892086122
+      }
+    },
+    "rejections": []
+  },
+  {
+    "name": "alternate_single_protomer_72",
+    "arm": "alternate_single_protomer",
+    "target_RMSD_A": 0.06920148091966058,
+    "contacts": {
+      "A": [
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        150
+      ],
+      "B": [
+        52,
+        53
+      ],
+      "C": []
+    },
+    "binder_residues": 15,
+    "total_contact_pairs": 25,
+    "hotspots": [
+      [
+        "A",
+        114
+      ],
+      [
+        "A",
+        116
+      ],
+      [
+        "A",
+        119
+      ]
+    ],
+    "hotspot_span_A": 9.21261930848593,
+    "max_CN_A": 1.3545491695404053,
+    "hard_overlaps": 3,
+    "glycan_attachment_distances_A": {
+      "A:133": 14.15984964054845,
+      "A:229": 15.688297086997617,
+      "B:133": 19.680887995176413,
+      "B:229": 25.74451620120434,
+      "C:133": 43.100452724954394,
+      "C:229": 44.54116847879707
+    },
+    "v13_footprint_jaccard": {
+      "alt80": null,
+      "fixed_2": 0.08695652173913043,
+      "tail72": null
+    },
+    "v13_binder_alignment": {
+      "alt80": {
+        "aligned_fraction": 0.5,
+        "rmsd_A": 6.4680649409188975
+      },
+      "fixed_2": {
+        "aligned_fraction": 0.5,
+        "rmsd_A": 7.044186232957727
+      },
+      "tail72": {
+        "aligned_fraction": 0.5555555555555556,
+        "rmsd_A": 6.5359836898344845
+      }
+    },
+    "rejections": [
+      "overlap_or_chain_break"
+    ]
+  },
+  {
+    "name": "alternate_single_protomer_84",
+    "arm": "alternate_single_protomer",
+    "target_RMSD_A": 0.06920148091966058,
+    "contacts": {
+      "A": [
+        116,
+        117,
+        118,
+        150
+      ],
+      "B": [
+        29,
+        30,
+        31,
+        49,
+        51,
+        52,
+        53,
+        56,
+        57,
+        168,
+        170
+      ],
+      "C": []
+    },
+    "binder_residues": 16,
+    "total_contact_pairs": 32,
+    "hotspots": [
+      [
+        "A",
+        116
+      ]
+    ],
+    "hotspot_span_A": 0.0,
+    "max_CN_A": 1.3857471942901611,
+    "hard_overlaps": 0,
+    "glycan_attachment_distances_A": {
+      "A:133": 19.458236838279163,
+      "A:229": 16.902708100830413,
+      "B:133": 10.932474117789072,
+      "B:229": 18.532632303000785,
+      "C:133": 39.39598051350397,
+      "C:229": 40.27294729838327
+    },
+    "v13_footprint_jaccard": {
+      "alt80": null,
+      "fixed_2": 0.42857142857142855,
+      "tail72": null
+    },
+    "v13_binder_alignment": {
+      "alt80": {
+        "aligned_fraction": 0.47619047619047616,
+        "rmsd_A": 6.898174670598031
+      },
+      "fixed_2": {
+        "aligned_fraction": 0.38095238095238093,
+        "rmsd_A": 5.478128210572948
+      },
+      "tail72": {
+        "aligned_fraction": 0.38095238095238093,
+        "rmsd_A": 5.423085161648619
+      }
+    },
+    "rejections": [
+      "too_few_distributed_contacts",
+      "glycan_or_old_footprint_overlap"
+    ]
+  }
+]

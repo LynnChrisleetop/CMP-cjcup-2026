@@ -1,0 +1,189 @@
+{
+  "method": "Local PyRosetta REF2015 rotamer packing and chi minimization, backbone and sequence fixed. Diagnostic only.",
+  "results": [
+    {
+      "profile": "history",
+      "id": "tl_prospective_fixed_2",
+      "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-motif-epitope-20261125/TL1A/A/inference/seed66/tl_prospective_fixed_2/model.pdb",
+      "sidechain_repack_model": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-protocol-scaffold-20261125/TL1A/collision-repack/history-tl_prospective_fixed_2.pdb",
+      "same_neighbor_raw_chain": "A",
+      "raw_colliding_distance_A": 2.4262993335723877,
+      "repack_distance_A": 3.3533592224121094,
+      "raw_crosschain_hard_clashes": 0,
+      "repack_crosschain_hard_clashes": 0,
+      "max_CA_shift_A": 0.0,
+      "repacked_residues": [
+        [
+          "A",
+          117
+        ],
+        [
+          "A",
+          119
+        ],
+        [
+          "D",
+          28
+        ],
+        [
+          "D",
+          31
+        ],
+        [
+          "D",
+          53
+        ],
+        [
+          "D",
+          54
+        ]
+      ],
+      "raw_contacts": {
+        "A": 7,
+        "B": 38,
+        "C": 0
+      },
+      "repack_contacts": {
+        "A": 7,
+        "B": 38,
+        "C": 0
+      },
+      "all_contact_pairs_Jaccard": 1.0,
+      "repacked_Tyr117_OH_motion_A": 0.23408004641532898,
+      "repacked_Arg31_NH1_motion_A": 1.1663328409194946
+    },
+    {
+      "profile": "history",
+      "id": "tl_fixed2_next_a53n",
+      "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-motif-epitope-20261125/TL1A/A/inference/seed66/tl_fixed2_next_a53n/model.pdb",
+      "sidechain_repack_model": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-protocol-scaffold-20261125/TL1A/collision-repack/history-tl_fixed2_next_a53n.pdb",
+      "same_neighbor_raw_chain": "A",
+      "raw_colliding_distance_A": 2.1937713623046875,
+      "repack_distance_A": 4.9428558349609375,
+      "raw_crosschain_hard_clashes": 0,
+      "repack_crosschain_hard_clashes": 0,
+      "max_CA_shift_A": 0.0,
+      "repacked_residues": [
+        [
+          "A",
+          117
+        ],
+        [
+          "A",
+          119
+        ],
+        [
+          "D",
+          28
+        ],
+        [
+          "D",
+          31
+        ],
+        [
+          "D",
+          53
+        ],
+        [
+          "D",
+          54
+        ]
+      ],
+      "raw_contacts": {
+        "A": 6,
+        "B": 37,
+        "C": 0
+      },
+      "repack_contacts": {
+        "A": 6,
+        "B": 37,
+        "C": 0
+      },
+      "all_contact_pairs_Jaccard": 0.9545454545454546,
+      "repacked_Tyr117_OH_motion_A": 0.3290533125400543,
+      "repacked_Arg31_NH1_motion_A": 4.077219009399414
+    },
+    {
+      "profile": "paper",
+      "id": "tl_prospective_fixed_2",
+      "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-motif-epitope-20261125/sensitivity/inference/seed66/tl_prospective_fixed_2/model.pdb",
+      "sidechain_repack_model": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-protocol-scaffold-20261125/TL1A/collision-repack/paper-tl_prospective_fixed_2.pdb",
+      "same_neighbor_raw_chain": "A",
+      "raw_colliding_distance_A": 2.847560167312622,
+      "repack_distance_A": 4.151477813720703,
+      "raw_crosschain_hard_clashes": 0,
+      "repack_crosschain_hard_clashes": 0,
+      "max_CA_shift_A": 0.0,
+      "repacked_residues": [
+        [
+          "A",
+          117
+        ],
+        [
+          "D",
+          28
+        ],
+        [
+          "D",
+          31
+        ]
+      ],
+      "raw_contacts": {
+        "A": 7,
+        "B": 36,
+        "C": 0
+      },
+      "repack_contacts": {
+        "A": 6,
+        "B": 36,
+        "C": 0
+      },
+      "all_contact_pairs_Jaccard": 0.9767441860465116,
+      "repacked_Tyr117_OH_motion_A": 1.271605134010315,
+      "repacked_Arg31_NH1_motion_A": 1.0949132442474365
+    },
+    {
+      "profile": "paper",
+      "id": "tl_fixed2_next_a53n",
+      "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-motif-epitope-20261125/sensitivity/inference/seed66/tl_fixed2_next_a53n/model.pdb",
+      "sidechain_repack_model": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-protocol-scaffold-20261125/TL1A/collision-repack/paper-tl_fixed2_next_a53n.pdb",
+      "same_neighbor_raw_chain": "A",
+      "raw_colliding_distance_A": 0.641880452632904,
+      "repack_distance_A": 8.414615631103516,
+      "raw_crosschain_hard_clashes": 1,
+      "repack_crosschain_hard_clashes": 0,
+      "max_CA_shift_A": 0.0,
+      "repacked_residues": [
+        [
+          "A",
+          117
+        ],
+        [
+          "D",
+          28
+        ],
+        [
+          "D",
+          31
+        ],
+        [
+          "D",
+          54
+        ]
+      ],
+      "raw_contacts": {
+        "A": 7,
+        "B": 35,
+        "C": 0
+      },
+      "repack_contacts": {
+        "A": 8,
+        "B": 35,
+        "C": 0
+      },
+      "all_contact_pairs_Jaccard": 0.9318181818181818,
+      "repacked_Tyr117_OH_motion_A": 8.118178367614746,
+      "repacked_Arg31_NH1_motion_A": 0.3686324656009674
+    }
+  ]
+}

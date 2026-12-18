@@ -1,0 +1,79 @@
+{
+  "scope": "read-only checkout/runtime inspection and CPU preprocessing of a bundled public example",
+  "sources": {
+    "mol1": "https://github.com/molence/Mol-1",
+    "mol1_input": "https://github.com/molence/Mol-1/blob/main/docs/infer_json_format.md",
+    "biohub_tutorial": "https://github.com/Biohub/esm/blob/main/cookbook/tutorials/README.md",
+    "biohub_release_licenses": "https://biohub.ai/esm/protein/get-started"
+  },
+  "Mol1": {
+    "checkout": "/pyg-vepfs/public/qlw/Nuclease-bench/mol1_20261118/Mol-1",
+    "revision": "f8085246108c0f227ce15666e19c4a200941a10b",
+    "code_license": "Apache-2.0",
+    "code_license_SHA256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "checkpoint": {
+      "path": "/pyg-vepfs/public/qlw/Nuclease-bench/mol1_20261118/release_data/checkpoint/mol-1-base.pt",
+      "bytes": 2393615173,
+      "readable_ZIP_container": true,
+      "terms": "Public upstream release; no separate checkpoint-specific terms verified in local documentation.",
+      "loaded_for_smoke": false
+    },
+    "ccd_files_present": true,
+    "public_format_feature_smoke": {
+      "state": "pass",
+      "source": "public Mol-1 1BRS assembly 1",
+      "tokens": 199,
+      "protein_chains": 2,
+      "torch": "2.10.0+cu128",
+      "mol_module": "/pyg-vepfs/public/qlw/Nuclease-bench/mol1_20261118/Mol-1/mol/__init__.py",
+      "msa_shape": [
+        1,
+        199
+      ],
+      "sampled_structure_count": 0,
+      "cuda_available": false,
+      "missing_MSA_requests_retrieval": true,
+      "valid_local_per_chain_MSA_requests_retrieval": false,
+      "cli_json_sha256": "44bbf1cea805e272ce6add90d92945a58a143aa0f6e3eece09b3eeb5a9ce186d"
+    },
+    "guard": "For local MSA supply absolute existing input files for every protein chain, including a query-only binder A3M. Reject input unless the installed need_msa_search function returns false; missing paths trigger ColabFold. Disable templates unless explicitly staged.",
+    "usage": "Mol-1 is an orthogonal predictor; a PPI CUDA inference and utility comparison are still unverified here."
+  },
+  "ESMFold2_binder_tutorial": {
+    "checkout": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/esmfold2-calibration-20261120/biohub-esm",
+    "revision": "42fc6babbfe499aeb42beaba232376d4e811bd71",
+    "tutorial_SHA256": "382c5a6b4e91b5f1bde22c5b0047bb231b62e2f89acfbf4f231645b7a2a1bdc4",
+    "code_license": "MIT",
+    "tutorial_found": true,
+    "local_entry_point_uses_CUDA": true,
+    "default_core_models": {
+      "inversion_model_names": [
+        "ESMFold2-Experimental-Fast",
+        "ESMFold2-Experimental-Fast-Cutoff2025"
+      ],
+      "hero_critic_hf_paths": [
+        "ESMFold2-Experimental-Fast",
+        "ESMFold2-Experimental-Fast-Cutoff2025",
+        "ESMFold2-Experimental",
+        "ESMFold2-Experimental-Cutoff2025"
+      ]
+    },
+    "other_checkpoint": "biohub/ESMC-6B masked-LM",
+    "optional_scaling_critics": 15,
+    "matching_HF_cache_roots_found_in_checked_locations": {},
+    "current_evaluation_checkpoint": {
+      "config_SHA256": "72054c1af92f432ac2d8e0628ba08b377d04c6a8679b5128b798dbc7f644ddc8",
+      "index_SHA256": "5e1f94eb5cd4b0ff0bfdeae3dbf64be564ba34352fe6ef3a6ee9830f584134b2",
+      "architecture": [
+        "EsmFold2Model"
+      ],
+      "model_type": "esmfold2",
+      "standard_evaluation_shards_present": true,
+      "shards": 6,
+      "shard_bytes": 26319349908
+    },
+    "full_tutorial_offline_ready": false,
+    "offline_blocker": "The existing six-shard scoring snapshot does not establish availability of the de-duplicated experimental inversion/critic lineup and ESMC masked-LM.",
+    "modal_installed_in_scoring_environment": false
+  }
+}

@@ -1,0 +1,1908 @@
+{
+  "source_parent": "tl_dualmotif69_2_variant1_tail72",
+  "protected_position_rule": "preserve prior two fixed motifs and first/last four residues; additional preservation gates require all directly / near-contact positions, and only consistently exposed high-area side chains at the patch",
+  "protected_positions": [
+    1,
+    2,
+    3,
+    4,
+    21,
+    22,
+    23,
+    24,
+    25,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    69,
+    70,
+    71,
+    72
+  ],
+  "select_rule": "Minimum across seeds 72\u201374: 7 \u00c5 any heavy-atom clearance from target, at least 27 \u00c5\u00b2 sidechain SASA, largest atom patch membership in at least two 5 \u00c5 adjacency models, at most eight tertiary CA neighbors (over sequence gap \u22655), excludes proline and glycine or polar sites.",
+  "pool": [],
+  "models": [
+    {
+      "seed": 72,
+      "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-dual-glycan-20261126/TL1A/tail-contrast/inference/seed72/tl_dualmotif69_2_variant1_tail72/model.pdb",
+      "peaks": {
+        "4": {
+          "area_A2": 148.6563944566847,
+          "positions": [
+            1,
+            5,
+            43
+          ]
+        },
+        "5": {
+          "area_A2": 349.1226783193108,
+          "positions": [
+            1,
+            5,
+            15,
+            19,
+            43,
+            47,
+            50,
+            53,
+            55,
+            60,
+            61,
+            64,
+            68
+          ]
+        },
+        "6": {
+          "area_A2": 781.4535796616009,
+          "positions": [
+            1,
+            5,
+            15,
+            19,
+            22,
+            37,
+            43,
+            47,
+            48,
+            49,
+            50,
+            52,
+            53,
+            55,
+            56,
+            58,
+            60,
+            61,
+            62,
+            64,
+            68
+          ]
+        }
+      },
+      "sites": {
+        "1": {
+          "residue": "MET",
+          "side_SASA_A2": 120.88094548776664,
+          "full_SASA_A2": 161.3437163882071,
+          "closest_to_target_A": 23.369544924800724,
+          "tertiary_CA_neighbors": 0
+        },
+        "2": {
+          "residue": "GLU",
+          "side_SASA_A2": 144.73644080724148,
+          "full_SASA_A2": 155.9701855170597,
+          "closest_to_target_A": 23.027509132306413,
+          "tertiary_CA_neighbors": 1
+        },
+        "3": {
+          "residue": "GLU",
+          "side_SASA_A2": 103.63038482868137,
+          "full_SASA_A2": 109.2123666555797,
+          "closest_to_target_A": 21.077194463132226,
+          "tertiary_CA_neighbors": 0
+        },
+        "4": {
+          "residue": "ARG",
+          "side_SASA_A2": 116.63099894599037,
+          "full_SASA_A2": 116.63099894599037,
+          "closest_to_target_A": 18.719255999641547,
+          "tertiary_CA_neighbors": 2
+        },
+        "5": {
+          "residue": "LEU",
+          "side_SASA_A2": 14.491538592478996,
+          "full_SASA_A2": 14.491538592478996,
+          "closest_to_target_A": 18.33121400823352,
+          "tertiary_CA_neighbors": 6
+        },
+        "6": {
+          "residue": "ARG",
+          "side_SASA_A2": 102.57519925456427,
+          "full_SASA_A2": 106.06191471070682,
+          "closest_to_target_A": 17.774831845343012,
+          "tertiary_CA_neighbors": 2
+        },
+        "7": {
+          "residue": "GLU",
+          "side_SASA_A2": 90.17451623675541,
+          "full_SASA_A2": 91.24597526081811,
+          "closest_to_target_A": 15.272580709962059,
+          "tertiary_CA_neighbors": 0
+        },
+        "8": {
+          "residue": "ALA",
+          "side_SASA_A2": 0.0,
+          "full_SASA_A2": 1.2076282160399163,
+          "closest_to_target_A": 13.412738901422777,
+          "tertiary_CA_neighbors": 5
+        },
+        "9": {
+          "residue": "ALA",
+          "side_SASA_A2": 0.0,
+          "full_SASA_A2": 0.0,
+          "closest_to_target_A": 13.985167786201655,
+          "tertiary_CA_neighbors": 5
+        },
+        "10": {
+          "residue": "GLU",
+          "side_SASA_A2": 75.7187666677861,
+          "full_SASA_A2": 80.27694114799138,
+          "closest_to_target_A": 12.501027283635432,
+          "tertiary_CA_neighbors": 1
+        },
+        "11": {
+          "residue": "ARG",
+          "side_SASA_A2": 38.43644363887505,
+          "full_SASA_A2": 41.78698990304039,
+          "closest_to_target_A": 9.489441535967027,
+          "tertiary_CA_neighbors": 1
+        },
+        "12": {
+          "residue": "LEU",
+          "side_SASA_A2": 0.0,
+          "full_SASA_A2": 0.0,
+          "closest_to_target_A": 9.449896683868309,
+          "tertiary_CA_neighbors": 5
+        },
+        "13": {
+          "residue": "GLU",
+          "side_SASA_A2": 49.59524251434922,
+          "full_SASA_A2": 50.66670153841194,
+          "closest_to_target_A": 9.706340109578637,
+          "tertiary_CA_neighbors": 3
+        },
+        "14": {
+          "residue": "ARG",
+          "side_SASA_A2": 129.50555979966668,
+          "full_SASA_A2": 132.71993687185483,
+          "closest_to_target_A": 6.977805223718894,
+          "tertiary_CA_neighbors": 0
+        },
+        "15": {
+          "residue": "LEU",
+          "side_SASA_A2": 13.28391037643908,
+          "full_SASA_A2": 16.79275521123352,
+          "closest_to_target_A": 3.8606203627699585,
+          "tertiary_CA_neighbors": 2
+        },
+        "16": {
+          "residue": "ALA",
+          "side_SASA_A2": 0.0,
+          "full_SASA_A2": 0.0,
+          "closest_to_target_A": 7.175178793047012,
+          "tertiary_CA_neighbors": 5
+        },
+        "17": {
+          "residue": "GLU",
+          "side_SASA_A2": 103.84903967737122,
+          "full_SASA_A2": 107.47192432549099,
+          "closest_to_target_A": 6.8006882526444175,
+          "tertiary_CA_neighbors": 1
+        },
+        "18": {
+          "residue": "ARG",
+          "side_SASA_A2": 150.8071287873323,
+          "full_SASA_A2": 162.20256498784548,
+          "closest_to_target_A": 3.8016701983727983,
+          "tertiary_CA_neighbors": 0
+        },
+        "19": {
+          "residue": "LEU",
+          "side_SASA_A2": 9.66102572831933,
+          "full_SASA_A2": 9.66102572831933,
+          "closest_to_target_A": 3.9001416327999476,
+          "tertiary_CA_neighbors": 4
+        },
+        "20": {
+          "residue": "GLU",
+          "side_SASA_A2": 61.4995664592615,
+          "full_SASA_A2": 81.8572879164532,
+          "closest_to_target_A": 5.039981144480831,
+          "tertiary_CA_neighbors": 2
+        },
+        "21": {
+          "residue": "GLU",
+          "side_SASA_A2": 127.57520191048313,
+          "full_SASA_A2": 163.20568808850732,
+          "closest_to_target_A": 2.2627388697692696,
+          "tertiary_CA_neighbors": 0
+        },
+        "22": {
+          "residue": "ALA",
+          "side_SASA_A2": 30.190705400997906,
+          "full_SASA_A2": 61.41708080254884,
+          "closest_to_target_A": 3.2181599811240478,
+          "tertiary_CA_neighbors": 0
+        },
+        "23": {
+          "residue": "GLY",
+          "side_SASA_A2": 0.0,
+          "full_SASA_A2": 61.034937472166185,
+          "closest_to_target_A": 3.260405882742034,
+          "tertiary_CA_neighbors": 0
+        },
+        "24": {
+          "residue": "GLN",
+          "side_SASA_A2": 65.90037228026316,
+          "full_SASA_A2": 69.5232569283829,
+          "closest_to_target_A": 3.196013452092231,
+          "tertiary_CA_neighbors": 1
+        },
+        "25": {
+          "residue": "PRO",
+          "side_SASA_A2": 62.79666723407565,
+          "full_SASA_A2": 66.14721349824102,
+          "closest_to_target_A": 3.8890818608350406,
+          "tertiary_CA_neighbors": 2
+        },
+        "26": {
+          "residue": "GLU",
+          "side_SASA_A2": 117.55935214149673,
+          "full_SASA_A2": 125.46807288586737,
+          "closest_to_target_A": 4.005156598555924,
+          "tertiary_CA_neighbors": 0
+        },
+        "27": {
+          "residue": "THR",
+          "side_SASA_A2": 22.636808697294327,
+          "full_SASA_A2": 22.636808697294327,
+          "closest_to_target_A": 6.217270231313211,
+          "tertiary_CA_neighbors": 3
+        },
+        "28": {
+          "residue": "ALA",
+          "side_SASA_A2": 0.0,
+          "full_SASA_A2": 0.0,
+          "closest_to_target_A": 8.698508769653747,
+          "tertiary_CA_neighbors": 5
+        },
+        "29": {
+          "residue": "GLU",
+          "side_SASA_A2": 87.13209738005412,
+          "full_SASA_A2": 92.62556169234495,
+          "closest_to_target_A": 10.381063053461867,
+          "tertiary_CA_neighbors": 1
+        },
+        "30": {
+          "residue": "ARG",
+          "side_SASA_A2": 109.8413889030521,
+          "full_SASA_A2": 114.53573257523459,
+          "closest_to_target_A": 3.247861199581257,
+          "tertiary_CA_neighbors": 2
+        },
+        "31": {
+          "residue": "VAL",
+          "side_SASA_A2": 0.0,
+          "full_SASA_A2": 0.0,
+          "closest_to_target_A": 8.334707759209074,
+          "tertiary_CA_neighbors": 6
+        },
+        "32": {
+          "residue": "ARG",
+          "side_SASA_A2": 37.047545526723,
+          "full_SASA_A2": 37.047545526723,
+          "closest_to_target_A": 11.291168413782854,
+          "tertiary_CA_neighbors": 3
+        },
+        "33": {
+          "residue": "GLU",
+          "side_SASA_A2": 65.80329706726724,
+          "full_SASA_A2": 65.80329706726724,
+          "closest_to_target_A": 12.183326500558671,
+          "tertiary_CA_neighbors": 1
+        },
+        "34": {
+          "residue": "ALA",
+          "side_SASA_A2": 0.0,
+          "full_SASA_A2": 0.0,
+          "closest_to_target_A": 12.74109394302134,
+          "tertiary_CA_neighbors": 7
+        },
+        "35": {
+          "residue": "ALA",
+          "side_SASA_A2": 0.0,
+          "full_SASA_A2": 0.0,
+          "closest_to_target_A": 14.450349992374454,
+          "tertiary_CA_neighbors": 6
+        },
+        "36": {
+          "residue": "ARG",
+          "side_SASA_A2": 95.55750958497538,
+          "full_SASA_A2": 97.83659682507802,
+          "closest_to_target_A": 14.904852468229992,
+          "tertiary_CA_neighbors": 1
+        },
+        "37": {
+          "residue": "LEU",
+          "side_SASA_A2": 12.076282160399163,
+          "full_SASA_A2": 12.076282160399163,
+          "closest_to_target_A": 14.299657032255952,
+          "tertiary_CA_neighbors": 4
+        },
+        "38": {
+          "residue": "ALA",
+          "side_SASA_A2": 0.0,
+          "full_SASA_A2": 2.142918048125441,
+          "closest_to_target_A": 17.64673752716567,
+          "tertiary_CA_neighbors": 7
+        },
+        "39": {
+          "residue": "LYS",
+          "side_SASA_A2": 99.63655348639637,
+          "full_SASA_A2": 140.89667316868852,
+          "closest_to_target_A": 18.165564793649576,
+          "tertiary_CA_neighbors": 3
+        },
+        "40": {
+          "residue": "GLU",
+          "side_SASA_A2": 76.65405649987163,
+          "full_SASA_A2": 114.0368476618445,
+          "closest_to_target_A": 20.558553494998947,
+          "tertiary_CA_neighbors": 0
+        },
+        "41": {
+          "residue": "GLY",
+          "side_SASA_A2": 0.0,
+          "full_SASA_A2": 43.28476305019525,
+          "closest_to_target_A": 22.174892249130863,
+          "tertiary_CA_neighbors": 2
+        },
+        "42": {
+          "residue": "ARG",
+          "side_SASA_A2": 89.99594811032537,
+          "full_SASA_A2": 98.4493456226048,
+          "closest_to_target_A": 17.877382600715713,
+          "tertiary_CA_neighbors": 1
+        },
+        "43": {
+          "residue": "ALA",
+          "side_SASA_A2": 13.28391037643908,
+          "full_SASA_A2": 15.471087181868294,
+          "closest_to_target_A": 16.729587195945392,
+          "tertiary_CA_neighbors": 5
+        },
+        "44": {
+          "residue": "GLU",
+          "side_SASA_A2": 145.8078998313042,
+          "full_SASA_A2": 160.05346428537774,
+          "closest_to_target_A": 14.721088074064642,
+          "tertiary_CA_neighbors": 2
+        },
+        "45": {
+          "residue": "GLU",
+          "side_SASA_A2": 76.26344343569488,
+          "full_SASA_A2": 83.12283453465469,
+          "closest_to_target_A": 12.794025055924326,
+          "tertiary_CA_neighbors": 2
+        },
+        "46": {
+          "residue": "ALA",
+          "side_SASA_A2": 0.0,
+          "full_SASA_A2": 0.0,
+          "closest_to_target_A": 12.427424221365936,
+          "tertiary_CA_neighbors": 6
+        },
+        "47": {
+          "residue": "ILE",
+          "side_SASA_A2": 25.36019253683824,
+          "full_SASA_A2": 25.36019253683824,
+          "closest_to_target_A": 11.324053768495883,
+          "tertiary_CA_neighbors": 4
+        },
+        "48": {
+          "residue": "ALA",
+          "side_SASA_A2": 44.6822439934769,
+          "full_SASA_A2": 64.67148176514374,
+          "closest_to_target_A": 8.512710273930283,
+          "tertiary_CA_neighbors": 0
+        },
+        "49": {
+          "residue": "LEU",
+          "side_SASA_A2": 47.09750042555674,
+          "full_SASA_A2": 50.44804668972209,
+          "closest_to_target_A": 7.483470064424372,
+          "tertiary_CA_neighbors": 3
+        },
+        "50": {
+          "residue": "LEU",
+          "side_SASA_A2": 1.2076282160399163,
+          "full_SASA_A2": 2.279087240102637,
+          "closest_to_target_A": 8.798898486332558,
+          "tertiary_CA_neighbors": 5
+        },
+        "51": {
+          "residue": "LYS",
+          "side_SASA_A2": 110.34435788689183,
+          "full_SASA_A2": 146.38335164084756,
+          "closest_to_target_A": 7.410186346032252,
+          "tertiary_CA_neighbors": 0
+        },
+        "52": {
+          "residue": "ALA",
+          "side_SASA_A2": 44.6822439934769,
+          "full_SASA_A2": 79.64977872336993,
+          "closest_to_target_A": 3.8773915052434047,
+          "tertiary_CA_neighbors": 0
+        },
+        "53": {
+          "residue": "LEU",
+          "side_SASA_A2": 7.245769296239498,
+          "full_SASA_A2": 23.453823849157498,
+          "closest_to_target_A": 5.935256200391349,
+          "tertiary_CA_neighbors": 1
+        },
+        "54": {
+          "residue": "LYS",
+          "side_SASA_A2": 132.833134738349,
+          "full_SASA_A2": 163.2391020679709,
+          "closest_to_target_A": 3.339349869496175,
+          "tertiary_CA_neighbors": 1
+        },
+        "55": {
+          "residue": "PHE",
+          "side_SASA_A2": 22.944936104758412,
+          "full_SASA_A2": 44.73497248457476,
+          "closest_to_target_A": 3.2317005606791165,
+          "tertiary_CA_neighbors": 2
+        },
+        "56": {
+          "residue": "TYR",
+          "side_SASA_A2": 163.89352095045484,
+          "full_SASA_A2": 200.66185428849738,
+          "closest_to_target_A": 2.739232167493701,
+          "tertiary_CA_neighbors": 1
+        },
+        "57": {
+          "residue": "GLY",
+          "side_SASA_A2": 0.0,
+          "full_SASA_A2": 31.693643326475268,
+          "closest_to_target_A": 3.0108761930018018,
+          "tertiary_CA_neighbors": 0
+        },
+        "58": {
+          "residue": "PRO",
+          "side_SASA_A2": 91.77974441903365,
+          "full_SASA_A2": 104.11047045163235,
+          "closest_to_target_A": 3.2277720115652166,
+          "tertiary_CA_neighbors": 0
+        },
+        "59": {
+          "residue": "LYS",
+          "side_SASA_A2": 162.90980032602158,
+          "full_SASA_A2": 176.4702839533121,
+          "closest_to_target_A": 3.1544603713157673,
+          "tertiary_CA_neighbors": 0
+        },
+        "60": {
+          "residue": "ALA",
+          "side_SASA_A2": 26.56782075287816,
+          "full_SASA_A2": 34.52080025455256,
+          "closest_to_target_A": 3.6196477914062597,
+          "tertiary_CA_neighbors": 1
+        },
+        "61": {
+          "residue": "VAL",
+          "side_SASA_A2": 62.79666723407564,
+          "full_SASA_A2": 68.42630073834364,
+          "closest_to_target_A": 5.6716863534179325,
+          "tertiary_CA_neighbors": 3
+        },
+        "62": {
+          "residue": "ALA",
+          "side_SASA_A2": 38.64410291327732,
+          "full_SASA_A2": 46.82516204160235,
+          "closest_to_target_A": 7.32291449904054,
+          "tertiary_CA_neighbors": 0
+        },
+        "63": {
+          "residue": "GLU",
+          "side_SASA_A2": 57.75840713091941,
+          "full_SASA_A2": 61.153212152388534,
+          "closest_to_target_A": 7.050376546172943,
+          "tertiary_CA_neighbors": 0
+        },
+        "64": {
+          "residue": "LEU",
+          "side_SASA_A2": 15.699166808518912,
+          "full_SASA_A2": 15.699166808518912,
+          "closest_to_target_A": 7.675859756052791,
+          "tertiary_CA_neighbors": 1
+        },
+        "65": {
+          "residue": "GLN",
+          "side_SASA_A2": 86.64362998790338,
+          "full_SASA_A2": 87.737218390618,
+          "closest_to_target_A": 10.258729563076287,
+          "tertiary_CA_neighbors": 0
+        },
+        "66": {
+          "residue": "GLU",
+          "side_SASA_A2": 83.88193128435628,
+          "full_SASA_A2": 84.95339030841899,
+          "closest_to_target_A": 12.03248369660424,
+          "tertiary_CA_neighbors": 0
+        },
+        "67": {
+          "residue": "ILE",
+          "side_SASA_A2": 0.0,
+          "full_SASA_A2": 0.0,
+          "closest_to_target_A": 9.24560028812323,
+          "tertiary_CA_neighbors": 3
+        },
+        "68": {
+          "residue": "ILE",
+          "side_SASA_A2": 15.699166808518912,
+          "full_SASA_A2": 16.770625832581633,
+          "closest_to_target_A": 12.649276429595151,
+          "tertiary_CA_neighbors": 2
+        },
+        "69": {
+          "residue": "GLU",
+          "side_SASA_A2": 91.26386977257297,
+          "full_SASA_A2": 103.59459580517168,
+          "closest_to_target_A": 15.573307765095617,
+          "tertiary_CA_neighbors": 0
+        },
+        "70": {
+          "residue": "THR",
+          "side_SASA_A2": 21.5653496732316,
+          "full_SASA_A2": 23.73039710000893,
+          "closest_to_target_A": 16.10642468678435,
+          "tertiary_CA_neighbors": 3
+        },
+        "71": {
+          "residue": "LEU",
+          "side_SASA_A2": 0.0,
+          "full_SASA_A2": 6.428754144376322,
+          "closest_to_target_A": 15.315692808556777,
+          "tertiary_CA_neighbors": 8
+        },
+        "72": {
+          "residue": "GLY",
+          "side_SASA_A2": 0.0,
+          "full_SASA_A2": 81.4845693640313,
+          "closest_to_target_A": 19.251256837590716,
+          "tertiary_CA_neighbors": 3
+        }
+      },
+      "atom_group_deletion_proxies_A2": {
+        "1": {
+          "4": 25.478316420613226,
+          "5": 120.88094548776664,
+          "6": 120.88094548776667
+        },
+        "5": {
+          "4": 25.478316420613226,
+          "5": 135.3724840802456,
+          "6": 14.49153859247906
+        },
+        "15": {
+          "4": 0.0,
+          "5": 13.283910376439053,
+          "6": 13.283910376439053
+        },
+        "19": {
+          "4": 0.0,
+          "5": 9.661025728319316,
+          "6": 39.85173112931727
+        },
+        "43": {
+          "4": 13.283910376439081,
+          "5": 148.6563944566847,
+          "6": 148.65639445668478
+        },
+        "47": {
+          "4": 0.0,
+          "5": 174.01658699352294,
+          "6": 277.8726135729558
+        },
+        "50": {
+          "4": 0.0,
+          "5": 1.2076282160398932,
+          "6": 1.2076282160398932
+        },
+        "53": {
+          "4": 0.0,
+          "5": 8.453397512279423,
+          "6": 51.92801328971643
+        },
+        "55": {
+          "4": 0.0,
+          "5": 135.25436019647063,
+          "6": 365.9113494600947
+        },
+        "60": {
+          "4": 0.0,
+          "5": 26.567820752878163,
+          "6": 26.56782075287822
+        },
+        "61": {
+          "4": 0.0,
+          "5": 62.79666723407564,
+          "6": 193.22051456638667
+        },
+        "64": {
+          "4": 0.0,
+          "5": 159.40692451726895,
+          "6": 309.2709471899936
+        },
+        "68": {
+          "4": 0.0,
+          "5": 175.10609132578787,
+          "6": 293.5717803814747
+        }
+      }
+    },
+    {
+      "seed": 73,
+      "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-dual-glycan-20261126/TL1A/tail-contrast/inference/seed73/tl_dualmotif69_2_variant1_tail72/model.pdb",
+      "peaks": {
+        "4": {
+          "area_A2": 118.48579524866976,
+          "positions": [
+            1
+          ]
+        },
+        "5": {
+          "area_A2": 266.8858357448215,
+          "positions": [
+            5,
+            15,
+            19,
+            43,
+            47,
+            50,
+            53,
+            55,
+            60,
+            61,
+            64,
+            68
+          ]
+        },
+        "6": {
+          "area_A2": 782.6813140706238,
+          "positions": [
+            1,
+            5,
+            15,
+            19,
+            22,
+            37,
+            43,
+            47,
+            48,
+            49,
+            50,
+            52,
+            53,
+            55,
+            56,
+            58,
+            60,
+            61,
+            62,
+            64,
+            68
+          ]
+        }
+      },
+      "sites": {
+        "1": {
+          "residue": "MET",
+          "side_SASA_A2": 118.48579524866976,
+          "full_SASA_A2": 151.4074871434333,
+          "closest_to_target_A": 23.69521833820004,
+          "tertiary_CA_neighbors": 0
+        },
+        "2": {
+          "residue": "GLU",
+          "side_SASA_A2": 115.7891526457932,
+          "full_SASA_A2": 123.42214208614357,
+          "closest_to_target_A": 23.291910905439646,
+          "tertiary_CA_neighbors": 1
+        },
+        "3": {
+          "residue": "GLU",
+          "side_SASA_A2": 128.00160399816957,
+          "full_SASA_A2": 131.28236920631338,
+          "closest_to_target_A": 18.89724463369213,
+          "tertiary_CA_neighbors": 0
+        },
+        "4": {
+          "residue": "ARG",
+          "side_SASA_A2": 83.70930705122684,
+          "full_SASA_A2": 83.70930705122684,
+          "closest_to_target_A": 18.956537932745825,
+          "tertiary_CA_neighbors": 2
+        },
+        "5": {
+          "residue": "LEU",
+          "side_SASA_A2": 20.52967967267858,
+          "full_SASA_A2": 20.529679672678576,
+          "closest_to_target_A": 18.55331818624288,
+          "tertiary_CA_neighbors": 6
+        },
+        "6": {
+          "residue": "ARG",
+          "side_SASA_A2": 126.1779848609844,
+          "full_SASA_A2": 128.45707210108702,
+          "closest_to_target_A": 18.044479792261335,
+          "tertiary_CA_neighbors": 2
+        },
+        "7": {
+          "residue": "GLU",
+          "side_SASA_A2": 82.40196468436197,
+          "full_SASA_A2": 85.9108095191564,
+          "closest_to_target_A": 13.810712398606244,
+          "tertiary_CA_neighbors": 1
+        },
+        "8": {
+          "residue": "ALA",
+          "side_SASA_A2": 0.0,
+          "full_SASA_A2": 0.0,
+          "closest_to_target_A": 13.62581975490862,
+          "tertiary_CA_neighbors": 6
+        },
+        "9": {
+          "residue": "ALA",
+          "side_SASA_A2": 0.0,
+          "full_SASA_A2": 0.0,
+          "closest_to_target_A": 14.219938265494555,
+          "tertiary_CA_neighbors": 5
+        },
+        "10": {
+          "residue": "GLU",
+          "side_SASA_A2": 99.81764745331989,
+          "full_SASA_A2": 100.8891064773826,
+          "closest_to_target_A": 12.837887429845836,
+          "tertiary_CA_neighbors": 1
+        },
+        "11": {
+          "residue": "ARG",
+          "side_SASA_A2": 36.135227020120524,
+          "full_SASA_A2": 38.27814506824596,
+          "closest_to_target_A": 9.753934320173624,
+          "tertiary_CA_neighbors": 1
+        },
+        "12": {
+          "residue": "LEU",
+          "side_SASA_A2": 0.0,
+          "full_SASA_A2": 0.0,
+          "closest_to_target_A": 9.718645106212941,
+          "tertiary_CA_neighbors": 5
+        },
+        "13": {
+          "residue": "GLU",
+          "side_SASA_A2": 68.21855349934705,
+          "full_SASA_A2": 71.56909976351241,
+          "closest_to_target_A": 10.063706114212376,
+          "tertiary_CA_neighbors": 3
+        },
+        "14": {
+          "residue": "ARG",
+          "side_SASA_A2": 127.31838299423747,
+          "full_SASA_A2": 137.09768340277913,
+          "closest_to_target_A": 7.340139816345388,
+          "tertiary_CA_neighbors": 0
+        },
+        "15": {
+          "residue": "LEU",
+          "side_SASA_A2": 24.152564320798323,
+          "full_SASA_A2": 28.869037371632682,
+          "closest_to_target_A": 4.058660436275459,
+          "tertiary_CA_neighbors": 2
+        },
+        "16": {
+          "residue": "ALA",
+          "side_SASA_A2": 0.0,
+          "full_SASA_A2": 0.0,
+          "closest_to_target_A": 7.41748541001863,
+          "tertiary_CA_neighbors": 5
+        },
+        "17": {
+          "residue": "GLU",
+          "side_SASA_A2": 108.4072141575765,
+          "full_SASA_A2": 112.96538863778179,
+          "closest_to_target_A": 7.079360714392324,
+          "tertiary_CA_neighbors": 1
+        },
+        "18": {
+          "residue": "ARG",
+          "side_SASA_A2": 166.41267613477424,
+          "full_SASA_A2": 169.78535177759147,
+          "closest_to_target_A": 3.356250920003221,
+          "tertiary_CA_neighbors": 0
+        },
+        "19": {
+          "residue": "LEU",
+          "side_SASA_A2": 12.076282160399163,
+          "full_SASA_A2": 13.28391037643908,
+          "closest_to_target_A": 3.8936408806671228,
+          "tertiary_CA_neighbors": 4
+        },
+        "20": {
+          "residue": "GLU",
+          "side_SASA_A2": 60.44600194695363,
+          "full_SASA_A2": 79.86843357205979,
+          "closest_to_target_A": 5.636121262995144,
+          "tertiary_CA_neighbors": 2
+        },
+        "21": {
+          "residue": "GLU",
+          "side_SASA_A2": 115.10830668590722,
+          "full_SASA_A2": 160.92660084840466,
+          "closest_to_target_A": 2.95811197333615,
+          "tertiary_CA_neighbors": 0
+        },
+        "22": {
+          "residue": "ALA",
+          "side_SASA_A2": 28.983077184957992,
+          "full_SASA_A2": 60.209452586508924,
+          "closest_to_target_A": 3.285587085089385,
+          "tertiary_CA_neighbors": 0
+        },
+        "23": {
+          "residue": "GLY",
+          "side_SASA_A2": 0.0,
+          "full_SASA_A2": 61.0128080935143,
+          "closest_to_target_A": 3.4816112114811495,
+          "tertiary_CA_neighbors": 0
+        },
+        "24": {
+          "residue": "GLN",
+          "side_SASA_A2": 64.94295306952574,
+          "full_SASA_A2": 67.35820950160559,
+          "closest_to_target_A": 2.9803555781650637,
+          "tertiary_CA_neighbors": 1
+        },
+        "25": {
+          "residue": "PRO",
+          "side_SASA_A2": 48.30512864159665,
+          "full_SASA_A2": 49.51275685763657,
+          "closest_to_target_A": 4.269724758091693,
+          "tertiary_CA_neighbors": 2
+        },
+        "26": {
+          "residue": "GLU",
+          "side_SASA_A2": 126.53953190993009,
+          "full_SASA_A2": 130.96153719815817,
+          "closest_to_target_A": 5.18219589932436,
+          "tertiary_CA_neighbors": 0
+        },
+        "27": {
+          "residue": "THR",
+          "side_SASA_A2": 35.63048617802417,
+          "full_SASA_A2": 35.63048617802417,
+          "closest_to_target_A": 5.645938518924843,
+          "tertiary_CA_neighbors": 3
+        },
+        "28": {
+          "residue": "ALA",
+          "side_SASA_A2": 0.0,
+          "full_SASA_A2": 0.0,
+          "closest_to_target_A": 8.37330212106863,
+          "tertiary_CA_neighbors": 5
+        },
+        "29": {
+          "residue": "GLU",
+          "side_SASA_A2": 105.1749425736335,
+          "full_SASA_A2": 114.15512234206686,
+          "closest_to_target_A": 8.118382186415479,
+          "tertiary_CA_neighbors": 1
+        },
+        "30": {
+          "residue": "ARG",
+          "side_SASA_A2": 96.71832807047682,
+          "full_SASA_A2": 97.78978709453953,
+          "closest_to_target_A": 3.219675657250384,
+          "tertiary_CA_neighbors": 1
+        },
+        "31": {
+          "residue": "VAL",
+          "side_SASA_A2": 0.0,
+          "full_SASA_A2": 0.0,
+          "closest_to_target_A": 8.35270680784516,
+          "tertiary_CA_neighbors": 6
+        },
+        "32": {
+          "residue": "ARG",
+          "side_SASA_A2": 75.25590953894742,
+          "full_SASA_A2": 78.60645580311278,
+          "closest_to_target_A": 11.096350782273822,
+          "tertiary_CA_neighbors": 3
+        },
+        "33": {
+          "residue": "GLU",
+          "side_SASA_A2": 86.55163158863564,
+          "full_SASA_A2": 86.55163158863564,
+          "closest_to_target_A": 8.407485757551369,
+          "tertiary_CA_neighbors": 1
+        },
+        "34": {
+          "residue": "ALA",
+          "side_SASA_A2": 0.0,
+          "full_SASA_A2": 0.0,
+          "closest_to_target_A": 11.3276773125267,
+          "tertiary_CA_neighbors": 7
+        },
+        "35": {
+          "residue": "ALA",
+          "side_SASA_A2": 2.4152564320798326,
+          "full_SASA_A2": 2.4152564320798326,
+          "closest_to_target_A": 13.753605637691926,
+          "tertiary_CA_neighbors": 6
+        },
+        "36": {
+          "residue": "ARG",
+          "side_SASA_A2": 135.49689114932778,
+          "full_SASA_A2": 137.7759783894304,
+          "closest_to_target_A": 12.851994658190334,
+          "tertiary_CA_neighbors": 1
+        },
+        "37": {
+          "residue": "LEU",
+          "side_SASA_A2": 16.90679502455883,
+          "full_SASA_A2": 16.90679502455883,
+          "closest_to_target_A": 13.076894710262625,
+          "tertiary_CA_neighbors": 4
+        },
+        "38": {
+          "residue": "ALA",
+          "side_SASA_A2": 0.0,
+          "full_SASA_A2": 1.0714590240627204,
+          "closest_to_target_A": 17.061476784825636,
+          "tertiary_CA_neighbors": 7
+        },
+        "39": {
+          "residue": "LYS",
+          "side_SASA_A2": 96.35578827825255,
+          "full_SASA_A2": 136.4082797445048,
+          "closest_to_target_A": 18.868016172024866,
+          "tertiary_CA_neighbors": 3
+        },
+        "40": {
+          "residue": "GLU",
+          "side_SASA_A2": 79.20548212392865,
+          "full_SASA_A2": 113.10155782975897,
+          "closest_to_target_A": 18.495619272761022,
+          "tertiary_CA_neighbors": 0
+        },
+        "41": {
+          "residue": "GLY",
+          "side_SASA_A2": 0.0,
+          "full_SASA_A2": 50.14415414915505,
+          "closest_to_target_A": 20.758714984776898,
+          "tertiary_CA_neighbors": 2
+        },
+        "42": {
+          "residue": "ARG",
+          "side_SASA_A2": 87.05730234215748,
+          "full_SASA_A2": 95.51069985443691,
+          "closest_to_target_A": 15.64707274812793,
+          "tertiary_CA_neighbors": 1
+        },
+        "43": {
+          "residue": "ALA",
+          "side_SASA_A2": 15.699166808518912,
+          "full_SASA_A2": 17.886343613948128,
+          "closest_to_target_A": 15.628480462440344,
+          "tertiary_CA_neighbors": 5
+        },
+        "44": {
+          "residue": "GLU",
+          "side_SASA_A2": 141.11355615912174,
+          "full_SASA_A2": 154.15149239715535,
+          "closest_to_target_A": 13.438657206042256,
+          "tertiary_CA_neighbors": 2
+        },
+        "45": {
+          "residue": "GLU",
+          "side_SASA_A2": 84.17216418006552,
+          "full_SASA_A2": 93.17447332715076,
+          "closest_to_target_A": 11.470209598692856,
+          "tertiary_CA_neighbors": 2
+        },
+        "46": {
+          "residue": "ALA",
+          "side_SASA_A2": 0.0,
+          "full_SASA_A2": 0.0,
+          "closest_to_target_A": 11.127852359606042,
+          "tertiary_CA_neighbors": 6
+        },
+        "47": {
+          "residue": "ILE",
+          "side_SASA_A2": 30.19070540099791,
+          "full_SASA_A2": 30.19070540099791,
+          "closest_to_target_A": 10.434755964355377,
+          "tertiary_CA_neighbors": 4
+        },
+        "48": {
+          "residue": "ALA",
+          "side_SASA_A2": 42.26698756139707,
+          "full_SASA_A2": 60.09117790628658,
+          "closest_to_target_A": 7.7726524328325395,
+          "tertiary_CA_neighbors": 0
+        },
+        "49": {
+          "residue": "LEU",
+          "side_SASA_A2": 31.398333617037824,
+          "full_SASA_A2": 34.885049073180376,
+          "closest_to_target_A": 6.139698070855116,
+          "tertiary_CA_neighbors": 3
+        },
+        "50": {
+          "residue": "LEU",
+          "side_SASA_A2": 1.2076282160399163,
+          "full_SASA_A2": 2.279087240102637,
+          "closest_to_target_A": 7.681881136990895,
+          "tertiary_CA_neighbors": 4
+        },
+        "51": {
+          "residue": "LYS",
+          "side_SASA_A2": 106.49339361212145,
+          "full_SASA_A2": 139.18184110191186,
+          "closest_to_target_A": 6.442061025387921,
+          "tertiary_CA_neighbors": 0
+        },
+        "52": {
+          "residue": "ALA",
+          "side_SASA_A2": 30.190705400997906,
+          "full_SASA_A2": 68.53091577370819,
+          "closest_to_target_A": 3.057538742934859,
+          "tertiary_CA_neighbors": 0
+        },
+        "53": {
+          "residue": "LEU",
+          "side_SASA_A2": 10.868653944359247,
+          "full_SASA_A2": 27.076708497277245,
+          "closest_to_target_A": 4.782800754573144,
+          "tertiary_CA_neighbors": 1
+        },
+        "54": {
+          "residue": "LYS",
+          "side_SASA_A2": 125.70140525543482,
+          "full_SASA_A2": 150.59177889411401,
+          "closest_to_target_A": 3.9152802516606426,
+          "tertiary_CA_neighbors": 0
+        },
+        "55": {
+          "residue": "PHE",
+          "side_SASA_A2": 22.944936104758412,
+          "full_SASA_A2": 41.22612764978032,
+          "closest_to_target_A": 3.372208675704003,
+          "tertiary_CA_neighbors": 2
+        },
+        "56": {
+          "residue": "TYR",
+          "side_SASA_A2": 150.218997509839,
+          "full_SASA_A2": 188.35325763455057,
+          "closest_to_target_A": 2.955235001691443,
+          "tertiary_CA_neighbors": 1
+        },
+        "57": {
+          "residue": "GLY",
+          "side_SASA_A2": 0.0,
+          "full_SASA_A2": 32.90127154251518,
+          "closest_to_target_A": 3.0319167776187044,
+          "tertiary_CA_neighbors": 0
+        },
+        "58": {
+          "residue": "PRO",
+          "side_SASA_A2": 94.19500085111348,
+          "full_SASA_A2": 108.94098331579202,
+          "closest_to_target_A": 4.36055230654446,
+          "tertiary_CA_neighbors": 0
+        },
+        "59": {
+          "residue": "LYS",
+          "side_SASA_A2": 162.90980032602158,
+          "full_SASA_A2": 176.33411476133492,
+          "closest_to_target_A": 2.6958798883833217,
+          "tertiary_CA_neighbors": 0
+        },
+        "60": {
+          "residue": "ALA",
+          "side_SASA_A2": 31.398333617037824,
+          "full_SASA_A2": 42.86015795350667,
+          "closest_to_target_A": 3.528292030124732,
+          "tertiary_CA_neighbors": 1
+        },
+        "61": {
+          "residue": "VAL",
+          "side_SASA_A2": 49.51275685763657,
+          "full_SASA_A2": 51.7918440977392,
+          "closest_to_target_A": 5.7745220693382135,
+          "tertiary_CA_neighbors": 2
+        },
+        "62": {
+          "residue": "ALA",
+          "side_SASA_A2": 37.43647469723741,
+          "full_SASA_A2": 42.952068388180095,
+          "closest_to_target_A": 8.02604231830629,
+          "tertiary_CA_neighbors": 0
+        },
+        "63": {
+          "residue": "GLU",
+          "side_SASA_A2": 58.82986615498213,
+          "full_SASA_A2": 61.13108277373665,
+          "closest_to_target_A": 7.020750052465556,
+          "tertiary_CA_neighbors": 0
+        },
+        "64": {
+          "residue": "LEU",
+          "side_SASA_A2": 13.28391037643908,
+          "full_SASA_A2": 13.28391037643908,
+          "closest_to_target_A": 7.7740491288686515,
+          "tertiary_CA_neighbors": 1
+        },
+        "65": {
+          "residue": "GLN",
+          "side_SASA_A2": 107.01330206354933,
+          "full_SASA_A2": 111.4574367304293,
+          "closest_to_target_A": 10.321826159093414,
+          "tertiary_CA_neighbors": 0
+        },
+        "66": {
+          "residue": "GLU",
+          "side_SASA_A2": 83.21897983622515,
+          "full_SASA_A2": 86.43335690841332,
+          "closest_to_target_A": 10.933341902249055,
+          "tertiary_CA_neighbors": 0
+        },
+        "67": {
+          "residue": "ILE",
+          "side_SASA_A2": 0.0,
+          "full_SASA_A2": 0.0,
+          "closest_to_target_A": 9.384147369664293,
+          "tertiary_CA_neighbors": 3
+        },
+        "68": {
+          "residue": "ILE",
+          "side_SASA_A2": 35.02121826515757,
+          "full_SASA_A2": 38.235595337345735,
+          "closest_to_target_A": 12.20221625167097,
+          "tertiary_CA_neighbors": 3
+        },
+        "69": {
+          "residue": "GLU",
+          "side_SASA_A2": 118.06823988589582,
+          "full_SASA_A2": 134.82097120672262,
+          "closest_to_target_A": 15.668244888331403,
+          "tertiary_CA_neighbors": 0
+        },
+        "70": {
+          "residue": "THR",
+          "side_SASA_A2": 18.48714179302064,
+          "full_SASA_A2": 23.18148546520311,
+          "closest_to_target_A": 16.288291964266588,
+          "tertiary_CA_neighbors": 4
+        },
+        "71": {
+          "residue": "LEU",
+          "side_SASA_A2": 0.0,
+          "full_SASA_A2": 6.428754144376322,
+          "closest_to_target_A": 15.331850699460668,
+          "tertiary_CA_neighbors": 8
+        },
+        "72": {
+          "residue": "GLY",
+          "side_SASA_A2": 0.0,
+          "full_SASA_A2": 68.08238430736986,
+          "closest_to_target_A": 19.281522386574498,
+          "tertiary_CA_neighbors": 3
+        }
+      },
+      "atom_group_deletion_proxies_A2": {
+        "5": {
+          "4": 0.0,
+          "5": 20.529679672678583,
+          "6": 139.0154749213484
+        },
+        "15": {
+          "4": 0.0,
+          "5": 24.152564320798348,
+          "6": 24.15256432079832
+        },
+        "19": {
+          "4": 0.0,
+          "5": 12.076282160399188,
+          "6": 41.059359345357166
+        },
+        "43": {
+          "4": 0.0,
+          "5": 36.22884648119751,
+          "6": 154.71464172986725
+        },
+        "47": {
+          "4": 0.0,
+          "5": 66.4195518821954,
+          "6": 184.90534713086515
+        },
+        "50": {
+          "4": 0.0,
+          "5": 1.20762821603995,
+          "6": 1.207628216040007
+        },
+        "53": {
+          "4": 0.0,
+          "5": 12.076282160399188,
+          "6": 10.868653944359266
+        },
+        "55": {
+          "4": 0.0,
+          "5": 140.0848730606303,
+          "6": 351.4198108676157
+        },
+        "60": {
+          "4": 0.0,
+          "5": 31.39833361703785,
+          "6": 31.398333617037906
+        },
+        "61": {
+          "4": 0.0,
+          "5": 49.51275685763659,
+          "6": 181.1442324059875
+        },
+        "64": {
+          "4": 0.0,
+          "5": 114.72468052379207,
+          "6": 13.283910376439167
+        },
+        "68": {
+          "4": 0.0,
+          "5": 101.44077014735299,
+          "6": 35.021218265157586
+        }
+      }
+    },
+    {
+      "seed": 74,
+      "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-dual-glycan-20261126/TL1A/tail-contrast/inference/seed74/tl_dualmotif69_2_variant1_tail72/model.pdb",
+      "peaks": {
+        "4": {
+          "area_A2": 134.56069653855803,
+          "positions": [
+            1
+          ]
+        },
+        "5": {
+          "area_A2": 242.73327142402317,
+          "positions": [
+            5,
+            15,
+            19,
+            43,
+            47,
+            50,
+            53,
+            55,
+            60,
+            61,
+            64,
+            68
+          ]
+        },
+        "6": {
+          "area_A2": 671.4412881181935,
+          "positions": [
+            5,
+            15,
+            19,
+            22,
+            37,
+            43,
+            47,
+            48,
+            49,
+            50,
+            52,
+            53,
+            55,
+            56,
+            58,
+            60,
+            61,
+            62,
+            64,
+            68
+          ]
+        }
+      },
+      "sites": {
+        "1": {
+          "residue": "MET",
+          "side_SASA_A2": 134.56069653855803,
+          "full_SASA_A2": 180.74416943110876,
+          "closest_to_target_A": 23.180349046608136,
+          "tertiary_CA_neighbors": 0
+        },
+        "2": {
+          "residue": "GLU",
+          "side_SASA_A2": 142.45735356713885,
+          "full_SASA_A2": 159.15904029053013,
+          "closest_to_target_A": 22.800952585291753,
+          "tertiary_CA_neighbors": 1
+        },
+        "3": {
+          "residue": "GLU",
+          "side_SASA_A2": 113.8002983013998,
+          "full_SASA_A2": 122.71069701381163,
+          "closest_to_target_A": 20.80065941692263,
+          "tertiary_CA_neighbors": 0
+        },
+        "4": {
+          "residue": "ARG",
+          "side_SASA_A2": 118.36201649811834,
+          "full_SASA_A2": 118.36201649811834,
+          "closest_to_target_A": 18.342348553781513,
+          "tertiary_CA_neighbors": 2
+        },
+        "5": {
+          "residue": "LEU",
+          "side_SASA_A2": 30.190705400997913,
+          "full_SASA_A2": 30.190705400997913,
+          "closest_to_target_A": 18.002581978996048,
+          "tertiary_CA_neighbors": 6
+        },
+        "6": {
+          "residue": "ARG",
+          "side_SASA_A2": 124.3329274955311,
+          "full_SASA_A2": 127.95581214365085,
+          "closest_to_target_A": 17.558852012696697,
+          "tertiary_CA_neighbors": 2
+        },
+        "7": {
+          "residue": "GLU",
+          "side_SASA_A2": 107.86253738966772,
+          "full_SASA_A2": 108.95612579238232,
+          "closest_to_target_A": 14.951290862272238,
+          "tertiary_CA_neighbors": 0
+        },
+        "8": {
+          "residue": "ALA",
+          "side_SASA_A2": 0.0,
+          "full_SASA_A2": 1.2076282160399163,
+          "closest_to_target_A": 13.070674879310673,
+          "tertiary_CA_neighbors": 5
+        },
+        "9": {
+          "residue": "ALA",
+          "side_SASA_A2": 1.2076282160399163,
+          "full_SASA_A2": 1.2076282160399163,
+          "closest_to_target_A": 13.703807078531803,
+          "tertiary_CA_neighbors": 5
+        },
+        "10": {
+          "residue": "GLU",
+          "side_SASA_A2": 85.75251094852733,
+          "full_SASA_A2": 88.96688802071549,
+          "closest_to_target_A": 12.281338607548275,
+          "tertiary_CA_neighbors": 1
+        },
+        "11": {
+          "residue": "ARG",
+          "side_SASA_A2": 50.579955882061036,
+          "full_SASA_A2": 51.651414906123755,
+          "closest_to_target_A": 9.243697564003982,
+          "tertiary_CA_neighbors": 1
+        },
+        "12": {
+          "residue": "LEU",
+          "side_SASA_A2": 0.0,
+          "full_SASA_A2": 0.0,
+          "closest_to_target_A": 9.198896039081527,
+          "tertiary_CA_neighbors": 5
+        },
+        "13": {
+          "residue": "GLU",
+          "side_SASA_A2": 62.18041241914747,
+          "full_SASA_A2": 64.45949965925011,
+          "closest_to_target_A": 9.634464833550165,
+          "tertiary_CA_neighbors": 3
+        },
+        "14": {
+          "residue": "ARG",
+          "side_SASA_A2": 139.23381561077284,
+          "full_SASA_A2": 143.65582089900093,
+          "closest_to_target_A": 6.928568340073766,
+          "tertiary_CA_neighbors": 0
+        },
+        "15": {
+          "residue": "LEU",
+          "side_SASA_A2": 18.114423240598747,
+          "full_SASA_A2": 21.50922826206788,
+          "closest_to_target_A": 3.611000307032605,
+          "tertiary_CA_neighbors": 2
+        },
+        "16": {
+          "residue": "ALA",
+          "side_SASA_A2": 0.0,
+          "full_SASA_A2": 0.0,
+          "closest_to_target_A": 6.992965184686831,
+          "tertiary_CA_neighbors": 5
+        },
+        "17": {
+          "residue": "GLU",
+          "side_SASA_A2": 103.57670129341683,
+          "full_SASA_A2": 107.99870658164491,
+          "closest_to_target_A": 6.915770231244332,
+          "tertiary_CA_neighbors": 1
+        },
+        "18": {
+          "residue": "ARG",
+          "side_SASA_A2": 151.67263756339628,
+          "full_SASA_A2": 160.53877751850433,
+          "closest_to_target_A": 3.5269862667062517,
+          "tertiary_CA_neighbors": 0
+        },
+        "19": {
+          "residue": "LEU",
+          "side_SASA_A2": 12.076282160399163,
+          "full_SASA_A2": 14.377498779153687,
+          "closest_to_target_A": 3.8348940763446064,
+          "tertiary_CA_neighbors": 4
+        },
+        "20": {
+          "residue": "GLU",
+          "side_SASA_A2": 64.71394353144966,
+          "full_SASA_A2": 87.21458303676678,
+          "closest_to_target_A": 5.293587462804839,
+          "tertiary_CA_neighbors": 2
+        },
+        "21": {
+          "residue": "GLU",
+          "side_SASA_A2": 128.91899931850023,
+          "full_SASA_A2": 172.32203704891782,
+          "closest_to_target_A": 2.8813288094082283,
+          "tertiary_CA_neighbors": 0
+        },
+        "22": {
+          "residue": "ALA",
+          "side_SASA_A2": 32.60596183307774,
+          "full_SASA_A2": 62.64683839724065,
+          "closest_to_target_A": 3.295220947034831,
+          "tertiary_CA_neighbors": 0
+        },
+        "23": {
+          "residue": "GLY",
+          "side_SASA_A2": 0.0,
+          "full_SASA_A2": 65.59311195237146,
+          "closest_to_target_A": 3.367554628145842,
+          "tertiary_CA_neighbors": 0
+        },
+        "24": {
+          "residue": "GLN",
+          "side_SASA_A2": 66.87992086965247,
+          "full_SASA_A2": 71.71043373381212,
+          "closest_to_target_A": 3.018422376494327,
+          "tertiary_CA_neighbors": 1
+        },
+        "25": {
+          "residue": "PRO",
+          "side_SASA_A2": 57.966154369915984,
+          "full_SASA_A2": 60.24524161001862,
+          "closest_to_target_A": 4.150116189770593,
+          "tertiary_CA_neighbors": 2
+        },
+        "26": {
+          "residue": "GLU",
+          "side_SASA_A2": 112.3203317014055,
+          "full_SASA_A2": 115.53470877359365,
+          "closest_to_target_A": 4.628655279572825,
+          "tertiary_CA_neighbors": 0
+        },
+        "27": {
+          "residue": "THR",
+          "side_SASA_A2": 30.273191057710562,
+          "full_SASA_A2": 30.273191057710562,
+          "closest_to_target_A": 5.823803037868912,
+          "tertiary_CA_neighbors": 3
+        },
+        "28": {
+          "residue": "ALA",
+          "side_SASA_A2": 0.0,
+          "full_SASA_A2": 0.0,
+          "closest_to_target_A": 8.705583363917224,
+          "tertiary_CA_neighbors": 5
+        },
+        "29": {
+          "residue": "GLU",
+          "side_SASA_A2": 114.97213749393002,
+          "full_SASA_A2": 122.74468904632346,
+          "closest_to_target_A": 10.87122812908499,
+          "tertiary_CA_neighbors": 1
+        },
+        "30": {
+          "residue": "ARG",
+          "side_SASA_A2": 130.2774491146537,
+          "full_SASA_A2": 134.72158378153367,
+          "closest_to_target_A": 3.7714878804583196,
+          "tertiary_CA_neighbors": 1
+        },
+        "31": {
+          "residue": "VAL",
+          "side_SASA_A2": 0.0,
+          "full_SASA_A2": 0.0,
+          "closest_to_target_A": 8.081035227222056,
+          "tertiary_CA_neighbors": 6
+        },
+        "32": {
+          "residue": "ARG",
+          "side_SASA_A2": 66.50720231723056,
+          "full_SASA_A2": 67.57866134129328,
+          "closest_to_target_A": 11.461102603464235,
+          "tertiary_CA_neighbors": 3
+        },
+        "33": {
+          "residue": "GLU",
+          "side_SASA_A2": 84.66315741270975,
+          "full_SASA_A2": 84.66315741270975,
+          "closest_to_target_A": 10.758659856043469,
+          "tertiary_CA_neighbors": 1
+        },
+        "34": {
+          "residue": "ALA",
+          "side_SASA_A2": 0.0,
+          "full_SASA_A2": 0.0,
+          "closest_to_target_A": 13.332285449367117,
+          "tertiary_CA_neighbors": 7
+        },
+        "35": {
+          "residue": "ALA",
+          "side_SASA_A2": 1.2076282160399163,
+          "full_SASA_A2": 1.2076282160399163,
+          "closest_to_target_A": 14.205581125500473,
+          "tertiary_CA_neighbors": 6
+        },
+        "36": {
+          "residue": "ARG",
+          "side_SASA_A2": 125.76863533822164,
+          "full_SASA_A2": 129.2553507943642,
+          "closest_to_target_A": 14.995180983752897,
+          "tertiary_CA_neighbors": 1
+        },
+        "37": {
+          "residue": "LEU",
+          "side_SASA_A2": 16.90679502455883,
+          "full_SASA_A2": 16.90679502455883,
+          "closest_to_target_A": 14.379968144910274,
+          "tertiary_CA_neighbors": 4
+        },
+        "38": {
+          "residue": "ALA",
+          "side_SASA_A2": 0.0,
+          "full_SASA_A2": 4.285836096250882,
+          "closest_to_target_A": 17.316404757052698,
+          "tertiary_CA_neighbors": 7
+        },
+        "39": {
+          "residue": "LYS",
+          "side_SASA_A2": 84.507585744504,
+          "full_SASA_A2": 124.56007721075625,
+          "closest_to_target_A": 18.415741074766665,
+          "tertiary_CA_neighbors": 3
+        },
+        "40": {
+          "residue": "GLU",
+          "side_SASA_A2": 77.99785390788875,
+          "full_SASA_A2": 115.38064506986163,
+          "closest_to_target_A": 20.52322693304591,
+          "tertiary_CA_neighbors": 0
+        },
+        "41": {
+          "residue": "GLY",
+          "side_SASA_A2": 0.0,
+          "full_SASA_A2": 46.77147850633781,
+          "closest_to_target_A": 22.09160750073965,
+          "tertiary_CA_neighbors": 2
+        },
+        "42": {
+          "residue": "ARG",
+          "side_SASA_A2": 98.5633854359301,
+          "full_SASA_A2": 103.39389830008976,
+          "closest_to_target_A": 17.22351373618712,
+          "tertiary_CA_neighbors": 1
+        },
+        "43": {
+          "residue": "ALA",
+          "side_SASA_A2": 18.114423240598747,
+          "full_SASA_A2": 20.30160004602796,
+          "closest_to_target_A": 16.31712380589036,
+          "tertiary_CA_neighbors": 5
+        },
+        "44": {
+          "residue": "GLU",
+          "side_SASA_A2": 131.8968270302437,
+          "full_SASA_A2": 145.0488030816026,
+          "closest_to_target_A": 14.501865938937748,
+          "tertiary_CA_neighbors": 2
+        },
+        "45": {
+          "residue": "GLU",
+          "side_SASA_A2": 80.68544872392297,
+          "full_SASA_A2": 88.61629884694548,
+          "closest_to_target_A": 12.683650758310602,
+          "tertiary_CA_neighbors": 2
+        },
+        "46": {
+          "residue": "ALA",
+          "side_SASA_A2": 0.0,
+          "full_SASA_A2": 0.0,
+          "closest_to_target_A": 12.090827453991173,
+          "tertiary_CA_neighbors": 6
+        },
+        "47": {
+          "residue": "ILE",
+          "side_SASA_A2": 14.491538592478996,
+          "full_SASA_A2": 14.491538592478996,
+          "closest_to_target_A": 10.386473791631584,
+          "tertiary_CA_neighbors": 3
+        },
+        "48": {
+          "residue": "ALA",
+          "side_SASA_A2": 44.6822439934769,
+          "full_SASA_A2": 62.50643433836641,
+          "closest_to_target_A": 8.360375206626918,
+          "tertiary_CA_neighbors": 0
+        },
+        "49": {
+          "residue": "LEU",
+          "side_SASA_A2": 47.09750042555673,
+          "full_SASA_A2": 51.383336521807614,
+          "closest_to_target_A": 7.3222952880011976,
+          "tertiary_CA_neighbors": 3
+        },
+        "50": {
+          "residue": "LEU",
+          "side_SASA_A2": 1.2076282160399163,
+          "full_SASA_A2": 1.2076282160399163,
+          "closest_to_target_A": 6.973497174654188,
+          "tertiary_CA_neighbors": 4
+        },
+        "51": {
+          "residue": "LYS",
+          "side_SASA_A2": 111.43794628960643,
+          "full_SASA_A2": 145.19785280345954,
+          "closest_to_target_A": 5.014508010936995,
+          "tertiary_CA_neighbors": 0
+        },
+        "52": {
+          "residue": "ALA",
+          "side_SASA_A2": 42.26698756139707,
+          "full_SASA_A2": 83.9577441982727,
+          "closest_to_target_A": 2.216839500650248,
+          "tertiary_CA_neighbors": 0
+        },
+        "53": {
+          "residue": "LEU",
+          "side_SASA_A2": 9.66102572831933,
+          "full_SASA_A2": 26.940539305300057,
+          "closest_to_target_A": 3.4799981014401093,
+          "tertiary_CA_neighbors": 1
+        },
+        "54": {
+          "residue": "LYS",
+          "side_SASA_A2": 115.17487075105149,
+          "full_SASA_A2": 146.56038667006266,
+          "closest_to_target_A": 2.2369219615816345,
+          "tertiary_CA_neighbors": 1
+        },
+        "55": {
+          "residue": "PHE",
+          "side_SASA_A2": 25.36019253683824,
+          "full_SASA_A2": 44.985181489877256,
+          "closest_to_target_A": 3.1886647600732934,
+          "tertiary_CA_neighbors": 2
+        },
+        "56": {
+          "residue": "TYR",
+          "side_SASA_A2": 148.8752001018219,
+          "full_SASA_A2": 186.87329103455625,
+          "closest_to_target_A": 2.7327177564237073,
+          "tertiary_CA_neighbors": 1
+        },
+        "57": {
+          "residue": "GLY",
+          "side_SASA_A2": 0.0,
+          "full_SASA_A2": 34.22293957188041,
+          "closest_to_target_A": 3.241636758039204,
+          "tertiary_CA_neighbors": 0
+        },
+        "58": {
+          "residue": "PRO",
+          "side_SASA_A2": 91.77974441903363,
+          "full_SASA_A2": 105.18192947569507,
+          "closest_to_target_A": 3.6626728249685954,
+          "tertiary_CA_neighbors": 0
+        },
+        "59": {
+          "residue": "LYS",
+          "side_SASA_A2": 171.47723765162633,
+          "full_SASA_A2": 182.73650466016232,
+          "closest_to_target_A": 2.2191089236300328,
+          "tertiary_CA_neighbors": 0
+        },
+        "60": {
+          "residue": "ALA",
+          "side_SASA_A2": 28.983077184957992,
+          "full_SASA_A2": 35.750557849244366,
+          "closest_to_target_A": 2.516313318334759,
+          "tertiary_CA_neighbors": 1
+        },
+        "61": {
+          "residue": "VAL",
+          "side_SASA_A2": 54.343269721796226,
+          "full_SASA_A2": 57.82998517793878,
+          "closest_to_target_A": 5.2700672435369444,
+          "tertiary_CA_neighbors": 3
+        },
+        "62": {
+          "residue": "ALA",
+          "side_SASA_A2": 39.85173112931724,
+          "full_SASA_A2": 49.10424928170498,
+          "closest_to_target_A": 6.533228631730114,
+          "tertiary_CA_neighbors": 0
+        },
+        "63": {
+          "residue": "GLU",
+          "side_SASA_A2": 54.13552248279965,
+          "full_SASA_A2": 55.343150698839565,
+          "closest_to_target_A": 5.563968666984371,
+          "tertiary_CA_neighbors": 0
+        },
+        "64": {
+          "residue": "LEU",
+          "side_SASA_A2": 13.28391037643908,
+          "full_SASA_A2": 14.377498779153687,
+          "closest_to_target_A": 7.591655759909502,
+          "tertiary_CA_neighbors": 1
+        },
+        "65": {
+          "residue": "GLN",
+          "side_SASA_A2": 98.34971943637416,
+          "full_SASA_A2": 99.44330783908876,
+          "closest_to_target_A": 9.778667176017347,
+          "tertiary_CA_neighbors": 0
+        },
+        "66": {
+          "residue": "GLU",
+          "side_SASA_A2": 89.37539559664708,
+          "full_SASA_A2": 90.44685462070979,
+          "closest_to_target_A": 10.479459697968375,
+          "tertiary_CA_neighbors": 0
+        },
+        "67": {
+          "residue": "ILE",
+          "side_SASA_A2": 0.0,
+          "full_SASA_A2": 0.0,
+          "closest_to_target_A": 8.985522822802503,
+          "tertiary_CA_neighbors": 3
+        },
+        "68": {
+          "residue": "ILE",
+          "side_SASA_A2": 16.90679502455883,
+          "full_SASA_A2": 19.04971307268427,
+          "closest_to_target_A": 10.282159766616754,
+          "tertiary_CA_neighbors": 2
+        },
+        "69": {
+          "residue": "GLU",
+          "side_SASA_A2": 107.08131126131423,
+          "full_SASA_A2": 126.11312982224365,
+          "closest_to_target_A": 15.249648813296805,
+          "tertiary_CA_neighbors": 0
+        },
+        "70": {
+          "residue": "THR",
+          "side_SASA_A2": 26.668200921345658,
+          "full_SASA_A2": 32.02549604165926,
+          "closest_to_target_A": 15.857173724102523,
+          "tertiary_CA_neighbors": 3
+        },
+        "71": {
+          "residue": "LEU",
+          "side_SASA_A2": 0.0,
+          "full_SASA_A2": 10.714590240627205,
+          "closest_to_target_A": 15.072895561191158,
+          "tertiary_CA_neighbors": 8
+        },
+        "72": {
+          "residue": "GLY",
+          "side_SASA_A2": 0.0,
+          "full_SASA_A2": 76.94428939558087,
+          "closest_to_target_A": 18.902245430552885,
+          "tertiary_CA_neighbors": 2
+        }
+      },
+      "atom_group_deletion_proxies_A2": {
+        "5": {
+          "4": 0.0,
+          "5": 30.1907054009979,
+          "6": 30.1907054009979
+        },
+        "15": {
+          "4": 0.0,
+          "5": 18.11442324059874,
+          "6": 18.11442324059874
+        },
+        "19": {
+          "4": 0.0,
+          "5": 12.07628216039916,
+          "6": 44.68224399347696
+        },
+        "43": {
+          "4": 0.0,
+          "5": 48.30512864159664,
+          "6": 48.30512864159664
+        },
+        "47": {
+          "4": 0.0,
+          "5": 62.79666723407564,
+          "6": 171.48320667766814
+        },
+        "50": {
+          "4": 0.0,
+          "5": 1.2076282160399217,
+          "6": 1.2076282160398932
+        },
+        "53": {
+          "4": 0.0,
+          "5": 10.868653944359238,
+          "6": 51.92801328971643
+        },
+        "55": {
+          "4": 0.0,
+          "5": 108.17257488546514,
+          "6": 353.8350672996955
+        },
+        "60": {
+          "4": 0.0,
+          "5": 28.983077184957978,
+          "6": 28.983077184958006
+        },
+        "61": {
+          "4": 0.0,
+          "5": 54.34326972179622,
+          "6": 185.97474527014714
+        },
+        "64": {
+          "4": 0.0,
+          "5": 92.98737263507354,
+          "6": 201.67391207866604
+        },
+        "68": {
+          "4": 0.0,
+          "5": 79.70346225863446,
+          "6": 188.39000170222698
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "patch": {
+    "anchors_uniprot": [
+      138,
+      140,
+      191,
+      194
+    ],
+    "domain": "D2",
+    "contact_clusters": [
+      [
+        138,
+        140
+      ],
+      [
+        191,
+        194
+      ]
+    ],
+    "cluster_centroid_separation_A": 12.328608512878418,
+    "score": 0.795242321062558,
+    "conformers": {
+      "lead62": {
+        "core_common_n": 72,
+        "core_rmsd_A": 5.780004701245829e-07,
+        "anchor_rmsd_A": 5.352316197277544e-07
+      },
+      "lead63": {
+        "core_common_n": 72,
+        "core_rmsd_A": 0.2082817612931519,
+        "anchor_rmsd_A": 0.3204540397291491
+      },
+      "independent62": {
+        "core_common_n": 72,
+        "core_rmsd_A": 0.4306889332845078,
+        "anchor_rmsd_A": 0.4331519005297515
+      },
+      "independent63": {
+        "core_common_n": 72,
+        "core_rmsd_A": 0.30761591369778635,
+        "anchor_rmsd_A": 0.3233399745254576
+      },
+      "3DI2_B": {
+        "core_common_n": 72,
+        "core_rmsd_A": 0.6030020567287195,
+        "anchor_rmsd_A": 0.44173385047235453
+      },
+      "3DI2_D": {
+        "core_common_n": 72,
+        "core_rmsd_A": 0.6098312664175455,
+        "anchor_rmsd_A": 0.4082902157413653
+      },
+      "3DI3_B": {
+        "core_common_n": 72,
+        "core_rmsd_A": 0.717198117463734,
+        "anchor_rmsd_A": 0.3829310688574226
+      },
+      "7OPB_A": {
+        "core_common_n": 72,
+        "core_rmsd_A": 0.45175946798022515,
+        "anchor_rmsd_A": 0.37776607272693646
+      },
+      "7OPB_B": {
+        "core_common_n": 72,
+        "core_rmsd_A": 0.4265809644513049,
+        "anchor_rmsd_A": 0.3269785443973835
+      },
+      "7OPB_C": {
+        "core_common_n": 72,
+        "core_rmsd_A": 0.4013126432473017,
+        "anchor_rmsd_A": 0.3303768186223751
+      }
+    }
+  },
+  "source_conditions": {
+    "lead": "lead62",
+    "independent": "independent63"
+  },
+  "alignment_core_uniprot": [
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202,
+    203,
+    204,
+    205
+  ],
+  "cofold_primary": "paper_schedule",
+  "arms": [
+    "lead",
+    "independent"
+  ],
+  "diffusion_seed": 693103,
+  "samples_per_arm": 2,
+  "representatives_per_structural_family": 1,
+  "generation_method": "PXDesign backbone plus local SolubleMPNN inverse fold",
+  "geometry_gate": {
+    "min_anchor_hits": 3,
+    "min_anchor_groups": 2,
+    "anchor_hit_A_heavy": 5.0,
+    "min_target_backbone_contact_residues": 4,
+    "min_binder_backbone_contact_residues": 4,
+    "min_bind_backbone_burial_A2": 80,
+    "min_Ca_contact_pairs": 13,
+    "min_ND2_clearance_A": 5,
+    "min_tail_clearance_A": 12,
+    "min_cross_atom_clearance_A": 1.5,
+    "max_previous_footprint_jaccard": 0.2,
+    "min_shared_targets_other_frames": 0.55
+  },
+  "scale_stop": "No meaningful score and no recovered planned pose in proper unrestricted full target cofold.",
+  "definition": "The two conformer inputs test robustness before nomination; they are not evidence of independent families.",
+  "fallback_policy": "A distinct locally installed targeted generator only for a technical blocker with evidence, not to replace a true biological or geometry-negative result."
+}

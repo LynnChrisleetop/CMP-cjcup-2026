@@ -1,0 +1,113 @@
+{
+  "archive_geometry_pass": [],
+  "generated": 8,
+  "generation_states": {
+    "free-orientation": {
+      "stage": "complete",
+      "code": 0,
+      "wall_s": 106.1326733417809,
+      "command": [
+        "/root/.local/share/uv/python/cpython-3.12.11-linux-x86_64-gnu/bin/python3.12",
+        "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/bin/boltzgen",
+        "run",
+        "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-portfolio-20261126/IL7RA/orientation/free-orientation/design.yaml",
+        "--output",
+        "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-portfolio-20261126/IL7RA/orientation/free-orientation/outputs",
+        "--protocol",
+        "protein-anything",
+        "--num_designs",
+        "2",
+        "--diffusion_batch_size",
+        "1",
+        "--devices",
+        "1",
+        "--use_kernels",
+        "false",
+        "--num_workers",
+        "1",
+        "--cache",
+        "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/cache/boltzgen-v6/models",
+        "--design_checkpoints",
+        "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/competition-expansion-followup-20261122/IL7RA/checkpoints/boltzgen1_diverse.ckpt",
+        "--inverse_fold_checkpoint",
+        "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/competition-expansion-followup-20261122/IL7RA/checkpoints/boltzgen1_ifold.ckpt",
+        "--folding_checkpoint",
+        "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/competition-expansion-followup-20261122/IL7RA/checkpoints/boltz2_conf_final.ckpt",
+        "--inverse_fold_avoid",
+        "C",
+        "--inverse_fold_num_sequences",
+        "2",
+        "--config",
+        "design",
+        "data.cfg.disulfide_prob=0.0",
+        "data.cfg.disulfide_on=false",
+        "--steps",
+        "design",
+        "inverse_folding"
+      ]
+    },
+    "fixed-two-fragments": {
+      "stage": "complete",
+      "code": 0,
+      "wall_s": 112.9497421644628,
+      "command": [
+        "/root/.local/share/uv/python/cpython-3.12.11-linux-x86_64-gnu/bin/python3.12",
+        "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/bin/boltzgen",
+        "run",
+        "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-portfolio-20261126/IL7RA/orientation/fixed-two-fragments/design.yaml",
+        "--output",
+        "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-portfolio-20261126/IL7RA/orientation/fixed-two-fragments/outputs",
+        "--protocol",
+        "protein-anything",
+        "--num_designs",
+        "2",
+        "--diffusion_batch_size",
+        "1",
+        "--devices",
+        "1",
+        "--use_kernels",
+        "false",
+        "--num_workers",
+        "1",
+        "--cache",
+        "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/cache/boltzgen-v6/models",
+        "--design_checkpoints",
+        "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/competition-expansion-followup-20261122/IL7RA/checkpoints/boltzgen1_diverse.ckpt",
+        "--inverse_fold_checkpoint",
+        "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/competition-expansion-followup-20261122/IL7RA/checkpoints/boltzgen1_ifold.ckpt",
+        "--folding_checkpoint",
+        "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/competition-expansion-followup-20261122/IL7RA/checkpoints/boltz2_conf_final.ckpt",
+        "--inverse_fold_avoid",
+        "C",
+        "--inverse_fold_num_sequences",
+        "2",
+        "--config",
+        "design",
+        "data.cfg.disulfide_prob=0.0",
+        "data.cfg.disulfide_on=false",
+        "--steps",
+        "design",
+        "inverse_folding"
+      ]
+    }
+  },
+  "arm_counts": {
+    "free-orientation": {
+      "generated": 4,
+      "geometry_pass": 2
+    },
+    "fixed-two-fragments": {
+      "generated": 4,
+      "geometry_pass": 4
+    }
+  },
+  "single_chain": 3,
+  "single_chain_reused": 0,
+  "single_chain_pass": 3,
+  "full_complex_evaluations": 3,
+  "full_complex_nominees": [
+    "il7ra_pf_orient_fixed_design_0_0",
+    "il7ra_pf_orient_free_design_1_0"
+  ],
+  "holdout_pass": []
+}

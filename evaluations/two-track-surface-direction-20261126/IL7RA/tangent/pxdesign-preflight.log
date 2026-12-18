@@ -1,0 +1,27 @@
+Usage: -c infer [OPTIONS]
+
+  Run raw diffusion inference without evaluation (inference.py).
+
+  This command forwards the shared run options plus any remaining CLI
+  arguments directly to the argparse parser inside inference.py.
+
+  Usage:
+  pxdesign infer
+        -o out
+        -i input.json
+        --dtype bf16
+        --N_sample 100
+        --N_step 400
+        --eta_type const --eta_min 2.5 --eta_max 2.5
+        [other inference-specific args...]
+
+Options:
+  --eta_max FLOAT      Maximum value for the eta schedule.  [default: 2.5]
+  --eta_min FLOAT      Minimum value for the eta schedule.  [default: 2.5]
+  --eta_type TEXT      Eta schedule type.  [default: const]
+  --N_step INTEGER     Number of diffusion steps.  [default: 400]
+  --N_sample INTEGER   Number of diffusion samples.  [default: 5]
+  --dtype [fp32|bf16]  Inference dtype.  [default: bf16]
+  -i, --input FILE     Path to the input file (YAML/JSON).  [required]
+  -o, --dump_dir TEXT  Directory where outputs will be written.  [required]
+  --help               Show this message and exit.

@@ -1,0 +1,34 @@
+{
+  "stage": "complete",
+  "measurement_counts": {
+    "stage": "stopped_at_geometry",
+    "raw_backbones": 2,
+    "geometry_pass_backbone_families": 0,
+    "generated_sequences": 0,
+    "passed_sequence_dedup": 0,
+    "representatives_sent_for_monomer": 0,
+    "wall_s": 139.78355191275477,
+    "paired_arms": [
+      "no_exclusion",
+      "exclude_n182_neighborhood"
+    ],
+    "home_N182_min_distance_A": {
+      "no_exclusion": 10.706154979294238,
+      "exclude_n182_neighborhood": 11.620726170559106
+    },
+    "full_screened": 0,
+    "full_holdout_candidate_count": 0,
+    "robust_alternate_for_property": 0,
+    "geometry_rejection_counts": {
+      "surface_not_maintained_across_conformers": 2,
+      "insufficient_backbone_interface": 1,
+      "glycan_attachment_proximity": 1
+    }
+  },
+  "eligible_for_property": [],
+  "geometry_controls": "archival D2 failed representative + recent full target archives",
+  "previous_D2_source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-motif-epitope-20261125/IL7RA/branch-summary.json",
+  "previous_control_matches_current_sequence": false,
+  "current_control": "il7_long_design_7_1",
+  "current_observations": []
+}

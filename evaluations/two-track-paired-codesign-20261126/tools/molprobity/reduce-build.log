@@ -1,0 +1,61 @@
+make: Entering directory '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-paired-codesign-20261126/tools/molprobity/reduce'
+Start Compling:
+for i in toolclasses libpdb reduce_src ;\
+do \
+	(cd $i ; echo "making" all "in /$i..."; \
+		make -w -j2 --jobserver-auth=3,4 'CXXDEBUGFLAGS=' all); \
+done
+making all in /toolclasses...
+make[1]: Entering directory '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-paired-codesign-20261126/tools/molprobity/reduce/toolclasses'
+make[1]: warning: -j2 forced in submake: resetting jobserver mode.
+g++ -O  -DCHARFUNCMACROS -DINCTEMPLATEDEFNS -DBOOLPREDEFINED -DBRACKETOPERPARMS -DLISTFRIENDFIX -c UseCount.cpp -o UseCount.o
+g++ -O  -DCHARFUNCMACROS -DINCTEMPLATEDEFNS -DBOOLPREDEFINED -DBRACKETOPERPARMS -DLISTFRIENDFIX -c Point3d.cpp -o Point3d.o
+g++ -O  -DCHARFUNCMACROS -DINCTEMPLATEDEFNS -DBOOLPREDEFINED -DBRACKETOPERPARMS -DLISTFRIENDFIX -c utility.cpp -o utility.o
+g++ -O  -DCHARFUNCMACROS -DINCTEMPLATEDEFNS -DBOOLPREDEFINED -DBRACKETOPERPARMS -DLISTFRIENDFIX -c column_sprintf.cpp -o column_sprintf.o
+g++ -O  -DCHARFUNCMACROS -DINCTEMPLATEDEFNS -DBOOLPREDEFINED -DBRACKETOPERPARMS -DLISTFRIENDFIX -c column_sscanf.cpp -o column_sscanf.o
+g++ -O  -DCHARFUNCMACROS -DINCTEMPLATEDEFNS -DBOOLPREDEFINED -DBRACKETOPERPARMS -DLISTFRIENDFIX -c DisjointSets.cpp -o DisjointSets.o
+Loading libtoolclasses.a ... 
+ar: `u' modifier ignored since `D' is the default (see `U')
+done
+make[1]: Leaving directory '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-paired-codesign-20261126/tools/molprobity/reduce/toolclasses'
+making all in /libpdb...
+make[1]: Entering directory '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-paired-codesign-20261126/tools/molprobity/reduce/libpdb'
+make[1]: warning: -j2 forced in submake: resetting jobserver mode.
+g++ -O  -DBOOLPREDEFINED -DHASSSCANFEXTERN -c pdb_read.cpp -o pdb_read.o
+g++ -O  -DBOOLPREDEFINED -DHASSSCANFEXTERN -c pdb_sprntf.cpp -o pdb_sprntf.o
+g++ -O  -DBOOLPREDEFINED -DHASSSCANFEXTERN -c pdb_sscanf.cpp -o pdb_sscanf.o
+g++ -O  -DBOOLPREDEFINED -DHASSSCANFEXTERN -c pdb_chars.cpp -o pdb_chars.o
+g++ -O  -DBOOLPREDEFINED -DHASSSCANFEXTERN -c pdb_type.cpp -o pdb_type.o
+g++ -O  -DBOOLPREDEFINED -DHASSSCANFEXTERN -c pdb++.cpp -o pdb++.o
+g++ -O  -DBOOLPREDEFINED -DHASSSCANFEXTERN -c pdbinput.cpp -o pdbinput.o
+Loading libpdb++.a ... 
+ar: `u' modifier ignored since `D' is the default (see `U')
+done
+make[1]: Leaving directory '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-paired-codesign-20261126/tools/molprobity/reduce/libpdb'
+making all in /reduce_src...
+make[1]: Entering directory '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-paired-codesign-20261126/tools/molprobity/reduce/reduce_src'
+make[1]: warning: -j2 forced in submake: resetting jobserver mode.
+g++ -c main.cpp -O3  -DAROMATICS_ACCEPT_HBONDS -DCHARFUNCMACROS -DBOOLPREDEFINED  -DBRACKETOPERPARMS -DLEFT_JUSTIFY_NUC_RES_OK -DLISTFRIENDFIX -DINCTEMPLATEDEFNS -std=c++11 -DHET_DICTIONARY='"/usr/local/reduce_wwPDB_het_dict.txt"' -DHET_DICTOLD='"/usr/local/reduce_het_dict.txt"' -I../libpdb -I../toolclasses
+g++ -c GraphToHoldScores.cpp -O3  -DAROMATICS_ACCEPT_HBONDS -DCHARFUNCMACROS -DBOOLPREDEFINED  -DBRACKETOPERPARMS -DLEFT_JUSTIFY_NUC_RES_OK -DLISTFRIENDFIX -DINCTEMPLATEDEFNS -std=c++11 -DHET_DICTIONARY='"/usr/local/reduce_wwPDB_het_dict.txt"' -DHET_DICTOLD='"/usr/local/reduce_het_dict.txt"' -I../libpdb -I../toolclasses
+g++ -c reduce.cpp -O3  -DAROMATICS_ACCEPT_HBONDS -DCHARFUNCMACROS -DBOOLPREDEFINED  -DBRACKETOPERPARMS -DLEFT_JUSTIFY_NUC_RES_OK -DLISTFRIENDFIX -DINCTEMPLATEDEFNS -std=c++11 -DHET_DICTIONARY='"/usr/local/reduce_wwPDB_het_dict.txt"' -DHET_DICTOLD='"/usr/local/reduce_het_dict.txt"' -I../libpdb -I../toolclasses
+g++ -c CTab.cpp -O3  -DAROMATICS_ACCEPT_HBONDS -DCHARFUNCMACROS -DBOOLPREDEFINED  -DBRACKETOPERPARMS -DLEFT_JUSTIFY_NUC_RES_OK -DLISTFRIENDFIX -DINCTEMPLATEDEFNS -std=c++11 -DHET_DICTIONARY='"/usr/local/reduce_wwPDB_het_dict.txt"' -DHET_DICTOLD='"/usr/local/reduce_het_dict.txt"' -I../libpdb -I../toolclasses
+g++ -c ElementInfo.cpp -O3  -DAROMATICS_ACCEPT_HBONDS -DCHARFUNCMACROS -DBOOLPREDEFINED  -DBRACKETOPERPARMS -DLEFT_JUSTIFY_NUC_RES_OK -DLISTFRIENDFIX -DINCTEMPLATEDEFNS -std=c++11 -DHET_DICTIONARY='"/usr/local/reduce_wwPDB_het_dict.txt"' -DHET_DICTOLD='"/usr/local/reduce_het_dict.txt"' -I../libpdb -I../toolclasses
+g++ -c StdResH.cpp -O3  -DAROMATICS_ACCEPT_HBONDS -DCHARFUNCMACROS -DBOOLPREDEFINED  -DBRACKETOPERPARMS -DLEFT_JUSTIFY_NUC_RES_OK -DLISTFRIENDFIX -DINCTEMPLATEDEFNS -std=c++11 -DHET_DICTIONARY='"/usr/local/reduce_wwPDB_het_dict.txt"' -DHET_DICTOLD='"/usr/local/reduce_het_dict.txt"' -I../libpdb -I../toolclasses
+g++ -c ResBlk.cpp -O3  -DAROMATICS_ACCEPT_HBONDS -DCHARFUNCMACROS -DBOOLPREDEFINED  -DBRACKETOPERPARMS -DLEFT_JUSTIFY_NUC_RES_OK -DLISTFRIENDFIX -DINCTEMPLATEDEFNS -std=c++11 -DHET_DICTIONARY='"/usr/local/reduce_wwPDB_het_dict.txt"' -DHET_DICTOLD='"/usr/local/reduce_het_dict.txt"' -I../libpdb -I../toolclasses
+g++ -c AtomConn.cpp -O3  -DAROMATICS_ACCEPT_HBONDS -DCHARFUNCMACROS -DBOOLPREDEFINED  -DBRACKETOPERPARMS -DLEFT_JUSTIFY_NUC_RES_OK -DLISTFRIENDFIX -DINCTEMPLATEDEFNS -std=c++11 -DHET_DICTIONARY='"/usr/local/reduce_wwPDB_het_dict.txt"' -DHET_DICTOLD='"/usr/local/reduce_het_dict.txt"' -I../libpdb -I../toolclasses
+g++ -c AtomPositions.cpp -O3  -DAROMATICS_ACCEPT_HBONDS -DCHARFUNCMACROS -DBOOLPREDEFINED  -DBRACKETOPERPARMS -DLEFT_JUSTIFY_NUC_RES_OK -DLISTFRIENDFIX -DINCTEMPLATEDEFNS -std=c++11 -DHET_DICTIONARY='"/usr/local/reduce_wwPDB_het_dict.txt"' -DHET_DICTOLD='"/usr/local/reduce_het_dict.txt"' -I../libpdb -I../toolclasses
+g++ -c DotSph.cpp -O3  -DAROMATICS_ACCEPT_HBONDS -DCHARFUNCMACROS -DBOOLPREDEFINED  -DBRACKETOPERPARMS -DLEFT_JUSTIFY_NUC_RES_OK -DLISTFRIENDFIX -DINCTEMPLATEDEFNS -std=c++11 -DHET_DICTIONARY='"/usr/local/reduce_wwPDB_het_dict.txt"' -DHET_DICTOLD='"/usr/local/reduce_het_dict.txt"' -I../libpdb -I../toolclasses
+g++ -c Mover.cpp -O3  -DAROMATICS_ACCEPT_HBONDS -DCHARFUNCMACROS -DBOOLPREDEFINED  -DBRACKETOPERPARMS -DLEFT_JUSTIFY_NUC_RES_OK -DLISTFRIENDFIX -DINCTEMPLATEDEFNS -std=c++11 -DHET_DICTIONARY='"/usr/local/reduce_wwPDB_het_dict.txt"' -DHET_DICTOLD='"/usr/local/reduce_het_dict.txt"' -I../libpdb -I../toolclasses
+g++ -c Rot.cpp -O3  -DAROMATICS_ACCEPT_HBONDS -DCHARFUNCMACROS -DBOOLPREDEFINED  -DBRACKETOPERPARMS -DLEFT_JUSTIFY_NUC_RES_OK -DLISTFRIENDFIX -DINCTEMPLATEDEFNS -std=c++11 -DHET_DICTIONARY='"/usr/local/reduce_wwPDB_het_dict.txt"' -DHET_DICTOLD='"/usr/local/reduce_het_dict.txt"' -I../libpdb -I../toolclasses
+g++ -c Rot3Fold.cpp -O3  -DAROMATICS_ACCEPT_HBONDS -DCHARFUNCMACROS -DBOOLPREDEFINED  -DBRACKETOPERPARMS -DLEFT_JUSTIFY_NUC_RES_OK -DLISTFRIENDFIX -DINCTEMPLATEDEFNS -std=c++11 -DHET_DICTIONARY='"/usr/local/reduce_wwPDB_het_dict.txt"' -DHET_DICTOLD='"/usr/local/reduce_het_dict.txt"' -I../libpdb -I../toolclasses
+g++ -c RotAromMethyl.cpp -O3  -DAROMATICS_ACCEPT_HBONDS -DCHARFUNCMACROS -DBOOLPREDEFINED  -DBRACKETOPERPARMS -DLEFT_JUSTIFY_NUC_RES_OK -DLISTFRIENDFIX -DINCTEMPLATEDEFNS -std=c++11 -DHET_DICTIONARY='"/usr/local/reduce_wwPDB_het_dict.txt"' -DHET_DICTOLD='"/usr/local/reduce_het_dict.txt"' -I../libpdb -I../toolclasses
+g++ -c RotDonor.cpp -O3  -DAROMATICS_ACCEPT_HBONDS -DCHARFUNCMACROS -DBOOLPREDEFINED  -DBRACKETOPERPARMS -DLEFT_JUSTIFY_NUC_RES_OK -DLISTFRIENDFIX -DINCTEMPLATEDEFNS -std=c++11 -DHET_DICTIONARY='"/usr/local/reduce_wwPDB_het_dict.txt"' -DHET_DICTOLD='"/usr/local/reduce_het_dict.txt"' -I../libpdb -I../toolclasses
+g++ -c FlipMemo.cpp -O3  -DAROMATICS_ACCEPT_HBONDS -DCHARFUNCMACROS -DBOOLPREDEFINED  -DBRACKETOPERPARMS -DLEFT_JUSTIFY_NUC_RES_OK -DLISTFRIENDFIX -DINCTEMPLATEDEFNS -std=c++11 -DHET_DICTIONARY='"/usr/local/reduce_wwPDB_het_dict.txt"' -DHET_DICTOLD='"/usr/local/reduce_het_dict.txt"' -I../libpdb -I../toolclasses
+g++ -c CliqueList.cpp -O3  -DAROMATICS_ACCEPT_HBONDS -DCHARFUNCMACROS -DBOOLPREDEFINED  -DBRACKETOPERPARMS -DLEFT_JUSTIFY_NUC_RES_OK -DLISTFRIENDFIX -DINCTEMPLATEDEFNS -std=c++11 -DHET_DICTIONARY='"/usr/local/reduce_wwPDB_het_dict.txt"' -DHET_DICTOLD='"/usr/local/reduce_het_dict.txt"' -I../libpdb -I../toolclasses
+g++ -c AtomDescr.cpp -O3  -DAROMATICS_ACCEPT_HBONDS -DCHARFUNCMACROS -DBOOLPREDEFINED  -DBRACKETOPERPARMS -DLEFT_JUSTIFY_NUC_RES_OK -DLISTFRIENDFIX -DINCTEMPLATEDEFNS -std=c++11 -DHET_DICTIONARY='"/usr/local/reduce_wwPDB_het_dict.txt"' -DHET_DICTOLD='"/usr/local/reduce_het_dict.txt"' -I../libpdb -I../toolclasses
+g++ -c PDBrec.cpp -O3  -DAROMATICS_ACCEPT_HBONDS -DCHARFUNCMACROS -DBOOLPREDEFINED  -DBRACKETOPERPARMS -DLEFT_JUSTIFY_NUC_RES_OK -DLISTFRIENDFIX -DINCTEMPLATEDEFNS -std=c++11 -DHET_DICTIONARY='"/usr/local/reduce_wwPDB_het_dict.txt"' -DHET_DICTOLD='"/usr/local/reduce_het_dict.txt"' -I../libpdb -I../toolclasses
+g++ -c MoveableNode.cpp -O3  -DAROMATICS_ACCEPT_HBONDS -DCHARFUNCMACROS -DBOOLPREDEFINED  -DBRACKETOPERPARMS -DLEFT_JUSTIFY_NUC_RES_OK -DLISTFRIENDFIX -DINCTEMPLATEDEFNS -std=c++11 -DHET_DICTIONARY='"/usr/local/reduce_wwPDB_het_dict.txt"' -DHET_DICTOLD='"/usr/local/reduce_het_dict.txt"' -I../libpdb -I../toolclasses
+cc    -c -o hybrid_36_c.o hybrid_36_c.c
+g++ -o reduce main.o GraphToHoldScores.o reduce.o CTab.o ElementInfo.o StdResH.o ResBlk.o AtomConn.o AtomPositions.o DotSph.o Mover.o Rot.o Rot3Fold.o RotAromMethyl.o RotDonor.o FlipMemo.o CliqueList.o AtomDescr.o PDBrec.o MoveableNode.o hybrid_36_c.o  -L../libpdb -lpdb++ -L../toolclasses -ltoolclasses -lm
+make[1]: Leaving directory '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-paired-codesign-20261126/tools/molprobity/reduce/reduce_src'
+make: Leaving directory '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-paired-codesign-20261126/tools/molprobity/reduce'

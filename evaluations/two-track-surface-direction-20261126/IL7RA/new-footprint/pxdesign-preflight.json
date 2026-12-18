@@ -1,0 +1,33 @@
+{
+  "stage": "ready",
+  "core_checkpoint": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-pxdesign-20261123/source/release_data/checkpoint/pxdesign_v0.1.0.pt",
+  "core_checkpoint_sha256": "b075867bae942dc0c6487173736922b0e2913308c1ba542d227418b6e176478d",
+  "assets": {
+    "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-pxdesign-20261123/source/release_data/checkpoint/pxdesign_v0.1.0.pt": 556554618,
+    "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-pxdesign-20261123/source/release_data/ccd_cache/components.v20240608.cif": 427767290,
+    "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-pxdesign-20261123/source/release_data/ccd_cache/components.v20240608.cif.rdkit_mol.pkl": 125903802,
+    "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-pxdesign-20261123/source/release_data/ccd_cache/clusters-by-entity-40.txt": 21699572
+  },
+  "argument_vector": [
+    "/root/.local/share/uv/python/cpython-3.12.11-linux-x86_64-gnu/bin/python3.12",
+    "-c",
+    "import sys; saved=sys.path.copy();sys.path.remove('/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages');sys.path.insert(0,'/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages');import numpy;sys.path[:]=saved;from pxdesign.runner.cli import cli;cli()",
+    "infer",
+    "-i",
+    "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-surface-direction-20261126/IL7RA/new-footprint/pilot.json",
+    "-o",
+    "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-surface-direction-20261126/IL7RA/new-footprint/pxdesign-raw",
+    "--N_sample",
+    "2",
+    "--dtype",
+    "bf16",
+    "--use_fast_ln",
+    "False",
+    "--use_msa",
+    "False",
+    "--num_workers",
+    "2",
+    "--seeds",
+    "752151"
+  ]
+}

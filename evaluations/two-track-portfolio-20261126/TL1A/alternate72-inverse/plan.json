@@ -1,0 +1,41 @@
+{
+  "source": "evaluations/two-track-portfolio-20261126/TL1A/alternate72-recovery/design-reference-only.pdb",
+  "sha256": "b7c6da4c61e36d92210caa0f688fb94f6fd107ce7000138f35fb548acab30c57",
+  "mode": "one fixed-interface inverse-folding rescue",
+  "reason": "native monomer pLDDT 44.46 and C\u03b1 RMSD 8.10 \u00c5 after otherwise fixable sidechain-only placement. A single noninterface stabilizing re-encoding tests sequence versus backbone design, before another topology.",
+  "immutable_contacts_and_clash_positions": [
+    10,
+    15,
+    16,
+    17,
+    18,
+    19,
+    45,
+    49,
+    52,
+    53,
+    56,
+    62,
+    65,
+    67,
+    68
+  ],
+  "source_atom_contact_distance_A": 4.5,
+  "candidate_limit": 1,
+  "model": "ProteinMPNN soluble v_48_020",
+  "samples": 8,
+  "temperature": 0.18,
+  "seed": 96980,
+  "rejected_sequences": [
+    "exact duplicate",
+    "nonstandard amino acid",
+    "Cys",
+    "new NXS/T sequon"
+  ],
+  "evaluator_seeds": [
+    96,
+    97,
+    98
+  ],
+  "registered_seed_check": []
+}

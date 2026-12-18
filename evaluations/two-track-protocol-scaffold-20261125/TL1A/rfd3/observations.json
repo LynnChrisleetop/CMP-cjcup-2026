@@ -1,0 +1,69 @@
+[
+  {
+    "candidate": "tl_dualmotif69_2_1",
+    "parent": "tl_prospective_fixed_2",
+    "seed": 69,
+    "delta": {
+      "best_pair_min": -0.34356108721884465,
+      "worst_pair_min": -0.2662923223054065,
+      "merged_min": -0.34356108721884465
+    },
+    "pose_to_source": {
+      "chain_map": "BAC",
+      "target_rmsd_A": 1.5637391808139915,
+      "binder_rmsd_A": 2.256231615572065,
+      "jaccard": 0.7083333333333334,
+      "all_maps": [
+        {
+          "chain_map": "ABC",
+          "target_rmsd_A": 22.828831318260647,
+          "binder_rmsd_A": 3.3381722985604485,
+          "jaccard": 0.025
+        },
+        {
+          "chain_map": "ACB",
+          "target_rmsd_A": 1.5829777662533864,
+          "binder_rmsd_A": 60.2170872321892,
+          "jaccard": 0.0
+        },
+        {
+          "chain_map": "BAC",
+          "target_rmsd_A": 1.5637391808139915,
+          "binder_rmsd_A": 2.256231615572065,
+          "jaccard": 0.7083333333333334
+        },
+        {
+          "chain_map": "BCA",
+          "target_rmsd_A": 22.814264933886257,
+          "binder_rmsd_A": 69.70275491131778,
+          "jaccard": 0.0
+        },
+        {
+          "chain_map": "CAB",
+          "target_rmsd_A": 22.886843748554515,
+          "binder_rmsd_A": 4.188647960775901,
+          "jaccard": 0.64
+        },
+        {
+          "chain_map": "CBA",
+          "target_rmsd_A": 1.5599729629595278,
+          "binder_rmsd_A": 60.697337731318704,
+          "jaccard": 0.0
+        }
+      ],
+      "passed": true
+    },
+    "pose_to_screen": null,
+    "target_chain_contradiction": true,
+    "hard_overlaps": 0,
+    "candidate_props": {
+      "pct": 23.20543587051879,
+      "patch_area_A2": 554.8236252330177
+    },
+    "parent_props": {
+      "pct": 22.29826043532121,
+      "patch_area_A2": 629.4493312856549
+    },
+    "remaining_lanes": []
+  }
+]

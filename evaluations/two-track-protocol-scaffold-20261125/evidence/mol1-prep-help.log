@@ -1,0 +1,41 @@
+Usage: mol prep [OPTIONS]
+
+  Perform MSA search, template search, and RNA MSA search sequentially.
+
+  Args:     input (str): Path to the input JSON file.     out_dir (str):
+  Directory to save all search results.     use_rna_msa (bool): Search RNA
+  MSAs for RNA chains that have none.     hmmsearch_binary_path
+  (Optional[str]): Path to hmmsearch binary.     hmmbuild_binary_path
+  (Optional[str]): Path to hmmbuild binary.     seqres_database_path
+  (Optional[str]): Path to sequence database.     nhmmer_binary_path
+  (Optional[str]): Path to nhmmer binary.     hmmalign_binary_path
+  (Optional[str]): Path to hmmalign binary.     hmmbuild_rna_binary_path
+  (Optional[str]): Path to RNA hmmbuild binary.     ntrna_database_path
+  (Optional[str]): Path to NT-RNA database.     rfam_database_path
+  (Optional[str]): Path to Rfam database.     rna_central_database_path
+  (Optional[str]): Path to RNAcentral database.     nhmmer_n_cpu
+  (Optional[int]): Number of CPUs for nhmmer.
+
+  Returns:     str: Final updated JSON file path with all search information.
+
+Options:
+  -i, --input TEXT                Input JSON; the MSAs and templates it lacks
+                                  are searched.  [required]
+  -o, --out_dir TEXT              Output directory.  [default: ./output]
+  --use_rna_msa BOOLEAN           Search RNA MSAs for RNA chains that have
+                                  none; needs the RNA databases.  [default:
+                                  False]
+  --hmmsearch_binary_path TEXT    Path to hmmsearch.
+  --hmmbuild_binary_path TEXT     Path to hmmbuild.
+  --seqres_database_path TEXT     Path to the sequence database for template
+                                  search.
+  --nhmmer_binary_path TEXT       Path to nhmmer for RNA MSA search.
+  --hmmalign_binary_path TEXT     Path to hmmalign for RNA MSA search.
+  --hmmbuild_rna_binary_path TEXT
+                                  Path to RNA-specific hmmbuild.
+  --ntrna_database_path TEXT      Path to the NT-RNA database.
+  --rfam_database_path TEXT       Path to the Rfam database.
+  --rna_central_database_path TEXT
+                                  Path to the RNAcentral database.
+  --nhmmer_n_cpu INTEGER          Number of CPUs for nhmmer.
+  -h, --help                      Show this message and exit.

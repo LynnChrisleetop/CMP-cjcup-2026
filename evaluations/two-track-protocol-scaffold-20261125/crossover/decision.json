@@ -1,0 +1,107 @@
+{
+  "stage": "complete",
+  "n_predictions": 12,
+  "a53n": {
+    "id": "tl_fixed2_next_a53n",
+    "role": "qualified_for_property_preflight",
+    "prior_reported_arg31_tyr117_distance_A": 0.6418804679685718,
+    "hard_collision_reappeared": false,
+    "paper_holds": [
+      {
+        "seed": 67,
+        "clashes": 0,
+        "pose_ok": true,
+        "hydrophobic_benefit": true,
+        "patch_not_larger": true,
+        "delta_acceptable": true
+      },
+      {
+        "seed": 68,
+        "clashes": 0,
+        "pose_ok": true,
+        "hydrophobic_benefit": true,
+        "patch_not_larger": true,
+        "delta_acceptable": true
+      }
+    ],
+    "needs_geometry_condition": false,
+    "both_history_property_scores_within_tolerance": false
+  },
+  "profile_pairs": [
+    {
+      "candidate": "tl_fixed2_next_a53n",
+      "seed": 67,
+      "profile_delta": {
+        "paper_schedule": {
+          "best_pair_min": 0.051121515379089044,
+          "worst_pair_min": 0.03812421803391386,
+          "merged_min": 0.051121515379089044
+        },
+        "history": {
+          "best_pair_min": 0.10321002562220694,
+          "worst_pair_min": 0.06716829117989609,
+          "merged_min": 0.10321002562220694
+        }
+      },
+      "rank_reversal": false
+    },
+    {
+      "candidate": "tl_fixed2_next_a53n",
+      "seed": 68,
+      "profile_delta": {
+        "paper_schedule": {
+          "best_pair_min": 0.054453312498733086,
+          "worst_pair_min": 0.050022203738446236,
+          "merged_min": 0.054453312498733086
+        },
+        "history": {
+          "best_pair_min": -0.07301752224891878,
+          "worst_pair_min": -0.0035349836979430282,
+          "merged_min": -0.07301752224891878
+        }
+      },
+      "rank_reversal": true
+    },
+    {
+      "candidate": "tl1a_surface_followup_1",
+      "seed": 67,
+      "profile_delta": {
+        "paper_schedule": {
+          "best_pair_min": 0.023951960731311728,
+          "worst_pair_min": 0.026777912467979115,
+          "merged_min": 0.023951960731311728
+        },
+        "history": {
+          "best_pair_min": 0.08172401213444336,
+          "worst_pair_min": 0.08192626495315664,
+          "merged_min": 0.08172401213444336
+        }
+      },
+      "rank_reversal": false
+    },
+    {
+      "candidate": "tl1a_surface_followup_1",
+      "seed": 68,
+      "profile_delta": {
+        "paper_schedule": {
+          "best_pair_min": 0.007427320801178083,
+          "worst_pair_min": 0.011854775211527613,
+          "merged_min": 0.007427320801178083
+        },
+        "history": {
+          "best_pair_min": -0.10547593736755645,
+          "worst_pair_min": -0.024019289409445033,
+          "merged_min": -0.10547593736755645
+        }
+      },
+      "rank_reversal": true
+    }
+  ],
+  "score_names": {
+    "legacy_producer_best_direction_max_10A": "diagnostic legacy field",
+    "best_pair_min": "used for local selection"
+  },
+  "score_priority_gate_all_cells": false,
+  "new_priority": null,
+  "official_protocol_confirmed": false
+}

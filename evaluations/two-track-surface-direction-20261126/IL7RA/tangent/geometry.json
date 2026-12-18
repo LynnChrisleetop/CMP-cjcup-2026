@@ -1,0 +1,341 @@
+[
+  {
+    "id": "il7ra_px75_0_lead_sample_0",
+    "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-surface-direction-20261126/IL7RA/tangent/pxdesign-raw/lead/seed_752151/predictions/lead_sample_0.cif",
+    "source_backbone": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-surface-direction-20261126/IL7RA/tangent/pxdesign-raw/lead/seed_752151/predictions/lead_sample_0.cif",
+    "backbone": "il7ra_px75_0_lead_sample_0",
+    "generator": "PXDesign plus SolubleMPNN",
+    "parent": "il7_long_design_7_1",
+    "source_conformer": "lead62",
+    "observed_N151_min_A": 0.49113098609802747,
+    "observed_N151_pairs_under_2A": 34,
+    "observed_N65_min_A": 45.1264325961034,
+    "observed_N65_pairs_under_2A": 0,
+    "observed_N49_min_A": 13.533292216343709,
+    "observed_N49_pairs_under_2A": 0,
+    "planned_approach_cosine": -0.11298903772983294,
+    "reference_target_core_rmsd_A": 0.10103900062630475,
+    "max_peptide_CN_A": 1.383797802506498,
+    "interface_geometry": {
+      "target_residues": 1,
+      "binder_residues": 2,
+      "ca_pairs": 18,
+      "backbone_clashes": 0,
+      "binder_backbone_burial_A2": 27.893723649141066,
+      "target_backbone_burial_A2": 23.844436913333993
+    },
+    "geometry_across_frames": {
+      "independent62": {
+        "footprint": [
+          138,
+          151,
+          155,
+          156,
+          161
+        ],
+        "anchor_hits": [
+          138
+        ],
+        "anchor_binder_contacts": {
+          "138": [
+            1,
+            76
+          ]
+        },
+        "min_heavy_A": 3.2978523485200646,
+        "min_glycan_attachment_A": 4.6454460367757795,
+        "min_tail_attachment_A": 26.674967139893756,
+        "domain_core_fit_A": 0.4306157061290172,
+        "fraction_home_contacts_retained": 0.8333333333333334,
+        "both_independently_contacted_clusters": false
+      },
+      "independent63": {
+        "footprint": [
+          134,
+          138,
+          151,
+          155,
+          156,
+          161,
+          187
+        ],
+        "anchor_hits": [
+          138,
+          187
+        ],
+        "anchor_binder_contacts": {
+          "138": [
+            1,
+            76
+          ],
+          "187": [
+            5,
+            8,
+            9
+          ]
+        },
+        "min_heavy_A": 3.384985932719942,
+        "min_glycan_attachment_A": 4.658683319136456,
+        "min_tail_attachment_A": 37.1875726277455,
+        "domain_core_fit_A": 0.3083646164560038,
+        "fraction_home_contacts_retained": 1.0,
+        "both_independently_contacted_clusters": true
+      },
+      "lead62": {
+        "footprint": [
+          138,
+          151,
+          155,
+          156,
+          161,
+          187
+        ],
+        "anchor_hits": [
+          138,
+          187
+        ],
+        "anchor_binder_contacts": {
+          "138": [
+            76
+          ],
+          "187": [
+            9
+          ]
+        },
+        "min_heavy_A": 2.5553332186137037,
+        "min_glycan_attachment_A": 4.597537019462716,
+        "min_tail_attachment_A": 30.49940843124566,
+        "domain_core_fit_A": 7.499902208289901e-07,
+        "fraction_home_contacts_retained": 1.0,
+        "both_independently_contacted_clusters": true
+      },
+      "lead63": {
+        "footprint": [
+          138,
+          151,
+          155,
+          156,
+          161,
+          187
+        ],
+        "anchor_hits": [
+          138,
+          187
+        ],
+        "anchor_binder_contacts": {
+          "138": [
+            1,
+            76
+          ],
+          "187": [
+            9
+          ]
+        },
+        "min_heavy_A": 3.346332935090128,
+        "min_glycan_attachment_A": 4.594313937647185,
+        "min_tail_attachment_A": 32.20807848747914,
+        "domain_core_fit_A": 0.21548936241735525,
+        "fraction_home_contacts_retained": 1.0,
+        "both_independently_contacted_clusters": true
+      }
+    },
+    "robust_frames": [],
+    "previous_max_footprint_jaccard": 0.038461538461538464,
+    "rejection_reasons": [
+      "insufficient_distributed_anchor_contacts",
+      "insufficient_backbone_interface",
+      "glycan_attachment_proximity",
+      "observed_N151_sugar_overlap",
+      "whole_binder_approach_not_recovered",
+      "surface_not_maintained_across_conformers"
+    ],
+    "geometry_pass": false
+  },
+  {
+    "id": "il7ra_px75_0_lead_sample_1",
+    "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-surface-direction-20261126/IL7RA/tangent/pxdesign-raw/lead/seed_752151/predictions/lead_sample_1.cif",
+    "source_backbone": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-surface-direction-20261126/IL7RA/tangent/pxdesign-raw/lead/seed_752151/predictions/lead_sample_1.cif",
+    "backbone": "il7ra_px75_0_lead_sample_1",
+    "generator": "PXDesign plus SolubleMPNN",
+    "parent": "il7_long_design_7_1",
+    "source_conformer": "lead62",
+    "observed_N151_min_A": 1.0929593687539565,
+    "observed_N151_pairs_under_2A": 7,
+    "observed_N65_min_A": 44.65314481508737,
+    "observed_N65_pairs_under_2A": 0,
+    "observed_N49_min_A": 17.142665401685015,
+    "observed_N49_pairs_under_2A": 0,
+    "planned_approach_cosine": 0.03854771548083115,
+    "reference_target_core_rmsd_A": 0.09493235792219304,
+    "max_peptide_CN_A": 1.371595386852746,
+    "interface_geometry": {
+      "target_residues": 1,
+      "binder_residues": 1,
+      "ca_pairs": 38,
+      "backbone_clashes": 0,
+      "binder_backbone_burial_A2": 59.256268242669194,
+      "target_backbone_burial_A2": 56.30480477647325
+    },
+    "geometry_across_frames": {
+      "independent62": {
+        "footprint": [
+          134,
+          136,
+          138,
+          155,
+          158,
+          161,
+          162,
+          186,
+          187,
+          224
+        ],
+        "anchor_hits": [
+          136,
+          138,
+          187
+        ],
+        "anchor_binder_contacts": {
+          "136": [
+            9
+          ],
+          "138": [
+            9,
+            55
+          ],
+          "187": [
+            63
+          ]
+        },
+        "min_heavy_A": 3.072222939287827,
+        "min_glycan_attachment_A": 6.235107857296834,
+        "min_tail_attachment_A": 22.786402146677627,
+        "domain_core_fit_A": 0.4306157061290172,
+        "fraction_home_contacts_retained": 0.9,
+        "both_independently_contacted_clusters": true
+      },
+      "independent63": {
+        "footprint": [
+          134,
+          138,
+          155,
+          158,
+          161,
+          162,
+          186,
+          187,
+          224,
+          227
+        ],
+        "anchor_hits": [
+          138,
+          187
+        ],
+        "anchor_binder_contacts": {
+          "138": [
+            9,
+            55
+          ],
+          "187": [
+            59,
+            62,
+            63,
+            64,
+            66
+          ]
+        },
+        "min_heavy_A": 2.3610145507348705,
+        "min_glycan_attachment_A": 6.260578723483789,
+        "min_tail_attachment_A": 32.78878360289467,
+        "domain_core_fit_A": 0.3083646164560038,
+        "fraction_home_contacts_retained": 0.8,
+        "both_independently_contacted_clusters": true
+      },
+      "lead62": {
+        "footprint": [
+          136,
+          138,
+          155,
+          158,
+          161,
+          162,
+          186,
+          187,
+          211,
+          224
+        ],
+        "anchor_hits": [
+          136,
+          138,
+          187
+        ],
+        "anchor_binder_contacts": {
+          "136": [
+            9
+          ],
+          "138": [
+            9,
+            55
+          ],
+          "187": [
+            59,
+            62,
+            63
+          ]
+        },
+        "min_heavy_A": 3.4026346350258643,
+        "min_glycan_attachment_A": 6.1573218549709505,
+        "min_tail_attachment_A": 20.664904997362,
+        "domain_core_fit_A": 7.499902208289901e-07,
+        "fraction_home_contacts_retained": 1.0,
+        "both_independently_contacted_clusters": true
+      },
+      "lead63": {
+        "footprint": [
+          138,
+          155,
+          158,
+          161,
+          162,
+          186,
+          187,
+          211,
+          224
+        ],
+        "anchor_hits": [
+          138,
+          187
+        ],
+        "anchor_binder_contacts": {
+          "138": [
+            9,
+            55
+          ],
+          "187": [
+            59,
+            62,
+            63
+          ]
+        },
+        "min_heavy_A": 3.2767287870247035,
+        "min_glycan_attachment_A": 6.187048166028545,
+        "min_tail_attachment_A": 28.874020732302824,
+        "domain_core_fit_A": 0.21548936241735525,
+        "fraction_home_contacts_retained": 0.9,
+        "both_independently_contacted_clusters": true
+      }
+    },
+    "robust_frames": [
+      "independent62",
+      "lead62"
+    ],
+    "previous_max_footprint_jaccard": 0.10714285714285714,
+    "rejection_reasons": [
+      "insufficient_backbone_interface",
+      "observed_N151_sugar_overlap",
+      "whole_binder_approach_not_recovered",
+      "surface_not_maintained_across_conformers"
+    ],
+    "geometry_pass": false
+  }
+]

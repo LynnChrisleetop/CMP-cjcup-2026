@@ -1,0 +1,80 @@
+{
+  "id": "tl_prospective_fixed_2",
+  "seed": 85,
+  "profile": "paper_schedule",
+  "scores": {
+    "A_to_D": 0.0,
+    "D_to_A": 0.0,
+    "AD_min": 0.0,
+    "B_to_D": 0.0,
+    "D_to_B": 0.0,
+    "BD_min": 0.0,
+    "C_to_D": 0.0,
+    "D_to_C": 0.0,
+    "CD_min": 0.0,
+    "best_pair_min": 0.0,
+    "worst_pair_min": 0.0,
+    "merged_min": 0.0
+  },
+  "contact_PAE": {
+    "A_to_D": {
+      "contact_pairs": 45,
+      "below10_on_contacts": 0,
+      "below10_all_pairs": 0,
+      "all_pairs": 14400,
+      "contact_PAE_median_A": 27.053020477294922,
+      "contact_PAE_P90_A": 28.055992126464844
+    },
+    "D_to_A": {
+      "contact_pairs": 45,
+      "below10_on_contacts": 0,
+      "below10_all_pairs": 0,
+      "all_pairs": 14400,
+      "contact_PAE_median_A": 26.92287254333496,
+      "contact_PAE_P90_A": 27.470699310302734
+    },
+    "B_to_D": {
+      "contact_pairs": 1,
+      "below10_on_contacts": 0,
+      "below10_all_pairs": 0,
+      "all_pairs": 14400,
+      "contact_PAE_median_A": 28.540115356445312,
+      "contact_PAE_P90_A": 28.540115356445312
+    },
+    "D_to_B": {
+      "contact_pairs": 1,
+      "below10_on_contacts": 0,
+      "below10_all_pairs": 0,
+      "all_pairs": 14400,
+      "contact_PAE_median_A": 29.242340087890625,
+      "contact_PAE_P90_A": 29.242340087890625
+    },
+    "C_to_D": {
+      "contact_pairs": 0,
+      "below10_on_contacts": 0,
+      "below10_all_pairs": 0,
+      "all_pairs": 14400,
+      "contact_PAE_median_A": null,
+      "contact_PAE_P90_A": null
+    },
+    "D_to_C": {
+      "contact_pairs": 0,
+      "below10_on_contacts": 0,
+      "below10_all_pairs": 0,
+      "all_pairs": 14400,
+      "contact_PAE_median_A": null,
+      "contact_PAE_P90_A": null
+    }
+  },
+  "hydrophobic_SASA_pct": 22.167718784700423,
+  "hard_overlaps": 1,
+  "source": "two-track-paired-codesign-20261126/TL1A/paper_schedule/inference/seed85/tl_prospective_fixed_2",
+  "raw_confidence_sha256": "5128647f1b4d35a3ed379e9beccced9e995d61c02c17b9fbfbd5ee5322fdfdff",
+  "model_sha256": "e932cd08367b56368083b6d19dd9cf7b69cae93ec2f1f2e3df5348c120b4c0e0",
+  "summary_path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-paired-codesign-20261126/TL1A/paper_schedule/inference/seed85/tl_prospective_fixed_2/pair-summary.json",
+  "candidate_id": "tl_prospective_fixed_2",
+  "config_path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-paired-codesign-20261126/TL1A/preregister.json",
+  "config_sha256": "c86ac701d51c5dbb5114bf2328f976045bebe7fc88dbda7f2da1eea7e58c959c",
+  "exit_status": 0,
+  "version": "42fc6babbfe499aeb42beaba232376d4e811bd71"
+}

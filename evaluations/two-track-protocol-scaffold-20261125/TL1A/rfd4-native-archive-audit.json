@@ -1,0 +1,487 @@
+{
+  "common_comparison": "Target crop 17\u2013180 matched by archived chain map; target-heavy to binder backbone atoms, 5 A contact threshold.",
+  "samples": [
+    {
+      "id": "tl_independent_rfd4_arm_altpatch_rfd4_0_0",
+      "source_files": [
+        {
+          "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-rfd4-confirmed-face-20261125/rfd4-design/inference_samples/tl1a_altpatch80_0/tl1a_altpatch80_0_generated.cif",
+          "sha256": "fb487a3682ef53c50663e6c13d61c6e0ae9f6c36640aeffea357ac3b9b5e6e73"
+        },
+        {
+          "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-rfd4-confirmed-face-20261125/rfd4-normalized/altpatch_rfd4_0.cif",
+          "sha256": "fb487a3682ef53c50663e6c13d61c6e0ae9f6c36640aeffea357ac3b9b5e6e73"
+        },
+        {
+          "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-rfd4-confirmed-face-20261125/rfd4_arm/outputs/intermediate_designs_inverse_folded/altpatch_rfd4_0_0.cif",
+          "sha256": "1d796584a3130168547562b9a8d8aeba659fae2418e066b37ec9930a2fe0bbe3"
+        }
+      ],
+      "target_mapping_raw_to_archived": "BAC",
+      "native_sequence_sha256": "6249d80c0f68b0677684d6d73f9b246465c30bd326948b85510bfb697a334ad1",
+      "identical_native_sequence_verified": true,
+      "preexisting_gate_reported_pass": false,
+      "preexisting_gate_CN_A": 1.4464025497436523,
+      "native_sequence_cysteines": 0,
+      "native_sequence_NXS_or_NXT": [
+        11
+      ],
+      "raw_geometry_common": {
+        "target_contacts_total": 8,
+        "target_positions_by_chain": {
+          "A": [
+            117,
+            119
+          ],
+          "B": [
+            32,
+            51,
+            52,
+            53,
+            168,
+            170
+          ],
+          "C": []
+        },
+        "residue_pair_count": 19,
+        "target_on_patch_UniProt": [
+          239
+        ],
+        "hard_atoms_lt_1p5A": 0
+      },
+      "normalized_geometry_common": {
+        "target_contacts_total": 10,
+        "target_positions_by_chain": {
+          "A": [
+            117,
+            119
+          ],
+          "B": [
+            32,
+            51,
+            52,
+            53,
+            85,
+            168,
+            169,
+            170
+          ],
+          "C": []
+        },
+        "residue_pair_count": 21,
+        "target_on_patch_UniProt": [
+          239,
+          240
+        ],
+        "hard_atoms_lt_1p5A": 0
+      },
+      "matched_scope_contact_Jaccard": 0.8181818181818182,
+      "raw_geometry_native": {
+        "target_contacts_total": 21,
+        "target_positions_by_chain": {
+          "A": [
+            117,
+            118,
+            119,
+            121,
+            122
+          ],
+          "B": [
+            29,
+            30,
+            31,
+            32,
+            34,
+            49,
+            51,
+            52,
+            53,
+            54,
+            55,
+            85,
+            167,
+            168,
+            169,
+            170
+          ],
+          "C": []
+        },
+        "residue_pair_count": 57,
+        "target_on_patch_UniProt": [
+          102,
+          239,
+          240
+        ],
+        "hard_atoms_lt_1p5A": 0
+      },
+      "geometry_only_pass_on_historical_threshold": true
+    },
+    {
+      "id": "tl_independent_rfd4_arm_altpatch_rfd4_1_0",
+      "source_files": [
+        {
+          "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-rfd4-confirmed-face-20261125/rfd4-design/inference_samples/tl1a_altpatch80_1/tl1a_altpatch80_1_generated.cif",
+          "sha256": "606b7840da780ba5190e2ca6277e997551b0349d227474153754148e3e48f137"
+        },
+        {
+          "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-rfd4-confirmed-face-20261125/rfd4-normalized/altpatch_rfd4_1.cif",
+          "sha256": "606b7840da780ba5190e2ca6277e997551b0349d227474153754148e3e48f137"
+        },
+        {
+          "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-rfd4-confirmed-face-20261125/rfd4_arm/outputs/intermediate_designs_inverse_folded/altpatch_rfd4_1_0.cif",
+          "sha256": "345985420c0ae55e27222d8390fc67d48623ddff38a084eaea58f3a2d4927571"
+        }
+      ],
+      "target_mapping_raw_to_archived": "CBA",
+      "native_sequence_sha256": "aa39e6d6241459a1c0e549b354e462c192dca2b7c4e735b5ffabd1cf2b4aa804",
+      "identical_native_sequence_verified": true,
+      "preexisting_gate_reported_pass": false,
+      "preexisting_gate_CN_A": 1.4168448448181152,
+      "native_sequence_cysteines": 0,
+      "native_sequence_NXS_or_NXT": [],
+      "raw_geometry_common": {
+        "target_contacts_total": 4,
+        "target_positions_by_chain": {
+          "A": [],
+          "B": [
+            117
+          ],
+          "C": [
+            52,
+            53,
+            167
+          ]
+        },
+        "residue_pair_count": 6,
+        "target_on_patch_UniProt": [],
+        "hard_atoms_lt_1p5A": 0
+      },
+      "normalized_geometry_common": {
+        "target_contacts_total": 5,
+        "target_positions_by_chain": {
+          "A": [],
+          "B": [
+            117
+          ],
+          "C": [
+            32,
+            52,
+            53,
+            169
+          ]
+        },
+        "residue_pair_count": 8,
+        "target_on_patch_UniProt": [
+          240
+        ],
+        "hard_atoms_lt_1p5A": 0
+      },
+      "matched_scope_contact_Jaccard": 0.5555555555555556,
+      "raw_geometry_native": {
+        "target_contacts_total": 18,
+        "target_positions_by_chain": {
+          "A": [],
+          "B": [
+            116,
+            117,
+            121
+          ],
+          "C": [
+            30,
+            31,
+            32,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            167,
+            168,
+            169,
+            170
+          ]
+        },
+        "residue_pair_count": 37,
+        "target_on_patch_UniProt": [
+          102,
+          127,
+          239,
+          240
+        ],
+        "hard_atoms_lt_1p5A": 0
+      },
+      "geometry_only_pass_on_historical_threshold": false
+    },
+    {
+      "id": "tl_independent_rfd4_arm_altpatch_rfd4_2_0",
+      "source_files": [
+        {
+          "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-rfd4-confirmed-face-20261125/rfd4-design/inference_samples/tl1a_altpatch80_2/tl1a_altpatch80_2_generated.cif",
+          "sha256": "07147720e78f0284014c598aa0d3e95b01a84c1ca6d91e1959bde798f0a4bee5"
+        },
+        {
+          "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-rfd4-confirmed-face-20261125/rfd4-normalized/altpatch_rfd4_2.cif",
+          "sha256": "07147720e78f0284014c598aa0d3e95b01a84c1ca6d91e1959bde798f0a4bee5"
+        },
+        {
+          "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-rfd4-confirmed-face-20261125/rfd4_arm/outputs/intermediate_designs_inverse_folded/altpatch_rfd4_2_0.cif",
+          "sha256": "e5d99e39c0e5c8ba4334ab3b23b26b0d2fd6caa2f8f603817805ab1452e0e460"
+        }
+      ],
+      "target_mapping_raw_to_archived": "BAC",
+      "native_sequence_sha256": "01d6cfc18c96aaa61f320d3c555d4395de8d815b19d03f99dab68892d60c40ed",
+      "identical_native_sequence_verified": true,
+      "preexisting_gate_reported_pass": false,
+      "preexisting_gate_CN_A": 1.4225677251815796,
+      "native_sequence_cysteines": 0,
+      "native_sequence_NXS_or_NXT": [
+        22
+      ],
+      "raw_geometry_common": {
+        "target_contacts_total": 9,
+        "target_positions_by_chain": {
+          "A": [
+            117,
+            119
+          ],
+          "B": [
+            32,
+            51,
+            52,
+            53,
+            167,
+            168,
+            169
+          ],
+          "C": []
+        },
+        "residue_pair_count": 14,
+        "target_on_patch_UniProt": [
+          239,
+          240
+        ],
+        "hard_atoms_lt_1p5A": 0
+      },
+      "normalized_geometry_common": {
+        "target_contacts_total": 8,
+        "target_positions_by_chain": {
+          "A": [
+            117,
+            119
+          ],
+          "B": [
+            32,
+            52,
+            53,
+            167,
+            168,
+            169
+          ],
+          "C": []
+        },
+        "residue_pair_count": 20,
+        "target_on_patch_UniProt": [
+          239,
+          240
+        ],
+        "hard_atoms_lt_1p5A": 0
+      },
+      "matched_scope_contact_Jaccard": 0.4782608695652174,
+      "raw_geometry_native": {
+        "target_contacts_total": 16,
+        "target_positions_by_chain": {
+          "A": [
+            112,
+            117,
+            119,
+            121
+          ],
+          "B": [
+            30,
+            31,
+            32,
+            47,
+            49,
+            51,
+            52,
+            53,
+            167,
+            168,
+            169,
+            170
+          ],
+          "C": []
+        },
+        "residue_pair_count": 34,
+        "target_on_patch_UniProt": [
+          102,
+          239,
+          240
+        ],
+        "hard_atoms_lt_1p5A": 0
+      },
+      "geometry_only_pass_on_historical_threshold": false
+    },
+    {
+      "id": "tl_independent_rfd4_arm_altpatch_rfd4_3_0",
+      "source_files": [
+        {
+          "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-rfd4-confirmed-face-20261125/rfd4-design/inference_samples/tl1a_altpatch80_3/tl1a_altpatch80_3_generated.cif",
+          "sha256": "6cd02de40ddb3490514ee4aaeca32f7f7ea4d4f2ab1ca334055eb309943cdb82"
+        },
+        {
+          "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-rfd4-confirmed-face-20261125/rfd4-normalized/altpatch_rfd4_3.cif",
+          "sha256": "6cd02de40ddb3490514ee4aaeca32f7f7ea4d4f2ab1ca334055eb309943cdb82"
+        },
+        {
+          "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-rfd4-confirmed-face-20261125/rfd4_arm/outputs/intermediate_designs_inverse_folded/altpatch_rfd4_3_0.cif",
+          "sha256": "e0db60c5c3dbf1551bff8ae3082374bf8aad180fc15bd34f01e122283273d331"
+        }
+      ],
+      "target_mapping_raw_to_archived": "BAC",
+      "native_sequence_sha256": "11b59011af6060f9096370923e13f52c2b924ecef9b7fdba029f1e788c0345b9",
+      "identical_native_sequence_verified": true,
+      "preexisting_gate_reported_pass": false,
+      "preexisting_gate_CN_A": 1.4322179555892944,
+      "native_sequence_cysteines": 2,
+      "native_sequence_NXS_or_NXT": [
+        17
+      ],
+      "raw_geometry_common": {
+        "target_contacts_total": 1,
+        "target_positions_by_chain": {
+          "A": [],
+          "B": [
+            52
+          ],
+          "C": []
+        },
+        "residue_pair_count": 3,
+        "target_on_patch_UniProt": [],
+        "hard_atoms_lt_1p5A": 0
+      },
+      "normalized_geometry_common": {
+        "target_contacts_total": 3,
+        "target_positions_by_chain": {
+          "A": [
+            117
+          ],
+          "B": [
+            52,
+            169
+          ],
+          "C": []
+        },
+        "residue_pair_count": 6,
+        "target_on_patch_UniProt": [
+          240
+        ],
+        "hard_atoms_lt_1p5A": 0
+      },
+      "matched_scope_contact_Jaccard": 0.5,
+      "raw_geometry_native": {
+        "target_contacts_total": 8,
+        "target_positions_by_chain": {
+          "A": [
+            117
+          ],
+          "B": [
+            30,
+            31,
+            32,
+            52,
+            167,
+            168,
+            169
+          ],
+          "C": []
+        },
+        "residue_pair_count": 17,
+        "target_on_patch_UniProt": [
+          102,
+          239,
+          240
+        ],
+        "hard_atoms_lt_1p5A": 0
+      },
+      "geometry_only_pass_on_historical_threshold": false
+    }
+  ],
+  "diagnostic_exception": {
+    "decision": "failed_complex_screen",
+    "monomer": {
+      "plddt": 85.50552368164062,
+      "design_CA_RMSD_A": 1.1749239472691517,
+      "passed": true
+    },
+    "pose": {
+      "passed": false,
+      "map": "BAC",
+      "target_core_rmsd_A": 0.9848633957408979,
+      "trimmed_target_rmsd_A": 0.27102995774570376,
+      "binder_pose_rmsd_A": 12.221526888636461,
+      "contact_jaccard": 0.02,
+      "all_maps": [
+        {
+          "map": "ABC",
+          "target_core_rmsd_A": 22.59842941648439,
+          "trimmed_target_rmsd_A": 15.328644307440973,
+          "binder_pose_rmsd_A": 51.20270870716511,
+          "contact_jaccard": 0.0
+        },
+        {
+          "map": "ACB",
+          "target_core_rmsd_A": 0.9598672197991351,
+          "trimmed_target_rmsd_A": 0.25738189405625406,
+          "binder_pose_rmsd_A": 61.415293945608305,
+          "contact_jaccard": 0.0
+        },
+        {
+          "map": "BAC",
+          "target_core_rmsd_A": 0.9848633957408979,
+          "trimmed_target_rmsd_A": 0.27102995774570376,
+          "binder_pose_rmsd_A": 12.221526888636461,
+          "contact_jaccard": 0.02
+        },
+        {
+          "map": "BCA",
+          "target_core_rmsd_A": 22.686308287591636,
+          "trimmed_target_rmsd_A": 16.042618059504733,
+          "binder_pose_rmsd_A": 12.472845119740398,
+          "contact_jaccard": 0.0
+        },
+        {
+          "map": "CAB",
+          "target_core_rmsd_A": 22.597924260104758,
+          "trimmed_target_rmsd_A": 15.356654405490291,
+          "binder_pose_rmsd_A": 51.51648924113734,
+          "contact_jaccard": 0.02
+        },
+        {
+          "map": "CBA",
+          "target_core_rmsd_A": 0.9604507326245783,
+          "trimmed_target_rmsd_A": 0.2411289641823782,
+          "binder_pose_rmsd_A": 61.48216740620747,
+          "contact_jaccard": 0.0
+        }
+      ]
+    },
+    "confirmation": [
+      {
+        "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-rfd4-confirmed-face-20261125/native-sequon-check/state.json",
+        "sha256": "56acae094439669c95244b86878424131bcfbe103fcdf2080b0ee0444d0447ef"
+      },
+      {
+        "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-rfd4-confirmed-face-20261125/native-sequon-check/paired-evaluations.tsv",
+        "sha256": "e0ad30d46641a3a9d674f53d854e1ab1424fd789b46d795d2e1a26f864078d6c"
+      },
+      {
+        "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-rfd4-confirmed-face-20261125/native-sequon-check/interface-diagnosis.json",
+        "sha256": "28bd453d73212e3bc00096e7071162900f7d41b6346b37c73ce461ca7bc5a4e9"
+      }
+    ]
+  }
+}

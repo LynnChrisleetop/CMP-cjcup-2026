@@ -1,0 +1,688 @@
+{
+  "status": "complete",
+  "counts": {
+    "CA_pairs_pass": 21312,
+    "anchor_CA_proxy_pass": 19351,
+    "full_binder_home_steric_pass": 12,
+    "distributed_heavy_contact_frames_pass": 3
+  },
+  "archived_shapes": 4,
+  "patches": 37,
+  "draft": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/submissions/IL7RA/20261126_v10",
+  "successful": [
+    {
+      "id": "scan000",
+      "coords": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-surface-direction-20261126/IL7RA/scan000.cif",
+      "original_shape": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-dual-glycan-20261126/IL7RA/route-a/pxdesign-raw/lead/seed_726151/predictions/lead_sample_1.cif",
+      "patch": {
+        "anchors_uniprot": [
+          136,
+          138,
+          140,
+          187
+        ],
+        "domain": "D2",
+        "contact_clusters": [
+          [
+            136,
+            187
+          ],
+          [
+            138,
+            140
+          ]
+        ],
+        "cluster_centroid_separation_A": 9.933154106140137,
+        "score": 0.6683156277249003,
+        "conformers": {
+          "lead62": {
+            "core_common_n": 72,
+            "core_rmsd_A": 5.414262530923849e-07,
+            "anchor_rmsd_A": 5.163061237893865e-07
+          },
+          "lead63": {
+            "core_common_n": 72,
+            "core_rmsd_A": 0.21808879048743343,
+            "anchor_rmsd_A": 0.16327756182703435
+          },
+          "independent62": {
+            "core_common_n": 72,
+            "core_rmsd_A": 0.43866159991431564,
+            "anchor_rmsd_A": 0.24553880497471328
+          },
+          "independent63": {
+            "core_common_n": 72,
+            "core_rmsd_A": 0.3152041536652748,
+            "anchor_rmsd_A": 0.13689887623347086
+          },
+          "3DI2_B": {
+            "core_common_n": 72,
+            "core_rmsd_A": 0.6093265352113192,
+            "anchor_rmsd_A": 0.23594688556618484
+          },
+          "3DI2_D": {
+            "core_common_n": 72,
+            "core_rmsd_A": 0.6142608114318344,
+            "anchor_rmsd_A": 0.26335414557096626
+          },
+          "3DI3_B": {
+            "core_common_n": 72,
+            "core_rmsd_A": 0.7183819310496057,
+            "anchor_rmsd_A": 0.3332731911012377
+          },
+          "7OPB_A": {
+            "core_common_n": 72,
+            "core_rmsd_A": 0.45077117544846684,
+            "anchor_rmsd_A": 0.402469292801075
+          },
+          "7OPB_B": {
+            "core_common_n": 72,
+            "core_rmsd_A": 0.42729669259123787,
+            "anchor_rmsd_A": 0.3129862875175369
+          },
+          "7OPB_C": {
+            "core_common_n": 72,
+            "core_rmsd_A": 0.4023697985577,
+            "anchor_rmsd_A": 0.3086798982180752
+          },
+          "3UP1_A": {
+            "core_common_n": 72,
+            "core_rmsd_A": 0.636087118419611,
+            "anchor_rmsd_A": 0.41066876310541195
+          },
+          "3UP1_B": {
+            "core_common_n": 72,
+            "core_rmsd_A": 1.9854712411412079,
+            "anchor_rmsd_A": 0.6787555244744807
+          },
+          "5J11_B": {
+            "core_common_n": 72,
+            "core_rmsd_A": 0.5486419882387795,
+            "anchor_rmsd_A": 0.21826057055339554
+          }
+        },
+        "center": [
+          -16.210750579833984,
+          5.613249778747559,
+          22.609251022338867
+        ],
+        "axis": [
+          -0.2506107985973358,
+          0.7643271684646606,
+          0.5941365957260132
+        ],
+        "approach_frames": {
+          "lead62": {
+            "N151_observed_sugar_center_clearance_A": 13.805601582224787,
+            "attachment_clearance_A": {
+              "49": 36.15292004691889,
+              "65": 57.614102891825276,
+              "151": 16.173597094865233,
+              "182": 24.632823439468268,
+              "232": 21.972609835306624,
+              "233": 23.537486858283764
+            },
+            "protein_center_clearance_A": 4.179762288662159,
+            "glycan_fit_A": 0.7152254060599206
+          },
+          "lead63": {
+            "N151_observed_sugar_center_clearance_A": 13.84690943611069,
+            "attachment_clearance_A": {
+              "49": 35.70072892697969,
+              "65": 56.90438779108461,
+              "151": 16.2627109598059,
+              "182": 24.697869768411223,
+              "232": 20.080393614495367,
+              "233": 24.645479682931573
+            },
+            "protein_center_clearance_A": 4.0404616537432965,
+            "glycan_fit_A": 0.7511647607810116
+          },
+          "independent62": {
+            "N151_observed_sugar_center_clearance_A": 13.757843156807088,
+            "attachment_clearance_A": {
+              "49": 35.170825934432166,
+              "65": 55.43063413620619,
+              "151": 16.202004741382666,
+              "182": 24.700778890062946,
+              "232": 23.557532867042728,
+              "233": 14.412560425722633
+            },
+            "protein_center_clearance_A": 4.1237405296216485,
+            "glycan_fit_A": 0.573662797537367
+          },
+          "independent63": {
+            "N151_observed_sugar_center_clearance_A": 13.867097353458714,
+            "attachment_clearance_A": {
+              "49": 35.322303098801676,
+              "65": 56.076112291110825,
+              "151": 16.34256474461004,
+              "182": 24.767441483918443,
+              "232": 21.01389335039359,
+              "233": 25.65324124436886
+            },
+            "protein_center_clearance_A": 4.0482083876642605,
+            "glycan_fit_A": 0.7368286221481092
+          }
+        },
+        "approach_floor_A": 4.0404616537432965
+      },
+      "rotation_deg": 270,
+      "tilt_deg": 30,
+      "axial_translation_A": 6,
+      "orientation_axis": [
+        -0.6276674497372418,
+        0.4155298251758992,
+        0.6583073767894493
+      ],
+      "steric_observed_glyco_A": 5.41488775741617,
+      "attachments": {
+        "49": 26.56157101898771,
+        "65": 49.9438461210911,
+        "151": 6.8853544137014415,
+        "182": 20.548166849750963,
+        "232": 9.334204469919138,
+        "233": 14.415884709354241
+      },
+      "tag_distance_A": 24.700499909696553,
+      "footprint": [
+        134,
+        136,
+        138,
+        139,
+        140,
+        141,
+        142,
+        147,
+        149,
+        187,
+        193
+      ],
+      "footprint_J": 0.0,
+      "closest_prior_approach_cos": 0.866025479308519,
+      "frames": [
+        "independent62",
+        "lead63",
+        "independent63",
+        "lead62"
+      ],
+      "geometry": {
+        "target_residues": 7,
+        "binder_residues": 8,
+        "ca_pairs": 52,
+        "backbone_clashes": 0,
+        "binder_backbone_burial_A2": 186.73712184257874,
+        "target_backbone_burial_A2": 185.6409824666298
+      },
+      "aux_approach_checks": [
+        {
+          "PDB": "3UP1",
+          "chain": "A",
+          "clearance_A": 1.0773641314194997,
+          "mapped_CA": 71
+        },
+        {
+          "PDB": "3UP1",
+          "chain": "B",
+          "clearance_A": 1.3550366035998322,
+          "mapped_CA": 71
+        },
+        {
+          "PDB": "5J11",
+          "chain": "B",
+          "clearance_A": 1.6769963669305816,
+          "mapped_CA": 71
+        }
+      ]
+    },
+    {
+      "id": "scan001",
+      "coords": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-surface-direction-20261126/IL7RA/scan001.cif",
+      "original_shape": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-dual-glycan-20261126/IL7RA/route-b/pxdesign-raw/lead/seed_726151/predictions/lead_sample_0.cif",
+      "patch": {
+        "anchors_uniprot": [
+          138,
+          140,
+          143,
+          187
+        ],
+        "domain": "D2",
+        "contact_clusters": [
+          [
+            138,
+            187
+          ],
+          [
+            140,
+            143
+          ]
+        ],
+        "cluster_centroid_separation_A": 10.642804145812988,
+        "score": 0.7145011801867499,
+        "conformers": {
+          "lead62": {
+            "core_common_n": 72,
+            "core_rmsd_A": 5.630157660954723e-07,
+            "anchor_rmsd_A": 4.325292563962036e-07
+          },
+          "lead63": {
+            "core_common_n": 72,
+            "core_rmsd_A": 0.21676786571553996,
+            "anchor_rmsd_A": 0.19350165149925172
+          },
+          "independent62": {
+            "core_common_n": 72,
+            "core_rmsd_A": 0.4359390590903911,
+            "anchor_rmsd_A": 0.3294097194693424
+          },
+          "independent63": {
+            "core_common_n": 72,
+            "core_rmsd_A": 0.3129224742639213,
+            "anchor_rmsd_A": 0.2176479316419825
+          },
+          "3DI2_B": {
+            "core_common_n": 72,
+            "core_rmsd_A": 0.6084517989857398,
+            "anchor_rmsd_A": 0.27335079215829167
+          },
+          "3DI2_D": {
+            "core_common_n": 72,
+            "core_rmsd_A": 0.6134003099631209,
+            "anchor_rmsd_A": 0.2953701510485344
+          },
+          "3DI3_B": {
+            "core_common_n": 72,
+            "core_rmsd_A": 0.7158535220165662,
+            "anchor_rmsd_A": 0.43345369636662634
+          },
+          "7OPB_A": {
+            "core_common_n": 72,
+            "core_rmsd_A": 0.4517552752756503,
+            "anchor_rmsd_A": 0.3860277965160386
+          },
+          "7OPB_B": {
+            "core_common_n": 72,
+            "core_rmsd_A": 0.426812744759265,
+            "anchor_rmsd_A": 0.3269905002254202
+          },
+          "7OPB_C": {
+            "core_common_n": 72,
+            "core_rmsd_A": 0.4018578527282507,
+            "anchor_rmsd_A": 0.32055916111887295
+          },
+          "3UP1_A": {
+            "core_common_n": 72,
+            "core_rmsd_A": 0.6374706259395758,
+            "anchor_rmsd_A": 0.3729225967515092
+          },
+          "3UP1_B": {
+            "core_common_n": 72,
+            "core_rmsd_A": 1.982309744068553,
+            "anchor_rmsd_A": 0.8547992137372342
+          },
+          "5J11_B": {
+            "core_common_n": 72,
+            "core_rmsd_A": 0.5473002046514099,
+            "anchor_rmsd_A": 0.27627075325025513
+          }
+        },
+        "center": [
+          -20.387001037597656,
+          6.775749683380127,
+          22.874500274658203
+        ],
+        "axis": [
+          -0.5629737973213196,
+          0.6792777180671692,
+          0.47078895568847656
+        ],
+        "approach_frames": {
+          "lead62": {
+            "N151_observed_sugar_center_clearance_A": 18.03212678402563,
+            "attachment_clearance_A": {
+              "49": 41.21750163272473,
+              "65": 61.90071434798611,
+              "151": 21.014595041408136,
+              "182": 25.841733226787316,
+              "232": 19.347462246236912,
+              "233": 22.231399363470327
+            },
+            "protein_center_clearance_A": 3.5504929274517467,
+            "glycan_fit_A": 0.7152254060599206
+          },
+          "lead63": {
+            "N151_observed_sugar_center_clearance_A": 18.082401848052413,
+            "attachment_clearance_A": {
+              "49": 40.80372144865155,
+              "65": 61.26351417345482,
+              "151": 21.0953710384213,
+              "182": 25.869829634829937,
+              "232": 16.36493462142523,
+              "233": 22.70646193755661
+            },
+            "protein_center_clearance_A": 3.8650083466550047,
+            "glycan_fit_A": 0.7511647607810116
+          },
+          "independent62": {
+            "N151_observed_sugar_center_clearance_A": 18.05647618085386,
+            "attachment_clearance_A": {
+              "49": 40.301631061050024,
+              "65": 59.76039734693131,
+              "151": 20.998741041537095,
+              "182": 25.96443543543824,
+              "232": 20.63399671453266,
+              "233": 12.429438206867012
+            },
+            "protein_center_clearance_A": 3.848589481344197,
+            "glycan_fit_A": 0.573662797537367
+          },
+          "independent63": {
+            "N151_observed_sugar_center_clearance_A": 18.079642214932658,
+            "attachment_clearance_A": {
+              "49": 40.42155460745467,
+              "65": 60.36723176357919,
+              "151": 21.09487737693548,
+              "182": 25.984419496208744,
+              "232": 18.267399836849176,
+              "233": 22.948350211293338
+            },
+            "protein_center_clearance_A": 3.8254242343778264,
+            "glycan_fit_A": 0.7368286221481092
+          }
+        },
+        "approach_floor_A": 3.5504929274517467
+      },
+      "rotation_deg": 210,
+      "tilt_deg": -30,
+      "axial_translation_A": 6,
+      "orientation_axis": [
+        -0.19898389803957162,
+        0.545954548917881,
+        0.813842125651671
+      ],
+      "steric_observed_glyco_A": 16.954802484678645,
+      "attachments": {
+        "49": 40.09412798606832,
+        "65": 55.488691525918874,
+        "151": 20.27075118396533,
+        "182": 16.622099792304095,
+        "232": 13.898466004167773,
+        "233": 16.212343660851698
+      },
+      "tag_distance_A": 24.113813494057887,
+      "footprint": [
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        145
+      ],
+      "footprint_J": 0.0,
+      "closest_prior_approach_cos": 0.9506887980736191,
+      "frames": [
+        "independent62",
+        "lead63",
+        "independent63",
+        "lead62"
+      ],
+      "geometry": {
+        "target_residues": 5,
+        "binder_residues": 8,
+        "ca_pairs": 47,
+        "backbone_clashes": 0,
+        "binder_backbone_burial_A2": 136.09678454971663,
+        "target_backbone_burial_A2": 144.15446705134855
+      },
+      "aux_approach_checks": [
+        {
+          "PDB": "3UP1",
+          "chain": "A",
+          "clearance_A": 1.317666812224816,
+          "mapped_CA": 71
+        },
+        {
+          "PDB": "3UP1",
+          "chain": "B",
+          "clearance_A": 1.5997511667468551,
+          "mapped_CA": 71
+        },
+        {
+          "PDB": "5J11",
+          "chain": "B",
+          "clearance_A": 1.2803907100547516,
+          "mapped_CA": 71
+        }
+      ]
+    },
+    {
+      "id": "scan002",
+      "coords": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-surface-direction-20261126/IL7RA/scan002.cif",
+      "original_shape": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-dual-glycan-20261126/IL7RA/route-b/pxdesign-raw/lead/seed_726151/predictions/lead_sample_1.cif",
+      "patch": {
+        "anchors_uniprot": [
+          140,
+          143,
+          187,
+          189
+        ],
+        "domain": "D2",
+        "contact_clusters": [
+          [
+            140,
+            143
+          ],
+          [
+            187,
+            189
+          ]
+        ],
+        "cluster_centroid_separation_A": 11.799928665161133,
+        "score": 0.7189619012663556,
+        "conformers": {
+          "lead62": {
+            "core_common_n": 72,
+            "core_rmsd_A": 7.336121783626243e-07,
+            "anchor_rmsd_A": 6.332153545888765e-07
+          },
+          "lead63": {
+            "core_common_n": 72,
+            "core_rmsd_A": 0.2164369821243773,
+            "anchor_rmsd_A": 0.20095366361903816
+          },
+          "independent62": {
+            "core_common_n": 72,
+            "core_rmsd_A": 0.4353020318647049,
+            "anchor_rmsd_A": 0.34368111875106605
+          },
+          "independent63": {
+            "core_common_n": 72,
+            "core_rmsd_A": 0.3128801193227538,
+            "anchor_rmsd_A": 0.21760476175622587
+          },
+          "3DI2_B": {
+            "core_common_n": 72,
+            "core_rmsd_A": 0.6054285896299623,
+            "anchor_rmsd_A": 0.377953257987018
+          },
+          "3DI2_D": {
+            "core_common_n": 72,
+            "core_rmsd_A": 0.6104679086710961,
+            "anchor_rmsd_A": 0.3931942273692761
+          },
+          "3DI3_B": {
+            "core_common_n": 72,
+            "core_rmsd_A": 0.7137667041195697,
+            "anchor_rmsd_A": 0.49413523466749576
+          },
+          "7OPB_A": {
+            "core_common_n": 72,
+            "core_rmsd_A": 0.45256777383033353,
+            "anchor_rmsd_A": 0.3622941565889348
+          },
+          "7OPB_B": {
+            "core_common_n": 72,
+            "core_rmsd_A": 0.426788783360958,
+            "anchor_rmsd_A": 0.32341533409154405
+          },
+          "7OPB_C": {
+            "core_common_n": 72,
+            "core_rmsd_A": 0.40194576169704127,
+            "anchor_rmsd_A": 0.3142074787961818
+          },
+          "3UP1_A": {
+            "core_common_n": 72,
+            "core_rmsd_A": 0.6402728535092471,
+            "anchor_rmsd_A": 0.26795475902340515
+          },
+          "3UP1_B": {
+            "core_common_n": 72,
+            "core_rmsd_A": 1.9819929106137075,
+            "anchor_rmsd_A": 0.8650241206619209
+          },
+          "5J11_B": {
+            "core_common_n": 72,
+            "core_rmsd_A": 0.5456954638282362,
+            "anchor_rmsd_A": 0.33092195150578296
+          }
+        },
+        "center": [
+          -21.536500930786133,
+          6.284999847412109,
+          20.847749710083008
+        ],
+        "axis": [
+          -0.6903664469718933,
+          0.6584898233413696,
+          0.29964184761047363
+        ],
+        "approach_frames": {
+          "lead62": {
+            "N151_observed_sugar_center_clearance_A": 18.49733513668531,
+            "attachment_clearance_A": {
+              "49": 41.73848342280426,
+              "65": 61.85650326004573,
+              "151": 21.64351159128366,
+              "182": 24.053374979218532,
+              "232": 19.024530213939848,
+              "233": 23.4940710627575
+            },
+            "protein_center_clearance_A": 3.3369395032821,
+            "glycan_fit_A": 0.7152254060599206
+          },
+          "lead63": {
+            "N151_observed_sugar_center_clearance_A": 18.566194987954045,
+            "attachment_clearance_A": {
+              "49": 41.366200181215746,
+              "65": 61.260491322260215,
+              "151": 21.72410289047249,
+              "182": 23.997419031325087,
+              "232": 17.441149711656138,
+              "233": 23.517761722291407
+            },
+            "protein_center_clearance_A": 3.1513997810160514,
+            "glycan_fit_A": 0.7511647607810116
+          },
+          "independent62": {
+            "N151_observed_sugar_center_clearance_A": 18.578874980900334,
+            "attachment_clearance_A": {
+              "49": 40.951870887501734,
+              "65": 59.871146711825574,
+              "151": 21.611019821990702,
+              "182": 24.125124582393326,
+              "232": 20.941039080529865,
+              "233": 14.524328607685117
+            },
+            "protein_center_clearance_A": 3.111489943572721,
+            "glycan_fit_A": 0.573662797537367
+          },
+          "independent63": {
+            "N151_observed_sugar_center_clearance_A": 18.551045032653107,
+            "attachment_clearance_A": {
+              "49": 41.02113481215717,
+              "65": 60.38661698331237,
+              "151": 21.667441307176738,
+              "182": 24.12658295898492,
+              "232": 19.824699775415606,
+              "233": 23.05726529681649
+            },
+            "protein_center_clearance_A": 3.1138316524685647,
+            "glycan_fit_A": 0.7368286221481092
+          }
+        },
+        "approach_floor_A": 3.111489943572721
+      },
+      "rotation_deg": 150,
+      "tilt_deg": -30,
+      "axial_translation_A": 6,
+      "orientation_axis": [
+        -0.5766549009462764,
+        0.3819668866275352,
+        0.7221982825206867
+      ],
+      "steric_observed_glyco_A": 12.922948354604207,
+      "attachments": {
+        "49": 30.458302928031593,
+        "65": 46.93516733795826,
+        "151": 14.051728617974405,
+        "182": 14.601876088297695,
+        "232": 13.713576384668993,
+        "233": 13.736346549802507
+      },
+      "tag_distance_A": 22.212559997919456,
+      "footprint": [
+        135,
+        136,
+        137,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        148,
+        189,
+        191,
+        203,
+        224
+      ],
+      "footprint_J": 0.0,
+      "closest_prior_approach_cos": 0.8655480431605143,
+      "frames": [
+        "lead63",
+        "independent63",
+        "lead62"
+      ],
+      "geometry": {
+        "target_residues": 5,
+        "binder_residues": 12,
+        "ca_pairs": 53,
+        "backbone_clashes": 0,
+        "binder_backbone_burial_A2": 132.58370484802435,
+        "target_backbone_burial_A2": 174.79529984775218
+      },
+      "aux_approach_checks": [
+        {
+          "PDB": "3UP1",
+          "chain": "A",
+          "clearance_A": 1.8172180285037924,
+          "mapped_CA": 71
+        },
+        {
+          "PDB": "3UP1",
+          "chain": "B",
+          "clearance_A": 1.9734503668062815,
+          "mapped_CA": 71
+        },
+        {
+          "PDB": "5J11",
+          "chain": "B",
+          "clearance_A": 1.6989677003314028,
+          "mapped_CA": 71
+        }
+      ]
+    }
+  ],
+  "interpretation": "rigid whole-binder placement feasibility, no affinity inference"
+}

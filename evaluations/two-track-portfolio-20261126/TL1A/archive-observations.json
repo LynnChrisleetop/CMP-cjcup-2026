@@ -1,0 +1,415 @@
+[
+  {
+    "id": "tl1a_c25_boltz_design_3_0",
+    "seed": 86,
+    "comparison": "tl_prospective_fixed_2",
+    "lane": "independent",
+    "design_pose": {
+      "chain_map": "BCA",
+      "target_rmsd_A": 2.438211756459569,
+      "binder_rmsd_A": 22.449243770400436,
+      "jaccard": 0.01694915254237288,
+      "all_maps": [
+        {
+          "chain_map": "ABC",
+          "target_rmsd_A": 2.4476184202524203,
+          "binder_rmsd_A": 58.86574867407073,
+          "jaccard": 0.0
+        },
+        {
+          "chain_map": "ACB",
+          "target_rmsd_A": 22.713120534553415,
+          "binder_rmsd_A": 40.008239865697206,
+          "jaccard": 0.0
+        },
+        {
+          "chain_map": "BAC",
+          "target_rmsd_A": 22.721258405676252,
+          "binder_rmsd_A": 59.701801712275675,
+          "jaccard": 0.0
+        },
+        {
+          "chain_map": "BCA",
+          "target_rmsd_A": 2.438211756459569,
+          "binder_rmsd_A": 22.449243770400436,
+          "jaccard": 0.01694915254237288
+        },
+        {
+          "chain_map": "CAB",
+          "target_rmsd_A": 2.4559176873362065,
+          "binder_rmsd_A": 55.11670920912304,
+          "jaccard": 0.0
+        },
+        {
+          "chain_map": "CBA",
+          "target_rmsd_A": 22.737893388945494,
+          "binder_rmsd_A": 41.82595480535672,
+          "jaccard": 0.01694915254237288
+        }
+      ],
+      "passed": false
+    },
+    "repeat_pose": null,
+    "score_delta": {
+      "best_pair_min": -0.6194404198515266,
+      "worst_pair_min": -0.4397706120195274,
+      "merged_min": -0.6194404198515266
+    },
+    "property_delta": {
+      "pct": 2.768117782018546,
+      "patch_A2": -150.84705057597773
+    },
+    "passed": false,
+    "pose_pass": false,
+    "merit_pass": false,
+    "hard_overlap": 0
+  },
+  {
+    "id": "tl_solmpnn_a11e_a14r",
+    "seed": 86,
+    "comparison": "tl_prospective_fixed_2",
+    "lane": "property",
+    "design_pose": {
+      "chain_map": "CBA",
+      "target_rmsd_A": 2.273009687994035,
+      "binder_rmsd_A": 3.111622265085918,
+      "jaccard": 0.8947368421052632,
+      "all_maps": [
+        {
+          "chain_map": "ABC",
+          "target_rmsd_A": 22.69676208016747,
+          "binder_rmsd_A": 68.76908793178,
+          "jaccard": 0.018867924528301886
+        },
+        {
+          "chain_map": "ACB",
+          "target_rmsd_A": 2.274217179363573,
+          "binder_rmsd_A": 63.7183105886573,
+          "jaccard": 0.0
+        },
+        {
+          "chain_map": "BAC",
+          "target_rmsd_A": 2.2708126248986815,
+          "binder_rmsd_A": 66.55684851881239,
+          "jaccard": 0.0
+        },
+        {
+          "chain_map": "BCA",
+          "target_rmsd_A": 22.65713517125864,
+          "binder_rmsd_A": 30.299558468452,
+          "jaccard": 0.8305084745762712
+        },
+        {
+          "chain_map": "CAB",
+          "target_rmsd_A": 22.650030850417075,
+          "binder_rmsd_A": 62.29247748112503,
+          "jaccard": 0.0
+        },
+        {
+          "chain_map": "CBA",
+          "target_rmsd_A": 2.273009687994035,
+          "binder_rmsd_A": 3.111622265085918,
+          "jaccard": 0.8947368421052632
+        }
+      ],
+      "passed": false
+    },
+    "repeat_pose": null,
+    "score_delta": {
+      "best_pair_min": -0.06568769226008841,
+      "worst_pair_min": -0.019557372995777367,
+      "merged_min": -0.06568769226008841
+    },
+    "property_delta": {
+      "pct": -2.694974975871432,
+      "patch_A2": 144.71511724710524
+    },
+    "passed": false,
+    "pose_pass": false,
+    "merit_pass": false,
+    "hard_overlap": 0
+  },
+  {
+    "id": "alt80_L78N",
+    "seed": 86,
+    "comparison": "alt80_design_3_0",
+    "lane": "property",
+    "design_pose": {
+      "chain_map": "CBA",
+      "target_rmsd_A": 0.8430981280174894,
+      "binder_rmsd_A": 1.1729056449084176,
+      "jaccard": 0.875,
+      "all_maps": [
+        {
+          "chain_map": "ABC",
+          "target_rmsd_A": 22.71319419567827,
+          "binder_rmsd_A": 74.18082688295009,
+          "jaccard": 0.0
+        },
+        {
+          "chain_map": "ACB",
+          "target_rmsd_A": 0.8606840508675188,
+          "binder_rmsd_A": 64.2502303750981,
+          "jaccard": 0.0
+        },
+        {
+          "chain_map": "BAC",
+          "target_rmsd_A": 0.8596223809671806,
+          "binder_rmsd_A": 64.40104971161608,
+          "jaccard": 0.0
+        },
+        {
+          "chain_map": "BCA",
+          "target_rmsd_A": 22.696118033947535,
+          "binder_rmsd_A": 12.742613215338006,
+          "jaccard": 0.8421052631578947
+        },
+        {
+          "chain_map": "CAB",
+          "target_rmsd_A": 22.727998961317653,
+          "binder_rmsd_A": 69.66940056227878,
+          "jaccard": 0.009615384615384616
+        },
+        {
+          "chain_map": "CBA",
+          "target_rmsd_A": 0.8430981280174894,
+          "binder_rmsd_A": 1.1729056449084176,
+          "jaccard": 0.875
+        }
+      ],
+      "passed": true
+    },
+    "repeat_pose": null,
+    "score_delta": {
+      "best_pair_min": 0.0031657145658219865,
+      "worst_pair_min": 0.0032030088009533664,
+      "merged_min": 0.0031657145658219865
+    },
+    "property_delta": {
+      "pct": -2.0934943750576718,
+      "patch_A2": -50.912501318425086
+    },
+    "passed": true,
+    "pose_pass": true,
+    "merit_pass": true,
+    "hard_overlap": 0
+  },
+  {
+    "id": "alt80_L78N",
+    "seed": 87,
+    "comparison": "alt80_design_3_0",
+    "lane": "property",
+    "design_pose": {
+      "chain_map": "ABC",
+      "target_rmsd_A": 1.1661112797499005,
+      "binder_rmsd_A": 2.553399716509033,
+      "jaccard": 0.896551724137931,
+      "all_maps": [
+        {
+          "chain_map": "ABC",
+          "target_rmsd_A": 1.1661112797499005,
+          "binder_rmsd_A": 2.553399716509033,
+          "jaccard": 0.896551724137931
+        },
+        {
+          "chain_map": "ACB",
+          "target_rmsd_A": 22.73064702767355,
+          "binder_rmsd_A": 19.45664854897092,
+          "jaccard": 0.864406779661017
+        },
+        {
+          "chain_map": "BAC",
+          "target_rmsd_A": 22.76129696023239,
+          "binder_rmsd_A": 71.35809563054526,
+          "jaccard": 0.009174311926605505
+        },
+        {
+          "chain_map": "BCA",
+          "target_rmsd_A": 1.1923788154276342,
+          "binder_rmsd_A": 63.34959970566515,
+          "jaccard": 0.0
+        },
+        {
+          "chain_map": "CAB",
+          "target_rmsd_A": 1.1663138322208066,
+          "binder_rmsd_A": 65.63493020198646,
+          "jaccard": 0.0
+        },
+        {
+          "chain_map": "CBA",
+          "target_rmsd_A": 22.748377001875845,
+          "binder_rmsd_A": 72.28804016038296,
+          "jaccard": 0.0
+        }
+      ],
+      "passed": true
+    },
+    "repeat_pose": {
+      "chain_map": "CBA",
+      "target_rmsd_A": 0.9504162426249247,
+      "binder_rmsd_A": 2.8908614637700065,
+      "jaccard": 0.8448275862068966,
+      "all_maps": [
+        {
+          "chain_map": "ABC",
+          "target_rmsd_A": 22.737492659405714,
+          "binder_rmsd_A": 73.85252230117689,
+          "jaccard": 0.0
+        },
+        {
+          "chain_map": "ACB",
+          "target_rmsd_A": 0.9651242111467224,
+          "binder_rmsd_A": 65.4222119854192,
+          "jaccard": 0.0
+        },
+        {
+          "chain_map": "BAC",
+          "target_rmsd_A": 0.9526084565951356,
+          "binder_rmsd_A": 63.28889528566046,
+          "jaccard": 0.0
+        },
+        {
+          "chain_map": "BCA",
+          "target_rmsd_A": 22.777272888384974,
+          "binder_rmsd_A": 63.89116302954666,
+          "jaccard": 0.009433962264150943
+        },
+        {
+          "chain_map": "CAB",
+          "target_rmsd_A": 22.73482588345207,
+          "binder_rmsd_A": 3.7188979970308553,
+          "jaccard": 0.8135593220338984
+        },
+        {
+          "chain_map": "CBA",
+          "target_rmsd_A": 0.9504162426249247,
+          "binder_rmsd_A": 2.8908614637700065,
+          "jaccard": 0.8448275862068966
+        }
+      ],
+      "passed": true
+    },
+    "score_delta": {
+      "best_pair_min": -0.0012945894581424255,
+      "worst_pair_min": -0.0021369092085289365,
+      "merged_min": -0.0012945894581424255
+    },
+    "property_delta": {
+      "pct": -1.497517898050413,
+      "patch_A2": -125.94666153991886
+    },
+    "passed": true,
+    "pose_pass": true,
+    "merit_pass": true,
+    "hard_overlap": 0
+  },
+  {
+    "id": "alt80_L78N",
+    "seed": 88,
+    "comparison": "alt80_design_3_0",
+    "lane": "property",
+    "design_pose": {
+      "chain_map": "ACB",
+      "target_rmsd_A": 1.2062544462321976,
+      "binder_rmsd_A": 2.4701565797269964,
+      "jaccard": 0.8448275862068966,
+      "all_maps": [
+        {
+          "chain_map": "ABC",
+          "target_rmsd_A": 22.760735170543892,
+          "binder_rmsd_A": 10.739835445022363,
+          "jaccard": 0.8135593220338984
+        },
+        {
+          "chain_map": "ACB",
+          "target_rmsd_A": 1.2062544462321976,
+          "binder_rmsd_A": 2.4701565797269964,
+          "jaccard": 0.8448275862068966
+        },
+        {
+          "chain_map": "BAC",
+          "target_rmsd_A": 1.2188726380186328,
+          "binder_rmsd_A": 63.13232225886521,
+          "jaccard": 0.0
+        },
+        {
+          "chain_map": "BCA",
+          "target_rmsd_A": 22.781863407156603,
+          "binder_rmsd_A": 73.99003703187603,
+          "jaccard": 0.009433962264150943
+        },
+        {
+          "chain_map": "CAB",
+          "target_rmsd_A": 22.785613384073212,
+          "binder_rmsd_A": 72.15589767629348,
+          "jaccard": 0.0
+        },
+        {
+          "chain_map": "CBA",
+          "target_rmsd_A": 1.2020234731767205,
+          "binder_rmsd_A": 65.19081968113971,
+          "jaccard": 0.0
+        }
+      ],
+      "passed": true
+    },
+    "repeat_pose": {
+      "chain_map": "CAB",
+      "target_rmsd_A": 1.02186750634876,
+      "binder_rmsd_A": 2.0842571078318795,
+      "jaccard": 0.8909090909090909,
+      "all_maps": [
+        {
+          "chain_map": "ABC",
+          "target_rmsd_A": 1.0408467921189308,
+          "binder_rmsd_A": 64.96486329725387,
+          "jaccard": 0.0
+        },
+        {
+          "chain_map": "ACB",
+          "target_rmsd_A": 22.775659759371614,
+          "binder_rmsd_A": 73.78880487621659,
+          "jaccard": 0.0
+        },
+        {
+          "chain_map": "BAC",
+          "target_rmsd_A": 22.799900624142627,
+          "binder_rmsd_A": 68.60642246609122,
+          "jaccard": 0.009708737864077669
+        },
+        {
+          "chain_map": "BCA",
+          "target_rmsd_A": 1.0305404453387144,
+          "binder_rmsd_A": 63.05393408514504,
+          "jaccard": 0.0
+        },
+        {
+          "chain_map": "CAB",
+          "target_rmsd_A": 1.02186750634876,
+          "binder_rmsd_A": 2.0842571078318795,
+          "jaccard": 0.8909090909090909
+        },
+        {
+          "chain_map": "CBA",
+          "target_rmsd_A": 22.763098347712646,
+          "binder_rmsd_A": 4.611329592874591,
+          "jaccard": 0.8571428571428571
+        }
+      ],
+      "passed": true
+    },
+    "score_delta": {
+      "best_pair_min": 0.00813453176346507,
+      "worst_pair_min": 0.00904422840568922,
+      "merged_min": 0.00813453176346507
+    },
+    "property_delta": {
+      "pct": -1.7841026114071319,
+      "patch_A2": 69.92476817747502
+    },
+    "passed": false,
+    "pose_pass": true,
+    "merit_pass": false,
+    "hard_overlap": 0
+  }
+]

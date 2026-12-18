@@ -1,0 +1,122 @@
+{
+  "tool": "\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n\u2502                                  PyRosetta-4                                  \u2502\n\u2502               Created in JHU by Sergey Lyskov and PyRosetta Team              \u2502\n\u2502               (C) Copyright Rosetta Commons Member Institutions               \u2502\n\u2502                                                                               \u2502\n\u2502 NOTE: USE OF PyRosetta FOR COMMERCIAL PURPOSES REQUIRES PURCHASE OF A LICENSE \u2502\n\u2502          See LICENSE.PyRosetta.md or email license@uw.edu for details         \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\nPyRosetta-4 2026 [Rosetta PyRosetta4.Release.python310.ubuntu.cxx11thread.serialization 2026.29+releasequarterly.80a0635615099e1b918474a63acba7b1de6fd107 2026-07-14T16:24:11] retrieved from: http://www.pyrosetta.org",
+  "raw_min_heavy_A": 1.169038973910062,
+  "raw_hard_collision": [
+    {
+      "binder": [
+        62,
+        "LYS",
+        "CE"
+      ],
+      "target": [
+        "A",
+        115,
+        "ASP",
+        "OD2"
+      ],
+      "distance": 1.3538254302734303
+    },
+    {
+      "binder": [
+        62,
+        "LYS",
+        "NZ"
+      ],
+      "target": [
+        "A",
+        115,
+        "ASP",
+        "OD2"
+      ],
+      "distance": 1.31169053159456
+    },
+    {
+      "binder": [
+        65,
+        "ILE",
+        "CD1"
+      ],
+      "target": [
+        "A",
+        115,
+        "ASP",
+        "O"
+      ],
+      "distance": 1.169038973910062
+    }
+  ],
+  "arms": [
+    {
+      "arm": "K62",
+      "min_heavy_A": 1.169038973910062,
+      "hard_collisions": [
+        {
+          "binder": [
+            65,
+            "ILE",
+            "CD1"
+          ],
+          "target": [
+            "A",
+            115,
+            "ASP",
+            "O"
+          ],
+          "distance": 1.169038973910062
+        }
+      ],
+      "retained": 25,
+      "original_contacts": 25,
+      "new_contacts": 0,
+      "backbone_shift_A": 0.0
+    },
+    {
+      "arm": "I65",
+      "min_heavy_A": 1.31169053159456,
+      "hard_collisions": [
+        {
+          "binder": [
+            62,
+            "LYS",
+            "CE"
+          ],
+          "target": [
+            "A",
+            115,
+            "ASP",
+            "OD2"
+          ],
+          "distance": 1.3538254302734303
+        },
+        {
+          "binder": [
+            62,
+            "LYS",
+            "NZ"
+          ],
+          "target": [
+            "A",
+            115,
+            "ASP",
+            "OD2"
+          ],
+          "distance": 1.31169053159456
+        }
+      ],
+      "retained": 23,
+      "original_contacts": 25,
+      "new_contacts": 0,
+      "backbone_shift_A": 0.0
+    },
+    {
+      "arm": "K62_and_I65",
+      "min_heavy_A": 2.0631885019744733,
+      "hard_collisions": [],
+      "retained": 23,
+      "original_contacts": 25,
+      "new_contacts": 0,
+      "backbone_shift_A": 0.0
+    }
+  ],
+  "scope": "frozen target and binder backbone, no sequence changes"
+}

@@ -1,0 +1,22 @@
+make: Entering directory '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-paired-codesign-20261126/tools/molprobity/probe'
+cc -c probe.c 
+cc -c dots.c 
+cc -c abin.c 
+probe.c: In function 'countsummary':
+probe.c:6668:21: warning: '%s' directive writing up to 255 bytes into a region of size 200 [-Wformat-overflow=]
+ 6668 |    sprintf(message,"%s",inputfilename);
+      |                     ^~  ~~~~~~~~~~~~~
+probe.c:6668:4: note: 'sprintf' output between 1 and 256 bytes into a destination of size 200
+ 6668 |    sprintf(message,"%s",inputfilename);
+      |    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+cc -c readPDBrecs.c 
+cc -c geom3d.c 
+cc -c utility.c 
+cc -c select.c 
+cc -c parse.c 
+cc -c atomprops.c 
+cc -c stdconntable.c 
+cc -c autobondrot.c 
+cc -c hybrid_36_c.c 
+cc -o probe probe.o dots.o abin.o readPDBrecs.o geom3d.o utility.o select.o parse.o atomprops.o stdconntable.o autobondrot.o hybrid_36_c.o -lm 
+make: Leaving directory '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-paired-codesign-20261126/tools/molprobity/probe'

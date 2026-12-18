@@ -1,0 +1,51 @@
+{
+  "generator": "RFD3 full; paired new designs, no inherited binder fragments",
+  "job_budget_seconds": 900,
+  "seed": 8902,
+  "prototype_count": 4,
+  "backbone_lengths": [
+    72,
+    84
+  ],
+  "epitopes": {
+    "shared_two_protomer": {
+      "A": [
+        51,
+        56,
+        168,
+        170
+      ],
+      "C": [
+        112,
+        117,
+        148
+      ]
+    },
+    "alternate_single_protomer": {
+      "A": [
+        114,
+        116,
+        119,
+        152
+      ]
+    }
+  },
+  "frozen_target_sha256": "de20c57c60abc7673e97fa715201177003b4afc9cd22fb95256458bf3d0f2e3d",
+  "geometry": {
+    "max_hard_1_5_A": 0,
+    "max_CN_A": 1.8,
+    "min_distinct_target_residue_contacts": 7,
+    "min_distinct_binder_residue_contacts": 5,
+    "min_hotspot_residues": 3,
+    "min_hotspot_separation_A": 7.0,
+    "min_primary_contacts_same_face": 5,
+    "min_distinct_secondary_protomer_contacts": 2,
+    "min_alternate_N133_N229_distance_A": 7.0,
+    "max_existing_family_backbone_rmsd_A": 2.0,
+    "min_existing_family_aligned_fraction": 0.8,
+    "max_alternate_footprint_jaccard": 0.35
+  },
+  "complete_inference_limit": 2,
+  "complete_inference_limit_per_arm": 1,
+  "source_history": "Prior RFD3 inherited adjacent motif segments and repeated mostly existing families; current shared-face arm inherits no binder motif. The alternate face previously used BoltzGen and consistently missed all but one anchor; current arm switches generator/orientation behavior and demands distributed actual contacts."
+}

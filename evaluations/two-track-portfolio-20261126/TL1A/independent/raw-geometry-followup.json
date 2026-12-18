@@ -1,0 +1,149 @@
+{
+  "alternate_single_protomer_72": {
+    "original_gate": [
+      "overlap_or_chain_break"
+    ],
+    "hard_atoms": [
+      {
+        "binder": [
+          62,
+          "LYS",
+          "CE"
+        ],
+        "target": [
+          "A",
+          115,
+          "ASP",
+          "OD2"
+        ],
+        "distance_A": 1.3538254239653484,
+        "both_backbone": false
+      },
+      {
+        "binder": [
+          62,
+          "LYS",
+          "NZ"
+        ],
+        "target": [
+          "A",
+          115,
+          "ASP",
+          "OD2"
+        ],
+        "distance_A": 1.3116900062002501,
+        "both_backbone": false
+      },
+      {
+        "binder": [
+          65,
+          "ILE",
+          "CD1"
+        ],
+        "target": [
+          "A",
+          115,
+          "ASP",
+          "O"
+        ],
+        "distance_A": 1.1690379391557104,
+        "both_backbone": false
+      }
+    ],
+    "robust_footprints": {
+      "alt80": {
+        "chain_map": "CAB",
+        "core_rmsd_A": 1.6286601323580356,
+        "footprint_jaccard": 0.08,
+        "reliable": true
+      },
+      "fixed_2": {
+        "chain_map": "ABC",
+        "core_rmsd_A": 1.9137132523392526,
+        "footprint_jaccard": 0.08695652173913043,
+        "reliable": true
+      },
+      "tail72": {
+        "chain_map": "CAB",
+        "core_rmsd_A": 1.5154035554330751,
+        "footprint_jaccard": 0.10714285714285714,
+        "reliable": true
+      }
+    }
+  },
+  "alternate_single_protomer_84": {
+    "original_gate": [
+      "too_few_distributed_contacts",
+      "glycan_or_old_footprint_overlap"
+    ],
+    "hard_atoms": [],
+    "robust_footprints": {
+      "alt80": {
+        "chain_map": "CAB",
+        "core_rmsd_A": 1.6286601323580356,
+        "footprint_jaccard": 0.391304347826087,
+        "reliable": true
+      },
+      "fixed_2": {
+        "chain_map": "ABC",
+        "core_rmsd_A": 1.9137132523392526,
+        "footprint_jaccard": 0.42857142857142855,
+        "reliable": true
+      },
+      "tail72": {
+        "chain_map": "CAB",
+        "core_rmsd_A": 1.5154035554330751,
+        "footprint_jaccard": 0.38461538461538464,
+        "reliable": true
+      }
+    }
+  },
+  "shared_two_protomer_72": {
+    "original_gate": [],
+    "hard_atoms": [],
+    "robust_footprints": {
+      "alt80": {
+        "chain_map": "ABC",
+        "core_rmsd_A": 1.6271995036125393,
+        "footprint_jaccard": 0.4583333333333333,
+        "reliable": true
+      },
+      "fixed_2": {
+        "chain_map": "BCA",
+        "core_rmsd_A": 1.8888652924434506,
+        "footprint_jaccard": 0.5,
+        "reliable": true
+      },
+      "tail72": {
+        "chain_map": "ABC",
+        "core_rmsd_A": 1.5118696166678685,
+        "footprint_jaccard": 0.4444444444444444,
+        "reliable": true
+      }
+    }
+  },
+  "shared_two_protomer_84": {
+    "original_gate": [],
+    "hard_atoms": [],
+    "robust_footprints": {
+      "alt80": {
+        "chain_map": "ABC",
+        "core_rmsd_A": 1.6271995036125393,
+        "footprint_jaccard": 0.38461538461538464,
+        "reliable": true
+      },
+      "fixed_2": {
+        "chain_map": "BCA",
+        "core_rmsd_A": 1.8888652924434506,
+        "footprint_jaccard": 0.4166666666666667,
+        "reliable": true
+      },
+      "tail72": {
+        "chain_map": "ABC",
+        "core_rmsd_A": 1.5118696166678685,
+        "footprint_jaccard": 0.3793103448275862,
+        "reliable": true
+      }
+    }
+  }
+}

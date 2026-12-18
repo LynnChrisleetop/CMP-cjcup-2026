@@ -1,0 +1,84 @@
+{
+  "stage": "complete",
+  "measurement_counts": {
+    "stage": "fixed_pose_experimental_arm",
+    "raw_backbones": 0,
+    "reused_cpu_pose_backbones": 1,
+    "geometry_pass_backbone_families": 1,
+    "generated_sequences": 4,
+    "passed_sequence_dedup": 4,
+    "representatives_sent_for_monomer": 1,
+    "full_screened": 1,
+    "full_holdout_candidate_count": 0,
+    "robust_alternate_for_property": 0,
+    "geometry_rejection_counts": {}
+  },
+  "eligible_for_property": [],
+  "geometry_controls": "archival D2 failed representative + recent full target archives",
+  "previous_D2_source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-motif-epitope-20261125/IL7RA/branch-summary.json",
+  "previous_control_matches_current_sequence": false,
+  "current_control": "il7_long_design_7_1",
+  "current_observations": [
+    {
+      "id": "il7ra_fixed75_scan000_3",
+      "seed": 75,
+      "target_anchor_hits": [],
+      "binder_contact_positions_by_anchor": {},
+      "distributed_contacts_preserved": false,
+      "max_archived_footprint_jaccard": 0.8,
+      "site_ND2_clearance_A": {
+        "49": 13.952191284592388,
+        "65": 32.162694814674566,
+        "151": 18.600973608269676,
+        "182": 8.512673047106777,
+        "232": 40.882088156099556,
+        "233": 42.838458225435105
+      },
+      "tag_terminal_min_clearance_A": 57.56932790098018,
+      "source_pose": {
+        "chain_map": "A",
+        "target_rmsd_A": 0.435614109536388,
+        "binder_rmsd_A": 58.561060627266286,
+        "jaccard": 0.0,
+        "all_maps": [
+          {
+            "chain_map": "A",
+            "target_rmsd_A": 0.435614109536388,
+            "binder_rmsd_A": 58.561060627266286,
+            "jaccard": 0.0
+          }
+        ],
+        "passed": false
+      },
+      "raw_hard_overlap_count": 0,
+      "repeat_pose": null,
+      "directional_scores": {
+        "A_to_D": 0.016923888288646684,
+        "D_to_A": 0.014027137705311332,
+        "AD_min": 0.014027137705311332,
+        "best_pair_min": 0.014027137705311332,
+        "worst_pair_min": 0.014027137705311332,
+        "merged_min": 0.014027137705311332
+      },
+      "contact_PAE": {
+        "A_to_D": {
+          "contact_pairs": 64,
+          "below10_on_contacts": 22,
+          "below10_all_pairs": 2543,
+          "all_pairs": 16863,
+          "contact_PAE_median_A": 11.09039306640625,
+          "contact_PAE_P90_A": 15.369513511657715
+        },
+        "D_to_A": {
+          "contact_pairs": 64,
+          "below10_on_contacts": 28,
+          "below10_all_pairs": 271,
+          "all_pairs": 16863,
+          "contact_PAE_median_A": 11.259184837341309,
+          "contact_PAE_P90_A": 15.614420890808105
+        }
+      },
+      "alternate_patch_confirmed": false
+    }
+  ]
+}

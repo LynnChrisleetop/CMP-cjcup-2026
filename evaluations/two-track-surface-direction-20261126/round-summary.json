@@ -1,0 +1,412 @@
+{
+  "routes": {
+    "IL7RA/fixed-new-footprint": {
+      "decisions": {
+        "stage": "complete",
+        "track": "IL7RA",
+        "mode": "independent",
+        "profile": "paper_schedule",
+        "draft_promotion_requires_additional_properties": true,
+        "planned": 1,
+        "nominated": 1,
+        "ran_seeds": [
+          75
+        ],
+        "observations": [
+          {
+            "candidate": "il7ra_fixed75_scan002_1",
+            "parent": "il7_long_design_7_1",
+            "seed": 75,
+            "delta": {
+              "best_pair_min": -0.7091106648650787,
+              "worst_pair_min": -0.7091106648650787,
+              "merged_min": -0.7091106648650787
+            },
+            "pose_to_source": {
+              "chain_map": "A",
+              "target_rmsd_A": 0.3592063565327823,
+              "binder_rmsd_A": 63.34030342937927,
+              "jaccard": 0.0,
+              "all_maps": [
+                {
+                  "chain_map": "A",
+                  "target_rmsd_A": 0.3592063565327823,
+                  "binder_rmsd_A": 63.34030342937927,
+                  "jaccard": 0.0
+                }
+              ],
+              "passed": false
+            },
+            "pose_to_screen": null,
+            "target_chain_contradiction": false,
+            "hard_overlaps": 0,
+            "candidate_props": {
+              "pct": 13.857968819997152,
+              "patch_area_A2": 340.17817133545896
+            },
+            "parent_props": {
+              "pct": 21.626187680371046,
+              "patch_area_A2": 661.5116090941024
+            },
+            "remaining_lanes": []
+          }
+        ],
+        "qualified": []
+      },
+      "counts": {
+        "stage": "fixed_pose_experimental_arm",
+        "raw_backbones": 0,
+        "reused_cpu_pose_backbones": 1,
+        "geometry_pass_backbone_families": 1,
+        "generated_sequences": 4,
+        "passed_sequence_dedup": 4,
+        "representatives_sent_for_monomer": 1,
+        "full_screened": 1,
+        "full_holdout_candidate_count": 0,
+        "robust_alternate_for_property": 0,
+        "geometry_rejection_counts": {}
+      }
+    },
+    "IL7RA/fixed-tangent": {
+      "decisions": {
+        "stage": "complete",
+        "track": "IL7RA",
+        "mode": "independent",
+        "profile": "paper_schedule",
+        "draft_promotion_requires_additional_properties": true,
+        "planned": 1,
+        "nominated": 1,
+        "ran_seeds": [
+          75
+        ],
+        "observations": [
+          {
+            "candidate": "il7ra_fixed75_scan000_3",
+            "parent": "il7_long_design_7_1",
+            "seed": 75,
+            "delta": {
+              "best_pair_min": -0.7074980107753803,
+              "worst_pair_min": -0.7074980107753803,
+              "merged_min": -0.7074980107753803
+            },
+            "pose_to_source": {
+              "chain_map": "A",
+              "target_rmsd_A": 0.435614109536388,
+              "binder_rmsd_A": 58.561060627266286,
+              "jaccard": 0.0,
+              "all_maps": [
+                {
+                  "chain_map": "A",
+                  "target_rmsd_A": 0.435614109536388,
+                  "binder_rmsd_A": 58.561060627266286,
+                  "jaccard": 0.0
+                }
+              ],
+              "passed": false
+            },
+            "pose_to_screen": null,
+            "target_chain_contradiction": false,
+            "hard_overlaps": 0,
+            "candidate_props": {
+              "pct": 8.172158487415603,
+              "patch_area_A2": 197.52563532914152
+            },
+            "parent_props": {
+              "pct": 21.626187680371046,
+              "patch_area_A2": 661.5116090941024
+            },
+            "remaining_lanes": []
+          }
+        ],
+        "qualified": []
+      },
+      "counts": {
+        "stage": "fixed_pose_experimental_arm",
+        "raw_backbones": 0,
+        "reused_cpu_pose_backbones": 1,
+        "geometry_pass_backbone_families": 1,
+        "generated_sequences": 4,
+        "passed_sequence_dedup": 4,
+        "representatives_sent_for_monomer": 1,
+        "full_screened": 1,
+        "full_holdout_candidate_count": 0,
+        "robust_alternate_for_property": 0,
+        "geometry_rejection_counts": {}
+      }
+    },
+    "IL7RA/new-footprint": {
+      "decisions": {
+        "stage": "complete",
+        "status": "no_geometry_nominees",
+        "planned": 0,
+        "observations": [],
+        "qualified": []
+      },
+      "counts": {
+        "raw_backbones": 2,
+        "geometry_pass_backbone_families": 0,
+        "generated_sequences": 0,
+        "passed_sequence_dedup": 0,
+        "representatives_sent_for_monomer": 0,
+        "stage": "stopped_at_geometry",
+        "full_screened": 0,
+        "full_holdout_candidate_count": 0,
+        "robust_alternate_for_property": 0,
+        "geometry_rejection_counts": {
+          "insufficient_backbone_interface": 1,
+          "whole_binder_approach_not_recovered": 2,
+          "glycan_attachment_proximity": 1,
+          "surface_not_maintained_across_conformers": 1
+        }
+      }
+    },
+    "IL7RA/tangent": {
+      "decisions": {
+        "stage": "complete",
+        "status": "no_geometry_nominees",
+        "planned": 0,
+        "observations": [],
+        "qualified": []
+      },
+      "counts": {
+        "raw_backbones": 2,
+        "geometry_pass_backbone_families": 0,
+        "generated_sequences": 0,
+        "passed_sequence_dedup": 0,
+        "representatives_sent_for_monomer": 0,
+        "stage": "stopped_at_geometry",
+        "full_screened": 0,
+        "full_holdout_candidate_count": 0,
+        "robust_alternate_for_property": 0,
+        "geometry_rejection_counts": {
+          "insufficient_distributed_anchor_contacts": 1,
+          "insufficient_backbone_interface": 2,
+          "glycan_attachment_proximity": 1,
+          "observed_N151_sugar_overlap": 2,
+          "whole_binder_approach_not_recovered": 2,
+          "surface_not_maintained_across_conformers": 2
+        }
+      }
+    },
+    "TL1A/property-pair": {
+      "decisions": {
+        "stage": "complete",
+        "track": "TL1A",
+        "mode": "property",
+        "profile": "history",
+        "draft_promotion_requires_additional_properties": true,
+        "planned": 2,
+        "nominated": 2,
+        "ran_seeds": [
+          75
+        ],
+        "observations": [
+          {
+            "candidate": "tl_tail72_patch_i47v",
+            "parent": "tl_dualmotif69_2_variant1_tail72",
+            "seed": 75,
+            "delta": {
+              "best_pair_min": -0.000910820945766222,
+              "worst_pair_min": -0.0011976268896399245,
+              "merged_min": -0.000910820945766222
+            },
+            "pose_to_source": {
+              "chain_map": "BCA",
+              "target_rmsd_A": 1.9592577076070132,
+              "binder_rmsd_A": 1.452488414239318,
+              "jaccard": 0.819672131147541,
+              "all_maps": [
+                {
+                  "chain_map": "ABC",
+                  "target_rmsd_A": 1.9655428675332982,
+                  "binder_rmsd_A": 61.88369567257495,
+                  "jaccard": 0.0
+                },
+                {
+                  "chain_map": "ACB",
+                  "target_rmsd_A": 22.973014703209447,
+                  "binder_rmsd_A": 26.9326938229023,
+                  "jaccard": 0.01834862385321101
+                },
+                {
+                  "chain_map": "BAC",
+                  "target_rmsd_A": 22.93921828880181,
+                  "binder_rmsd_A": 67.28838164974752,
+                  "jaccard": 0.0
+                },
+                {
+                  "chain_map": "BCA",
+                  "target_rmsd_A": 1.9592577076070132,
+                  "binder_rmsd_A": 1.452488414239318,
+                  "jaccard": 0.819672131147541
+                },
+                {
+                  "chain_map": "CAB",
+                  "target_rmsd_A": 1.96326614736669,
+                  "binder_rmsd_A": 61.433018074096246,
+                  "jaccard": 0.0
+                },
+                {
+                  "chain_map": "CBA",
+                  "target_rmsd_A": 22.937837158863985,
+                  "binder_rmsd_A": 33.91821124431107,
+                  "jaccard": 0.7619047619047619
+                }
+              ],
+              "passed": true
+            },
+            "pose_to_screen": null,
+            "target_chain_contradiction": false,
+            "hard_overlaps": 1,
+            "candidate_props": {
+              "pct": 19.64202775156115,
+              "patch_area_A2": 682.5952300914252
+            },
+            "parent_props": {
+              "pct": 20.006817496726498,
+              "patch_area_A2": 686.2563007982493
+            },
+            "remaining_lanes": []
+          },
+          {
+            "candidate": "tl_tail72_patch_l64v",
+            "parent": "tl_dualmotif69_2_variant1_tail72",
+            "seed": 75,
+            "delta": {
+              "best_pair_min": -0.03498416076040434,
+              "worst_pair_min": -0.028870934247198443,
+              "merged_min": -0.03498416076040434
+            },
+            "pose_to_source": {
+              "chain_map": "BCA",
+              "target_rmsd_A": 2.164298998560989,
+              "binder_rmsd_A": 1.5083266275805487,
+              "jaccard": 0.8360655737704918,
+              "all_maps": [
+                {
+                  "chain_map": "ABC",
+                  "target_rmsd_A": 2.166697015477191,
+                  "binder_rmsd_A": 61.853348647307634,
+                  "jaccard": 0.0
+                },
+                {
+                  "chain_map": "ACB",
+                  "target_rmsd_A": 22.997479034560918,
+                  "binder_rmsd_A": 34.04180765737502,
+                  "jaccard": 0.01818181818181818
+                },
+                {
+                  "chain_map": "BAC",
+                  "target_rmsd_A": 22.974195789814026,
+                  "binder_rmsd_A": 66.7858496443167,
+                  "jaccard": 0.0
+                },
+                {
+                  "chain_map": "BCA",
+                  "target_rmsd_A": 2.164298998560989,
+                  "binder_rmsd_A": 1.5083266275805487,
+                  "jaccard": 0.8360655737704918
+                },
+                {
+                  "chain_map": "CAB",
+                  "target_rmsd_A": 2.1696350175265486,
+                  "binder_rmsd_A": 61.55712126480501,
+                  "jaccard": 0.0
+                },
+                {
+                  "chain_map": "CBA",
+                  "target_rmsd_A": 22.966675861032176,
+                  "binder_rmsd_A": 37.55033652986117,
+                  "jaccard": 0.7777777777777778
+                }
+              ],
+              "passed": true
+            },
+            "pose_to_screen": null,
+            "target_chain_contradiction": true,
+            "hard_overlaps": 1,
+            "candidate_props": {
+              "pct": 20.130725612029742,
+              "patch_area_A2": 696.4687938469981
+            },
+            "parent_props": {
+              "pct": 20.006817496726498,
+              "patch_area_A2": 686.2563007982493
+            },
+            "remaining_lanes": []
+          }
+        ],
+        "qualified": []
+      },
+      "counts": null
+    }
+  },
+  "queue": [
+    {
+      "at": "2026-11-26T03:44:44+00:00",
+      "route": "TL1A/property-pair",
+      "status": "started"
+    },
+    {
+      "at": "2026-11-26T04:00:21+00:00",
+      "route": "TL1A/property-pair",
+      "status": "0"
+    },
+    {
+      "at": "2026-11-26T04:00:25+00:00",
+      "route": "IL7RA/paired",
+      "status": "started"
+    },
+    {
+      "at": "2026-11-26T04:02:56+00:00",
+      "route": "IL7RA/paired",
+      "status": "0"
+    },
+    {
+      "at": "2026-11-26T04:02:57+00:00",
+      "route": "IL7RA/pose-followup",
+      "status": "started"
+    },
+    {
+      "at": "2026-11-26T04:05:48+00:00",
+      "route": "IL7RA/pose-followup",
+      "status": "0"
+    }
+  ],
+  "drafts": {
+    "TL1A": {
+      "draft": "submissions/TL1A/20261126_v11",
+      "count": 6,
+      "added": [],
+      "excluded": [],
+      "roles_updated": [],
+      "uploaded": false,
+      "submitted": false
+    },
+    "IL7RA": {
+      "draft": "submissions/IL7RA/20261126_v11",
+      "count": 4,
+      "added": [],
+      "excluded": [],
+      "roles_updated": [],
+      "uploaded": false,
+      "submitted": false
+    }
+  },
+  "ledger": {
+    "mode": "apply",
+    "new_candidates": 10,
+    "new_evaluations": 7,
+    "updated_candidates": [],
+    "candidate_statuses": {
+      "complex_failed": 4,
+      "unassessed": 6
+    },
+    "provenance_rows": 10,
+    "observation_rows": 8,
+    "uploaded": false,
+    "submitted": false
+  },
+  "submitted": false,
+  "uploaded": false
+}
