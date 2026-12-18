@@ -1,0 +1,55 @@
+{
+  "method": "Boltz-2, independent model family. Target chain carries the same cleaned MSA; the designed chain is given a single-sequence alignment so it gets no evolutionary help. 1 diffusion sample, 3 recycles, 200 sampling steps, seed 42.",
+  "metric_used": "pair_chains_iptm between target (chain 0) and binder (chain 1)",
+  "not_a_competition_score": true,
+  "rows": [
+    {
+      "design": "bv_am12_0.849_clean",
+      "esmfold2_ipsae10": 0.8494,
+      "boltz2_interface_iptm": 0.9157,
+      "boltz2_complex_iptm": 0.9431,
+      "boltz2_complex_plddt": 0.913,
+      "boltz2_complex_ipde": 0.845
+    },
+    {
+      "design": "bv_am09_0.751_clean",
+      "esmfold2_ipsae10": 0.7512,
+      "boltz2_interface_iptm": 0.8952,
+      "boltz2_complex_iptm": 0.9272,
+      "boltz2_complex_plddt": 0.905,
+      "boltz2_complex_ipde": 1.198
+    },
+    {
+      "design": "bv_am55_0.638_clean",
+      "esmfold2_ipsae10": 0.638,
+      "boltz2_interface_iptm": 0.7874,
+      "boltz2_complex_iptm": 0.8254,
+      "boltz2_complex_plddt": 0.841,
+      "boltz2_complex_ipde": 2.157
+    },
+    {
+      "design": "bv_rim1_87_0.522_parent",
+      "esmfold2_ipsae10": 0.5222,
+      "boltz2_interface_iptm": 0.6823,
+      "boltz2_complex_iptm": 0.7234,
+      "boltz2_complex_plddt": 0.825,
+      "boltz2_complex_ipde": 3.091
+    },
+    {
+      "design": "bv_am22_0.652_clean",
+      "esmfold2_ipsae10": 0.6515,
+      "boltz2_interface_iptm": 0.611,
+      "boltz2_complex_iptm": 0.6412,
+      "boltz2_complex_plddt": 0.848,
+      "boltz2_complex_ipde": 4.491
+    },
+    {
+      "design": "bv_negative_0.0",
+      "esmfold2_ipsae10": 0.0,
+      "boltz2_interface_iptm": 0.3217,
+      "boltz2_complex_iptm": 0.327,
+      "boltz2_complex_plddt": 0.857,
+      "boltz2_complex_ipde": 8.887
+    }
+  ]
+}
