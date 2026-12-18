@@ -1,0 +1,1494 @@
+{
+  "parent": "il7_boltz_independent_design_3_0",
+  "templates": {
+    "46": {
+      "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/il7ra-independent-pilot-20261125/seed46/il7_boltz_independent_design_3_0/model.pdb",
+      "sha256": "b5c748986646bf25d15778e1450c1675244ab0d00cc5c6a821c09c7e76871dcc"
+    },
+    "60": {
+      "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/il7ra-independent-pilot-20261125/seed60/il7_boltz_independent_design_3_0/model.pdb",
+      "sha256": "981b3c296ffae3f60b3f7d86a3083d19f304236d20a44e58a0a3a0e230ac9bbd"
+    }
+  },
+  "transferable_policy": {
+    "min_heavy_atom_target_distance_A": 8.0,
+    "min_absolute_SASA_A2": 35.0,
+    "min_relative_SASA": 0.35,
+    "sasa_n_points": 100,
+    "patch_neighbor_CB_or_CA_A": 8.0
+  },
+  "mutable_sites": [
+    2,
+    3,
+    7,
+    69,
+    83,
+    84
+  ],
+  "per_site": {
+    "1": {
+      "distance_to_target_A": {
+        "46": 18.678218008196083,
+        "60": 18.183356108403913
+      },
+      "absolute_SASA_A2": {
+        "46": 79.06261505641402,
+        "60": 71.9751443308036
+      },
+      "relative_SASA": {
+        "46": 0.9412216078144526,
+        "60": 0.8568469563190905
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "parent_not_hydrophobic"
+    },
+    "2": {
+      "distance_to_target_A": {
+        "46": 17.34805834679451,
+        "60": 16.63974196264927
+      },
+      "absolute_SASA_A2": {
+        "46": 88.38662329122684,
+        "60": 80.27534521892335
+      },
+      "relative_SASA": {
+        "46": 0.8338360687851589,
+        "60": 0.7573145775370127
+      },
+      "largest_patch_membership_count": 2,
+      "decision": "eligible"
+    },
+    "3": {
+      "distance_to_target_A": {
+        "46": 19.228451700505676,
+        "60": 18.854205363300373
+      },
+      "absolute_SASA_A2": {
+        "46": 78.20220822681945,
+        "60": 78.43028785347006
+      },
+      "relative_SASA": {
+        "46": 0.7377566813850892,
+        "60": 0.7399083759761327
+      },
+      "largest_patch_membership_count": 2,
+      "decision": "eligible"
+    },
+    "4": {
+      "distance_to_target_A": {
+        "46": 17.568808898272515,
+        "60": 17.374518170476353
+      },
+      "absolute_SASA_A2": {
+        "46": 129.75405977856565,
+        "60": 120.82408266073666
+      },
+      "relative_SASA": {
+        "46": 0.5232018539458292,
+        "60": 0.4871938816965188
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "parent_not_hydrophobic"
+    },
+    "5": {
+      "distance_to_target_A": {
+        "46": 12.053445856968336,
+        "60": 14.330716538260914
+      },
+      "absolute_SASA_A2": {
+        "46": 102.39222033204858,
+        "60": 108.81758155635903
+      },
+      "relative_SASA": {
+        "46": 0.41287185617761524,
+        "60": 0.4387805707917703
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "parent_not_hydrophobic"
+    },
+    "6": {
+      "distance_to_target_A": {
+        "46": 13.397528136937506,
+        "60": 13.167400853008337
+      },
+      "absolute_SASA_A2": {
+        "46": 76.30346732610163,
+        "60": 66.38799772558275
+      },
+      "relative_SASA": {
+        "46": 0.3933168418871218,
+        "60": 0.34220617384321006
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "parent_not_hydrophobic"
+    },
+    "7": {
+      "distance_to_target_A": {
+        "46": 15.141814410884434,
+        "60": 15.073376406006243
+      },
+      "absolute_SASA_A2": {
+        "46": 59.586525028784536,
+        "60": 59.56439565013264
+      },
+      "relative_SASA": {
+        "46": 0.5621370285734391,
+        "60": 0.5619282608503079
+      },
+      "largest_patch_membership_count": 2,
+      "decision": "eligible"
+    },
+    "8": {
+      "distance_to_target_A": {
+        "46": 12.545613671984217,
+        "60": 12.48904383317003
+      },
+      "absolute_SASA_A2": {
+        "46": 19.32205145663866,
+        "60": 11.940112968421968
+      },
+      "relative_SASA": {
+        "46": 0.11781738693072355,
+        "60": 0.07280556688062176
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "protected_below_exposure_threshold"
+    },
+    "9": {
+      "distance_to_target_A": {
+        "46": 10.144567683166212,
+        "60": 10.063484281313556
+      },
+      "absolute_SASA_A2": {
+        "46": 3.622884648119749,
+        "60": 3.622884648119749
+      },
+      "relative_SASA": {
+        "46": 0.03417815705773348,
+        "60": 0.03417815705773348
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "protected_below_exposure_threshold"
+    },
+    "10": {
+      "distance_to_target_A": {
+        "46": 11.419509271858177,
+        "60": 11.376606375357879
+      },
+      "absolute_SASA_A2": {
+        "46": 51.036115135362266,
+        "60": 54.77303959680733
+      },
+      "relative_SASA": {
+        "46": 0.20579078683613816,
+        "60": 0.22085903063228762
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "parent_not_hydrophobic"
+    },
+    "11": {
+      "distance_to_target_A": {
+        "46": 12.222196376264144,
+        "60": 12.29325828407314
+      },
+      "absolute_SASA_A2": {
+        "46": 66.62454708602743,
+        "60": 72.11801139831823
+      },
+      "relative_SASA": {
+        "46": 0.3434255004434404,
+        "60": 0.3717423267954548
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "parent_not_hydrophobic"
+    },
+    "12": {
+      "distance_to_target_A": {
+        "46": 8.96523401260983,
+        "60": 9.196176326907407
+      },
+      "absolute_SASA_A2": {
+        "46": 2.279087240102637,
+        "60": 1.0714590240627204
+      },
+      "relative_SASA": {
+        "46": 0.021500823019836197,
+        "60": 0.010108104000591702
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "protected_below_exposure_threshold"
+    },
+    "13": {
+      "distance_to_target_A": {
+        "46": 7.806143740687081,
+        "60": 7.891453874214258
+      },
+      "absolute_SASA_A2": {
+        "46": 0.0,
+        "60": 0.0
+      },
+      "relative_SASA": {
+        "46": 0.0,
+        "60": 0.0
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "protected_near_interface"
+    },
+    "14": {
+      "distance_to_target_A": {
+        "46": 9.813182119557291,
+        "60": 9.858958232921315
+      },
+      "absolute_SASA_A2": {
+        "46": 139.53336018710732,
+        "60": 141.5367161231897
+      },
+      "relative_SASA": {
+        "46": 0.5626345168834973,
+        "60": 0.5707125650128617
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "parent_not_hydrophobic"
+    },
+    "15": {
+      "distance_to_target_A": {
+        "46": 10.202468019666238,
+        "60": 10.296077219700312
+      },
+      "absolute_SASA_A2": {
+        "46": 11.962242347073854,
+        "60": 5.924101266874272
+      },
+      "relative_SASA": {
+        "46": 0.11285134289692315,
+        "60": 0.05588774780070068
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "protected_below_exposure_threshold"
+    },
+    "16": {
+      "distance_to_target_A": {
+        "46": 3.87783300959083,
+        "60": 3.997159223985262
+      },
+      "absolute_SASA_A2": {
+        "46": 26.567820752878163,
+        "60": 28.983077184957992
+      },
+      "relative_SASA": {
+        "46": 0.13486203427856935,
+        "60": 0.14712221921298474
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "protected_near_interface"
+    },
+    "17": {
+      "distance_to_target_A": {
+        "46": 7.678974411112701,
+        "60": 7.882266086782961
+      },
+      "absolute_SASA_A2": {
+        "46": 5.901971888222386,
+        "60": 4.830512864159665
+      },
+      "relative_SASA": {
+        "46": 0.055678980077569676,
+        "60": 0.045570876076977976
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "protected_near_interface"
+    },
+    "18": {
+      "distance_to_target_A": {
+        "46": 10.027510128805515,
+        "60": 9.918188240550984
+      },
+      "absolute_SASA_A2": {
+        "46": 110.95965765765331,
+        "60": 120.34834500201825
+      },
+      "relative_SASA": {
+        "46": 0.54126662272026,
+        "60": 0.5870650975708207
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "parent_not_hydrophobic"
+    },
+    "19": {
+      "distance_to_target_A": {
+        "46": 7.8669836020932244,
+        "60": 7.812464880547556
+      },
+      "absolute_SASA_A2": {
+        "46": 0.0,
+        "60": 0.0
+      },
+      "relative_SASA": {
+        "46": 0.0,
+        "60": 0.0
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "protected_near_interface"
+    },
+    "20": {
+      "distance_to_target_A": {
+        "46": 4.082492189217491,
+        "60": 4.020567303297183
+      },
+      "absolute_SASA_A2": {
+        "46": 8.453397512279414,
+        "60": 6.038141080199582
+      },
+      "relative_SASA": {
+        "46": 0.05953096839633391,
+        "60": 0.04252212028309565
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "protected_near_interface"
+    },
+    "21": {
+      "distance_to_target_A": {
+        "46": 8.159936397510272,
+        "60": 8.04006860305309
+      },
+      "absolute_SASA_A2": {
+        "46": 52.028393458183906,
+        "60": 49.61313702610407
+      },
+      "relative_SASA": {
+        "46": 0.4908339005489048,
+        "60": 0.46804846251041576
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "eligible_deferred_for_small_batch"
+    },
+    "22": {
+      "distance_to_target_A": {
+        "46": 10.236242027921001,
+        "60": 8.222086060857501
+      },
+      "absolute_SASA_A2": {
+        "46": 26.668200921345658,
+        "60": 29.904707372185708
+      },
+      "relative_SASA": {
+        "46": 0.25158680114477033,
+        "60": 0.2821198808696765
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "protected_below_exposure_threshold"
+    },
+    "23": {
+      "distance_to_target_A": {
+        "46": 5.5757402069125295,
+        "60": 4.836960622321293
+      },
+      "absolute_SASA_A2": {
+        "46": 29.882577993533825,
+        "60": 18.895649368952228
+      },
+      "relative_SASA": {
+        "46": 0.18221084142398675,
+        "60": 0.11521737420092822
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "protected_near_interface"
+    },
+    "24": {
+      "distance_to_target_A": {
+        "46": 5.533397138097885,
+        "60": 3.342325761537204
+      },
+      "absolute_SASA_A2": {
+        "46": 54.1534169945545,
+        "60": 55.49721440257161
+      },
+      "relative_SASA": {
+        "46": 0.6446835356494584,
+        "60": 0.6606811238401382
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "parent_not_hydrophobic"
+    },
+    "25": {
+      "distance_to_target_A": {
+        "46": 3.369561575393698,
+        "60": 3.3509903425763525
+      },
+      "absolute_SASA_A2": {
+        "46": 81.82848579500507,
+        "60": 74.85505488271998
+      },
+      "relative_SASA": {
+        "46": 0.4989541816768602,
+        "60": 0.4564332614799999
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "protected_near_interface"
+    },
+    "26": {
+      "distance_to_target_A": {
+        "46": 3.546583243180108,
+        "60": 3.6801169945438295
+      },
+      "absolute_SASA_A2": {
+        "46": 130.37016379704642,
+        "60": 132.64925103714907
+      },
+      "relative_SASA": {
+        "46": 0.9586041455665177,
+        "60": 0.9753621399790373
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "parent_not_hydrophobic"
+    },
+    "27": {
+      "distance_to_target_A": {
+        "46": 3.4437474779722215,
+        "60": 3.4388829739568503
+      },
+      "absolute_SASA_A2": {
+        "46": 70.68749346669144,
+        "60": 68.40840622658878
+      },
+      "relative_SASA": {
+        "46": 0.49779924976543266,
+        "60": 0.4817493396238647
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "protected_near_interface"
+    },
+    "28": {
+      "distance_to_target_A": {
+        "46": 4.803764517632392,
+        "60": 4.808796636945679
+      },
+      "absolute_SASA_A2": {
+        "46": 65.61947619792039,
+        "60": 67.71474256867617
+      },
+      "relative_SASA": {
+        "46": 0.40257347360687357,
+        "60": 0.4154278685194857
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "parent_not_hydrophobic"
+    },
+    "29": {
+      "distance_to_target_A": {
+        "46": 8.189286573194602,
+        "60": 8.251819163848895
+      },
+      "absolute_SASA_A2": {
+        "46": 63.86812625813837,
+        "60": 57.966154369915984
+      },
+      "relative_SASA": {
+        "46": 0.46961857542748797,
+        "60": 0.42622172330820574
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "parent_not_hydrophobic"
+    },
+    "30": {
+      "distance_to_target_A": {
+        "46": 8.410434469621002,
+        "60": 8.63196453962798
+      },
+      "absolute_SASA_A2": {
+        "46": 128.12411354528894,
+        "60": 135.62009184683095
+      },
+      "relative_SASA": {
+        "46": 0.6604335749757162,
+        "60": 0.6990726383857265
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "parent_not_hydrophobic"
+    },
+    "31": {
+      "distance_to_target_A": {
+        "46": 2.925690452624917,
+        "60": 2.846373889541162
+      },
+      "absolute_SASA_A2": {
+        "46": 127.98370948641468,
+        "60": 124.08848645434057
+      },
+      "relative_SASA": {
+        "46": 0.6597098427134778,
+        "60": 0.6396313734759823
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "parent_not_hydrophobic"
+    },
+    "32": {
+      "distance_to_target_A": {
+        "46": 4.131055483699717,
+        "60": 4.133382298897125
+      },
+      "absolute_SASA_A2": {
+        "46": 21.737307888718494,
+        "60": 27.775448968918074
+      },
+      "relative_SASA": {
+        "46": 0.15307963301914432,
+        "60": 0.19560175330223994
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "protected_near_interface"
+    },
+    "33": {
+      "distance_to_target_A": {
+        "46": 6.1786225198245015,
+        "60": 6.198672446516615
+      },
+      "absolute_SASA_A2": {
+        "46": 31.20848088979609,
+        "60": 28.130273009585125
+      },
+      "relative_SASA": {
+        "46": 0.1608684581948252,
+        "60": 0.14500140726590272
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "parent_not_hydrophobic"
+    },
+    "34": {
+      "distance_to_target_A": {
+        "46": 6.7811461719975386,
+        "60": 6.686967626138759
+      },
+      "absolute_SASA_A2": {
+        "46": 72.93079168328438,
+        "60": 83.91772030786598
+      },
+      "relative_SASA": {
+        "46": 0.37593191589321845,
+        "60": 0.4325655685972473
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "parent_not_hydrophobic"
+    },
+    "35": {
+      "distance_to_target_A": {
+        "46": 3.8898320516681317,
+        "60": 3.789240414921466
+      },
+      "absolute_SASA_A2": {
+        "46": 58.084429050138326,
+        "60": 54.347504588693276
+      },
+      "relative_SASA": {
+        "46": 0.5479663117937578,
+        "60": 0.5127123074405026
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "protected_near_interface"
+    },
+    "36": {
+      "distance_to_target_A": {
+        "46": 3.776398487042688,
+        "60": 3.7620982519702735
+      },
+      "absolute_SASA_A2": {
+        "46": 10.868653944359247,
+        "60": 13.28391037643908
+      },
+      "relative_SASA": {
+        "46": 0.07653981650957216,
+        "60": 0.09354866462281042
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "protected_near_interface"
+    },
+    "37": {
+      "distance_to_target_A": {
+        "46": 7.009235736354414,
+        "60": 6.8944519494520335
+      },
+      "absolute_SASA_A2": {
+        "46": 1.2076282160399163,
+        "60": 1.0714590240627204
+      },
+      "relative_SASA": {
+        "46": 0.00850442405661913,
+        "60": 0.007545486084948735
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "protected_near_interface"
+    },
+    "38": {
+      "distance_to_target_A": {
+        "46": 4.385344085783681,
+        "60": 4.452683380663531
+      },
+      "absolute_SASA_A2": {
+        "46": 81.36629468380893,
+        "60": 115.10830668590722
+      },
+      "relative_SASA": {
+        "46": 0.41941389012272645,
+        "60": 0.5933417870407589
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "parent_not_hydrophobic"
+    },
+    "39": {
+      "distance_to_target_A": {
+        "46": 3.5606456374582165,
+        "60": 3.351383338462144
+      },
+      "absolute_SASA_A2": {
+        "46": 15.585126995193603,
+        "60": 15.585126995193603
+      },
+      "relative_SASA": {
+        "46": 0.14702949995465664,
+        "60": 0.14702949995465664
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "protected_near_interface"
+    },
+    "40": {
+      "distance_to_target_A": {
+        "46": 6.0105454140770815,
+        "60": 6.020367319419736
+      },
+      "absolute_SASA_A2": {
+        "46": 23.86233142508909,
+        "60": 29.628134121334277
+      },
+      "relative_SASA": {
+        "46": 0.14119722736739104,
+        "60": 0.17531440308481822
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "protected_near_interface"
+    },
+    "41": {
+      "distance_to_target_A": {
+        "46": 6.646159663257914,
+        "60": 6.4598433748730235
+      },
+      "absolute_SASA_A2": {
+        "46": 119.0674548452966,
+        "60": 144.13062864629384
+      },
+      "relative_SASA": {
+        "46": 0.4801107050213572,
+        "60": 0.5811718897027978
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "parent_not_hydrophobic"
+    },
+    "42": {
+      "distance_to_target_A": {
+        "46": 3.1307230763217895,
+        "60": 3.098737598121775
+      },
+      "absolute_SASA_A2": {
+        "46": 104.45755360800095,
+        "60": 102.31463555987551
+      },
+      "relative_SASA": {
+        "46": 0.6653347363566939,
+        "60": 0.6516855768144937
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "parent_not_hydrophobic"
+    },
+    "43": {
+      "distance_to_target_A": {
+        "46": 5.216939231400914,
+        "60": 5.172357104446835
+      },
+      "absolute_SASA_A2": {
+        "46": 59.80517987747439,
+        "60": 63.15572614163974
+      },
+      "relative_SASA": {
+        "46": 0.7119664271127903,
+        "60": 0.7518538826385683
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "parent_not_hydrophobic"
+    },
+    "44": {
+      "distance_to_target_A": {
+        "46": 3.5491563395613994,
+        "60": 3.5647536569120897
+      },
+      "absolute_SASA_A2": {
+        "46": 87.59849822540608,
+        "60": 83.06584604391857
+      },
+      "relative_SASA": {
+        "46": 0.44241665770407107,
+        "60": 0.4195244749692857
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "parent_not_hydrophobic"
+    },
+    "45": {
+      "distance_to_target_A": {
+        "46": 7.7905120474226175,
+        "60": 7.6251098699269795
+      },
+      "absolute_SASA_A2": {
+        "46": 26.56782075287816,
+        "60": 33.81359004911766
+      },
+      "relative_SASA": {
+        "46": 0.16199890702974487,
+        "60": 0.2061804271287662
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "protected_near_interface"
+    },
+    "46": {
+      "distance_to_target_A": {
+        "46": 5.444255028810265,
+        "60": 5.467125586919639
+      },
+      "absolute_SASA_A2": {
+        "46": 97.75901205290495,
+        "60": 105.80390198925278
+      },
+      "relative_SASA": {
+        "46": 0.5997485402018709,
+        "60": 0.6491036931855999
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "parent_not_hydrophobic"
+    },
+    "47": {
+      "distance_to_target_A": {
+        "46": 3.6020807234576684,
+        "60": 3.344098573901903
+      },
+      "absolute_SASA_A2": {
+        "46": 116.56973788924533,
+        "60": 116.79781751589596
+      },
+      "relative_SASA": {
+        "46": 0.591724557813428,
+        "60": 0.5928823224157155
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "protected_near_interface"
+    },
+    "48": {
+      "distance_to_target_A": {
+        "46": 4.081951928115058,
+        "60": 3.8753173385582373
+      },
+      "absolute_SASA_A2": {
+        "46": 14.491538592478996,
+        "60": 10.868653944359247
+      },
+      "relative_SASA": {
+        "46": 0.10205308867942955,
+        "60": 0.07653981650957216
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "protected_near_interface"
+    },
+    "49": {
+      "distance_to_target_A": {
+        "46": 6.289649878532558,
+        "60": 6.355560893827585
+      },
+      "absolute_SASA_A2": {
+        "46": 33.60593077471538,
+        "60": 23.877674963609223
+      },
+      "relative_SASA": {
+        "46": 0.16393136963275795,
+        "60": 0.11647646323711816
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "parent_not_hydrophobic"
+    },
+    "50": {
+      "distance_to_target_A": {
+        "46": 2.737351421074771,
+        "60": 2.3105957767627805
+      },
+      "absolute_SASA_A2": {
+        "46": 108.64376351802119,
+        "60": 107.47615919238802
+      },
+      "relative_SASA": {
+        "46": 0.5600193995774289,
+        "60": 0.5540008205793198
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "parent_not_hydrophobic"
+    },
+    "51": {
+      "distance_to_target_A": {
+        "46": 3.0355149679206805,
+        "60": 2.9549994720910377
+      },
+      "absolute_SASA_A2": {
+        "46": 61.577063266840256,
+        "60": 49.069302205026446
+      },
+      "relative_SASA": {
+        "46": 0.31099526902444574,
+        "60": 0.24782475861124467
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "parent_not_hydrophobic"
+    },
+    "52": {
+      "distance_to_target_A": {
+        "46": 5.454181420497938,
+        "60": 5.406601118614168
+      },
+      "absolute_SASA_A2": {
+        "46": 2.4152564320798326,
+        "60": 1.2076282160399163
+      },
+      "relative_SASA": {
+        "46": 0.01700884811323826,
+        "60": 0.00850442405661913
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "protected_near_interface"
+    },
+    "53": {
+      "distance_to_target_A": {
+        "46": 7.114570000938108,
+        "60": 7.064645195046824
+      },
+      "absolute_SASA_A2": {
+        "46": 75.44642828383172,
+        "60": 86.29718771643611
+      },
+      "relative_SASA": {
+        "46": 0.388899114865112,
+        "60": 0.4448308645177119
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "parent_not_hydrophobic"
+    },
+    "54": {
+      "distance_to_target_A": {
+        "46": 2.706915815615518,
+        "60": 2.7017232781997915
+      },
+      "absolute_SASA_A2": {
+        "46": 135.02709738390996,
+        "60": 119.09900900190927
+      },
+      "relative_SASA": {
+        "46": 0.65866876772639,
+        "60": 0.5809707756190696
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "parent_not_hydrophobic"
+    },
+    "55": {
+      "distance_to_target_A": {
+        "46": 3.890795002153839,
+        "60": 3.835012375069925
+      },
+      "absolute_SASA_A2": {
+        "46": 16.90679502455883,
+        "60": 16.90679502455883
+      },
+      "relative_SASA": {
+        "46": 0.11906193679266781,
+        "60": 0.11906193679266781
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "protected_near_interface"
+    },
+    "56": {
+      "distance_to_target_A": {
+        "46": 7.229216907016581,
+        "60": 6.932088507389445
+      },
+      "absolute_SASA_A2": {
+        "46": 16.90679502455883,
+        "60": 14.491538592478996
+      },
+      "relative_SASA": {
+        "46": 0.11906193679266781,
+        "60": 0.10205308867942955
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "protected_near_interface"
+    },
+    "57": {
+      "distance_to_target_A": {
+        "46": 6.376214670835054,
+        "60": 5.828106276121974
+      },
+      "absolute_SASA_A2": {
+        "46": 146.3936183656395,
+        "60": 123.97038770330684
+      },
+      "relative_SASA": {
+        "46": 0.7141152115397049,
+        "60": 0.6047335985527162
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "parent_not_hydrophobic"
+    },
+    "58": {
+      "distance_to_target_A": {
+        "46": 4.227455617356157,
+        "60": 3.956322060938725
+      },
+      "absolute_SASA_A2": {
+        "46": 43.08823758015728,
+        "60": 38.50793372130013
+      },
+      "relative_SASA": {
+        "46": 0.4064928073599744,
+        "60": 0.363282393597171
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "protected_near_interface"
+    },
+    "59": {
+      "distance_to_target_A": {
+        "46": 7.280636164971444,
+        "60": 7.101627211057382
+      },
+      "absolute_SASA_A2": {
+        "46": 1.0714590240627204,
+        "60": 0.0
+      },
+      "relative_SASA": {
+        "46": 0.010108104000591702,
+        "60": 0.0
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "protected_near_interface"
+    },
+    "60": {
+      "distance_to_target_A": {
+        "46": 9.064792925309014,
+        "60": 8.640207758941672
+      },
+      "absolute_SASA_A2": {
+        "46": 89.51156478862427,
+        "60": 81.34840017205408
+      },
+      "relative_SASA": {
+        "46": 0.4613998184980632,
+        "60": 0.4193216503714128
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "parent_not_hydrophobic"
+    },
+    "61": {
+      "distance_to_target_A": {
+        "46": 3.3700301911846493,
+        "60": 2.746078151694425
+      },
+      "absolute_SASA_A2": {
+        "46": 180.19354876989934,
+        "60": 166.9794194494818
+      },
+      "relative_SASA": {
+        "46": 0.8789929208287772,
+        "60": 0.8145337534121064
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "parent_not_hydrophobic"
+    },
+    "62": {
+      "distance_to_target_A": {
+        "46": 5.48068850875851,
+        "60": 4.50960690508024
+      },
+      "absolute_SASA_A2": {
+        "46": 146.72207816075763,
+        "60": 135.4908844241741
+      },
+      "relative_SASA": {
+        "46": 0.7157174544427202,
+        "60": 0.6609311435325567
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "parent_not_hydrophobic"
+    },
+    "63": {
+      "distance_to_target_A": {
+        "46": 10.18345415752961,
+        "60": 9.905738800673301
+      },
+      "absolute_SASA_A2": {
+        "46": 168.73172443343051,
+        "60": 176.0021740815566
+      },
+      "relative_SASA": {
+        "46": 0.8230815826021001,
+        "60": 0.8585471906417396
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "parent_not_hydrophobic"
+    },
+    "64": {
+      "distance_to_target_A": {
+        "46": 10.50379685356041,
+        "60": 9.450670897406962
+      },
+      "absolute_SASA_A2": {
+        "46": 33.35911468947875,
+        "60": 33.58719431612937
+      },
+      "relative_SASA": {
+        "46": 0.2124784375126035,
+        "60": 0.21393117398808517
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "parent_not_hydrophobic"
+    },
+    "65": {
+      "distance_to_target_A": {
+        "46": 14.242781093018259,
+        "60": 13.95131292946885
+      },
+      "absolute_SASA_A2": {
+        "46": 104.24663964360954,
+        "60": 101.7173433982044
+      },
+      "relative_SASA": {
+        "46": 0.7665194091441878,
+        "60": 0.747921642633856
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "parent_not_hydrophobic"
+    },
+    "66": {
+      "distance_to_target_A": {
+        "46": 13.722253778656144,
+        "60": 13.208951536899933
+      },
+      "absolute_SASA_A2": {
+        "46": 109.9535688935265,
+        "60": 106.55876387205734
+      },
+      "relative_SASA": {
+        "46": 0.5667709736779716,
+        "60": 0.5492719787219451
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "parent_not_hydrophobic"
+    },
+    "67": {
+      "distance_to_target_A": {
+        "46": 10.178746618778904,
+        "60": 10.044771492361392
+      },
+      "absolute_SASA_A2": {
+        "46": 0.0,
+        "60": 0.0
+      },
+      "relative_SASA": {
+        "46": 0.0,
+        "60": 0.0
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "protected_below_exposure_threshold"
+    },
+    "68": {
+      "distance_to_target_A": {
+        "46": 11.794539189374323,
+        "60": 11.59287381475524
+      },
+      "absolute_SASA_A2": {
+        "46": 39.851731129317244,
+        "60": 37.43647469723741
+      },
+      "relative_SASA": {
+        "46": 0.24299836054461735,
+        "60": 0.22827118717827688
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "protected_below_exposure_threshold"
+    },
+    "69": {
+      "distance_to_target_A": {
+        "46": 14.119180504857455,
+        "60": 13.876310397154738
+      },
+      "absolute_SASA_A2": {
+        "46": 61.457104692955575,
+        "60": 65.21615853305252
+      },
+      "relative_SASA": {
+        "46": 0.5797840065373168,
+        "60": 0.615246778613703
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "eligible"
+    },
+    "70": {
+      "distance_to_target_A": {
+        "46": 11.947036448284528,
+        "60": 11.892152873497743
+      },
+      "absolute_SASA_A2": {
+        "46": 7.131729482914189,
+        "60": 7.131729482914189
+      },
+      "relative_SASA": {
+        "46": 0.06728046681994518,
+        "60": 0.06728046681994518
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "protected_below_exposure_threshold"
+    },
+    "71": {
+      "distance_to_target_A": {
+        "46": 9.56548439749222,
+        "60": 9.49496105182601
+      },
+      "absolute_SASA_A2": {
+        "46": 0.0,
+        "60": 0.0
+      },
+      "relative_SASA": {
+        "46": 0.0,
+        "60": 0.0
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "protected_below_exposure_threshold"
+    },
+    "72": {
+      "distance_to_target_A": {
+        "46": 12.334789988940791,
+        "60": 12.258329640381298
+      },
+      "absolute_SASA_A2": {
+        "46": 111.37495107371664,
+        "60": 100.77863551331178
+      },
+      "relative_SASA": {
+        "46": 0.5432924442620324,
+        "60": 0.4916031000649355
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "parent_not_hydrophobic"
+    },
+    "73": {
+      "distance_to_target_A": {
+        "46": 13.156738917722297,
+        "60": 13.529069537077927
+      },
+      "absolute_SASA_A2": {
+        "46": 122.87509027418868,
+        "60": 114.67190176721178
+      },
+      "relative_SASA": {
+        "46": 0.4954640736862447,
+        "60": 0.46238670067424104
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "parent_not_hydrophobic"
+    },
+    "74": {
+      "distance_to_target_A": {
+        "46": 9.58914349568353,
+        "60": 9.968663061776928
+      },
+      "absolute_SASA_A2": {
+        "46": 0.0,
+        "60": 0.0
+      },
+      "relative_SASA": {
+        "46": 0.0,
+        "60": 0.0
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "protected_below_exposure_threshold"
+    },
+    "75": {
+      "distance_to_target_A": {
+        "46": 10.880381648931872,
+        "60": 11.277081421408088
+      },
+      "absolute_SASA_A2": {
+        "46": 28.983077184957992,
+        "60": 39.851731129317244
+      },
+      "relative_SASA": {
+        "46": 0.1767260803960853,
+        "60": 0.24299836054461735
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "protected_below_exposure_threshold"
+    },
+    "76": {
+      "distance_to_target_A": {
+        "46": 13.394760781059517,
+        "60": 13.772649905415488
+      },
+      "absolute_SASA_A2": {
+        "46": 51.2914260871342,
+        "60": 56.762761020773105
+      },
+      "relative_SASA": {
+        "46": 0.4838813781805113,
+        "60": 0.5354977454789915
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "eligible_deferred_for_small_batch"
+    },
+    "77": {
+      "distance_to_target_A": {
+        "46": 12.80095936950228,
+        "60": 12.99785210173614
+      },
+      "absolute_SASA_A2": {
+        "46": 10.868653944359247,
+        "60": 14.491538592478996
+      },
+      "relative_SASA": {
+        "46": 0.066272280148532,
+        "60": 0.08836304019804266
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "protected_below_exposure_threshold"
+    },
+    "78": {
+      "distance_to_target_A": {
+        "46": 7.6002873202307,
+        "60": 7.910312035736433
+      },
+      "absolute_SASA_A2": {
+        "46": 2.4152564320798326,
+        "60": 1.2076282160399163
+      },
+      "relative_SASA": {
+        "46": 0.014727173366340444,
+        "60": 0.007363586683170222
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "protected_near_interface"
+    },
+    "79": {
+      "distance_to_target_A": {
+        "46": 12.980572703221007,
+        "60": 13.27521646913751
+      },
+      "absolute_SASA_A2": {
+        "46": 93.66123169289796,
+        "60": 95.02292361266991
+      },
+      "relative_SASA": {
+        "46": 0.48278985408710284,
+        "60": 0.4898088846013913
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "parent_not_hydrophobic"
+    },
+    "80": {
+      "distance_to_target_A": {
+        "46": 15.423990662017077,
+        "60": 15.628496987709186
+      },
+      "absolute_SASA_A2": {
+        "46": 90.21454012716214,
+        "60": 72.66268816622701
+      },
+      "relative_SASA": {
+        "46": 0.4650234027173306,
+        "60": 0.3745499390011702
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "parent_not_hydrophobic"
+    },
+    "81": {
+      "distance_to_target_A": {
+        "46": 11.655623322164672,
+        "60": 11.485310480044877
+      },
+      "absolute_SASA_A2": {
+        "46": 2.279087240102637,
+        "60": 18.232697920821096
+      },
+      "relative_SASA": {
+        "46": 0.013896873415259981,
+        "60": 0.11117498732207985
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "protected_below_exposure_threshold"
+    },
+    "82": {
+      "distance_to_target_A": {
+        "46": 10.901067026078376,
+        "60": 11.977000086128681
+      },
+      "absolute_SASA_A2": {
+        "46": 74.88733788882826,
+        "60": 85.82322191597433
+      },
+      "relative_SASA": {
+        "46": 0.3782188782264053,
+        "60": 0.4334506157372441
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "parent_not_hydrophobic"
+    },
+    "83": {
+      "distance_to_target_A": {
+        "46": 16.986428400568172,
+        "60": 17.166234961713183
+      },
+      "absolute_SASA_A2": {
+        "46": 82.7279866035809,
+        "60": 89.4512085105635
+      },
+      "relative_SASA": {
+        "46": 0.780452703807367,
+        "60": 0.8438793255713538
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "eligible"
+    },
+    "84": {
+      "distance_to_target_A": {
+        "46": 16.304838292588954,
+        "60": 16.82121771904501
+      },
+      "absolute_SASA_A2": {
+        "46": 89.71931202762084,
+        "60": 81.26591451534144
+      },
+      "relative_SASA": {
+        "46": 0.5470689757781759,
+        "60": 0.4955238689959844
+      },
+      "largest_patch_membership_count": 0,
+      "decision": "eligible"
+    }
+  },
+  "baseline_surface_metrics": {
+    "46": {
+      "hydrophobic_SASA_pct": 25.328328571269846,
+      "largest_patch_A2": 226.1753565468308,
+      "patches": [
+        {
+          "sites": [
+            2,
+            3,
+            7
+          ],
+          "area_A2": 226.1753565468308
+        },
+        {
+          "sites": [
+            21,
+            25,
+            27
+          ],
+          "area_A2": 204.5443727198804
+        },
+        {
+          "sites": [
+            83,
+            84
+          ],
+          "area_A2": 172.44729863120176
+        },
+        {
+          "sites": [
+            47
+          ],
+          "area_A2": 116.56973788924533
+        },
+        {
+          "sites": [
+            69
+          ],
+          "area_A2": 61.457104692955575
+        },
+        {
+          "sites": [
+            35
+          ],
+          "area_A2": 58.084429050138326
+        },
+        {
+          "sites": [
+            76
+          ],
+          "area_A2": 51.2914260871342
+        },
+        {
+          "sites": [
+            58
+          ],
+          "area_A2": 43.08823758015728
+        }
+      ]
+    },
+    "60": {
+      "hydrophobic_SASA_pct": 25.421333870357817,
+      "largest_patch_A2": 218.27002872252604,
+      "patches": [
+        {
+          "sites": [
+            2,
+            3,
+            7
+          ],
+          "area_A2": 218.27002872252604
+        },
+        {
+          "sites": [
+            21,
+            25,
+            27
+          ],
+          "area_A2": 192.87659813541285
+        },
+        {
+          "sites": [
+            83,
+            84
+          ],
+          "area_A2": 170.71712302590493
+        },
+        {
+          "sites": [
+            47
+          ],
+          "area_A2": 116.79781751589596
+        },
+        {
+          "sites": [
+            69
+          ],
+          "area_A2": 65.21615853305252
+        },
+        {
+          "sites": [
+            76
+          ],
+          "area_A2": 56.762761020773105
+        },
+        {
+          "sites": [
+            35
+          ],
+          "area_A2": 54.347504588693276
+        },
+        {
+          "sites": [
+            58
+          ],
+          "area_A2": 38.50793372130013
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "per_chain": {
+    "A": {
+      "tested": 520,
+      "compatible": 59,
+      "compatibility_fraction": 0.11346153846153846,
+      "closest_compatible_A": 2.701291215670203
+    },
+    "B": {
+      "tested": 100,
+      "compatible": 6,
+      "compatibility_fraction": 0.06,
+      "closest_compatible_A": 37.51890297793828
+    },
+    "C": {
+      "tested": 100,
+      "compatible": 5,
+      "compatibility_fraction": 0.05,
+      "closest_compatible_A": 17.01843649238992
+    }
+  },
+  "passed": true,
+  "representative_hard_overlap": false,
+  "jointly_reported_min_A": {
+    "AB": 30.9261068514005,
+    "AC": 35.65969199007232,
+    "BC": 33.942365155116164
+  },
+  "conformer_source_sha256": {
+    "graft.py": "d9db6af786179595ff9520f750673c139d936963c8e8b12d72dd56618fa1d9a7",
+    "4BYH.pdb": "95f7b84ca227e16bb4546534fad34f58f746612b66b15676e3b7defca9f863c4",
+    "3SGK.pdb": "a9cdca5efd7bf86530e2f639be3aec553864fa10a8671bf43af4e6e9ff5825b2",
+    "5FJI.pdb": "b74810e2cfc6c92c873198e65416fb1b505d24dd022c53006f9524c3d66a1487",
+    "6ZR4.pdb": "fbc517581e459409e6204e19f9518165d5f6c07205a15b2aa230fd8d69b52d52"
+  },
+  "status": "geometric_compatibility_only_glycoform_and_occupancy_unverified"
+}

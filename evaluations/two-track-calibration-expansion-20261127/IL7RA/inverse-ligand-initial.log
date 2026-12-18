@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-expansion-20261127/IL7RA/vendor/LigandMPNN/run.py", line 24, in <module>
+    from sc_utils import Packer, pack_side_chains
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-expansion-20261127/IL7RA/vendor/LigandMPNN/sc_utils.py", line 17, in <module>
+    from openfold.data.data_transforms import atom37_to_torsion_angles, make_atom14_masks
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-expansion-20261127/IL7RA/vendor/LigandMPNN/openfold/data/data_transforms.py", line 23, in <module>
+    from openfold.config import NUM_RES, NUM_EXTRA_SEQ, NUM_TEMPLATES, NUM_MSA_SEQ
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-expansion-20261127/IL7RA/vendor/LigandMPNN/openfold/config.py", line 2, in <module>
+    import ml_collections as mlc
+ModuleNotFoundError: No module named 'ml_collections'

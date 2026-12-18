@@ -1,0 +1,1 @@
+Historical V16 archive flagged TL1A 163–170 as a mobile / low-confidence loop in OF3. The first new-generator arm on that patch is retained as a diagnostic. This parallel arm conditions on the previously cross-checked 221/222 surface instead. The earlier RFD3 beta designs on this surface lost pose in AF2/OF3; this run uses a different generator with no fixed binder topology.

@@ -1,0 +1,22 @@
+{
+  "id": "tl1a_surface_followup_1",
+  "seed": 56,
+  "samples": 1,
+  "loops": 10,
+  "sampling_steps": 100,
+  "executed_sampling_steps": 68,
+  "protocol": "paper_schedule",
+  "msa_sha256": "5430628b200b8395cfc37cd31f90aa6c0890f4dc4a6fc2f8881f5e8ad9450ab0",
+  "target_msa_rows": 1024,
+  "binder_msa": "query only",
+  "templates": false,
+  "ipSAE": {
+    "10": 0.544893,
+    "15": 0.532084
+  },
+  "global_ipTM": 0.8366203904151917,
+  "global_pTM": 0.8433848023414612,
+  "precision": "native trunk, BF16 ESMC",
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "peak_gpu_gib": 18.704789638519287
+}

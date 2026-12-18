@@ -1,0 +1,173 @@
+[
+  {
+    "evaluation_id": "two-track-calibration-expansion-20261127:IL7RA:ESMFold2:il7_long_design_7_1:120",
+    "candidate_id": "il7_long_design_7_1",
+    "evaluator_name": "ESMFold2",
+    "evaluator_version": "42fc6babbfe499aeb42beaba232376d4e811bd71",
+    "evaluation_role": "matched_positive_control",
+    "seed": 120,
+    "status": "ok",
+    "summary_path": "evaluations/two-track-calibration-expansion-20261127/IL7RA/inference/seed120/il7_long_design_7_1/result.json",
+    "summary_sha256": "6b5b0e12c17f431df477dcf2a52c81647a4ca0fdc3e05700b0805a84781368f1",
+    "config_path": "evaluations/two-track-calibration-expansion-20261127/IL7RA/blind-config.json",
+    "config_sha256": "ee54cd4e3d1c24d482189b879b3f369defb482b99aff38cc0ce8cef9ee3c2eba",
+    "artifacts": {
+      "evaluations/two-track-calibration-expansion-20261127/IL7RA/inference/seed120/il7_long_design_7_1/result.json": "6b5b0e12c17f431df477dcf2a52c81647a4ca0fdc3e05700b0805a84781368f1",
+      "evaluations/two-track-calibration-expansion-20261127/IL7RA/inference/seed120/il7_long_design_7_1/model.pdb": "c0ecb745495f8b659ced56bc2642451bb692934774f30921fbbaa2ab65273606",
+      "evaluations/two-track-calibration-expansion-20261127/IL7RA/inference/seed120/il7_long_design_7_1/confidence-native.npz": "6e19f6a5b3aedcc4e28cdee7e8ee5236bbdaec460c8d0b94a9dda89fd445d6fb",
+      "evaluations/two-track-calibration-expansion-20261127/IL7RA/inference/seed120/il7_long_design_7_1/schedule-trace.json": "73faaad8cfa2ae374e3651f90eaeda568739f2d1b7f26e7bbffc801304325184"
+    }
+  },
+  {
+    "evaluation_id": "two-track-calibration-expansion-20261127:IL7RA:ESMFold2:il7ra_cal_lead_soluble_mpnn_2:120",
+    "candidate_id": "il7ra_cal_lead_soluble_mpnn_2",
+    "evaluator_name": "ESMFold2",
+    "evaluator_version": "42fc6babbfe499aeb42beaba232376d4e811bd71",
+    "evaluation_role": "paired_inverse_folding_blind_complex",
+    "seed": 120,
+    "status": "ok",
+    "summary_path": "evaluations/two-track-calibration-expansion-20261127/IL7RA/inference/seed120/il7ra_cal_lead_soluble_mpnn_2/result.json",
+    "summary_sha256": "c0fd85b4cc873497c58db8e6de519a5c70d03db90a854363c57b752808cabdb1",
+    "config_path": "evaluations/two-track-calibration-expansion-20261127/IL7RA/blind-config.json",
+    "config_sha256": "ee54cd4e3d1c24d482189b879b3f369defb482b99aff38cc0ce8cef9ee3c2eba",
+    "artifacts": {
+      "evaluations/two-track-calibration-expansion-20261127/IL7RA/inference/seed120/il7ra_cal_lead_soluble_mpnn_2/result.json": "c0fd85b4cc873497c58db8e6de519a5c70d03db90a854363c57b752808cabdb1",
+      "evaluations/two-track-calibration-expansion-20261127/IL7RA/inference/seed120/il7ra_cal_lead_soluble_mpnn_2/model.pdb": "72a3346af0134a3aa18b0d12ceeaf000f694c1b8d21070cdf4e1e1d81da8b738",
+      "evaluations/two-track-calibration-expansion-20261127/IL7RA/inference/seed120/il7ra_cal_lead_soluble_mpnn_2/confidence-native.npz": "87fb479b9989953082c8361d4625cd16eb50a12b41e9b6c4896a48a34e697e73",
+      "evaluations/two-track-calibration-expansion-20261127/IL7RA/inference/seed120/il7ra_cal_lead_soluble_mpnn_2/schedule-trace.json": "73faaad8cfa2ae374e3651f90eaeda568739f2d1b7f26e7bbffc801304325184"
+    }
+  },
+  {
+    "evaluation_id": "two-track-calibration-expansion-20261127:IL7RA:ESMFold2:il7ra_cal_lead_ligand_mpnn_1:120",
+    "candidate_id": "il7ra_cal_lead_ligand_mpnn_1",
+    "evaluator_name": "ESMFold2",
+    "evaluator_version": "42fc6babbfe499aeb42beaba232376d4e811bd71",
+    "evaluation_role": "paired_inverse_folding_blind_complex",
+    "seed": 120,
+    "status": "ok",
+    "summary_path": "evaluations/two-track-calibration-expansion-20261127/IL7RA/inference/seed120/il7ra_cal_lead_ligand_mpnn_1/result.json",
+    "summary_sha256": "c462968bd36d10c806a98fb2daec23d93efc78549549ce53b9ab5a11937050b4",
+    "config_path": "evaluations/two-track-calibration-expansion-20261127/IL7RA/blind-config.json",
+    "config_sha256": "ee54cd4e3d1c24d482189b879b3f369defb482b99aff38cc0ce8cef9ee3c2eba",
+    "artifacts": {
+      "evaluations/two-track-calibration-expansion-20261127/IL7RA/inference/seed120/il7ra_cal_lead_ligand_mpnn_1/result.json": "c462968bd36d10c806a98fb2daec23d93efc78549549ce53b9ab5a11937050b4",
+      "evaluations/two-track-calibration-expansion-20261127/IL7RA/inference/seed120/il7ra_cal_lead_ligand_mpnn_1/model.pdb": "b6df76896907f625ab49134d1dfe51c9afaea544c45c9944cda244e692269e84",
+      "evaluations/two-track-calibration-expansion-20261127/IL7RA/inference/seed120/il7ra_cal_lead_ligand_mpnn_1/confidence-native.npz": "f1e45c981b8a0736fec63bc4f2818540f554d2999c68331d9b991430dd0f7742",
+      "evaluations/two-track-calibration-expansion-20261127/IL7RA/inference/seed120/il7ra_cal_lead_ligand_mpnn_1/schedule-trace.json": "73faaad8cfa2ae374e3651f90eaeda568739f2d1b7f26e7bbffc801304325184"
+    }
+  },
+  {
+    "evaluation_id": "two-track-calibration-expansion-20261127:IL7RA:ESMFold2:il7_long_design_7_1:121",
+    "candidate_id": "il7_long_design_7_1",
+    "evaluator_name": "ESMFold2",
+    "evaluator_version": "42fc6babbfe499aeb42beaba232376d4e811bd71",
+    "evaluation_role": "matched_positive_control",
+    "seed": 121,
+    "status": "ok",
+    "summary_path": "evaluations/two-track-calibration-expansion-20261127/IL7RA/inference/seed121/il7_long_design_7_1/result.json",
+    "summary_sha256": "558dc751bd815797c919260ec6985669eaa8605e968b161f1067724b9c094fd8",
+    "config_path": "evaluations/two-track-calibration-expansion-20261127/IL7RA/blind-config.json",
+    "config_sha256": "ee54cd4e3d1c24d482189b879b3f369defb482b99aff38cc0ce8cef9ee3c2eba",
+    "artifacts": {
+      "evaluations/two-track-calibration-expansion-20261127/IL7RA/inference/seed121/il7_long_design_7_1/result.json": "558dc751bd815797c919260ec6985669eaa8605e968b161f1067724b9c094fd8",
+      "evaluations/two-track-calibration-expansion-20261127/IL7RA/inference/seed121/il7_long_design_7_1/model.pdb": "7c02f354c67dd398ef5910b47778ffeda4398a450b3c13381761ac1ae26c6626",
+      "evaluations/two-track-calibration-expansion-20261127/IL7RA/inference/seed121/il7_long_design_7_1/confidence-native.npz": "d1846da1439a1b0bd4aca0778ba62b685d7c7980965d4cd27a5ca94e715c6c14",
+      "evaluations/two-track-calibration-expansion-20261127/IL7RA/inference/seed121/il7_long_design_7_1/schedule-trace.json": "73faaad8cfa2ae374e3651f90eaeda568739f2d1b7f26e7bbffc801304325184"
+    }
+  },
+  {
+    "evaluation_id": "two-track-calibration-expansion-20261127:IL7RA:ESMFold2:il7ra_cal_lead_soluble_mpnn_2:121",
+    "candidate_id": "il7ra_cal_lead_soluble_mpnn_2",
+    "evaluator_name": "ESMFold2",
+    "evaluator_version": "42fc6babbfe499aeb42beaba232376d4e811bd71",
+    "evaluation_role": "paired_inverse_folding_blind_complex",
+    "seed": 121,
+    "status": "ok",
+    "summary_path": "evaluations/two-track-calibration-expansion-20261127/IL7RA/inference/seed121/il7ra_cal_lead_soluble_mpnn_2/result.json",
+    "summary_sha256": "e08530b8223f54f33bc8d23aaed0a985fee6d683e3cb1912ac959208b3fc61fb",
+    "config_path": "evaluations/two-track-calibration-expansion-20261127/IL7RA/blind-config.json",
+    "config_sha256": "ee54cd4e3d1c24d482189b879b3f369defb482b99aff38cc0ce8cef9ee3c2eba",
+    "artifacts": {
+      "evaluations/two-track-calibration-expansion-20261127/IL7RA/inference/seed121/il7ra_cal_lead_soluble_mpnn_2/result.json": "e08530b8223f54f33bc8d23aaed0a985fee6d683e3cb1912ac959208b3fc61fb",
+      "evaluations/two-track-calibration-expansion-20261127/IL7RA/inference/seed121/il7ra_cal_lead_soluble_mpnn_2/model.pdb": "7c3ddb2030367b712eea7f6539a01aff8ca9c72dcab84f3c69e1b12324913e2a",
+      "evaluations/two-track-calibration-expansion-20261127/IL7RA/inference/seed121/il7ra_cal_lead_soluble_mpnn_2/confidence-native.npz": "882f12f24fc1f7cd6ccca7d1921e0e2aec454b6448ca19c5cebbe59770ddc83b",
+      "evaluations/two-track-calibration-expansion-20261127/IL7RA/inference/seed121/il7ra_cal_lead_soluble_mpnn_2/schedule-trace.json": "73faaad8cfa2ae374e3651f90eaeda568739f2d1b7f26e7bbffc801304325184"
+    }
+  },
+  {
+    "evaluation_id": "two-track-calibration-expansion-20261127:IL7RA:ESMFold2:il7ra_cal_lead_ligand_mpnn_1:121",
+    "candidate_id": "il7ra_cal_lead_ligand_mpnn_1",
+    "evaluator_name": "ESMFold2",
+    "evaluator_version": "42fc6babbfe499aeb42beaba232376d4e811bd71",
+    "evaluation_role": "paired_inverse_folding_blind_complex",
+    "seed": 121,
+    "status": "ok",
+    "summary_path": "evaluations/two-track-calibration-expansion-20261127/IL7RA/inference/seed121/il7ra_cal_lead_ligand_mpnn_1/result.json",
+    "summary_sha256": "ebceb7297b53e6ae011890a1dd72d37ec5255d7957be0bb3cc6fe514d5e6dcfe",
+    "config_path": "evaluations/two-track-calibration-expansion-20261127/IL7RA/blind-config.json",
+    "config_sha256": "ee54cd4e3d1c24d482189b879b3f369defb482b99aff38cc0ce8cef9ee3c2eba",
+    "artifacts": {
+      "evaluations/two-track-calibration-expansion-20261127/IL7RA/inference/seed121/il7ra_cal_lead_ligand_mpnn_1/result.json": "ebceb7297b53e6ae011890a1dd72d37ec5255d7957be0bb3cc6fe514d5e6dcfe",
+      "evaluations/two-track-calibration-expansion-20261127/IL7RA/inference/seed121/il7ra_cal_lead_ligand_mpnn_1/model.pdb": "55afabd0e697b8f9472e824ecf5908bc7f89ea1613a27f65c1b8993be6af77fe",
+      "evaluations/two-track-calibration-expansion-20261127/IL7RA/inference/seed121/il7ra_cal_lead_ligand_mpnn_1/confidence-native.npz": "3991b0bb74a211d60d2b62c266bedb2414a5613231a8b2846b96f7c49958b088",
+      "evaluations/two-track-calibration-expansion-20261127/IL7RA/inference/seed121/il7ra_cal_lead_ligand_mpnn_1/schedule-trace.json": "73faaad8cfa2ae374e3651f90eaeda568739f2d1b7f26e7bbffc801304325184"
+    }
+  },
+  {
+    "evaluation_id": "two-track-calibration-expansion-20261127:IL7RA:ESMFold2:il7_long_design_7_1:122",
+    "candidate_id": "il7_long_design_7_1",
+    "evaluator_name": "ESMFold2",
+    "evaluator_version": "42fc6babbfe499aeb42beaba232376d4e811bd71",
+    "evaluation_role": "matched_positive_control",
+    "seed": 122,
+    "status": "ok",
+    "summary_path": "evaluations/two-track-calibration-expansion-20261127/IL7RA/inference/seed122/il7_long_design_7_1/result.json",
+    "summary_sha256": "066a2794e608d55a7b511b0d2faa38f676a1133abc082be7c6ef71c6ece17dbf",
+    "config_path": "evaluations/two-track-calibration-expansion-20261127/IL7RA/blind-config.json",
+    "config_sha256": "ee54cd4e3d1c24d482189b879b3f369defb482b99aff38cc0ce8cef9ee3c2eba",
+    "artifacts": {
+      "evaluations/two-track-calibration-expansion-20261127/IL7RA/inference/seed122/il7_long_design_7_1/result.json": "066a2794e608d55a7b511b0d2faa38f676a1133abc082be7c6ef71c6ece17dbf",
+      "evaluations/two-track-calibration-expansion-20261127/IL7RA/inference/seed122/il7_long_design_7_1/model.pdb": "363157b57072cbb90e42eec37827abe931e8e0b25b39f3bb1950dc87f67e9456",
+      "evaluations/two-track-calibration-expansion-20261127/IL7RA/inference/seed122/il7_long_design_7_1/confidence-native.npz": "d56ee101072fdd9893f470dc2417e191556b7f91c13eee73914a379d0fce4ff6",
+      "evaluations/two-track-calibration-expansion-20261127/IL7RA/inference/seed122/il7_long_design_7_1/schedule-trace.json": "73faaad8cfa2ae374e3651f90eaeda568739f2d1b7f26e7bbffc801304325184"
+    }
+  },
+  {
+    "evaluation_id": "two-track-calibration-expansion-20261127:IL7RA:ESMFold2:il7ra_cal_lead_soluble_mpnn_2:122",
+    "candidate_id": "il7ra_cal_lead_soluble_mpnn_2",
+    "evaluator_name": "ESMFold2",
+    "evaluator_version": "42fc6babbfe499aeb42beaba232376d4e811bd71",
+    "evaluation_role": "paired_inverse_folding_blind_complex",
+    "seed": 122,
+    "status": "ok",
+    "summary_path": "evaluations/two-track-calibration-expansion-20261127/IL7RA/inference/seed122/il7ra_cal_lead_soluble_mpnn_2/result.json",
+    "summary_sha256": "cdb050370ee4427518f22c6ba25a665210893728284ee412a3e846e840da49c0",
+    "config_path": "evaluations/two-track-calibration-expansion-20261127/IL7RA/blind-config.json",
+    "config_sha256": "ee54cd4e3d1c24d482189b879b3f369defb482b99aff38cc0ce8cef9ee3c2eba",
+    "artifacts": {
+      "evaluations/two-track-calibration-expansion-20261127/IL7RA/inference/seed122/il7ra_cal_lead_soluble_mpnn_2/result.json": "cdb050370ee4427518f22c6ba25a665210893728284ee412a3e846e840da49c0",
+      "evaluations/two-track-calibration-expansion-20261127/IL7RA/inference/seed122/il7ra_cal_lead_soluble_mpnn_2/model.pdb": "8c043bce2f7936ce183eb816e6bccd9351ad5e664abf3c9e7c1658c4820baa7c",
+      "evaluations/two-track-calibration-expansion-20261127/IL7RA/inference/seed122/il7ra_cal_lead_soluble_mpnn_2/confidence-native.npz": "3f3325b6e9f6777e4e4348f96c23d5855156720abb3f8221f07dcefb96b3d6a5",
+      "evaluations/two-track-calibration-expansion-20261127/IL7RA/inference/seed122/il7ra_cal_lead_soluble_mpnn_2/schedule-trace.json": "73faaad8cfa2ae374e3651f90eaeda568739f2d1b7f26e7bbffc801304325184"
+    }
+  },
+  {
+    "evaluation_id": "two-track-calibration-expansion-20261127:IL7RA:ESMFold2:il7ra_cal_lead_ligand_mpnn_1:122",
+    "candidate_id": "il7ra_cal_lead_ligand_mpnn_1",
+    "evaluator_name": "ESMFold2",
+    "evaluator_version": "42fc6babbfe499aeb42beaba232376d4e811bd71",
+    "evaluation_role": "paired_inverse_folding_blind_complex",
+    "seed": 122,
+    "status": "ok",
+    "summary_path": "evaluations/two-track-calibration-expansion-20261127/IL7RA/inference/seed122/il7ra_cal_lead_ligand_mpnn_1/result.json",
+    "summary_sha256": "f3306df887406bc5ad3ae37ca3e994e42a8c7dc35f1eeda61615118cef24d47b",
+    "config_path": "evaluations/two-track-calibration-expansion-20261127/IL7RA/blind-config.json",
+    "config_sha256": "ee54cd4e3d1c24d482189b879b3f369defb482b99aff38cc0ce8cef9ee3c2eba",
+    "artifacts": {
+      "evaluations/two-track-calibration-expansion-20261127/IL7RA/inference/seed122/il7ra_cal_lead_ligand_mpnn_1/result.json": "f3306df887406bc5ad3ae37ca3e994e42a8c7dc35f1eeda61615118cef24d47b",
+      "evaluations/two-track-calibration-expansion-20261127/IL7RA/inference/seed122/il7ra_cal_lead_ligand_mpnn_1/model.pdb": "582b82fba4b87038a57527c80d6fa24c34c72353508406caa4cfd2701e257c5d",
+      "evaluations/two-track-calibration-expansion-20261127/IL7RA/inference/seed122/il7ra_cal_lead_ligand_mpnn_1/confidence-native.npz": "1bee4a588b75bcca806fef9fd17ead627d50e5604e1271319979cdbfed3898d1",
+      "evaluations/two-track-calibration-expansion-20261127/IL7RA/inference/seed122/il7ra_cal_lead_ligand_mpnn_1/schedule-trace.json": "73faaad8cfa2ae374e3651f90eaeda568739f2d1b7f26e7bbffc801304325184"
+    }
+  }
+]

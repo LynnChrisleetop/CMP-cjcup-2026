@@ -1,0 +1,86 @@
+[
+  {
+    "candidate": "il7_long_design_7_1",
+    "seed": 61,
+    "protocol": "paper_schedule",
+    "A_to_D": 0.7733031962282877,
+    "D_to_A": 0.7269389637978054,
+    "AD_min": 0.7269389637978054,
+    "best_pair_min": 0.7269389637978054,
+    "worst_pair_min": 0.7269389637978054,
+    "merged_min": 0.7269389637978054,
+    "hydrophobic_SASA_pct": 21.648009587007063,
+    "hard_clash": 0,
+    "source": "two-track-calibration-20261125/independent/IL7RA/seed61/il7_long_design_7_1"
+  },
+  {
+    "candidate": "il7ra_c25_boltz_design_2_1",
+    "seed": 61,
+    "protocol": "paper_schedule",
+    "A_to_D": 0.37089000797827437,
+    "D_to_A": 0.45358109395527363,
+    "AD_min": 0.37089000797827437,
+    "best_pair_min": 0.37089000797827437,
+    "worst_pair_min": 0.37089000797827437,
+    "merged_min": 0.37089000797827437,
+    "hydrophobic_SASA_pct": 14.61094546455534,
+    "hard_clash": 0,
+    "source": "two-track-calibration-20261125/independent/IL7RA/seed61/il7ra_c25_boltz_design_2_1",
+    "to_design": {
+      "map": "A",
+      "core_RMSD_A": 0.5749236708013634,
+      "binder_RMSD_A": 1.404251506753596,
+      "Jaccard": 0.7321428571428571,
+      "all_mappings": [
+        {
+          "map": "A",
+          "core_RMSD_A": 0.5749236708013634,
+          "binder_RMSD_A": 1.404251506753596,
+          "Jaccard": 0.7321428571428571
+        }
+      ],
+      "passed": true
+    },
+    "delta_to_lead": {
+      "best_pair_min": -0.35604895581953105,
+      "worst_pair_min": -0.35604895581953105,
+      "merged_min": -0.35604895581953105
+    },
+    "passed": false
+  },
+  {
+    "candidate": "il7ra_c25_boltz_design_3_1",
+    "seed": 61,
+    "protocol": "paper_schedule",
+    "A_to_D": 0.377953257699571,
+    "D_to_A": 0.4220256402055445,
+    "AD_min": 0.377953257699571,
+    "best_pair_min": 0.377953257699571,
+    "worst_pair_min": 0.377953257699571,
+    "merged_min": 0.377953257699571,
+    "hydrophobic_SASA_pct": 20.141866320113085,
+    "hard_clash": 0,
+    "source": "two-track-calibration-20261125/independent/IL7RA/seed61/il7ra_c25_boltz_design_3_1",
+    "to_design": {
+      "map": "A",
+      "core_RMSD_A": 0.5485498655296575,
+      "binder_RMSD_A": 1.4649785442343515,
+      "Jaccard": 0.7,
+      "all_mappings": [
+        {
+          "map": "A",
+          "core_RMSD_A": 0.5485498655296575,
+          "binder_RMSD_A": 1.4649785442343515,
+          "Jaccard": 0.7
+        }
+      ],
+      "passed": true
+    },
+    "delta_to_lead": {
+      "best_pair_min": -0.3489857060982344,
+      "worst_pair_min": -0.3489857060982344,
+      "merged_min": -0.3489857060982344
+    },
+    "passed": false
+  }
+]

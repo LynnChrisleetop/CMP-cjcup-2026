@@ -1,0 +1,362 @@
+{
+  "candidate": "il7_boltz_independent_design_3_0",
+  "target_core_source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/il7ra-holdout-20261125/seed54/il7_long_design_7_1/model.pdb",
+  "target_core_sha256": "0d9928a6cd1ea5636d437ed49659065e318d739cce92057c7c7f8eacf6687326",
+  "target_core_1_based_positions": [
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199
+  ],
+  "seeds": {
+    "46": {
+      "seed": 46,
+      "A_to_D": 0.7733393088263812,
+      "D_to_A": 0.7716082613321552,
+      "ipsae_min": 0.7716082613321552,
+      "A_to_D_PAE_below_10_pairs": 15147,
+      "D_to_A_PAE_below_10_pairs": 15941,
+      "hard_clashes": 0,
+      "target_C_terminal_distance_proxy_A": 61.58840232469059,
+      "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/il7ra-independent-pilot-20261125/seed46/il7_boltz_independent_design_3_0/model.pdb",
+      "model_sha256": "b5c748986646bf25d15778e1450c1675244ab0d00cc5c6a821c09c7e76871dcc",
+      "hydrophobic_SASA_pct": 25.328328571269846,
+      "largest_patch_A2": 226.1753565468308,
+      "patches": [
+        {
+          "sites": [
+            2,
+            3,
+            7
+          ],
+          "area_A2": 226.1753565468308
+        },
+        {
+          "sites": [
+            21,
+            25,
+            27
+          ],
+          "area_A2": 204.5443727198804
+        },
+        {
+          "sites": [
+            83,
+            84
+          ],
+          "area_A2": 172.44729863120176
+        },
+        {
+          "sites": [
+            47
+          ],
+          "area_A2": 116.56973788924533
+        },
+        {
+          "sites": [
+            69
+          ],
+          "area_A2": 61.457104692955575
+        },
+        {
+          "sites": [
+            35
+          ],
+          "area_A2": 58.084429050138326
+        },
+        {
+          "sites": [
+            76
+          ],
+          "area_A2": 51.2914260871342
+        },
+        {
+          "sites": [
+            58
+          ],
+          "area_A2": 43.08823758015728
+        }
+      ],
+      "paired_parent": {
+        "id": "il7_boltz_independent_design_3_0",
+        "ipSAE_min": 0.7716082613321552
+      },
+      "paired_lead": {
+        "id": "il7_long_design_7_1",
+        "ipSAE_min": 0.713518430453058
+      },
+      "paired_delta_vs_parent": 0.0,
+      "paired_delta_vs_lead": 0.05808983087909725,
+      "observed_hydrophobic_SASA_delta_pp": 0.0,
+      "observed_largest_patch_delta_A2": 0.0,
+      "pose_vs_template": {
+        "target_core_RMSD_A": 0.34932991898392207,
+        "binder_RMSD_A": 0.9070031398163089,
+        "contact_Jaccard": 0.8974358974358975,
+        "old_contacts": 37,
+        "new_contacts": 37,
+        "consensus_contacts": 35
+      },
+      "pose_vs_paired_parent": {
+        "target_core_RMSD_A": 1.264274634855999e-06,
+        "binder_RMSD_A": 2.54587368420842e-06,
+        "contact_Jaccard": 1.0,
+        "old_contacts": 37,
+        "new_contacts": 37,
+        "consensus_contacts": 37
+      },
+      "protocol": {
+        "seed": 46,
+        "samples": 1,
+        "loops": 20,
+        "sampling_steps": 200,
+        "msa_sha256": "c4630ca68e05214c08207c09e0913d788d6e05f8a0a7a52c9d615281c004ecba",
+        "target_msa_rows": 535,
+        "binder_msa": "query only",
+        "templates": false,
+        "precision": "native trunk, BF16 ESMC",
+        "gpu": "NVIDIA A100-SXM4-80GB",
+        "checkpoint": null,
+        "checkpoint_sha256": null,
+        "schedule": null,
+        "masking": null
+      },
+      "N182_geometry_only": {
+        "seed": 46,
+        "donor_3DI3_site": 49,
+        "chi1_shift": 0,
+        "chi2_shift": 0,
+        "attachment_axis_twist": -30,
+        "link_twist": 0,
+        "target_overlap": 0,
+        "binder_overlap": 0,
+        "binder_min_A": 19.914174172549842,
+        "C1_ND2_A": 1.4500276373816239,
+        "tested": 45,
+        "fixed_site_target_compatible": 5,
+        "target_compatible": 5,
+        "target_and_binder_compatible": 5,
+        "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-20261125/IL7RA-surface/validation/N182-seed46/glycan/seed46-N182.pdb",
+        "template_script_sha256": "a198cf802b2411a9bdc9f7f9df7993cefff60d064f7950a2e95b02c5fee0a96c"
+      }
+    },
+    "60": {
+      "seed": 60,
+      "A_to_D": 0.7266904221115147,
+      "D_to_A": 0.7030920571893479,
+      "ipsae_min": 0.7030920571893479,
+      "A_to_D_PAE_below_10_pairs": 15291,
+      "D_to_A_PAE_below_10_pairs": 15700,
+      "hard_clashes": 0,
+      "target_C_terminal_distance_proxy_A": 63.37826171035215,
+      "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/il7ra-independent-pilot-20261125/seed60/il7_boltz_independent_design_3_0/model.pdb",
+      "model_sha256": "981b3c296ffae3f60b3f7d86a3083d19f304236d20a44e58a0a3a0e230ac9bbd",
+      "hydrophobic_SASA_pct": 25.421333870357817,
+      "largest_patch_A2": 218.27002872252604,
+      "patches": [
+        {
+          "sites": [
+            2,
+            3,
+            7
+          ],
+          "area_A2": 218.27002872252604
+        },
+        {
+          "sites": [
+            21,
+            25,
+            27
+          ],
+          "area_A2": 192.87659813541285
+        },
+        {
+          "sites": [
+            83,
+            84
+          ],
+          "area_A2": 170.71712302590493
+        },
+        {
+          "sites": [
+            47
+          ],
+          "area_A2": 116.79781751589596
+        },
+        {
+          "sites": [
+            69
+          ],
+          "area_A2": 65.21615853305252
+        },
+        {
+          "sites": [
+            76
+          ],
+          "area_A2": 56.762761020773105
+        },
+        {
+          "sites": [
+            35
+          ],
+          "area_A2": 54.347504588693276
+        },
+        {
+          "sites": [
+            58
+          ],
+          "area_A2": 38.50793372130013
+        }
+      ],
+      "paired_parent": {
+        "id": "il7_boltz_independent_design_3_0",
+        "ipSAE_min": 0.7030920571893479
+      },
+      "paired_lead": {
+        "id": "il7_long_design_7_1",
+        "ipSAE_min": 0.7203739711538838
+      },
+      "paired_delta_vs_parent": 0.0,
+      "paired_delta_vs_lead": -0.017281913964535933,
+      "observed_hydrophobic_SASA_delta_pp": 0.0,
+      "observed_largest_patch_delta_A2": 0.0,
+      "pose_vs_template": {
+        "target_core_RMSD_A": 7.758809648131347e-07,
+        "binder_RMSD_A": 1.178306764873324e-06,
+        "contact_Jaccard": 1.0,
+        "old_contacts": 37,
+        "new_contacts": 37,
+        "consensus_contacts": 37
+      },
+      "pose_vs_paired_parent": {
+        "target_core_RMSD_A": 7.758809648131347e-07,
+        "binder_RMSD_A": 1.178306764873324e-06,
+        "contact_Jaccard": 1.0,
+        "old_contacts": 37,
+        "new_contacts": 37,
+        "consensus_contacts": 37
+      },
+      "protocol": {
+        "seed": 60,
+        "samples": 1,
+        "loops": 20,
+        "sampling_steps": 200,
+        "msa_sha256": "c4630ca68e05214c08207c09e0913d788d6e05f8a0a7a52c9d615281c004ecba",
+        "target_msa_rows": 535,
+        "binder_msa": "query only",
+        "templates": false,
+        "precision": "native trunk, BF16 ESMC",
+        "gpu": "NVIDIA A100-SXM4-80GB",
+        "checkpoint": null,
+        "checkpoint_sha256": null,
+        "schedule": null,
+        "masking": null
+      },
+      "N182_geometry_only": {
+        "seed": 60,
+        "donor_3DI3_site": 65,
+        "chi1_shift": 30,
+        "chi2_shift": 60,
+        "attachment_axis_twist": -30,
+        "link_twist": 30,
+        "target_overlap": 0,
+        "binder_overlap": 0,
+        "binder_min_A": 22.243983985078604,
+        "C1_ND2_A": 1.4571561925737142,
+        "tested": 1665,
+        "fixed_site_target_compatible": 0,
+        "target_compatible": 472,
+        "target_and_binder_compatible": 472,
+        "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-20261125/IL7RA-surface/validation/N182-seed60/glycan/seed60-N182.pdb",
+        "template_script_sha256": "a198cf802b2411a9bdc9f7f9df7993cefff60d064f7950a2e95b02c5fee0a96c"
+      }
+    }
+  },
+  "declared_holdouts": [],
+  "cross_seed_pose": [
+    {
+      "seed": 46,
+      "comparison": 60,
+      "target_core_RMSD_A": 0.3493298262566813,
+      "binder_RMSD_A": 0.9070031701884843,
+      "contact_Jaccard": 0.8974358974358975,
+      "old_contacts": 37,
+      "new_contacts": 37,
+      "consensus_contacts": 35
+    }
+  ],
+  "N182_construct": "geometry proxy; experimental construct and glycan occupancy separate",
+  "C_terminal_tag": "distance proxy; actual tag construct requires separate confirmation"
+}

@@ -1,0 +1,190 @@
+[
+  {
+    "candidate": "tl1a_c25_boltz_design_0_1",
+    "geometry_gate_binder_burial_A2": 190.3846617098443,
+    "result": {
+      "A_to_D": 0.0,
+      "D_to_A": 0.0,
+      "AD_min": 0.0,
+      "B_to_D": 0.0,
+      "D_to_B": 0.0,
+      "BD_min": 0.0,
+      "C_to_D": 0.0,
+      "D_to_C": 0.0,
+      "CD_min": 0.0,
+      "best_pair_min": 0.0,
+      "worst_pair_min": 0.0,
+      "merged_min": 0.0
+    },
+    "pose": {
+      "map": "BCA",
+      "core_RMSD_A": 2.2164703378264123,
+      "binder_RMSD_A": 28.035341246913998,
+      "Jaccard": 0.0,
+      "all_mappings": [
+        {
+          "map": "ABC",
+          "core_RMSD_A": 2.206552042719929,
+          "binder_RMSD_A": 49.0515354396259,
+          "Jaccard": 0.0
+        },
+        {
+          "map": "ACB",
+          "core_RMSD_A": 22.772930949439562,
+          "binder_RMSD_A": 69.56363773796492,
+          "Jaccard": 0.0
+        },
+        {
+          "map": "BAC",
+          "core_RMSD_A": 22.75347519618203,
+          "binder_RMSD_A": 49.380889511821195,
+          "Jaccard": 0.0
+        },
+        {
+          "map": "BCA",
+          "core_RMSD_A": 2.2164703378264123,
+          "binder_RMSD_A": 28.035341246913998,
+          "Jaccard": 0.0
+        },
+        {
+          "map": "CAB",
+          "core_RMSD_A": 2.2264752655989595,
+          "binder_RMSD_A": 70.62928538818963,
+          "Jaccard": 0.0
+        },
+        {
+          "map": "CBA",
+          "core_RMSD_A": 22.74785550331759,
+          "binder_RMSD_A": 47.707096476261654,
+          "Jaccard": 0.0
+        }
+      ],
+      "passed": false
+    },
+    "directional_PAE": {
+      "A": {
+        "target_to_binder_low_pae": 0,
+        "binder_to_target_low_pae": 0,
+        "min_target_to_binder_A": 16.415855407714844,
+        "min_binder_to_target_A": 16.9851016998291,
+        "contact_pairs": 23,
+        "contact_PAE_median_forward": 21.194744110107422,
+        "contact_PAE_median_reverse": 20.0543212890625
+      },
+      "B": {
+        "target_to_binder_low_pae": 0,
+        "binder_to_target_low_pae": 0,
+        "min_target_to_binder_A": 20.996458053588867,
+        "min_binder_to_target_A": 20.55475616455078,
+        "contact_pairs": 0,
+        "contact_PAE_median_forward": null,
+        "contact_PAE_median_reverse": null
+      },
+      "C": {
+        "target_to_binder_low_pae": 0,
+        "binder_to_target_low_pae": 0,
+        "min_target_to_binder_A": 19.92435646057129,
+        "min_binder_to_target_A": 21.338485717773438,
+        "contact_pairs": 0,
+        "contact_PAE_median_forward": null,
+        "contact_PAE_median_reverse": null
+      }
+    },
+    "binder_only_aligned_RMSD_A": 0.6890051293025943,
+    "binder_complex_plddt": 77.18568420410156
+  },
+  {
+    "candidate": "tl1a_c25_boltz_design_3_1",
+    "geometry_gate_binder_burial_A2": 147.01213512727827,
+    "result": {
+      "A_to_D": 0.0,
+      "D_to_A": 0.0,
+      "AD_min": 0.0,
+      "B_to_D": 0.0,
+      "D_to_B": 0.0,
+      "BD_min": 0.0,
+      "C_to_D": 0.0,
+      "D_to_C": 0.0,
+      "CD_min": 0.0,
+      "best_pair_min": 0.0,
+      "worst_pair_min": 0.0,
+      "merged_min": 0.0
+    },
+    "pose": {
+      "map": "BCA",
+      "core_RMSD_A": 2.182019906646286,
+      "binder_RMSD_A": 6.3231426848801275,
+      "Jaccard": 0.3877551020408163,
+      "all_mappings": [
+        {
+          "map": "ABC",
+          "core_RMSD_A": 2.1701519039008605,
+          "binder_RMSD_A": 54.29871899056928,
+          "Jaccard": 0.0
+        },
+        {
+          "map": "ACB",
+          "core_RMSD_A": 22.73476674794947,
+          "binder_RMSD_A": 61.23805740874963,
+          "Jaccard": 0.0
+        },
+        {
+          "map": "BAC",
+          "core_RMSD_A": 22.71193427199253,
+          "binder_RMSD_A": 30.717117879698776,
+          "Jaccard": 0.0
+        },
+        {
+          "map": "BCA",
+          "core_RMSD_A": 2.182019906646286,
+          "binder_RMSD_A": 6.3231426848801275,
+          "Jaccard": 0.3877551020408163
+        },
+        {
+          "map": "CAB",
+          "core_RMSD_A": 2.201167173879081,
+          "binder_RMSD_A": 52.54089214909318,
+          "Jaccard": 0.0
+        },
+        {
+          "map": "CBA",
+          "core_RMSD_A": 22.718333799968846,
+          "binder_RMSD_A": 50.682575070334295,
+          "Jaccard": 0.3877551020408163
+        }
+      ],
+      "passed": false
+    },
+    "directional_PAE": {
+      "A": {
+        "target_to_binder_low_pae": 0,
+        "binder_to_target_low_pae": 0,
+        "min_target_to_binder_A": 19.757143020629883,
+        "min_binder_to_target_A": 19.551481246948242,
+        "contact_pairs": 4,
+        "contact_PAE_median_forward": 25.96013641357422,
+        "contact_PAE_median_reverse": 24.540742874145508
+      },
+      "B": {
+        "target_to_binder_low_pae": 0,
+        "binder_to_target_low_pae": 0,
+        "min_target_to_binder_A": 20.384103775024414,
+        "min_binder_to_target_A": 20.736663818359375,
+        "contact_pairs": 0,
+        "contact_PAE_median_forward": null,
+        "contact_PAE_median_reverse": null
+      },
+      "C": {
+        "target_to_binder_low_pae": 0,
+        "binder_to_target_low_pae": 0,
+        "min_target_to_binder_A": 17.59921646118164,
+        "min_binder_to_target_A": 15.852533340454102,
+        "contact_pairs": 34,
+        "contact_PAE_median_forward": 21.041183471679688,
+        "contact_PAE_median_reverse": 19.97698974609375
+      }
+    },
+    "binder_only_aligned_RMSD_A": 1.303245233508998,
+    "binder_complex_plddt": 66.8549575805664
+  }
+]

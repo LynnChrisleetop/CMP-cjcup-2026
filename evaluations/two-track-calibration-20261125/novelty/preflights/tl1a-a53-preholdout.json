@@ -1,0 +1,102 @@
+{
+  "track": "TL1A",
+  "draft": "20261125_v07",
+  "draft_rows": 4,
+  "retained_draft_sha256": "99cdfaec8adffb9acaaac19f6c3caace064e6819122e74863c47cf910006d1bc",
+  "input_sha256": "572175926d395c760f7299819db27415a599902fcfa87706553db9859d40beda",
+  "pinned_reference_manifest_sha256": "8bcd3a00105bca82720a96b2298e24f494598f022ce4ef9a08e7e65abaad5359",
+  "reference_sha256": {
+    "evaluations/TL1A/developability-novelty-v11-20261118/novelty/pdb-proteins.fasta": "503283fbf8e554dd9003fab3c772232a8c8bb818d97849c4ee6dbd79030b45a4",
+    "evaluations/TL1A/developability-novelty-v11-20261118/novelty/swissprot.fasta": "a9134aede671854f8377f109840ed075dd017d597df0f5ddbe3d259b787afbdf",
+    "evaluations/TL1A/developability-novelty-v11-20261118/novelty/patent-supplement.fasta": "7a15a4edf6091358e8684726fe4413e70f15c0ce1fe96c76fa8b00a38e4184e2"
+  },
+  "broad_counts": {
+    "pdb-proteins": {
+      "records": 1120028,
+      "exact_scanned": 116654,
+      "excluded_short_fragment": 25581
+    },
+    "swissprot": {
+      "records": 576073,
+      "exact_scanned": 41610,
+      "excluded_short_fragment": 2771
+    }
+  },
+  "target_counts": {
+    "TL1A_patents_mixed_extractions": {
+      "compared": 592,
+      "confirmed_positive": 0
+    }
+  },
+  "rules_url": "https://aiprotein.sjtu.edu.cn/rules",
+  "caveats": [
+    "A 100% identical retained/reference fragment covering >90% of the earlier sequence is conservatively flagged.",
+    "Targeted >70% identity at >=80% candidate or reference coverage is reported, including both coverages.",
+    "PDB and Swiss-Prot checks screen for exact duplicate fragments using snapshots. Broad short fragments <16 aa are excluded.",
+    "Selected TL1A references do not establish a comprehensive verified same-target minibinder-positive library.",
+    "Experimental binding evidence and official novelty are separate. Official alignment and frozen database unverified."
+  ],
+  "candidates": [
+    {
+      "candidate": "tl_fixed2_next_a53e",
+      "length": 80,
+      "sequence_sha256": "55bee528b6ea3c7f854cd1da987a04832f5901abbcb372767cbd832c5c1fc560",
+      "decision": "no_conflict_with_available_local_refs",
+      "name_already_in_draft": false,
+      "draft_or_batch_exact": [],
+      "broad_exact": [],
+      "targeted_exact": [],
+      "known_70_80": [],
+      "other_70_80_review": [],
+      "strongest_covered_targeted": {
+        "other_targeted": {
+          "matches": 20,
+          "alignment_columns": 73,
+          "identity": 0.273972602739726,
+          "query_coverage": 0.825,
+          "reference_coverage": 0.6635514018691588,
+          "query_start": 1,
+          "query_end": 66,
+          "reference_start": 37,
+          "reference_end": 107,
+          "reference": "US20260103531A1_table23_col4_row95_label2391",
+          "source": "TL1A_patents_mixed_extractions",
+          "alignment_mode": "global",
+          "known_same_target": false
+        }
+      }
+    },
+    {
+      "candidate": "tl_fixed2_next_a53q",
+      "length": 80,
+      "sequence_sha256": "cf17befc77fdd11fde1b28ff1869ebd4b79528640dda87afe476f9c0984c91e3",
+      "decision": "no_conflict_with_available_local_refs",
+      "name_already_in_draft": false,
+      "draft_or_batch_exact": [],
+      "broad_exact": [],
+      "targeted_exact": [],
+      "known_70_80": [],
+      "other_70_80_review": [],
+      "strongest_covered_targeted": {
+        "other_targeted": {
+          "matches": 20,
+          "alignment_columns": 73,
+          "identity": 0.273972602739726,
+          "query_coverage": 0.825,
+          "reference_coverage": 0.6635514018691588,
+          "query_start": 1,
+          "query_end": 66,
+          "reference_start": 37,
+          "reference_end": 107,
+          "reference": "US20260103531A1_table23_col4_row95_label2391",
+          "source": "TL1A_patents_mixed_extractions",
+          "alignment_mode": "global",
+          "known_same_target": false
+        }
+      }
+    }
+  ],
+  "official_novelty": "unverified",
+  "uploaded": false,
+  "submitted": false
+}

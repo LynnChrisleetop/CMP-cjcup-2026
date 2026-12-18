@@ -1,0 +1,82 @@
+[
+  {
+    "candidate": "il7ra_c25_boltz_design_2_1",
+    "geometry_gate_binder_burial_A2": 217.1668144799214,
+    "result": {
+      "A_to_D": 0.37089000797827437,
+      "D_to_A": 0.45358109395527363,
+      "AD_min": 0.37089000797827437,
+      "best_pair_min": 0.37089000797827437,
+      "worst_pair_min": 0.37089000797827437,
+      "merged_min": 0.37089000797827437
+    },
+    "pose": {
+      "map": "A",
+      "core_RMSD_A": 0.5749236708013634,
+      "binder_RMSD_A": 1.404251506753596,
+      "Jaccard": 0.7321428571428571,
+      "all_mappings": [
+        {
+          "map": "A",
+          "core_RMSD_A": 0.5749236708013634,
+          "binder_RMSD_A": 1.404251506753596,
+          "Jaccard": 0.7321428571428571
+        }
+      ],
+      "passed": true
+    },
+    "directional_PAE": {
+      "A": {
+        "target_to_binder_low_pae": 13714,
+        "binder_to_target_low_pae": 11552,
+        "min_target_to_binder_A": 2.5076904296875,
+        "min_binder_to_target_A": 2.0747179985046387,
+        "contact_pairs": 45,
+        "contact_PAE_median_forward": 3.5844719409942627,
+        "contact_PAE_median_reverse": 3.7678236961364746
+      }
+    },
+    "binder_only_aligned_RMSD_A": 0.5014468264245255,
+    "binder_complex_plddt": 87.70589447021484
+  },
+  {
+    "candidate": "il7ra_c25_boltz_design_3_1",
+    "geometry_gate_binder_burial_A2": 118.95512405837508,
+    "result": {
+      "A_to_D": 0.377953257699571,
+      "D_to_A": 0.4220256402055445,
+      "AD_min": 0.377953257699571,
+      "best_pair_min": 0.377953257699571,
+      "worst_pair_min": 0.377953257699571,
+      "merged_min": 0.377953257699571
+    },
+    "pose": {
+      "map": "A",
+      "core_RMSD_A": 0.5485498655296575,
+      "binder_RMSD_A": 1.4649785442343515,
+      "Jaccard": 0.7,
+      "all_mappings": [
+        {
+          "map": "A",
+          "core_RMSD_A": 0.5485498655296575,
+          "binder_RMSD_A": 1.4649785442343515,
+          "Jaccard": 0.7
+        }
+      ],
+      "passed": true
+    },
+    "directional_PAE": {
+      "A": {
+        "target_to_binder_low_pae": 13540,
+        "binder_to_target_low_pae": 11519,
+        "min_target_to_binder_A": 2.42761492729187,
+        "min_binder_to_target_A": 1.9542739391326904,
+        "contact_pairs": 34,
+        "contact_PAE_median_forward": 3.6754720211029053,
+        "contact_PAE_median_reverse": 3.7434587478637695
+      }
+    },
+    "binder_only_aligned_RMSD_A": 0.3730809393037937,
+    "binder_complex_plddt": 89.57936096191406
+  }
+]

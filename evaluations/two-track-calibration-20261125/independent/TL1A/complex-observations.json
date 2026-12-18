@@ -1,0 +1,164 @@
+[
+  {
+    "candidate": "tl_prospective_fixed_2",
+    "seed": 61,
+    "protocol": "history",
+    "A_to_D": 0.4289533239460347,
+    "D_to_A": 0.5132675041985348,
+    "AD_min": 0.4289533239460347,
+    "B_to_D": 0.37584953104270846,
+    "D_to_B": 0.4131247528514328,
+    "BD_min": 0.37584953104270846,
+    "C_to_D": 0.513261903587283,
+    "D_to_C": 0.6272585081133298,
+    "CD_min": 0.513261903587283,
+    "best_pair_min": 0.513261903587283,
+    "worst_pair_min": 0.37584953104270846,
+    "merged_min": 0.513261903587283,
+    "hydrophobic_SASA_pct": 21.89636651252467,
+    "hard_clash": 0,
+    "source": "two-track-calibration-20261125/independent/TL1A/seed61/tl_prospective_fixed_2"
+  },
+  {
+    "candidate": "tl1a_c25_boltz_design_0_1",
+    "seed": 61,
+    "protocol": "history",
+    "A_to_D": 0.0,
+    "D_to_A": 0.0,
+    "AD_min": 0.0,
+    "B_to_D": 0.0,
+    "D_to_B": 0.0,
+    "BD_min": 0.0,
+    "C_to_D": 0.0,
+    "D_to_C": 0.0,
+    "CD_min": 0.0,
+    "best_pair_min": 0.0,
+    "worst_pair_min": 0.0,
+    "merged_min": 0.0,
+    "hydrophobic_SASA_pct": 13.9414826762606,
+    "hard_clash": 1,
+    "source": "two-track-calibration-20261125/independent/TL1A/seed61/tl1a_c25_boltz_design_0_1",
+    "to_design": {
+      "map": "BCA",
+      "core_RMSD_A": 2.2164703378264123,
+      "binder_RMSD_A": 28.035341246913998,
+      "Jaccard": 0.0,
+      "all_mappings": [
+        {
+          "map": "ABC",
+          "core_RMSD_A": 2.206552042719929,
+          "binder_RMSD_A": 49.0515354396259,
+          "Jaccard": 0.0
+        },
+        {
+          "map": "ACB",
+          "core_RMSD_A": 22.772930949439562,
+          "binder_RMSD_A": 69.56363773796492,
+          "Jaccard": 0.0
+        },
+        {
+          "map": "BAC",
+          "core_RMSD_A": 22.75347519618203,
+          "binder_RMSD_A": 49.380889511821195,
+          "Jaccard": 0.0
+        },
+        {
+          "map": "BCA",
+          "core_RMSD_A": 2.2164703378264123,
+          "binder_RMSD_A": 28.035341246913998,
+          "Jaccard": 0.0
+        },
+        {
+          "map": "CAB",
+          "core_RMSD_A": 2.2264752655989595,
+          "binder_RMSD_A": 70.62928538818963,
+          "Jaccard": 0.0
+        },
+        {
+          "map": "CBA",
+          "core_RMSD_A": 22.74785550331759,
+          "binder_RMSD_A": 47.707096476261654,
+          "Jaccard": 0.0
+        }
+      ],
+      "passed": false
+    },
+    "delta_to_lead": {
+      "best_pair_min": -0.513261903587283,
+      "worst_pair_min": -0.37584953104270846,
+      "merged_min": -0.513261903587283
+    },
+    "passed": false
+  },
+  {
+    "candidate": "tl1a_c25_boltz_design_3_1",
+    "seed": 61,
+    "protocol": "history",
+    "A_to_D": 0.0,
+    "D_to_A": 0.0,
+    "AD_min": 0.0,
+    "B_to_D": 0.0,
+    "D_to_B": 0.0,
+    "BD_min": 0.0,
+    "C_to_D": 0.0,
+    "D_to_C": 0.0,
+    "CD_min": 0.0,
+    "best_pair_min": 0.0,
+    "worst_pair_min": 0.0,
+    "merged_min": 0.0,
+    "hydrophobic_SASA_pct": 17.885666116281335,
+    "hard_clash": 0,
+    "source": "two-track-calibration-20261125/independent/TL1A/seed61/tl1a_c25_boltz_design_3_1",
+    "to_design": {
+      "map": "BCA",
+      "core_RMSD_A": 2.182019906646286,
+      "binder_RMSD_A": 6.3231426848801275,
+      "Jaccard": 0.3877551020408163,
+      "all_mappings": [
+        {
+          "map": "ABC",
+          "core_RMSD_A": 2.1701519039008605,
+          "binder_RMSD_A": 54.29871899056928,
+          "Jaccard": 0.0
+        },
+        {
+          "map": "ACB",
+          "core_RMSD_A": 22.73476674794947,
+          "binder_RMSD_A": 61.23805740874963,
+          "Jaccard": 0.0
+        },
+        {
+          "map": "BAC",
+          "core_RMSD_A": 22.71193427199253,
+          "binder_RMSD_A": 30.717117879698776,
+          "Jaccard": 0.0
+        },
+        {
+          "map": "BCA",
+          "core_RMSD_A": 2.182019906646286,
+          "binder_RMSD_A": 6.3231426848801275,
+          "Jaccard": 0.3877551020408163
+        },
+        {
+          "map": "CAB",
+          "core_RMSD_A": 2.201167173879081,
+          "binder_RMSD_A": 52.54089214909318,
+          "Jaccard": 0.0
+        },
+        {
+          "map": "CBA",
+          "core_RMSD_A": 22.718333799968846,
+          "binder_RMSD_A": 50.682575070334295,
+          "Jaccard": 0.3877551020408163
+        }
+      ],
+      "passed": false
+    },
+    "delta_to_lead": {
+      "best_pair_min": -0.513261903587283,
+      "worst_pair_min": -0.37584953104270846,
+      "merged_min": -0.513261903587283
+    },
+    "passed": false
+  }
+]

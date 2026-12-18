@@ -1,0 +1,48 @@
+{
+  "before": 23,
+  "merged_unique_features": 61,
+  "new_source_records": 38,
+  "feature_rows_by_target": {
+    "TL1A": 32,
+    "IL7RA": 29
+  },
+  "proxy_observations": 17,
+  "unique_labelled_candidates": 11,
+  "labelled_candidates_by_target": {
+    "TL1A": 5,
+    "IL7RA": 6
+  },
+  "arm_states": [
+    {
+      "track": "TL1A",
+      "route": "TL1A-interface",
+      "source_records": 4,
+      "status": "complete"
+    },
+    {
+      "track": "IL7RA",
+      "route": "IL7RA-surface",
+      "source_records": 14,
+      "status": "complete"
+    },
+    {
+      "track": "TL1A",
+      "route": "independent/TL1A",
+      "source_records": 8,
+      "status": "complete"
+    },
+    {
+      "track": "IL7RA",
+      "route": "independent/IL7RA",
+      "source_records": 8,
+      "status": "complete"
+    },
+    {
+      "track": "TL1A",
+      "route": "tl1a-two-subunit/TL1A",
+      "source_records": 4,
+      "status": "complete"
+    }
+  ],
+  "model_training": "deferred; selection-biased model proxy labels and insufficient independent group validation"
+}

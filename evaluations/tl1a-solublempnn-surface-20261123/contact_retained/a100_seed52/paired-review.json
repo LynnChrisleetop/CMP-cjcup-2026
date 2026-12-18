@@ -1,0 +1,59 @@
+{
+  "tl_solmpnn_a11e_a14r": {
+    "ipSAE": {
+      "10": 0.605445,
+      "15": 0.586486
+    },
+    "global_ipTM": 0.8423212170600891,
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "target_msa_rows": 1024,
+    "msa_sha256": "5430628b200b8395cfc37cd31f90aa6c0890f4dc4a6fc2f8881f5e8ad9450ab0",
+    "samples": 1,
+    "loops": 20,
+    "sampling_steps": 200,
+    "developability": {
+      "pI": 9.2992582321167,
+      "GRAVY": -0.44125000000000003,
+      "charge_pH7_4": 2.269012760935933,
+      "instability_proxy": 11.697624999999999,
+      "isolated_binder_SASA_A2": 5353.766332648641,
+      "hydrophobic_residue_SASA_fraction": 0.2062270055777123,
+      "buried_binder_SASA_A2": 789.2436487346295,
+      "binder_cys": 0,
+      "binder_NXS_T_sequons": []
+    }
+  },
+  "tl_i79t_contact_53A": {
+    "ipSAE": {
+      "10": 0.589261,
+      "15": 0.571747
+    },
+    "global_ipTM": 0.8410360813140869,
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "target_msa_rows": 1024,
+    "msa_sha256": "5430628b200b8395cfc37cd31f90aa6c0890f4dc4a6fc2f8881f5e8ad9450ab0",
+    "samples": 1,
+    "loops": 20,
+    "sampling_steps": 200,
+    "developability": {
+      "pI": 9.299773979187012,
+      "GRAVY": -0.29625,
+      "charge_pH7_4": 2.2679171182294624,
+      "instability_proxy": 11.697624999999999,
+      "isolated_binder_SASA_A2": 5453.886980430218,
+      "hydrophobic_residue_SASA_fraction": 0.22992313415298413,
+      "buried_binder_SASA_A2": 821.345799637038,
+      "binder_cys": 0,
+      "binder_NXS_T_sequons": []
+    }
+  },
+  "candidate_delta_ipSAE10": 0.016183999999999976,
+  "geometry": {
+    "id": "tl_solmpnn_a11e_a14r",
+    "pose_RMSD_A": 1.2968266119746492,
+    "contact_jaccard": 0.8333333333333334,
+    "hard_overlap": 0,
+    "ipSAE10": 0.605445,
+    "passed": true
+  }
+}

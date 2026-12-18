@@ -1,0 +1,110 @@
+{
+  "track": "IL7RA",
+  "draft": "20261126_v13",
+  "draft_rows": 4,
+  "retained_draft_sha256": "4bb4a5ac4a83b76b628bd5a5b10c04eaf60512ad00418c9857c24d3b89579f91",
+  "input_sha256": "c4115b80d8430f260060d9840ce19fd154c14dadf2ab3582b348a6bdbf8ef88c",
+  "pinned_reference_manifest_sha256": "8bcd3a00105bca82720a96b2298e24f494598f022ce4ef9a08e7e65abaad5359",
+  "reference_sha256": {
+    "evaluations/TL1A/developability-novelty-v11-20261118/novelty/pdb-proteins.fasta": "503283fbf8e554dd9003fab3c772232a8c8bb818d97849c4ee6dbd79030b45a4",
+    "evaluations/TL1A/developability-novelty-v11-20261118/novelty/swissprot.fasta": "a9134aede671854f8377f109840ed075dd017d597df0f5ddbe3d259b787afbdf",
+    "evaluations/two-track-calibration-20261125/novelty/public/rfdiff-screening.csv": "48a25c7e930b42ac80530e237a4eacaf3bf8a2ca0b5cbc37a82667d214a2244b",
+    "runs/IL7RA/interface-n182-20261122/patents/references.fasta": "af4795c76642569551cf94bd7237939105581ff33e12e3a35aea0a840f040412",
+    "evaluations/two-track-calibration-20261125/novelty/public/rfdiff-sequences.fasta": "02a7eec2cee9ef3dc34dffb23821724aa7dfda3e90ce4597f9ae80f756bf029f",
+    "evaluations/two-track-calibration-20261125/novelty/public/cao-7OPB.fasta": "4bec95c77b7c3c30af71cfa43049791485f1b6d132ea8cc52180c026a309d2a3",
+    "evaluations/two-track-calibration-20261125/novelty/public/maksymenko-FigS20-curated.fasta": "af7cc5594418056b1f7a97034a09e9aae1e055207030f40349b29cf024f9b7a8",
+    "evaluations/two-track-calibration-20261125/novelty/public/alphaproteo-IL7RA.fasta": "2e41080c893feefcfad1aeada732b97b6726931bb24ffd586955afe70f199db7"
+  },
+  "broad_counts": {
+    "pdb-proteins": {
+      "records": 1120028,
+      "exact_scanned": 130177,
+      "excluded_short_fragment": 25581
+    },
+    "swissprot": {
+      "records": 576073,
+      "exact_scanned": 48816,
+      "excluded_short_fragment": 2771
+    }
+  },
+  "target_counts": {
+    "IL7RA_patents_mixed_extractions": {
+      "compared": 177,
+      "confirmed_positive": 0,
+      "excluded": 128
+    },
+    "IL7RA_Watson2023_RFdiffusion": {
+      "compared": 95,
+      "confirmed_positive": 32
+    },
+    "IL7RA_Cao2022_PDB_7OPB": {
+      "compared": 1,
+      "confirmed_positive": 1
+    },
+    "IL7RA_Maksymenko2025_FigS20": {
+      "compared": 8,
+      "confirmed_positive": 6
+    },
+    "IL7RA_AlphaProteo2024_TableS7": {
+      "compared": 3,
+      "confirmed_positive": 3
+    }
+  },
+  "rules_url": "https://aiprotein.sjtu.edu.cn/rules",
+  "caveats": [
+    "A 100% identical retained/reference fragment covering >90% of the earlier sequence is conservatively flagged.",
+    "Targeted >70% identity at >=80% candidate or reference coverage is reported, including both coverages.",
+    "PDB and Swiss-Prot checks screen for exact duplicate fragments using snapshots. Broad short fragments <16 aa are excluded.",
+    "Selected TL1A references do not establish a comprehensive verified same-target minibinder-positive library.",
+    "Experimental binding evidence and official novelty are separate. Official alignment and frozen database unverified."
+  ],
+  "candidates": [
+    {
+      "candidate": "il7ra_stable_archive1_partial5_0_1",
+      "length": 85,
+      "sequence_sha256": "e02300166b5a81d9bfae82ea9b50fdf4c2ef6097cf20eb3a2768a155b02324b9",
+      "decision": "no_conflict_with_available_local_refs",
+      "name_already_in_draft": false,
+      "draft_or_batch_exact": [],
+      "broad_exact": [],
+      "targeted_exact": [],
+      "known_70_80": [],
+      "other_70_80_review": [],
+      "strongest_covered_targeted": {
+        "other_targeted": {
+          "matches": 24,
+          "alignment_columns": 64,
+          "identity": 0.375,
+          "query_coverage": 0.7058823529411765,
+          "reference_coverage": 0.9538461538461539,
+          "query_start": 2,
+          "query_end": 61,
+          "reference_start": 4,
+          "reference_end": 65,
+          "reference": "IL7Ra_binder_AF2_27",
+          "source": "IL7RA_Watson2023_RFdiffusion",
+          "alignment_mode": "local",
+          "known_same_target": false
+        },
+        "known_same_target": {
+          "matches": 18,
+          "alignment_columns": 53,
+          "identity": 0.33962264150943394,
+          "query_coverage": 0.49411764705882355,
+          "reference_coverage": 0.9636363636363636,
+          "query_start": 23,
+          "query_end": 64,
+          "reference_start": 2,
+          "reference_end": 54,
+          "reference": "7OPB_2|Chains",
+          "source": "IL7RA_Cao2022_PDB_7OPB",
+          "alignment_mode": "local",
+          "known_same_target": true
+        }
+      }
+    }
+  ],
+  "official_novelty": "unverified",
+  "uploaded": false,
+  "submitted": false
+}

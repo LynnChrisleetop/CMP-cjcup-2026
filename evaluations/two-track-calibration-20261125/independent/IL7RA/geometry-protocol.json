@@ -1,0 +1,12 @@
+{
+  "matching_atom_representation": "backbone atoms only for coverage and BSA; all target heavy atoms to binder backbone for anchors",
+  "floors": {
+    "target_backbone_contacts": 2,
+    "binder_backbone_contacts": 3,
+    "CA_pairs": 24,
+    "binder_backbone_burial_A2": 60
+  },
+  "fixed_before_new_scores": true,
+  "lineage": "CE aligned fraction >=0.80 and C-alpha RMSD <=2 A, historical and within-pilot comparisons",
+  "source_archive": "../../diagnostics/interface-archive-review.json"
+}

@@ -1,0 +1,78 @@
+{
+  "mode": "dry-run",
+  "central_tables_modified": false,
+  "central_sha256_before": {
+    "candidates.tsv": "40862729f6934d95db3501a175a1277a234fb4956a49730b32d2fc6c30e77e16",
+    "evaluations.tsv": "dccc35b75390abf4aa72f0fe0c32fb91b95f955de9d00211b05ad5ae0e2bfc21"
+  },
+  "central_sha256_after": {
+    "candidates.tsv": "40862729f6934d95db3501a175a1277a234fb4956a49730b32d2fc6c30e77e16",
+    "evaluations.tsv": "dccc35b75390abf4aa72f0fe0c32fb91b95f955de9d00211b05ad5ae0e2bfc21"
+  },
+  "source_routes": [
+    {
+      "route": "TL1A-interface",
+      "target_id": "TL1A",
+      "state": "complete",
+      "state_path": "evaluations/two-track-calibration-20261125/TL1A-interface/gpu-state.json",
+      "source_records": 4,
+      "completed_new_seed_evidence": 4,
+      "completed_control_seed_evidence": 2
+    },
+    {
+      "route": "IL7RA-surface",
+      "target_id": "IL7RA",
+      "state": "complete",
+      "state_path": "evaluations/two-track-calibration-20261125/IL7RA-surface/gpu-state.json",
+      "source_records": 14,
+      "completed_new_seed_evidence": 5,
+      "completed_control_seed_evidence": 6
+    },
+    {
+      "route": "independent/TL1A",
+      "target_id": "TL1A",
+      "state": "complete",
+      "state_path": "evaluations/two-track-calibration-20261125/independent/TL1A/validation-state.json",
+      "source_records": 8,
+      "completed_new_seed_evidence": 2,
+      "completed_control_seed_evidence": 1
+    },
+    {
+      "route": "independent/IL7RA",
+      "target_id": "IL7RA",
+      "state": "complete",
+      "state_path": "evaluations/two-track-calibration-20261125/independent/IL7RA/validation-state.json",
+      "source_records": 8,
+      "completed_new_seed_evidence": 2,
+      "completed_control_seed_evidence": 3
+    },
+    {
+      "route": "tl1a-two-subunit/TL1A",
+      "target_id": "TL1A",
+      "state": "complete",
+      "state_path": "evaluations/two-track-calibration-20261125/tl1a-two-subunit/TL1A/validation-state.json",
+      "source_records": 4,
+      "completed_new_seed_evidence": 0,
+      "completed_control_seed_evidence": 2
+    }
+  ],
+  "candidate_provenance_rows": 38,
+  "candidate_stage_counts": {
+    "shortlisted": 1,
+    "holdout_failed": 3,
+    "complex_failed": 4,
+    "unassessed": 20,
+    "geometry_failed": 10
+  },
+  "new_central_candidates": 0,
+  "updated_current_batch_candidates": 0,
+  "central_evidence_to_add": 0,
+  "seed_evidence_rows": 27,
+  "model_proxy_labels_excluding_controls": 13,
+  "manifest_kind": "actual local evaluation FASTA and target-only MSA",
+  "historical_duplicate_hash_groups": 3,
+  "conflicts": [],
+  "warnings": [],
+  "drafts_changed": false,
+  "upload_or_submit": false
+}

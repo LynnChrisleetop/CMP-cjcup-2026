@@ -1,0 +1,28 @@
+{
+  "seed": 53,
+  "provider": "Trisol pygmalion/w1",
+  "target": "TL1A full ABC trimer",
+  "msa_rows": 1024,
+  "samples": 1,
+  "templates": false,
+  "candidates": [
+    "d20_v12_02",
+    "d20_v12_07",
+    "tl_solmpnn_a11e_a14r",
+    "tl_i79t_contact_53A"
+  ],
+  "scoring": [
+    "best_pair_min",
+    "worst_pair_min",
+    "merged_target_min"
+  ],
+  "status": "complete",
+  "job_id": "2124760314808373248",
+  "failure": "Container started but shared project path does not exist inside the container; ESMFold2 never started.",
+  "platform_status": "failed",
+  "fallback_host": "OpenFold3",
+  "fallback_pid": 2339141,
+  "execution_host": "OpenFold3",
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "ranking": "seed53-ranking.tsv"
+}

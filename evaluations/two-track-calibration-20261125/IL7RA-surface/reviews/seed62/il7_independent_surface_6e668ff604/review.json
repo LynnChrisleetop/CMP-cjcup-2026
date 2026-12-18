@@ -1,0 +1,190 @@
+{
+  "candidate": "il7_independent_surface_6e668ff604",
+  "target_core_source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/il7ra-holdout-20261125/seed54/il7_long_design_7_1/model.pdb",
+  "target_core_sha256": "0d9928a6cd1ea5636d437ed49659065e318d739cce92057c7c7f8eacf6687326",
+  "target_core_1_based_positions": [
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199
+  ],
+  "seeds": {
+    "62": {
+      "seed": 62,
+      "A_to_D": 0.7357319696412676,
+      "D_to_A": 0.7385040977703997,
+      "ipsae_min": 0.7357319696412676,
+      "A_to_D_PAE_below_10_pairs": 15391,
+      "D_to_A_PAE_below_10_pairs": 15658,
+      "hard_clashes": 0,
+      "target_C_terminal_distance_proxy_A": 57.2238758157797,
+      "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-20261125/IL7RA-surface/inference/seed62/il7_independent_surface_6e668ff604/model.pdb",
+      "model_sha256": "292748f887bc2d35ce4b22f25948146ba839dee416e494032672e7c91fd97c8d",
+      "hydrophobic_SASA_pct": 20.609350297453144,
+      "largest_patch_A2": 203.1289972648439,
+      "patches": [
+        {
+          "sites": [
+            83,
+            84
+          ],
+          "area_A2": 203.1289972648439
+        },
+        {
+          "sites": [
+            21,
+            25,
+            27
+          ],
+          "area_A2": 197.4347726156181
+        },
+        {
+          "sites": [
+            47
+          ],
+          "area_A2": 111.85326483841098
+        },
+        {
+          "sites": [
+            3
+          ],
+          "area_A2": 79.38770706420748
+        },
+        {
+          "sites": [
+            35
+          ],
+          "area_A2": 59.56439565013264
+        },
+        {
+          "sites": [
+            76
+          ],
+          "area_A2": 53.27604556463055
+        }
+      ],
+      "paired_parent": {
+        "id": "il7_boltz_independent_design_3_0",
+        "ipSAE_min": 0.7446517797569057
+      },
+      "paired_lead": {
+        "id": "il7_long_design_7_1",
+        "ipSAE_min": 0.731971724906489
+      },
+      "paired_delta_vs_parent": -0.008919810115638027,
+      "paired_delta_vs_lead": 0.0037602447347786505,
+      "observed_hydrophobic_SASA_delta_pp": -4.027133735213045,
+      "observed_largest_patch_delta_A2": -1.4375048336883935,
+      "pose_vs_template": {
+        "target_core_RMSD_A": 0.2038931678296768,
+        "binder_RMSD_A": 0.8771239839591446,
+        "contact_Jaccard": 0.9459459459459459,
+        "old_contacts": 37,
+        "new_contacts": 35,
+        "consensus_contacts": 35
+      },
+      "pose_vs_paired_parent": {
+        "target_core_RMSD_A": 0.033767988174735246,
+        "binder_RMSD_A": 0.2702995478724768,
+        "contact_Jaccard": 0.9459459459459459,
+        "old_contacts": 37,
+        "new_contacts": 35,
+        "consensus_contacts": 35
+      },
+      "protocol": {
+        "seed": 62,
+        "samples": 1,
+        "loops": 10,
+        "sampling_steps": 100,
+        "msa_sha256": "c4630ca68e05214c08207c09e0913d788d6e05f8a0a7a52c9d615281c004ecba",
+        "target_msa_rows": 535,
+        "binder_msa": "query only",
+        "templates": false,
+        "precision": "native trunk, BF16 ESMC",
+        "gpu": "NVIDIA A100-SXM4-80GB",
+        "checkpoint": null,
+        "checkpoint_sha256": null,
+        "schedule": null,
+        "masking": null
+      }
+    }
+  },
+  "declared_holdouts": [
+    62
+  ],
+  "cross_seed_pose": [],
+  "N182_construct": "geometry proxy; experimental construct and glycan occupancy separate",
+  "C_terminal_tag": "distance proxy; actual tag construct requires separate confirmation"
+}

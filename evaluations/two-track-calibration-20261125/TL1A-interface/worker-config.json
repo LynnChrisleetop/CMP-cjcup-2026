@@ -1,0 +1,39 @@
+{
+  "intent": "One reversible chemistry comparison at recurring TL1A secondary interface site 53",
+  "parent": "tl_prospective_fixed_2",
+  "preferred_pair": [
+    "tl_fixed2_next_a53e",
+    "tl_fixed2_next_a53q"
+  ],
+  "fallback_pair": [
+    "tl_fixed2_next_a53d",
+    "tl_fixed2_next_a53n"
+  ],
+  "initial_seed": 61,
+  "holdout_seeds": [
+    62,
+    63
+  ],
+  "max_nominations": 2,
+  "minimum_monomer_plddt": 70,
+  "maximum_monomer_ca_rmsd_A": 4.0,
+  "maximum_binder_pose_rmsd_A": 3.0,
+  "minimum_contact_jaccard": 0.6,
+  "minimum_paired_gain": 0.02,
+  "maximum_allowed_paired_loss": 0.02,
+  "same_target_chain_aggregation": "three distinct local hypotheses; best-pair primary proxy, alternate aggregation downgrades require review",
+  "profile_decision": {
+    "profile": "history",
+    "basis": "material protocol dependence on calibrated seeds; history preserves comparability",
+    "report_sensitivity_under": "paper_schedule",
+    "bridge_seed56_reasons": [
+      "best_pair_min: paired decision crossed a 0.020 boundary",
+      "merged_min: paired decision crossed a 0.020 boundary"
+    ]
+  },
+  "official_match": "unverified",
+  "promote_only_on_both_new_holdouts": true,
+  "upload_or_submit": false,
+  "profile": "history",
+  "profile_decision_sha256": "52290ee2e271b7fef3fc1b011ea609d48014452878d204a8a7d337d518c5258e"
+}

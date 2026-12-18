@@ -1,0 +1,177 @@
+{
+  "parent": "tl_prospective_fixed_2",
+  "mutable_sites_1based": [
+    53
+  ],
+  "factor": "terminal carboxylate vs neutral amide at the weak secondary-subunit contact, at each of two matched linker lengths",
+  "evidence": {
+    "reference_contacts": "fixed_2 seeds 56 and 59, symmetry mapped",
+    "secondary_target_residue_local_index1": 117,
+    "secondary_target_residue_name": "TYR",
+    "nearest_heavy_A": {
+      "56": 2.51,
+      "59": 3.89
+    },
+    "common_pair_PAE_A": {
+      "56": [
+        7.5499215,
+        5.4512377
+      ],
+      "59": [
+        7.5116668,
+        5.6667318
+      ]
+    }
+  },
+  "restrictions": [
+    "one substitution per sequence",
+    "unchanged positions 55 and 56",
+    "no new N-linked sequon",
+    "no exact match in checked global candidate registry snapshots"
+  ],
+  "selection": {
+    "A53E/A53Q": "Longer matched carboxylate/amide pair, both higher conditional geometric mean than parent",
+    "A53D/A53N": "Shorter matched carboxylate/amide pair. Asp is a deliberate chemistry comparator at approximately the parent probability, Asn exceeds parent.",
+    "G/S": "already present in nearby archived sequences",
+    "interpretation": "conditional model sequence support is descriptive and does not establish pose, score improvement, or binding affinity"
+  },
+  "archive_digest": {
+    "parent_structures": {
+      "evaluations/two-track-surface-followup-20261125/TL1A/refold/seed56/tl_prospective_fixed_2/model.pdb": "1385fc0a19b9b0aa5bfafd71e5ea95a889b8a52638aab48384dfcb12c3df7a5e",
+      "evaluations/two-track-symmetry-review-20261125/TL1A/refold/seed59/tl_prospective_fixed_2/model.pdb": "9cebea8968c5dded7c95c6f4ea84c25d37e395e64d7b28061ace72da0f5f6d6b"
+    },
+    "mpnn_inputs": {
+      "mpnn-seed56/conditional_probs_only/model.npz": "1e55db8964e68119e11ce52a6d4370c576c47eacb3cbe50c92157489c99905af",
+      "mpnn-seed59/conditional_probs_only/model.npz": "e34fd28c0757da1d0204c096254602b329740a87aacbcfac4015229eb2fd7765"
+    },
+    "registry": "981f2d7c626109097fd211d7b4365abff0b08773661979094198b9a301a7f423"
+  },
+  "cpu_mpnn": {
+    "weights": "soluble v_48_020",
+    "seed": 41,
+    "method": "conditional probability with other sequence positions held fixed"
+  },
+  "all_site53_probabilities": [
+    {
+      "aa": "S",
+      "p_seed56": 0.18110902607440948,
+      "p_seed59": 0.26714441180229187,
+      "geom_mean": 0.21995968776740446
+    },
+    {
+      "aa": "E",
+      "p_seed56": 0.321227103471756,
+      "p_seed59": 0.13654825091362,
+      "geom_mean": 0.2094349520140244
+    },
+    {
+      "aa": "G",
+      "p_seed56": 0.055421747267246246,
+      "p_seed59": 0.27275118231773376,
+      "geom_mean": 0.12294855466111036
+    },
+    {
+      "aa": "K",
+      "p_seed56": 0.08721951395273209,
+      "p_seed59": 0.04766276478767395,
+      "geom_mean": 0.06447575651688249
+    },
+    {
+      "aa": "Q",
+      "p_seed56": 0.08308229595422745,
+      "p_seed59": 0.04347548261284828,
+      "geom_mean": 0.06010027381962191
+    },
+    {
+      "aa": "N",
+      "p_seed56": 0.06344655901193619,
+      "p_seed59": 0.044401779770851135,
+      "geom_mean": 0.05307673822369175
+    },
+    {
+      "aa": "A",
+      "p_seed56": 0.04255152493715286,
+      "p_seed59": 0.03469044715166092,
+      "geom_mean": 0.03842045584132082
+    },
+    {
+      "aa": "D",
+      "p_seed56": 0.03154854476451874,
+      "p_seed59": 0.04492131248116493,
+      "geom_mean": 0.03764574395191263
+    },
+    {
+      "aa": "R",
+      "p_seed56": 0.029467370361089706,
+      "p_seed59": 0.036527059972286224,
+      "geom_mean": 0.03280787107395256
+    },
+    {
+      "aa": "T",
+      "p_seed56": 0.037349507212638855,
+      "p_seed59": 0.013987904414534569,
+      "geom_mean": 0.02285697567090541
+    },
+    {
+      "aa": "L",
+      "p_seed56": 0.007663135416805744,
+      "p_seed59": 0.008004422299563885,
+      "geom_mean": 0.007831920072042212
+    },
+    {
+      "aa": "M",
+      "p_seed56": 0.008035481907427311,
+      "p_seed59": 0.006545722018927336,
+      "geom_mean": 0.007252449989771675
+    },
+    {
+      "aa": "H",
+      "p_seed56": 0.00774454977363348,
+      "p_seed59": 0.006653756368905306,
+      "geom_mean": 0.007178464138004585
+    },
+    {
+      "aa": "C",
+      "p_seed56": 0.006711800117045641,
+      "p_seed59": 0.005221474915742874,
+      "geom_mean": 0.005919923643986796
+    },
+    {
+      "aa": "Y",
+      "p_seed56": 0.0060001565143466,
+      "p_seed59": 0.00512227276340127,
+      "geom_mean": 0.005543864923461095
+    },
+    {
+      "aa": "I",
+      "p_seed56": 0.005982441361993551,
+      "p_seed59": 0.004920437932014465,
+      "geom_mean": 0.005425516694620463
+    },
+    {
+      "aa": "F",
+      "p_seed56": 0.005926012527197599,
+      "p_seed59": 0.004675645846873522,
+      "geom_mean": 0.0052638328109194275
+    },
+    {
+      "aa": "W",
+      "p_seed56": 0.004936743527650833,
+      "p_seed59": 0.004253852181136608,
+      "geom_mean": 0.0045825950315088425
+    },
+    {
+      "aa": "P",
+      "p_seed56": 0.004515404812991619,
+      "p_seed59": 0.004391644615679979,
+      "geom_mean": 0.004453094792904156
+    },
+    {
+      "aa": "V",
+      "p_seed56": 0.0049798390828073025,
+      "p_seed59": 0.003397379070520401,
+      "geom_mean": 0.004113198399602071
+    }
+  ],
+  "stage": "ready_for_fold_screen"
+}

@@ -1,0 +1,8 @@
+# Chn1 Chn2  PAE Dist  Type   ipSAE    ipSAE_d0chn ipSAE_d0dom  ipTM_af  ipTM_d0chn     pDockQ     pDockQ2    LIS      n0res  n0chn  n0dom   d0res   d0chn   d0dom  nres1   nres2   dist1   dist2  Model
+# A    D     15   15   asym  0.762238    0.918466    0.911141    -1.000    0.918466      0.0183     0.0073     0.6659      84    303    272    3.29    6.39    6.08    188      84      59      63   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-20261125/IL7RA-surface/inference/seed63/il7_independent_surface_f847376e8d/model
+alias color_A_D, color gray80, all; color magenta, chain  A and resi 18-152+158-210; color orange, chain  D and resi 1-84
+
+# D    A     15   15   asym  0.760949    0.812285    0.805933    -1.000    0.762953      0.0183     0.0073     0.6487     204    303    287    5.32    6.39    6.23     83     204      63      59   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-20261125/IL7RA-surface/inference/seed63/il7_independent_surface_f847376e8d/model
+# A    D     15   15   max   0.762238    0.918466    0.911141    -1.000    0.918466      0.0183     0.0073     0.6573      84    303    272    3.29    6.39    6.08    204      84      59      63   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-20261125/IL7RA-surface/inference/seed63/il7_independent_surface_f847376e8d/model
+alias color_D_A, color gray80, all; color orange, chain  D and resi 2-84; color magenta, chain  A and resi 13-216
+

@@ -1,0 +1,367 @@
+{
+  "candidate": {
+    "id": "tl_fixed2_next_a53e",
+    "seed": 61,
+    "source": "inference/seed61/tl_fixed2_next_a53e",
+    "hard_clashes": 0,
+    "directional_scores": {
+      "A_to_D": 0.4162930602082078,
+      "D_to_A": 0.5011937206846003,
+      "AD_min": 0.4162930602082078,
+      "B_to_D": 0.36794813208328303,
+      "D_to_B": 0.40038501046126074,
+      "BD_min": 0.36794813208328303,
+      "C_to_D": 0.5031193954821488,
+      "D_to_C": 0.6189039944863295,
+      "CD_min": 0.5031193954821488,
+      "best_pair_min": 0.5031193954821488,
+      "worst_pair_min": 0.36794813208328303,
+      "merged_min": 0.5031193954821488,
+      "A_to_D_n_PAE_lt10": 8785,
+      "A_to_D_min_PAE_A": 1.8173844814300537,
+      "D_to_A_n_PAE_lt10": 9989,
+      "D_to_A_min_PAE_A": 2.48476243019104,
+      "B_to_D_n_PAE_lt10": 8273,
+      "B_to_D_min_PAE_A": 2.4595818519592285,
+      "D_to_B_n_PAE_lt10": 8237,
+      "D_to_B_min_PAE_A": 3.4572839736938477,
+      "C_to_D_n_PAE_lt10": 9055,
+      "C_to_D_min_PAE_A": 0.9607253074645996,
+      "D_to_C_n_PAE_lt10": 10663,
+      "D_to_C_min_PAE_A": 1.1987754106521606
+    },
+    "geometry": {
+      "atom_view": "all_heavy",
+      "target_prefix_removed": 0,
+      "binder_atom_count": 627,
+      "target_atom_count": {
+        "A": 1443,
+        "B": 1443,
+        "C": 1443
+      },
+      "chains": {
+        "A": {
+          "heavy_atom_pairs_lt_1p5": 0,
+          "min_heavy_distance_A": 2.1271497102392285,
+          "residue_pairs_le4p5": 7,
+          "target_residues_le4p5": 5,
+          "binder_residues_le4p5": 4,
+          "CA_pairs_lt8": 2,
+          "target_deltaSASA_A2": 178.61856470009718
+        },
+        "B": {
+          "heavy_atom_pairs_lt_1p5": 0,
+          "min_heavy_distance_A": 18.446923919774843,
+          "residue_pairs_le4p5": 0,
+          "target_residues_le4p5": 0,
+          "binder_residues_le4p5": 0,
+          "CA_pairs_lt8": 0,
+          "target_deltaSASA_A2": 0.0
+        },
+        "C": {
+          "heavy_atom_pairs_lt_1p5": 0,
+          "min_heavy_distance_A": 2.385896205947203,
+          "residue_pairs_le4p5": 42,
+          "target_residues_le4p5": 17,
+          "binder_residues_le4p5": 16,
+          "CA_pairs_lt8": 57,
+          "target_deltaSASA_A2": 602.2608653421152
+        }
+      },
+      "buried_polar_proximity_proxy": {
+        "target": {
+          "interface_buried_NO_atoms": 13,
+          "with_no_opposite_NO_within3p5": 4
+        },
+        "binder": {
+          "interface_buried_NO_atoms": 6,
+          "with_no_opposite_NO_within3p5": 2
+        }
+      },
+      "deltaSASA_A2": {
+        "binder": 792.8224615502096,
+        "target": 780.8794300422126
+      },
+      "isolated_binder": {
+        "total_A2": 5508.531869750293,
+        "hydrophobic_pct": 20.966753431904568,
+        "largest_patch": {
+          "area_A2": 547.4132050658035,
+          "residues": [
+            5,
+            7,
+            8,
+            48,
+            54,
+            56,
+            57,
+            61,
+            65,
+            69,
+            71
+          ]
+        }
+      }
+    }
+  },
+  "matched_parent": {
+    "id": "tl_prospective_fixed_2",
+    "seed": 61,
+    "source": "inference/seed61/tl_prospective_fixed_2",
+    "hard_clashes": 0,
+    "directional_scores": {
+      "A_to_D": 0.4289533239460347,
+      "D_to_A": 0.5132675041985348,
+      "AD_min": 0.4289533239460347,
+      "B_to_D": 0.37584953104270846,
+      "D_to_B": 0.4131247528514328,
+      "BD_min": 0.37584953104270846,
+      "C_to_D": 0.513261903587283,
+      "D_to_C": 0.6272585081133298,
+      "CD_min": 0.513261903587283,
+      "best_pair_min": 0.513261903587283,
+      "worst_pair_min": 0.37584953104270846,
+      "merged_min": 0.513261903587283,
+      "A_to_D_n_PAE_lt10": 8832,
+      "A_to_D_min_PAE_A": 1.7675294876098633,
+      "D_to_A_n_PAE_lt10": 10223,
+      "D_to_A_min_PAE_A": 2.4496445655822754,
+      "B_to_D_n_PAE_lt10": 8314,
+      "B_to_D_min_PAE_A": 2.430624485015869,
+      "D_to_B_n_PAE_lt10": 8602,
+      "D_to_B_min_PAE_A": 3.3911056518554688,
+      "C_to_D_n_PAE_lt10": 9070,
+      "C_to_D_min_PAE_A": 0.9572018384933472,
+      "D_to_C_n_PAE_lt10": 10758,
+      "D_to_C_min_PAE_A": 1.2206437587738037
+    },
+    "geometry": {
+      "atom_view": "all_heavy",
+      "target_prefix_removed": 0,
+      "binder_atom_count": 623,
+      "target_atom_count": {
+        "A": 1443,
+        "B": 1443,
+        "C": 1443
+      },
+      "chains": {
+        "A": {
+          "heavy_atom_pairs_lt_1p5": 0,
+          "min_heavy_distance_A": 2.4767131273384804,
+          "residue_pairs_le4p5": 7,
+          "target_residues_le4p5": 6,
+          "binder_residues_le4p5": 4,
+          "CA_pairs_lt8": 2,
+          "target_deltaSASA_A2": 157.00958301729622
+        },
+        "B": {
+          "heavy_atom_pairs_lt_1p5": 0,
+          "min_heavy_distance_A": 14.886853284054439,
+          "residue_pairs_le4p5": 0,
+          "target_residues_le4p5": 0,
+          "binder_residues_le4p5": 0,
+          "CA_pairs_lt8": 0,
+          "target_deltaSASA_A2": 0.0
+        },
+        "C": {
+          "heavy_atom_pairs_lt_1p5": 0,
+          "min_heavy_distance_A": 2.3948521484437246,
+          "residue_pairs_le4p5": 41,
+          "target_residues_le4p5": 17,
+          "binder_residues_le4p5": 16,
+          "CA_pairs_lt8": 55,
+          "target_deltaSASA_A2": 587.8320015230753
+        }
+      },
+      "buried_polar_proximity_proxy": {
+        "target": {
+          "interface_buried_NO_atoms": 10,
+          "with_no_opposite_NO_within3p5": 2
+        },
+        "binder": {
+          "interface_buried_NO_atoms": 5,
+          "with_no_opposite_NO_within3p5": 1
+        }
+      },
+      "deltaSASA_A2": {
+        "binder": 789.5246924718283,
+        "target": 744.8415845403716
+      },
+      "isolated_binder": {
+        "total_A2": 5411.940359921258,
+        "hydrophobic_pct": 21.598641796511124,
+        "largest_patch": {
+          "area_A2": 571.8428578586484,
+          "residues": [
+            5,
+            7,
+            8,
+            48,
+            53,
+            54,
+            56,
+            57,
+            61,
+            65,
+            69,
+            71
+          ]
+        }
+      }
+    }
+  },
+  "relative_scores": {
+    "best_pair_min": -0.010142508105134174,
+    "worst_pair_min": -0.007901398959425432,
+    "merged_min": -0.010142508105134174
+  },
+  "stable_pose": true,
+  "pose_vs_parent": {
+    "map": "ABC",
+    "target_core_rmsd_A": 0.3430612425054086,
+    "trimmed_target_rmsd_A": 0.051110973039515485,
+    "binder_pose_rmsd_A": 0.35410223354687276,
+    "contact_jaccard": 0.9661016949152542,
+    "all_maps": [
+      {
+        "map": "ABC",
+        "target_core_rmsd_A": 0.3430612425054086,
+        "trimmed_target_rmsd_A": 0.051110973039515485,
+        "binder_pose_rmsd_A": 0.35410223354687276,
+        "contact_jaccard": 0.9661016949152542
+      },
+      {
+        "map": "ACB",
+        "target_core_rmsd_A": 22.73182978517406,
+        "trimmed_target_rmsd_A": 15.944040470082495,
+        "binder_pose_rmsd_A": 4.022114276635022,
+        "contact_jaccard": 0.017543859649122806
+      },
+      {
+        "map": "BAC",
+        "target_core_rmsd_A": 22.728575867876703,
+        "trimmed_target_rmsd_A": 15.874456736040374,
+        "binder_pose_rmsd_A": 6.863031082832032,
+        "contact_jaccard": 0.9016393442622951
+      },
+      {
+        "map": "BCA",
+        "target_core_rmsd_A": 0.4507121045558197,
+        "trimmed_target_rmsd_A": 0.12145869271244576,
+        "binder_pose_rmsd_A": 64.47912352827726,
+        "contact_jaccard": 0.0
+      },
+      {
+        "map": "CAB",
+        "target_core_rmsd_A": 0.4346366341629552,
+        "trimmed_target_rmsd_A": 0.12459108754329527,
+        "binder_pose_rmsd_A": 64.67060660518611,
+        "contact_jaccard": 0.0
+      },
+      {
+        "map": "CBA",
+        "target_core_rmsd_A": 22.714133522486023,
+        "trimmed_target_rmsd_A": 14.42481097516171,
+        "binder_pose_rmsd_A": 74.50510039796963,
+        "contact_jaccard": 0.0
+      }
+    ],
+    "pose_pass": true
+  },
+  "pose_vs_template": {
+    "map": "CBA",
+    "target_core_rmsd_A": 1.0540921741335973,
+    "trimmed_target_rmsd_A": 0.3348886117091916,
+    "binder_pose_rmsd_A": 1.314897068971505,
+    "contact_jaccard": 0.873015873015873,
+    "all_maps": [
+      {
+        "map": "ABC",
+        "target_core_rmsd_A": 22.655196103617467,
+        "trimmed_target_rmsd_A": 14.439228632271714,
+        "binder_pose_rmsd_A": 74.2959972076918,
+        "contact_jaccard": 0.0
+      },
+      {
+        "map": "ACB",
+        "target_core_rmsd_A": 1.0686526574438586,
+        "trimmed_target_rmsd_A": 0.34923470056635925,
+        "binder_pose_rmsd_A": 65.00249735303076,
+        "contact_jaccard": 0.0
+      },
+      {
+        "map": "BAC",
+        "target_core_rmsd_A": 1.0676589278634345,
+        "trimmed_target_rmsd_A": 0.3360356126050463,
+        "binder_pose_rmsd_A": 63.77774551648692,
+        "contact_jaccard": 0.0
+      },
+      {
+        "map": "BCA",
+        "target_core_rmsd_A": 22.67615323414312,
+        "trimmed_target_rmsd_A": 14.7703625167394,
+        "binder_pose_rmsd_A": 27.982119507925074,
+        "contact_jaccard": 0.8153846153846154
+      },
+      {
+        "map": "CAB",
+        "target_core_rmsd_A": 22.67680652566597,
+        "trimmed_target_rmsd_A": 14.81352804948952,
+        "binder_pose_rmsd_A": 25.121801296376958,
+        "contact_jaccard": 0.017241379310344827
+      },
+      {
+        "map": "CBA",
+        "target_core_rmsd_A": 1.0540921741335973,
+        "trimmed_target_rmsd_A": 0.3348886117091916,
+        "binder_pose_rmsd_A": 1.314897068971505,
+        "contact_jaccard": 0.873015873015873
+      }
+    ],
+    "pose_pass": true
+  },
+  "pose_vs_screen": null,
+  "hydrophobic_SASA_delta_pp": -0.6318883646065565,
+  "largest_patch_delta_A2": -24.429652792844877,
+  "aggregation_conflicts": [],
+  "lanes_after_checks": [
+    "property"
+  ],
+  "N133": {
+    "per_chain": {
+      "A": {
+        "tested": 100,
+        "compatible": 4,
+        "compatibility_fraction": 0.04,
+        "closest_compatible_A": 22.281577316388322
+      },
+      "B": {
+        "tested": 100,
+        "compatible": 6,
+        "compatibility_fraction": 0.06,
+        "closest_compatible_A": 37.80722133155594
+      },
+      "C": {
+        "tested": 520,
+        "compatible": 45,
+        "compatibility_fraction": 0.08653846153846154,
+        "closest_compatible_A": 2.6694621874051823
+      }
+    },
+    "passed": true,
+    "representative_hard_overlap": false,
+    "jointly_reported_min_A": {
+      "AB": 35.239481819736696,
+      "AC": 33.1363246632886,
+      "BC": 32.98600236915446
+    },
+    "conformer_source_sha256": {
+      "graft.py": "d9db6af786179595ff9520f750673c139d936963c8e8b12d72dd56618fa1d9a7",
+      "4BYH.pdb": "95f7b84ca227e16bb4546534fad34f58f746612b66b15676e3b7defca9f863c4",
+      "3SGK.pdb": "a9cdca5efd7bf86530e2f639be3aec553864fa10a8671bf43af4e6e9ff5825b2",
+      "5FJI.pdb": "b74810e2cfc6c92c873198e65416fb1b505d24dd022c53006f9524c3d66a1487",
+      "6ZR4.pdb": "fbc517581e459409e6204e19f9518165d5f6c07205a15b2aa230fd8d69b52d52"
+    },
+    "status": "geometric_compatibility_only_glycoform_and_occupancy_unverified"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "track": "TL1A",
+  "draft": "20261125_v07",
+  "draft_rows": 4,
+  "retained_draft_sha256": "99cdfaec8adffb9acaaac19f6c3caace064e6819122e74863c47cf910006d1bc",
+  "input_sha256": "e6f5429565e4d58ff3d51b8c465d9527705556a4edffffffe9d25a5eab514093",
+  "pinned_reference_manifest_sha256": "8bcd3a00105bca82720a96b2298e24f494598f022ce4ef9a08e7e65abaad5359",
+  "reference_sha256": {
+    "evaluations/TL1A/developability-novelty-v11-20261118/novelty/pdb-proteins.fasta": "503283fbf8e554dd9003fab3c772232a8c8bb818d97849c4ee6dbd79030b45a4",
+    "evaluations/TL1A/developability-novelty-v11-20261118/novelty/swissprot.fasta": "a9134aede671854f8377f109840ed075dd017d597df0f5ddbe3d259b787afbdf",
+    "evaluations/TL1A/developability-novelty-v11-20261118/novelty/patent-supplement.fasta": "7a15a4edf6091358e8684726fe4413e70f15c0ce1fe96c76fa8b00a38e4184e2"
+  },
+  "broad_counts": {
+    "pdb-proteins": {
+      "records": 1120028,
+      "exact_scanned": 116654,
+      "excluded_short_fragment": 25581
+    },
+    "swissprot": {
+      "records": 576073,
+      "exact_scanned": 41610,
+      "excluded_short_fragment": 2771
+    }
+  },
+  "target_counts": {
+    "TL1A_patents_mixed_extractions": {
+      "compared": 592,
+      "confirmed_positive": 0
+    }
+  },
+  "rules_url": "https://aiprotein.sjtu.edu.cn/rules",
+  "caveats": [
+    "A 100% identical retained/reference fragment covering >90% of the earlier sequence is conservatively flagged.",
+    "Targeted >70% identity at >=80% candidate or reference coverage is reported, including both coverages.",
+    "PDB and Swiss-Prot checks screen for exact duplicate fragments using snapshots. Broad short fragments <16 aa are excluded.",
+    "Selected TL1A references do not establish a comprehensive verified same-target minibinder-positive library.",
+    "Experimental binding evidence and official novelty are separate. Official alignment and frozen database unverified."
+  ],
+  "candidates": [
+    {
+      "candidate": "local_retained_control",
+      "length": 80,
+      "sequence_sha256": "ef13d386a79d8f56fba4c414a1a200bbb55be033dbd14103ce1b6d3e90ce4885",
+      "decision": "conflict_review",
+      "name_already_in_draft": false,
+      "draft_or_batch_exact": [
+        {
+          "reference": "alt80_design_3_0",
+          "source": "retained_draft",
+          "exact_contiguous_aa": 80,
+          "query_coverage": 1.0,
+          "reference_coverage": 1.0
+        }
+      ],
+      "broad_exact": [],
+      "targeted_exact": [],
+      "known_70_80": [],
+      "other_70_80_review": [],
+      "strongest_covered_targeted": {
+        "other_targeted": {
+          "matches": 18,
+          "alignment_columns": 82,
+          "identity": 0.21951219512195122,
+          "query_coverage": 1.0,
+          "reference_coverage": 0.7102803738317757,
+          "query_start": 1,
+          "query_end": 80,
+          "reference_start": 14,
+          "reference_end": 89,
+          "reference": "US20260062492A1_table37_col1_row2_labelNone",
+          "source": "TL1A_patents_mixed_extractions",
+          "alignment_mode": "global",
+          "known_same_target": false
+        }
+      }
+    }
+  ],
+  "official_novelty": "unverified",
+  "uploaded": false,
+  "submitted": false
+}

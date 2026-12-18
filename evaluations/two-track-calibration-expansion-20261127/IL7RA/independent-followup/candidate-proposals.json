@@ -1,0 +1,18 @@
+[
+  {
+    "candidate_id": "il7ra_cal_f847_ligand_mpnn_1",
+    "target_id": "IL7RA",
+    "sequence": "GEERREELAREAARAFAKAVAALGLPVDPEEVEEAVVEAIRNGQLDFVKEQVEKVVKAAEKKKNPEALEAAKRALALLEELQSE",
+    "sequence_sha256": "2f346a506e5ae8b5d84ff5fe2a3a2046da75f9ddc2b86d6cbc89c3611426fa1d",
+    "source": "evaluations/two-track-calibration-expansion-20261127/IL7RA/independent-followup/inverse/f847/ligand_mpnn/il7ra_cal_f847_ligand_mpnn_1.pdb",
+    "source_sha256": "888cead0a44c8d6c2cee2da26d4bdf73e81dafe125469574e39e6136ce73c3f8",
+    "parent_candidate_id": "il7_independent_surface_f847376e8d",
+    "family": "f847",
+    "inverse_arm": "LigandMPNN/SolubleMPNN identical draw",
+    "method": "same-backbone f847 single-site property probe",
+    "generation_config_path": "evaluations/two-track-calibration-expansion-20261127/IL7RA/independent-followup/inverse/f847/ligand_mpnn/command.json",
+    "generation_config_sha256": "831d1a2303f57a6f5a64cf57e2fa87bf47bb661656eeb780fcda371b42217045",
+    "status": "geometry_failed",
+    "reason": "two buried binder backbone residues versus four minimum and own-draft 83/84 contiguous match"
+  }
+]

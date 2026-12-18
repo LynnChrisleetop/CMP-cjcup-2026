@@ -1,0 +1,22 @@
+{
+  "id": "il7ra_cal_lead_ligand_mpnn_1",
+  "seed": 122,
+  "samples": 1,
+  "loops": 10,
+  "sampling_steps": 100,
+  "executed_sampling_steps": 68,
+  "protocol": "paper_schedule",
+  "msa_sha256": "c4630ca68e05214c08207c09e0913d788d6e05f8a0a7a52c9d615281c004ecba",
+  "target_msa_rows": 535,
+  "binder_msa": "query only",
+  "templates": false,
+  "ipSAE": {
+    "10": 0.720798,
+    "15": 0.720798
+  },
+  "global_ipTM": 0.912816047668457,
+  "global_pTM": 0.8715155124664307,
+  "precision": "native trunk, BF16 ESMC",
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "peak_gpu_gib": 14.309669017791748
+}

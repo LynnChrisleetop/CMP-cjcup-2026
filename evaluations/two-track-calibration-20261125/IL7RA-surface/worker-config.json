@@ -1,0 +1,18 @@
+{
+  "profile": "paper_schedule",
+  "initial_seed": 61,
+  "holdout_seeds": [62, 63],
+  "max_nominations": 2,
+  "maximum_score_drop_vs_parent": 0.020,
+  "minimum_gain_vs_lead": 0.020,
+  "maximum_target_core_rmsd_A": 3.0,
+  "maximum_binder_rmsd_A": 3.0,
+  "minimum_contact_jaccard": 0.60,
+  "minimum_monomer_plddt": 70.0,
+  "maximum_monomer_ca_rmsd_A": 4.0,
+  "pruning": "Stop a candidate after a failed confirmation; two passes are required. Run further confirmation only for independently advancing candidates.",
+  "nomination": "Choose the passing variant with the fewest edits first, then one with the strongest worst-template predicted patch and hydrophobic improvement.",
+  "property_gate": "No greater than 0.020 loss versus independent parent, reduced hydrophobic fraction, and non-increasing largest patch. Pose, N182 geometry, and no hard clashes required.",
+  "score_gate": "At least 0.020 gain versus 7_1. Pose, N182 geometry, and no hard clashes required. Properties remain explicit when considering a promotion.",
+  "official_match": "unverified"
+}

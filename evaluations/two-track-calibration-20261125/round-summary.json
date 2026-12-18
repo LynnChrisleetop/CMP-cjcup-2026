@@ -1,0 +1,1144 @@
+{
+  "completed": true,
+  "device": "already authorized OpenFold3 A100-SXM4-80GB",
+  "seed59_bridge": [
+    {
+      "target": "TL1A",
+      "seed": 59,
+      "versions": {
+        "history": {
+          "models": {
+            "tl_prospective_fixed_2": {
+              "A_to_D": 0.5272793230506474,
+              "D_to_A": 0.6387881831525377,
+              "AD_min": 0.5272793230506474,
+              "B_to_D": 0.35830083241139493,
+              "D_to_B": 0.4195745639601171,
+              "BD_min": 0.35830083241139493,
+              "C_to_D": 0.42056359638213686,
+              "D_to_C": 0.5261882179079626,
+              "CD_min": 0.42056359638213686,
+              "best_pair_min": 0.5272793230506474,
+              "worst_pair_min": 0.35830083241139493,
+              "merged_min": 0.5272793230506474,
+              "hydrophobic_SASA_pct": 21.53429097959705,
+              "clashes": 0,
+              "msa_sha256": "5430628b200b8395cfc37cd31f90aa6c0890f4dc4a6fc2f8881f5e8ad9450ab0",
+              "source": "two-track-symmetry-review-20261125/TL1A/refold/seed59/tl_prospective_fixed_2"
+            },
+            "tl1a_surface_followup_1": {
+              "A_to_D": 0.5159047373402126,
+              "D_to_A": 0.6320219611549129,
+              "AD_min": 0.5159047373402126,
+              "B_to_D": 0.3559941653677369,
+              "D_to_B": 0.4132406824754152,
+              "BD_min": 0.3559941653677369,
+              "C_to_D": 0.42065598603742715,
+              "D_to_C": 0.5312026766160974,
+              "CD_min": 0.42065598603742715,
+              "best_pair_min": 0.5159047373402126,
+              "worst_pair_min": 0.3559941653677369,
+              "merged_min": 0.5159047373402126,
+              "hydrophobic_SASA_pct": 16.76722895216136,
+              "clashes": 0,
+              "msa_sha256": "5430628b200b8395cfc37cd31f90aa6c0890f4dc4a6fc2f8881f5e8ad9450ab0",
+              "source": "two-track-symmetry-review-20261125/TL1A/refold/seed59/tl1a_surface_followup_1"
+            }
+          },
+          "backup_vs_primary": {
+            "best_pair_min": -0.011374585710434815,
+            "worst_pair_min": -0.002306667043658006,
+            "merged_min": -0.011374585710434815
+          },
+          "backup_pose_vs_primary": {
+            "map": "ABC",
+            "target_core_rmsd_A": 0.3927569881611692,
+            "trimmed_target_rmsd_A": 0.045694786850421006,
+            "binder_pose_rmsd_A": 0.8971910053344248,
+            "contact_jaccard": 0.95,
+            "all_maps": [
+              {
+                "map": "ABC",
+                "target_core_rmsd_A": 0.3927569881611692,
+                "trimmed_target_rmsd_A": 0.045694786850421006,
+                "binder_pose_rmsd_A": 0.8971910053344248,
+                "contact_jaccard": 0.95
+              },
+              {
+                "map": "ACB",
+                "target_core_rmsd_A": 22.658743192566945,
+                "trimmed_target_rmsd_A": 15.970398353174387,
+                "binder_pose_rmsd_A": 3.432982093126125,
+                "contact_jaccard": 0.8870967741935484
+              },
+              {
+                "map": "BAC",
+                "target_core_rmsd_A": 22.66659899794083,
+                "trimmed_target_rmsd_A": 15.986518582032954,
+                "binder_pose_rmsd_A": 1.0858772382180668,
+                "contact_jaccard": 0.017391304347826087
+              },
+              {
+                "map": "BCA",
+                "target_core_rmsd_A": 0.47582022127342727,
+                "trimmed_target_rmsd_A": 0.14287933704798408,
+                "binder_pose_rmsd_A": 64.66396398951743,
+                "contact_jaccard": 0.0
+              },
+              {
+                "map": "CAB",
+                "target_core_rmsd_A": 0.4711397173534728,
+                "trimmed_target_rmsd_A": 0.1371513080340205,
+                "binder_pose_rmsd_A": 63.951200904107694,
+                "contact_jaccard": 0.0
+              },
+              {
+                "map": "CBA",
+                "target_core_rmsd_A": 22.613339308378595,
+                "trimmed_target_rmsd_A": 14.379569252179442,
+                "binder_pose_rmsd_A": 74.18904061242159,
+                "contact_jaccard": 0.0
+              }
+            ],
+            "pose_pass": true
+          }
+        },
+        "paper_schedule": {
+          "models": {
+            "tl_prospective_fixed_2": {
+              "A_to_D": 0.2717141004631783,
+              "D_to_A": 0.3664301617683147,
+              "AD_min": 0.2717141004631783,
+              "B_to_D": 0.33441745304680276,
+              "D_to_B": 0.4946694405144187,
+              "BD_min": 0.33441745304680276,
+              "C_to_D": 0.23958928752266326,
+              "D_to_C": 0.282860994822893,
+              "CD_min": 0.23958928752266326,
+              "best_pair_min": 0.33441745304680276,
+              "worst_pair_min": 0.23958928752266326,
+              "merged_min": 0.33441745304680276,
+              "hydrophobic_SASA_pct": 21.07822011264668,
+              "clashes": 0,
+              "msa_sha256": "5430628b200b8395cfc37cd31f90aa6c0890f4dc4a6fc2f8881f5e8ad9450ab0",
+              "source": "two-track-calibration-20261125/bridge/TL1A/seed59/tl_prospective_fixed_2"
+            },
+            "tl1a_surface_followup_1": {
+              "A_to_D": 0.3217533533549592,
+              "D_to_A": 0.41851479833454563,
+              "AD_min": 0.3217533533549592,
+              "B_to_D": 0.38077313735749935,
+              "D_to_B": 0.5468395536634029,
+              "BD_min": 0.38077313735749935,
+              "C_to_D": 0.27578003919123506,
+              "D_to_C": 0.3185441563040587,
+              "CD_min": 0.27578003919123506,
+              "best_pair_min": 0.38077313735749935,
+              "worst_pair_min": 0.27578003919123506,
+              "merged_min": 0.38077313735749935,
+              "hydrophobic_SASA_pct": 16.49732456344504,
+              "clashes": 0,
+              "msa_sha256": "5430628b200b8395cfc37cd31f90aa6c0890f4dc4a6fc2f8881f5e8ad9450ab0",
+              "source": "two-track-calibration-20261125/bridge/TL1A/seed59/tl1a_surface_followup_1"
+            }
+          },
+          "backup_vs_primary": {
+            "best_pair_min": 0.04635568431069659,
+            "worst_pair_min": 0.0361907516685718,
+            "merged_min": 0.04635568431069659
+          },
+          "backup_pose_vs_primary": {
+            "map": "ABC",
+            "target_core_rmsd_A": 0.2521702113245448,
+            "trimmed_target_rmsd_A": 0.04703771939527178,
+            "binder_pose_rmsd_A": 0.5947630568621796,
+            "contact_jaccard": 0.9272727272727272,
+            "all_maps": [
+              {
+                "map": "ABC",
+                "target_core_rmsd_A": 0.2521702113245448,
+                "trimmed_target_rmsd_A": 0.04703771939527178,
+                "binder_pose_rmsd_A": 0.5947630568621796,
+                "contact_jaccard": 0.9272727272727272
+              },
+              {
+                "map": "ACB",
+                "target_core_rmsd_A": 22.630505084296413,
+                "trimmed_target_rmsd_A": 15.993085501872974,
+                "binder_pose_rmsd_A": 4.519021078252974,
+                "contact_jaccard": 0.019230769230769232
+              },
+              {
+                "map": "BAC",
+                "target_core_rmsd_A": 22.587119839774424,
+                "trimmed_target_rmsd_A": 14.302047080389755,
+                "binder_pose_rmsd_A": 74.65165579534448,
+                "contact_jaccard": 0.0
+              },
+              {
+                "map": "BCA",
+                "target_core_rmsd_A": 0.473716534532758,
+                "trimmed_target_rmsd_A": 0.18850104291848416,
+                "binder_pose_rmsd_A": 64.77935135108328,
+                "contact_jaccard": 0.0
+              },
+              {
+                "map": "CAB",
+                "target_core_rmsd_A": 0.4709108037670788,
+                "trimmed_target_rmsd_A": 0.1880851746964053,
+                "binder_pose_rmsd_A": 64.68419681037217,
+                "contact_jaccard": 0.0
+              },
+              {
+                "map": "CBA",
+                "target_core_rmsd_A": 22.633218303308638,
+                "trimmed_target_rmsd_A": 15.91830204505707,
+                "binder_pose_rmsd_A": 4.584256264397515,
+                "contact_jaccard": 0.8596491228070176
+              }
+            ],
+            "pose_pass": true
+          }
+        }
+      },
+      "motion_between_protocols": {
+        "tl_prospective_fixed_2": {
+          "map": "CAB",
+          "target_core_rmsd_A": 0.9743584024199831,
+          "trimmed_target_rmsd_A": 0.26534347836452943,
+          "binder_pose_rmsd_A": 2.0335083456644556,
+          "contact_jaccard": 0.7741935483870968,
+          "all_maps": [
+            {
+              "map": "ABC",
+              "target_core_rmsd_A": 0.9916515536292653,
+              "trimmed_target_rmsd_A": 0.28661072749116107,
+              "binder_pose_rmsd_A": 65.09139393715166,
+              "contact_jaccard": 0.0
+            },
+            {
+              "map": "ACB",
+              "target_core_rmsd_A": 22.58297108802343,
+              "trimmed_target_rmsd_A": 14.328055165703832,
+              "binder_pose_rmsd_A": 74.25538405240658,
+              "contact_jaccard": 0.0
+            },
+            {
+              "map": "BAC",
+              "target_core_rmsd_A": 22.62847585609414,
+              "trimmed_target_rmsd_A": 15.933567881707269,
+              "binder_pose_rmsd_A": 6.757392893264709,
+              "contact_jaccard": 0.71875
+            },
+            {
+              "map": "BCA",
+              "target_core_rmsd_A": 0.9791300888694164,
+              "trimmed_target_rmsd_A": 0.26816381445369303,
+              "binder_pose_rmsd_A": 63.6784244336662,
+              "contact_jaccard": 0.0
+            },
+            {
+              "map": "CAB",
+              "target_core_rmsd_A": 0.9743584024199831,
+              "trimmed_target_rmsd_A": 0.26534347836452943,
+              "binder_pose_rmsd_A": 2.0335083456644556,
+              "contact_jaccard": 0.7741935483870968
+            },
+            {
+              "map": "CBA",
+              "target_core_rmsd_A": 22.631146629530488,
+              "trimmed_target_rmsd_A": 16.015429133178287,
+              "binder_pose_rmsd_A": 2.180175459621389,
+              "contact_jaccard": 0.018518518518518517
+            }
+          ],
+          "pose_pass": true
+        },
+        "tl1a_surface_followup_1": {
+          "map": "CAB",
+          "target_core_rmsd_A": 0.9441399699956534,
+          "trimmed_target_rmsd_A": 0.2356821469571016,
+          "binder_pose_rmsd_A": 1.350345630538522,
+          "contact_jaccard": 0.8833333333333333,
+          "all_maps": [
+            {
+              "map": "ABC",
+              "target_core_rmsd_A": 0.9609561834777824,
+              "trimmed_target_rmsd_A": 0.2596219358437491,
+              "binder_pose_rmsd_A": 65.04755722493455,
+              "contact_jaccard": 0.0
+            },
+            {
+              "map": "ACB",
+              "target_core_rmsd_A": 22.63362361235481,
+              "trimmed_target_rmsd_A": 14.380801050567817,
+              "binder_pose_rmsd_A": 74.58271822442093,
+              "contact_jaccard": 0.0
+            },
+            {
+              "map": "BAC",
+              "target_core_rmsd_A": 22.672922538093786,
+              "trimmed_target_rmsd_A": 15.91226534783313,
+              "binder_pose_rmsd_A": 6.761157835369431,
+              "contact_jaccard": 0.8225806451612904
+            },
+            {
+              "map": "BCA",
+              "target_core_rmsd_A": 0.9477297841036529,
+              "trimmed_target_rmsd_A": 0.24589446909636845,
+              "binder_pose_rmsd_A": 64.24308531151841,
+              "contact_jaccard": 0.0
+            },
+            {
+              "map": "CAB",
+              "target_core_rmsd_A": 0.9441399699956534,
+              "trimmed_target_rmsd_A": 0.2356821469571016,
+              "binder_pose_rmsd_A": 1.350345630538522,
+              "contact_jaccard": 0.8833333333333333
+            },
+            {
+              "map": "CBA",
+              "target_core_rmsd_A": 22.67939438991476,
+              "trimmed_target_rmsd_A": 15.89947048227055,
+              "binder_pose_rmsd_A": 7.670848966113689,
+              "contact_jaccard": 0.018018018018018018
+            }
+          ],
+          "pose_pass": true
+        }
+      },
+      "requires_second_seed": true,
+      "reasons": [
+        "best_pair_min: paired decision crossed a 0.020 boundary",
+        "worst_pair_min: paired decision crossed a 0.020 boundary",
+        "merged_min: paired decision crossed a 0.020 boundary"
+      ]
+    },
+    {
+      "target": "IL7RA",
+      "seed": 59,
+      "versions": {
+        "history": {
+          "models": {
+            "il7_long_design_7_1": {
+              "A_to_D": 0.7509787143927049,
+              "D_to_A": 0.724868751649835,
+              "AD_min": 0.724868751649835,
+              "best_pair_min": 0.724868751649835,
+              "worst_pair_min": 0.724868751649835,
+              "merged_min": 0.724868751649835,
+              "hydrophobic_SASA_pct": 21.530518076609535,
+              "clashes": 0,
+              "msa_sha256": "c4630ca68e05214c08207c09e0913d788d6e05f8a0a7a52c9d615281c004ecba",
+              "source": "two-track-symmetry-review-20261125/IL7RA/refold/seed59/il7_long_design_7_1"
+            },
+            "il7ra_surface_followup_1": {
+              "A_to_D": 0.7601218579241474,
+              "D_to_A": 0.7280505891847207,
+              "AD_min": 0.7280505891847207,
+              "best_pair_min": 0.7280505891847207,
+              "worst_pair_min": 0.7280505891847207,
+              "merged_min": 0.7280505891847207,
+              "hydrophobic_SASA_pct": 20.007826352214252,
+              "clashes": 0,
+              "msa_sha256": "c4630ca68e05214c08207c09e0913d788d6e05f8a0a7a52c9d615281c004ecba",
+              "source": "two-track-symmetry-review-20261125/IL7RA/refold/seed59/il7ra_surface_followup_1"
+            }
+          },
+          "backup_vs_primary": {
+            "best_pair_min": 0.0031818375348856565,
+            "worst_pair_min": 0.0031818375348856565,
+            "merged_min": 0.0031818375348856565
+          },
+          "backup_pose_vs_primary": {
+            "map": "A",
+            "target_core_rmsd_A": 0.07455305098146682,
+            "trimmed_target_rmsd_A": 0.04540652581143464,
+            "binder_pose_rmsd_A": 0.26886746947985024,
+            "contact_jaccard": 0.9814814814814815,
+            "all_maps": [
+              {
+                "map": "A",
+                "target_core_rmsd_A": 0.07455305098146682,
+                "trimmed_target_rmsd_A": 0.04540652581143464,
+                "binder_pose_rmsd_A": 0.26886746947985024,
+                "contact_jaccard": 0.9814814814814815
+              }
+            ],
+            "pose_pass": true
+          }
+        },
+        "paper_schedule": {
+          "models": {
+            "il7_long_design_7_1": {
+              "A_to_D": 0.7626454356635353,
+              "D_to_A": 0.7303937096117542,
+              "AD_min": 0.7303937096117542,
+              "best_pair_min": 0.7303937096117542,
+              "worst_pair_min": 0.7303937096117542,
+              "merged_min": 0.7303937096117542,
+              "hydrophobic_SASA_pct": 21.42729673525946,
+              "clashes": 0,
+              "msa_sha256": "c4630ca68e05214c08207c09e0913d788d6e05f8a0a7a52c9d615281c004ecba",
+              "source": "two-track-calibration-20261125/bridge/IL7RA/seed59/il7_long_design_7_1"
+            },
+            "il7ra_surface_followup_1": {
+              "A_to_D": 0.7737787789009087,
+              "D_to_A": 0.7371923883565518,
+              "AD_min": 0.7371923883565518,
+              "best_pair_min": 0.7371923883565518,
+              "worst_pair_min": 0.7371923883565518,
+              "merged_min": 0.7371923883565518,
+              "hydrophobic_SASA_pct": 19.6699289884727,
+              "clashes": 0,
+              "msa_sha256": "c4630ca68e05214c08207c09e0913d788d6e05f8a0a7a52c9d615281c004ecba",
+              "source": "two-track-calibration-20261125/bridge/IL7RA/seed59/il7ra_surface_followup_1"
+            }
+          },
+          "backup_vs_primary": {
+            "best_pair_min": 0.006798678744797559,
+            "worst_pair_min": 0.006798678744797559,
+            "merged_min": 0.006798678744797559
+          },
+          "backup_pose_vs_primary": {
+            "map": "A",
+            "target_core_rmsd_A": 0.03825565160331484,
+            "trimmed_target_rmsd_A": 0.025513797165226386,
+            "binder_pose_rmsd_A": 0.31005934808530905,
+            "contact_jaccard": 0.9811320754716981,
+            "all_maps": [
+              {
+                "map": "A",
+                "target_core_rmsd_A": 0.03825565160331484,
+                "trimmed_target_rmsd_A": 0.025513797165226386,
+                "binder_pose_rmsd_A": 0.31005934808530905,
+                "contact_jaccard": 0.9811320754716981
+              }
+            ],
+            "pose_pass": true
+          }
+        }
+      },
+      "motion_between_protocols": {
+        "il7_long_design_7_1": {
+          "map": "A",
+          "target_core_rmsd_A": 0.2168813291459626,
+          "trimmed_target_rmsd_A": 0.1348671540676297,
+          "binder_pose_rmsd_A": 0.47090930442979534,
+          "contact_jaccard": 0.8928571428571429,
+          "all_maps": [
+            {
+              "map": "A",
+              "target_core_rmsd_A": 0.2168813291459626,
+              "trimmed_target_rmsd_A": 0.1348671540676297,
+              "binder_pose_rmsd_A": 0.47090930442979534,
+              "contact_jaccard": 0.8928571428571429
+            }
+          ],
+          "pose_pass": true
+        },
+        "il7ra_surface_followup_1": {
+          "map": "A",
+          "target_core_rmsd_A": 0.1987585494068248,
+          "trimmed_target_rmsd_A": 0.1254624872194574,
+          "binder_pose_rmsd_A": 0.5412740330665883,
+          "contact_jaccard": 0.9272727272727272,
+          "all_maps": [
+            {
+              "map": "A",
+              "target_core_rmsd_A": 0.1987585494068248,
+              "trimmed_target_rmsd_A": 0.1254624872194574,
+              "binder_pose_rmsd_A": 0.5412740330665883,
+              "contact_jaccard": 0.9272727272727272
+            }
+          ],
+          "pose_pass": true
+        }
+      },
+      "requires_second_seed": false,
+      "reasons": []
+    }
+  ],
+  "seed56_tl1a_bridge": [
+    {
+      "target": "TL1A",
+      "seed": 56,
+      "versions": {
+        "history": {
+          "models": {
+            "tl_prospective_fixed_2": {
+              "A_to_D": 0.4257235804001716,
+              "D_to_A": 0.4379385308616652,
+              "AD_min": 0.4257235804001716,
+              "B_to_D": 0.48824085360456293,
+              "D_to_B": 0.5763497199277033,
+              "BD_min": 0.48824085360456293,
+              "C_to_D": 0.5717962212766886,
+              "D_to_C": 0.6576489791723075,
+              "CD_min": 0.5717962212766886,
+              "best_pair_min": 0.5717962212766886,
+              "worst_pair_min": 0.4257235804001716,
+              "merged_min": 0.5717962212766886,
+              "hydrophobic_SASA_pct": 19.94901749776112,
+              "clashes": 0,
+              "msa_sha256": "5430628b200b8395cfc37cd31f90aa6c0890f4dc4a6fc2f8881f5e8ad9450ab0",
+              "source": "two-track-surface-followup-20261125/TL1A/refold/seed56/tl_prospective_fixed_2"
+            },
+            "tl1a_surface_followup_1": {
+              "A_to_D": 0.5936738663725151,
+              "D_to_A": 0.6656435373251431,
+              "AD_min": 0.5936738663725151,
+              "B_to_D": 0.41680129660658655,
+              "D_to_B": 0.45584039657768977,
+              "BD_min": 0.41680129660658655,
+              "C_to_D": 0.4972344324448198,
+              "D_to_C": 0.5764528076861145,
+              "CD_min": 0.4972344324448198,
+              "best_pair_min": 0.5936738663725151,
+              "worst_pair_min": 0.41680129660658655,
+              "merged_min": 0.5936738663725151,
+              "hydrophobic_SASA_pct": 17.018643806758686,
+              "clashes": 0,
+              "msa_sha256": "5430628b200b8395cfc37cd31f90aa6c0890f4dc4a6fc2f8881f5e8ad9450ab0",
+              "source": "two-track-surface-followup-20261125/TL1A/refold/seed56/tl1a_surface_followup_1"
+            }
+          },
+          "backup_vs_primary": {
+            "best_pair_min": 0.02187764509582646,
+            "worst_pair_min": -0.008922283793585062,
+            "merged_min": 0.02187764509582646
+          },
+          "backup_pose_vs_primary": {
+            "map": "CAB",
+            "target_core_rmsd_A": 0.4571958578653743,
+            "trimmed_target_rmsd_A": 0.16411813319574653,
+            "binder_pose_rmsd_A": 1.5410809307097062,
+            "contact_jaccard": 0.9322033898305084,
+            "all_maps": [
+              {
+                "map": "ABC",
+                "target_core_rmsd_A": 0.12377087993003373,
+                "trimmed_target_rmsd_A": 0.05277557510417297,
+                "binder_pose_rmsd_A": 64.54193530251789,
+                "contact_jaccard": 0.0
+              },
+              {
+                "map": "ACB",
+                "target_core_rmsd_A": 22.749068803453778,
+                "trimmed_target_rmsd_A": 15.602202194328422,
+                "binder_pose_rmsd_A": 57.22260706396165,
+                "contact_jaccard": 0.03636363636363636
+              },
+              {
+                "map": "BAC",
+                "target_core_rmsd_A": 22.699305719379524,
+                "trimmed_target_rmsd_A": 14.522800638045789,
+                "binder_pose_rmsd_A": 44.76178840639837,
+                "contact_jaccard": 0.0
+              },
+              {
+                "map": "BCA",
+                "target_core_rmsd_A": 0.4572856577176314,
+                "trimmed_target_rmsd_A": 0.13927515124404422,
+                "binder_pose_rmsd_A": 65.17487869633995,
+                "contact_jaccard": 0.0
+              },
+              {
+                "map": "CAB",
+                "target_core_rmsd_A": 0.4571958578653743,
+                "trimmed_target_rmsd_A": 0.16411813319574653,
+                "binder_pose_rmsd_A": 1.5410809307097062,
+                "contact_jaccard": 0.9322033898305084
+              },
+              {
+                "map": "CBA",
+                "target_core_rmsd_A": 22.73559703172425,
+                "trimmed_target_rmsd_A": 15.955433347445336,
+                "binder_pose_rmsd_A": 62.144386066434805,
+                "contact_jaccard": 0.8095238095238095
+              }
+            ],
+            "pose_pass": true
+          }
+        },
+        "paper_schedule": {
+          "models": {
+            "tl_prospective_fixed_2": {
+              "A_to_D": 0.33939838597369076,
+              "D_to_A": 0.43083362556519667,
+              "AD_min": 0.33939838597369076,
+              "B_to_D": 0.42236332491937284,
+              "D_to_B": 0.5571845653482925,
+              "BD_min": 0.42236332491937284,
+              "C_to_D": 0.2930979053701461,
+              "D_to_C": 0.33667992223965126,
+              "CD_min": 0.2930979053701461,
+              "best_pair_min": 0.42236332491937284,
+              "worst_pair_min": 0.2930979053701461,
+              "merged_min": 0.42236332491937284,
+              "hydrophobic_SASA_pct": 22.090730839413396,
+              "clashes": 0,
+              "msa_sha256": "5430628b200b8395cfc37cd31f90aa6c0890f4dc4a6fc2f8881f5e8ad9450ab0",
+              "source": "two-track-calibration-20261125/bridge/TL1A/seed56/tl_prospective_fixed_2"
+            },
+            "tl1a_surface_followup_1": {
+              "A_to_D": 0.32688659867961356,
+              "D_to_A": 0.418487718003919,
+              "AD_min": 0.32688659867961356,
+              "B_to_D": 0.3887199116092187,
+              "D_to_B": 0.5448931817792986,
+              "BD_min": 0.3887199116092187,
+              "C_to_D": 0.28369041767439473,
+              "D_to_C": 0.320766917695741,
+              "CD_min": 0.28369041767439473,
+              "best_pair_min": 0.3887199116092187,
+              "worst_pair_min": 0.28369041767439473,
+              "merged_min": 0.3887199116092187,
+              "hydrophobic_SASA_pct": 16.981213581840894,
+              "clashes": 0,
+              "msa_sha256": "5430628b200b8395cfc37cd31f90aa6c0890f4dc4a6fc2f8881f5e8ad9450ab0",
+              "source": "two-track-calibration-20261125/bridge/TL1A/seed56/tl1a_surface_followup_1"
+            }
+          },
+          "backup_vs_primary": {
+            "best_pair_min": -0.033643413310154135,
+            "worst_pair_min": -0.009407487695751338,
+            "merged_min": -0.033643413310154135
+          },
+          "backup_pose_vs_primary": {
+            "map": "ABC",
+            "target_core_rmsd_A": 1.1162111239099968,
+            "trimmed_target_rmsd_A": 0.06913382093828373,
+            "binder_pose_rmsd_A": 0.5384524956461462,
+            "contact_jaccard": 0.9107142857142857,
+            "all_maps": [
+              {
+                "map": "ABC",
+                "target_core_rmsd_A": 1.1162111239099968,
+                "trimmed_target_rmsd_A": 0.06913382093828373,
+                "binder_pose_rmsd_A": 0.5384524956461462,
+                "contact_jaccard": 0.9107142857142857
+              },
+              {
+                "map": "ACB",
+                "target_core_rmsd_A": 23.03604551712065,
+                "trimmed_target_rmsd_A": 14.733244514878747,
+                "binder_pose_rmsd_A": 74.82137550854164,
+                "contact_jaccard": 0.028846153846153848
+              },
+              {
+                "map": "BAC",
+                "target_core_rmsd_A": 23.03517366429981,
+                "trimmed_target_rmsd_A": 14.705900727242058,
+                "binder_pose_rmsd_A": 74.64403491373712,
+                "contact_jaccard": 0.0
+              },
+              {
+                "map": "BCA",
+                "target_core_rmsd_A": 1.4012329825013583,
+                "trimmed_target_rmsd_A": 0.1935086874412491,
+                "binder_pose_rmsd_A": 64.8161640012774,
+                "contact_jaccard": 0.0
+              },
+              {
+                "map": "CAB",
+                "target_core_rmsd_A": 1.3907090868936927,
+                "trimmed_target_rmsd_A": 0.20682380242188042,
+                "binder_pose_rmsd_A": 64.77486149449517,
+                "contact_jaccard": 0.0
+              },
+              {
+                "map": "CBA",
+                "target_core_rmsd_A": 22.94744447408348,
+                "trimmed_target_rmsd_A": 16.53540471070674,
+                "binder_pose_rmsd_A": 2.451936533205484,
+                "contact_jaccard": 0.8135593220338984
+              }
+            ],
+            "pose_pass": true
+          }
+        }
+      },
+      "motion_between_protocols": {
+        "tl_prospective_fixed_2": {
+          "map": "BCA",
+          "target_core_rmsd_A": 2.6586360410362175,
+          "trimmed_target_rmsd_A": 0.2981413557313177,
+          "binder_pose_rmsd_A": 1.8501403379636654,
+          "contact_jaccard": 0.8333333333333334,
+          "all_maps": [
+            {
+              "map": "ABC",
+              "target_core_rmsd_A": 2.6200943118277475,
+              "trimmed_target_rmsd_A": 0.2889091247656199,
+              "binder_pose_rmsd_A": 65.5204044523813,
+              "contact_jaccard": 0.0
+            },
+            {
+              "map": "ACB",
+              "target_core_rmsd_A": 22.991795957761035,
+              "trimmed_target_rmsd_A": 15.046361856897986,
+              "binder_pose_rmsd_A": 42.49496070708232,
+              "contact_jaccard": 0.7741935483870968
+            },
+            {
+              "map": "BAC",
+              "target_core_rmsd_A": 22.92252025621765,
+              "trimmed_target_rmsd_A": 15.963052769353203,
+              "binder_pose_rmsd_A": 55.85137691031675,
+              "contact_jaccard": 0.018518518518518517
+            },
+            {
+              "map": "BCA",
+              "target_core_rmsd_A": 2.6586360410362175,
+              "trimmed_target_rmsd_A": 0.2981413557313177,
+              "binder_pose_rmsd_A": 1.8501403379636654,
+              "contact_jaccard": 0.8333333333333334
+            },
+            {
+              "map": "CAB",
+              "target_core_rmsd_A": 2.6176521886038384,
+              "trimmed_target_rmsd_A": 0.2832121972749804,
+              "binder_pose_rmsd_A": 64.16429171076706,
+              "contact_jaccard": 0.0
+            },
+            {
+              "map": "CBA",
+              "target_core_rmsd_A": 22.901125524332972,
+              "trimmed_target_rmsd_A": 15.450314788289958,
+              "binder_pose_rmsd_A": 52.15936098428345,
+              "contact_jaccard": 0.0
+            }
+          ],
+          "pose_pass": true
+        },
+        "tl1a_surface_followup_1": {
+          "map": "CAB",
+          "target_core_rmsd_A": 1.9549909029369872,
+          "trimmed_target_rmsd_A": 0.2743004086554764,
+          "binder_pose_rmsd_A": 2.0294541543201836,
+          "contact_jaccard": 0.85,
+          "all_maps": [
+            {
+              "map": "ABC",
+              "target_core_rmsd_A": 1.9625931758431143,
+              "trimmed_target_rmsd_A": 0.2862439307992991,
+              "binder_pose_rmsd_A": 64.52376536173263,
+              "contact_jaccard": 0.0
+            },
+            {
+              "map": "ACB",
+              "target_core_rmsd_A": 22.90217062466505,
+              "trimmed_target_rmsd_A": 16.03998764254549,
+              "binder_pose_rmsd_A": 59.27787936465855,
+              "contact_jaccard": 0.0
+            },
+            {
+              "map": "BAC",
+              "target_core_rmsd_A": 22.820337546381204,
+              "trimmed_target_rmsd_A": 16.046123433428484,
+              "binder_pose_rmsd_A": 9.688313362770428,
+              "contact_jaccard": 0.7903225806451613
+            },
+            {
+              "map": "BCA",
+              "target_core_rmsd_A": 2.010337801162776,
+              "trimmed_target_rmsd_A": 0.2898904390303494,
+              "binder_pose_rmsd_A": 65.100816696417,
+              "contact_jaccard": 0.0
+            },
+            {
+              "map": "CAB",
+              "target_core_rmsd_A": 1.9549909029369872,
+              "trimmed_target_rmsd_A": 0.2743004086554764,
+              "binder_pose_rmsd_A": 2.0294541543201836,
+              "contact_jaccard": 0.85
+            },
+            {
+              "map": "CBA",
+              "target_core_rmsd_A": 22.81853972050766,
+              "trimmed_target_rmsd_A": 15.065495695854704,
+              "binder_pose_rmsd_A": 73.44023137201687,
+              "contact_jaccard": 0.01834862385321101
+            }
+          ],
+          "pose_pass": true
+        }
+      },
+      "requires_second_seed": true,
+      "reasons": [
+        "best_pair_min: paired decision crossed a 0.020 boundary",
+        "merged_min: paired decision crossed a 0.020 boundary"
+      ]
+    }
+  ],
+  "selected_profiles": {
+    "IL7RA": {
+      "profile": "paper_schedule",
+      "basis": "seed 59 passed reference comparisons"
+    },
+    "TL1A": {
+      "profile": "history",
+      "basis": "material protocol dependence on calibrated seeds; history preserves comparability",
+      "report_sensitivity_under": "paper_schedule",
+      "bridge_seed56_reasons": [
+        "best_pair_min: paired decision crossed a 0.020 boundary",
+        "merged_min: paired decision crossed a 0.020 boundary"
+      ]
+    },
+    "official_match": "unverified",
+    "screen": 61,
+    "holdout": [
+      62,
+      63
+    ]
+  },
+  "outcomes": [
+    {
+      "initial_route": "IL7RA-surface",
+      "stage": "complete",
+      "result": "paired_confirmation_supported",
+      "profile": "paper_schedule",
+      "model_official_equivalence": "unverified",
+      "generated_after_dedup": 14,
+      "monomer_count": 4,
+      "monomer_pass": 4,
+      "complex_nominations": [
+        "il7_independent_surface_6e668ff604",
+        "il7_independent_surface_f847376e8d"
+      ],
+      "planned_holdout_seeds": [
+        62,
+        63
+      ],
+      "run_seeds": [
+        61,
+        62,
+        63
+      ],
+      "independent_property_or_score_confirmation": {
+        "il7_independent_surface_f847376e8d": [
+          "property"
+        ]
+      },
+      "per_candidate": {
+        "il7_independent_surface_6e668ff604": {
+          "evaluated_seeds": [
+            61,
+            62
+          ],
+          "evaluated_holdouts": [
+            62
+          ],
+          "surviving_lanes": []
+        },
+        "il7_independent_surface_f847376e8d": {
+          "evaluated_seeds": [
+            61,
+            62,
+            63
+          ],
+          "evaluated_holdouts": [
+            62,
+            63
+          ],
+          "surviving_lanes": [
+            "property"
+          ]
+        }
+      },
+      "glycan_errors": {},
+      "draft_or_registry_changed": false,
+      "upload_or_submit": false
+    },
+    {
+      "initial_route": "TL1A-interface",
+      "stage": "complete",
+      "target": "TL1A",
+      "profile": "history",
+      "profile_decision": {
+        "profile": "history",
+        "basis": "material protocol dependence on calibrated seeds; history preserves comparability",
+        "report_sensitivity_under": "paper_schedule",
+        "bridge_seed56_reasons": [
+          "best_pair_min: paired decision crossed a 0.020 boundary",
+          "merged_min: paired decision crossed a 0.020 boundary"
+        ]
+      },
+      "generated": 4,
+      "monomer_pass": 4,
+      "nominations": [
+        "tl_fixed2_next_a53e",
+        "tl_fixed2_next_a53q"
+      ],
+      "run_seeds": [
+        61,
+        62
+      ],
+      "holdout_seeds": [
+        62,
+        63
+      ],
+      "both_holdouts_support": {},
+      "aggregation_sensitive_review": {},
+      "official_match": "unverified",
+      "registered": false,
+      "changed_draft": false,
+      "submitted": false
+    },
+    {
+      "initial_route": "independent/TL1A",
+      "counts": {
+        "generated_scaffolds": 4,
+        "inverse_folded": 8,
+        "unique": 8,
+        "geometry_pass": 4,
+        "monomer_pass": 4,
+        "novel_families_that_pass_fold": 2,
+        "new_complex_candidates": 2,
+        "complex_evaluations": 3,
+        "properties_review_required": []
+      },
+      "generation": {
+        "stage": "complete",
+        "generated_scaffolds": 4,
+        "inverse_folded": 8,
+        "generation_seconds": 228.0
+      },
+      "all_models": [
+        {
+          "candidate": "tl_prospective_fixed_2",
+          "seed": 61,
+          "best_pair_min": 0.513261903587283,
+          "worst_pair_min": 0.37584953104270846,
+          "merged_min": 0.513261903587283,
+          "source": "two-track-calibration-20261125/independent/TL1A/seed61/tl_prospective_fixed_2"
+        },
+        {
+          "candidate": "tl1a_c25_boltz_design_0_1",
+          "seed": 61,
+          "best_pair_min": 0.0,
+          "worst_pair_min": 0.0,
+          "merged_min": 0.0,
+          "source": "two-track-calibration-20261125/independent/TL1A/seed61/tl1a_c25_boltz_design_0_1"
+        },
+        {
+          "candidate": "tl1a_c25_boltz_design_3_1",
+          "seed": 61,
+          "best_pair_min": 0.0,
+          "worst_pair_min": 0.0,
+          "merged_min": 0.0,
+          "source": "two-track-calibration-20261125/independent/TL1A/seed61/tl1a_c25_boltz_design_3_1"
+        }
+      ],
+      "properties": []
+    },
+    {
+      "initial_route": "independent/IL7RA",
+      "counts": {
+        "generated_scaffolds": 4,
+        "inverse_folded": 8,
+        "unique": 8,
+        "geometry_pass": 6,
+        "monomer_pass": 6,
+        "novel_families_that_pass_fold": 3,
+        "new_complex_candidates": 2,
+        "complex_evaluations": 3,
+        "properties_review_required": []
+      },
+      "generation": {
+        "stage": "complete",
+        "generated_scaffolds": 4,
+        "inverse_folded": 8,
+        "generation_seconds": 139.61
+      },
+      "all_models": [
+        {
+          "candidate": "il7_long_design_7_1",
+          "seed": 61,
+          "best_pair_min": 0.7269389637978054,
+          "worst_pair_min": 0.7269389637978054,
+          "merged_min": 0.7269389637978054,
+          "source": "two-track-calibration-20261125/independent/IL7RA/seed61/il7_long_design_7_1"
+        },
+        {
+          "candidate": "il7ra_c25_boltz_design_2_1",
+          "seed": 61,
+          "best_pair_min": 0.37089000797827437,
+          "worst_pair_min": 0.37089000797827437,
+          "merged_min": 0.37089000797827437,
+          "source": "two-track-calibration-20261125/independent/IL7RA/seed61/il7ra_c25_boltz_design_2_1"
+        },
+        {
+          "candidate": "il7ra_c25_boltz_design_3_1",
+          "seed": 61,
+          "best_pair_min": 0.377953257699571,
+          "worst_pair_min": 0.377953257699571,
+          "merged_min": 0.377953257699571,
+          "source": "two-track-calibration-20261125/independent/IL7RA/seed61/il7ra_c25_boltz_design_3_1"
+        }
+      ],
+      "properties": []
+    },
+    {
+      "initial_route": "tl1a-two-subunit/TL1A",
+      "counts": {
+        "generated_scaffolds": 2,
+        "inverse_folded": 4,
+        "unique": 4,
+        "geometry_pass": 0,
+        "monomer_pass": 0,
+        "novel_families_that_pass_fold": 0,
+        "new_complex_candidates": 0,
+        "complex_evaluations": 0,
+        "properties_review_required": []
+      },
+      "generation": {
+        "stage": "complete",
+        "generated_scaffolds": 2,
+        "inverse_folded": 4,
+        "generation_seconds": 133.75
+      },
+      "all_models": [],
+      "properties": []
+    }
+  ],
+  "drafts": {
+    "TL1A": {
+      "path": "submissions/TL1A/20261125_v07",
+      "count": 4,
+      "preflight": {
+        "rows": 4,
+        "added": [],
+        "summary_chars": 6893,
+        "local_format_pass": true,
+        "official_novelty": "unverified",
+        "uploaded": false,
+        "submitted": false,
+        "server_validation": "not run",
+        "removed_to_internal_controls": [
+          "d20_v12_02",
+          "d20_v12_07"
+        ],
+        "removed_to_internal_reserve": [
+          "alt80_L78N"
+        ],
+        "previous_version": "20261125_v06",
+        "local_novelty": "no_conflict_for_retained_rows_in_available_local_refs",
+        "local_novelty_audit": "evaluations/two-track-calibration-20261125/novelty/novelty-summary.tsv",
+        "audit_sha256": "c3ce2988f724437f89c63d705363d950b21424c4a16db76dae489b461eeeb708"
+      }
+    },
+    "IL7RA": {
+      "path": "submissions/IL7RA/20261125_v08",
+      "count": 8,
+      "preflight": {
+        "rows": 8,
+        "added": [
+          "il7_independent_surface_f847376e8d"
+        ],
+        "summary_chars": 2735,
+        "local_format_pass": true,
+        "official_novelty": "unverified",
+        "uploaded": false,
+        "submitted": false,
+        "server_validation": "not run",
+        "removed_to_internal_controls": [],
+        "removed_to_internal_reserve": [],
+        "previous_version": "20261125_v07",
+        "local_novelty": "no_conflict_for_retained_rows_in_available_local_refs",
+        "local_novelty_audit": "evaluations/two-track-calibration-20261125/novelty/novelty-summary.tsv",
+        "audit_sha256": "c3ce2988f724437f89c63d705363d950b21424c4a16db76dae489b461eeeb708"
+      }
+    }
+  },
+  "uploaded": false,
+  "submitted": false,
+  "selector_features": {
+    "before": 23,
+    "merged_unique_features": 61,
+    "new_source_records": 38,
+    "feature_rows_by_target": {
+      "TL1A": 32,
+      "IL7RA": 29
+    },
+    "proxy_observations": 17,
+    "unique_labelled_candidates": 11,
+    "labelled_candidates_by_target": {
+      "TL1A": 5,
+      "IL7RA": 6
+    },
+    "arm_states": [
+      {
+        "track": "TL1A",
+        "route": "TL1A-interface",
+        "source_records": 4,
+        "status": "complete"
+      },
+      {
+        "track": "IL7RA",
+        "route": "IL7RA-surface",
+        "source_records": 14,
+        "status": "complete"
+      },
+      {
+        "track": "TL1A",
+        "route": "independent/TL1A",
+        "source_records": 8,
+        "status": "complete"
+      },
+      {
+        "track": "IL7RA",
+        "route": "independent/IL7RA",
+        "source_records": 8,
+        "status": "complete"
+      },
+      {
+        "track": "TL1A",
+        "route": "tl1a-two-subunit/TL1A",
+        "source_records": 4,
+        "status": "complete"
+      }
+    ],
+    "model_training": "deferred; selection-biased model proxy labels and insufficient independent group validation"
+  },
+  "efficiency": [
+    {
+      "route": "IL7RA-surface",
+      "measured_gpu_process_wall_s": 317.14,
+      "stable_pass": 1,
+      "stable_pass_per_GPU_process_hour": 11.35127465354964
+    },
+    {
+      "route": "TL1A-interface",
+      "measured_gpu_process_wall_s": 1208.08,
+      "stable_pass": 0,
+      "stable_pass_per_GPU_process_hour": 0.0
+    },
+    {
+      "route": "independent/TL1A",
+      "reserved_slot_wall_s_including_CPU": 1017.45,
+      "geometry_families_passing_fold": 2,
+      "stable_new_families": 0,
+      "stable_new_families_per_slot_hour": 0.0
+    },
+    {
+      "route": "independent/IL7RA",
+      "reserved_slot_wall_s_including_CPU": 253.32,
+      "geometry_families_passing_fold": 3,
+      "stable_new_families": 0,
+      "stable_new_families_per_slot_hour": 0.0
+    },
+    {
+      "route": "tl1a-two-subunit/TL1A",
+      "reserved_slot_wall_s_including_CPU": 137.98,
+      "geometry_families_passing_fold": 0,
+      "stable_new_families": 0,
+      "stable_new_families_per_slot_hour": 0.0
+    }
+  ],
+  "checksums": {
+    "independent_paths": 102,
+    "output": "independent-SHA256SUMS"
+  }
+}

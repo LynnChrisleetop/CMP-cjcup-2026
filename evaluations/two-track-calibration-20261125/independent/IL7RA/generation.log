@@ -1,0 +1,47 @@
+Predicting: |          | 0/? [00:00<?, ?it/s][Step 1/2] design - Predicting: |          | 0/? [00:00<?, ?it/s][Step 1/2] design - Predicting: |          | 0/? [00:00<?, ?it/s]Predicting DataLoader 0:   0%|          | 0/4 [00:00<?, ?it/s]   [Step 1/2] design - Predicting DataLoader 0: :   0%|          | 0/4 [00:00<?, ?it/s][Step 1/2] design - Predicting DataLoader 0: :  25%|██▌       | 1/4 [00:20<01:01,  0.05it/s]Switched step_scale to 2.0
+Switched noise_scale to 0.88
+[Step 1/2] design - Predicting DataLoader 0: :  50%|█████     | 2/4 [00:40<00:40,  0.05it/s][Step 1/2] design - Predicting DataLoader 0: :  75%|███████▌  | 3/4 [01:00<00:20,  0.05it/s]Switched step_scale to 1.8
+Switched noise_scale to 0.95
+[Step 1/2] design - Predicting DataLoader 0: : 100%|██████████| 4/4 [01:19<00:00,  0.05it/s]Number of failed examples: 0
+[Step 1/2] design - Predicting DataLoader 0: : 100%|██████████| 4/4 [01:19<00:00,  0.05it/s]
+Initializing FromGeneratedDataModule datasets for /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-20261125/independent/IL7RA/outputs/intermediate_designs
+[Info] Number of files to process (including already processed ones): 4
+Found 1 targets and 4 remaining designs that still need to be processed in this step.
+Predicting: |          | 0/? [00:00<?, ?it/s][Step 2/2] inverse_folding - Predicting: |          | 0/? [00:00<?, ?it/s][Step 2/2] inverse_folding - Predicting: |          | 0/? [00:00<?, ?it/s]Predicting DataLoader 0:   0%|          | 0/8 [00:00<?, ?it/s]            [Step 2/2] inverse_folding - Predicting DataLoader 0: :   0%|          | 0/8 [00:00<?, ?it/s][Step 2/2] inverse_folding - Predicting DataLoader 0: :  12%|█▎        | 1/8 [00:01<00:08,  0.78it/s][Step 2/2] inverse_folding - Predicting DataLoader 0: :  25%|██▌       | 2/8 [00:01<00:05,  1.09it/s][Step 2/2] inverse_folding - Predicting DataLoader 0: :  38%|███▊      | 3/8 [00:02<00:03,  1.26it/s][Step 2/2] inverse_folding - Predicting DataLoader 0: :  50%|█████     | 4/8 [00:02<00:02,  1.37it/s][Step 2/2] inverse_folding - Predicting DataLoader 0: :  62%|██████▎   | 5/8 [00:03<00:02,  1.45it/s][Step 2/2] inverse_folding - Predicting DataLoader 0: :  75%|███████▌  | 6/8 [00:04<00:01,  1.50it/s][Step 2/2] inverse_folding - Predicting DataLoader 0: :  88%|████████▊ | 7/8 [00:04<00:00,  1.54it/s][Step 2/2] inverse_folding - Predicting DataLoader 0: : 100%|██████████| 8/8 [00:05<00:00,  1.58it/s]Number of failed examples: 0
+[Step 2/2] inverse_folding - Predicting DataLoader 0: : 100%|██████████| 8/8 [00:05<00:00,  1.58it/s]
+
+=== Configuring pipeline ===
+Using dataset artifact: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/cache/boltzgen-v6/models/datasets--boltzgen--inference-data/snapshots/c3d36fd276e9caf098c75d4113c6d5eb320b1a4c/mols.zip
+Creating output directory: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-20261125/independent/IL7RA/outputs
+************** Checking design spec: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-20261125/independent/IL7RA/design.yaml **************
+Total designed residues: 78
+There are 0 unresolved residues and 50 unresolved atoms in the target.
+Design specification visualization is written to /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-20261125/independent/IL7RA/outputs/design.cif
+***************************************************************************************************************************************************************************************************************************
+Using kernels: False [device capability: (8, 0)]
+Config overrides for protocol protein-anything: {}
+Using 1 devices
+Raw designs will be saved to: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-20261125/independent/IL7RA/outputs/intermediate_designs
+Using diffusion batch size: 1
+Number of diffusion batches: 4
+Using model artifact: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/competition-expansion-followup-20261122/IL7RA/checkpoints/boltzgen1_diverse.ckpt
+Inverse fold will avoid the following residues: ['CYS']
+Inverse-folded designs will be saved to: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-20261125/independent/IL7RA/outputs/intermediate_designs_inverse_folded
+Using model artifact: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/competition-expansion-followup-20261122/IL7RA/checkpoints/boltzgen1_ifold.ckpt
+Using model artifact: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/competition-expansion-followup-20261122/IL7RA/checkpoints/boltz2_conf_final.ckpt
+Using model artifact: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/competition-expansion-followup-20261122/IL7RA/checkpoints/boltz2_conf_final.ckpt
+Final ranked designs will be saved to: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-20261125/independent/IL7RA/outputs/final_ranked_designs
+[1] design                   
+[2] inverse_folding          
+Configuration complete. Configs written to /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-20261125/independent/IL7RA/outputs/config
+Steps manifest written to /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-20261125/independent/IL7RA/outputs/steps.yaml
+
+=== Executing pipeline ===
+**************************************************
+Pipeline step 1 of 2: design
+Running command: /root/.local/share/uv/python/cpython-3.12.11-linux-x86_64-gnu/bin/python3.12 /pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/boltzgen/resources/main.py /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-20261125/independent/IL7RA/outputs/config/design.yaml
+✓ Step design completed successfully in 121.4s
+**************************************************
+Pipeline step 2 of 2: inverse_folding
+Running command: /root/.local/share/uv/python/cpython-3.12.11-linux-x86_64-gnu/bin/python3.12 /pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/boltzgen/resources/main.py /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-20261125/independent/IL7RA/outputs/config/inverse_folding.yaml
+✓ Step inverse_folding completed successfully in 13.6s

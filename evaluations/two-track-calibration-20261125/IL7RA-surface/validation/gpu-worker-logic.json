@@ -1,0 +1,28 @@
+{
+  "nomination_if_all_four_pass": {
+    "nominations": [
+      {
+        "id": "il7_independent_surface_6e668ff604",
+        "reason": "fewest_edits_among_fold_pass"
+      },
+      {
+        "id": "il7_independent_surface_f847376e8d",
+        "reason": "strongest_worst_template_surface_proxy_among_remaining"
+      }
+    ],
+    "monomer_pass_count": 4,
+    "monomer_failed": []
+  },
+  "nomination_if_all_four_fail": {
+    "nominations": [],
+    "monomer_pass_count": 0,
+    "monomer_failed": [
+      "il7_independent_surface_f847376e8d",
+      "il7_independent_surface_cd0a32856a",
+      "il7_independent_surface_be85b3b0c9",
+      "il7_independent_surface_6e668ff604"
+    ]
+  },
+  "pose_boundary_checks": "pass",
+  "actual_gpu_jobs_started": false
+}

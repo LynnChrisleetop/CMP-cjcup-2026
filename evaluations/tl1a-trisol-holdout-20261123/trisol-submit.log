@@ -1,0 +1,74 @@
+{
+  "id": "2124760314808373248",
+  "team_id": "2071430733234184192",
+  "team_name": "pygmalion",
+  "created_by": "2109842499718623232",
+  "created_by_name": "邱琳雯",
+  "updated_by": "2109842499718623232",
+  "updated_by_name": "邱琳雯",
+  "created_at": "2026-11-23T07:01:50.336Z",
+  "updated_at": "2026-11-23T07:01:50.465Z",
+  "name": "cjcup-tl1a-holdout53-20261123",
+  "description": "",
+  "status": "preparing",
+  "visibility": "team",
+  "shared_team_ids": [],
+  "framework": "custom",
+  "mode": "full",
+  "run_attempt": 0,
+  "cluster_id": "2071581637107265536",
+  "base_model_id": "2120077985498271744",
+  "base_model_version_code": 1,
+  "base_model_mount_path": "/trisol/input/model",
+  "base_model_mount_paths": [
+    "/trisol/input/model",
+    "/base_model"
+  ],
+  "datasets": [
+    {
+      "provider": "wenyon",
+      "dataset_id": "",
+      "version_code": 0,
+      "wenyon_id": "poreva-open-2026-tnfa-target",
+      "dataset_name": "poreva-open-2026-tnfa-target",
+      "mount_path": "/trisol/input/datasets/ds-0"
+    }
+  ],
+  "no_output_model": true,
+  "hyperparams_hash": "384fa0d9c7a0ab3218a6dbca9e30ccc84cfc65e2e41080e9947bec2300a2a18a",
+  "stage": "",
+  "substage": "",
+  "reason": "",
+  "next": "",
+  "runtime_observed_at": null,
+  "runtime_stale": false,
+  "gpu_model": "NVIDIA A100-SXM4-80GB",
+  "configured_image": "registry.dp.tech/dptech/dp/native/prod-1574167/poreva-bindcraft-fixed:20261113-node-cuda12",
+  "custom_config": {
+    "image_ref": "registry.dp.tech/dptech/dp/native/prod-1574167/poreva-bindcraft-fixed:20261113-node-cuda12",
+    "command": [
+      "/bin/bash",
+      "-lc",
+      "set -euo pipefail\ncd \"/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-trisol-holdout-20261123\"\nexport ESM_SEED=53 PYTHONPATH=\"/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/esmfold2-calibration-20261120/biohub-esm\" OMP_NUM_THREADS=4\nnvidia-smi --query-gpu=name --format=csv,noheader | grep -F 'NVIDIA A100-SXM4-80GB'\ntest -r \"/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/esmfold2-calibration-20261120/weights-xet/ccd.pkl\"\n\"/pyg-vepfs/public/qlw/nf-pipelines/tools/esmfold2/.venv/bin/python\" -u predict.py \"/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/esmfold2-calibration-20261120/weights-xet\" 2\u003e\u00261 | tee trisol-seed53.log\n\"/pyg-vepfs/public/qlw/nf-pipelines/tools/esmfold2/.venv/bin/python\" score53.py\n"
+    ]
+  },
+  "resources": {
+    "gpu_count": 1,
+    "world_size": 1,
+    "cpu": "11",
+    "memory": "188Gi",
+    "shm": "94Gi",
+    "ephemeral_storage": "50Gi"
+  },
+  "checkpoint_discovery": {
+    "mode": "disabled"
+  },
+  "backoff_limit": 0,
+  "total_cost_minor": null,
+  "cost_missing_reason": null,
+  "cost_as_of": null,
+  "currency": ""
+}
+
+Idempotency-Key: e5cc72c2-b196-4fe3-a19a-0c03a13e6f16
+warning: --no-output-model: final /trisol/output will not be registered as a model version and its PFS copy is temporary — it is permanently deleted 7 days (platform default retention) after the job turns terminal. Only checkpoints discovered by the configured rule are archived. Pass --output-model NAME to preserve final output.

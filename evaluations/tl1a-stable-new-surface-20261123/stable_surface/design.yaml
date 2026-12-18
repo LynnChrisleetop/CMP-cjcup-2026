@@ -1,0 +1,40 @@
+{
+  "entities": [
+    {
+      "file": {
+        "path": "reference.pdb",
+        "include": [
+          {
+            "chain": {
+              "id": "A"
+            }
+          },
+          {
+            "chain": {
+              "id": "B"
+            }
+          },
+          {
+            "chain": {
+              "id": "C"
+            }
+          }
+        ],
+        "binding_types": [
+          {
+            "chain": {
+              "id": "A",
+              "binding": "150..151"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "protein": {
+        "id": "D",
+        "sequence": "80"
+      }
+    }
+  ]
+}

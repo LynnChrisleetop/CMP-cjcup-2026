@@ -1,0 +1,17 @@
+Using CPython 3.12.11
+Resolved 1 package in 1.19s
+Prepared 1 package in 517ms
+Installed 1 package in 23ms
+ + pypdf==5.9.0
+Traceback (most recent call last):
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-20261125/novelty/extract_maksymenko.py", line 2, in <module>
+    from pypdf import PdfReader
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-20261125/novelty/public/pdf-tools/pypdf/__init__.py", line 11, in <module>
+    from ._doc_common import DocumentInformation
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-20261125/novelty/public/pdf-tools/pypdf/_doc_common.py", line 49, in <module>
+    from ._encryption import Encryption
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-20261125/novelty/public/pdf-tools/pypdf/_encryption.py", line 46, in <module>
+    from ._utils import logger_warning
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-20261125/novelty/public/pdf-tools/pypdf/_utils.py", line 62, in <module>
+    from typing_extensions import Self
+ModuleNotFoundError: No module named 'typing_extensions'

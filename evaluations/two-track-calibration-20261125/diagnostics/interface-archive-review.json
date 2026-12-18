@@ -1,0 +1,3234 @@
+{
+  "methods": {
+    "heavy_cutoff_A": 4.5,
+    "ca_cutoff_A_strict": 8,
+    "pae_cutoff_A_strict": 10,
+    "clash_cutoff_A_strict": 1.5,
+    "probe_radius_A": 1.4,
+    "sasa_samples": 160,
+    "polar_proxy": "Opposite-chain N/O distance only, screens for a buried interface atom without a near N/O. No H-bond geometry or protonation model.",
+    "patch": "Binder in isolation, hydrophobic-residue SASA >=10 A2, C-alpha connectivity <=7 A, includes full atom residue SASA.",
+    "geometry_scope": "Raw and normalized generator coordinates recorded separately from post-alignment and predicted structures. Compare common backbone/target coverage for processing checks.",
+    "packages": {
+      "python": "3.12.11",
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "biopython": "1.87"
+    }
+  },
+  "TL1A": {
+    "archive": {
+      "tl_prospective_fixed_2:56": {
+        "folder": "evaluations/two-track-surface-followup-20261125/TL1A/refold/seed56/tl_prospective_fixed_2",
+        "seed": 56,
+        "loops": 20,
+        "steps": 200,
+        "msa_sha256": "5430628b200b8395cfc37cd31f90aa6c0890f4dc4a6fc2f8881f5e8ad9450ab0",
+        "geometry": {
+          "atom_view": "all_heavy",
+          "target_prefix_removed": 0,
+          "binder_atom_count": 623,
+          "target_atom_count": {
+            "A": 1443,
+            "B": 1443,
+            "C": 1443
+          },
+          "chains": {
+            "A": {
+              "heavy_atom_pairs_lt_1p5": 0,
+              "min_heavy_distance_A": 20.441458310152147,
+              "residue_pairs_le4p5": 0,
+              "target_residues_le4p5": 0,
+              "binder_residues_le4p5": 0,
+              "CA_pairs_lt8": 0,
+              "target_deltaSASA_A2": 0.0
+            },
+            "B": {
+              "heavy_atom_pairs_lt_1p5": 0,
+              "min_heavy_distance_A": 2.2743128166602813,
+              "residue_pairs_le4p5": 11,
+              "target_residues_le4p5": 7,
+              "binder_residues_le4p5": 5,
+              "CA_pairs_lt8": 5,
+              "target_deltaSASA_A2": 208.83111202401918
+            },
+            "C": {
+              "heavy_atom_pairs_lt_1p5": 0,
+              "min_heavy_distance_A": 2.0079567407084484,
+              "residue_pairs_le4p5": 37,
+              "target_residues_le4p5": 15,
+              "binder_residues_le4p5": 16,
+              "CA_pairs_lt8": 51,
+              "target_deltaSASA_A2": 602.6694294667145
+            }
+          },
+          "buried_polar_proximity_proxy": {
+            "target": {
+              "interface_buried_NO_atoms": 9,
+              "with_no_opposite_NO_within3p5": 2
+            },
+            "binder": {
+              "interface_buried_NO_atoms": 7,
+              "with_no_opposite_NO_within3p5": 1
+            }
+          },
+          "deltaSASA_A2": {
+            "binder": 845.5917776445942,
+            "target": 811.5005414907338
+          },
+          "isolated_binder": {
+            "total_A2": 5245.987102442167,
+            "hydrophobic_pct": 19.619873600499478,
+            "largest_patch": {
+              "area_A2": 682.6842785351911,
+              "residues": [
+                1,
+                5,
+                7,
+                8,
+                48,
+                53,
+                54,
+                56,
+                57,
+                61,
+                65,
+                69,
+                71
+              ]
+            }
+          }
+        },
+        "directional_PAE": {
+          "A": {
+            "target_row_binder_col": {
+              "all": {
+                "n": 14400,
+                "below10": 8179,
+                "minimum": 2.1532704830169678,
+                "median": 8.215325355529785,
+                "p90": 30.306739807128906
+              },
+              "contact": {
+                "n": 0,
+                "below10": 0,
+                "minimum": null,
+                "median": null,
+                "p90": null
+              }
+            },
+            "binder_row_target_col": {
+              "all": {
+                "n": 14400,
+                "below10": 8879,
+                "minimum": 3.194334030151367,
+                "median": 8.44177532196045,
+                "p90": 21.080875396728516
+              },
+              "contact": {
+                "n": 0,
+                "below10": 0,
+                "minimum": null,
+                "median": null,
+                "p90": null
+              }
+            }
+          },
+          "B": {
+            "target_row_binder_col": {
+              "all": {
+                "n": 14400,
+                "below10": 8749,
+                "minimum": 1.4784668684005737,
+                "median": 6.806241035461426,
+                "p90": 29.44906234741211
+              },
+              "contact": {
+                "n": 5,
+                "below10": 5,
+                "minimum": 1.6535110473632812,
+                "median": 7.567911148071289,
+                "p90": 8.922677993774414
+              }
+            },
+            "binder_row_target_col": {
+              "all": {
+                "n": 14400,
+                "below10": 10631,
+                "minimum": 1.9307368993759155,
+                "median": 6.418222427368164,
+                "p90": 20.18877410888672
+              },
+              "contact": {
+                "n": 5,
+                "below10": 5,
+                "minimum": 2.5208468437194824,
+                "median": 5.451237678527832,
+                "p90": 6.091781139373779
+              }
+            }
+          },
+          "C": {
+            "target_row_binder_col": {
+              "all": {
+                "n": 14400,
+                "below10": 9037,
+                "minimum": 0.8804664611816406,
+                "median": 5.890172958374023,
+                "p90": 29.35063362121582
+              },
+              "contact": {
+                "n": 51,
+                "below10": 51,
+                "minimum": 0.8804664611816406,
+                "median": 1.5018000602722168,
+                "p90": 1.982387661933899
+              }
+            },
+            "binder_row_target_col": {
+              "all": {
+                "n": 14400,
+                "below10": 10834,
+                "minimum": 0.9944521188735962,
+                "median": 5.678546905517578,
+                "p90": 19.915964126586914
+              },
+              "contact": {
+                "n": 51,
+                "below10": 51,
+                "minimum": 0.9944521188735962,
+                "median": 1.8922072649002075,
+                "p90": 2.6774563789367676
+              }
+            }
+          }
+        }
+      },
+      "tl1a_surface_followup_1:56": {
+        "folder": "evaluations/two-track-surface-followup-20261125/TL1A/refold/seed56/tl1a_surface_followup_1",
+        "seed": 56,
+        "loops": 20,
+        "steps": 200,
+        "msa_sha256": "5430628b200b8395cfc37cd31f90aa6c0890f4dc4a6fc2f8881f5e8ad9450ab0",
+        "geometry": {
+          "atom_view": "all_heavy",
+          "target_prefix_removed": 0,
+          "binder_atom_count": 630,
+          "target_atom_count": {
+            "A": 1443,
+            "B": 1443,
+            "C": 1443
+          },
+          "chains": {
+            "A": {
+              "heavy_atom_pairs_lt_1p5": 0,
+              "min_heavy_distance_A": 1.8578380789671742,
+              "residue_pairs_le4p5": 40,
+              "target_residues_le4p5": 16,
+              "binder_residues_le4p5": 16,
+              "CA_pairs_lt8": 54,
+              "target_deltaSASA_A2": 623.5114070111048
+            },
+            "B": {
+              "heavy_atom_pairs_lt_1p5": 0,
+              "min_heavy_distance_A": 13.58885049371846,
+              "residue_pairs_le4p5": 0,
+              "target_residues_le4p5": 0,
+              "binder_residues_le4p5": 0,
+              "CA_pairs_lt8": 0,
+              "target_deltaSASA_A2": 0.0
+            },
+            "C": {
+              "heavy_atom_pairs_lt_1p5": 0,
+              "min_heavy_distance_A": 1.8939762184578088,
+              "residue_pairs_le4p5": 7,
+              "target_residues_le4p5": 5,
+              "binder_residues_le4p5": 4,
+              "CA_pairs_lt8": 4,
+              "target_deltaSASA_A2": 190.84752826346082
+            }
+          },
+          "buried_polar_proximity_proxy": {
+            "target": {
+              "interface_buried_NO_atoms": 10,
+              "with_no_opposite_NO_within3p5": 1
+            },
+            "binder": {
+              "interface_buried_NO_atoms": 7,
+              "with_no_opposite_NO_within3p5": 1
+            }
+          },
+          "deltaSASA_A2": {
+            "binder": 860.9541578666667,
+            "target": 814.3589352745659
+          },
+          "isolated_binder": {
+            "total_A2": 5496.817742537019,
+            "hydrophobic_pct": 16.86659730053087,
+            "largest_patch": {
+              "area_A2": 755.9098709899031,
+              "residues": [
+                5,
+                8,
+                10,
+                14,
+                15,
+                16,
+                33,
+                48,
+                50,
+                53,
+                54,
+                56,
+                57,
+                61,
+                65,
+                69,
+                71
+              ]
+            }
+          }
+        },
+        "directional_PAE": {
+          "A": {
+            "target_row_binder_col": {
+              "all": {
+                "n": 14400,
+                "below10": 9144,
+                "minimum": 0.7806466221809387,
+                "median": 5.8383073806762695,
+                "p90": 29.28937530517578
+              },
+              "contact": {
+                "n": 54,
+                "below10": 54,
+                "minimum": 0.7806466221809387,
+                "median": 1.5689129829406738,
+                "p90": 2.0135483741760254
+              }
+            },
+            "binder_row_target_col": {
+              "all": {
+                "n": 14400,
+                "below10": 10854,
+                "minimum": 1.055864691734314,
+                "median": 5.798934459686279,
+                "p90": 18.957408905029297
+              },
+              "contact": {
+                "n": 54,
+                "below10": 54,
+                "minimum": 1.055864691734314,
+                "median": 1.9927153587341309,
+                "p90": 2.6596124172210693
+              }
+            }
+          },
+          "B": {
+            "target_row_binder_col": {
+              "all": {
+                "n": 14400,
+                "below10": 8428,
+                "minimum": 2.274585247039795,
+                "median": 7.881989479064941,
+                "p90": 30.22098159790039
+              },
+              "contact": {
+                "n": 0,
+                "below10": 0,
+                "minimum": null,
+                "median": null,
+                "p90": null
+              }
+            },
+            "binder_row_target_col": {
+              "all": {
+                "n": 14400,
+                "below10": 9050,
+                "minimum": 2.9418554306030273,
+                "median": 8.27701187133789,
+                "p90": 20.110069274902344
+              },
+              "contact": {
+                "n": 0,
+                "below10": 0,
+                "minimum": null,
+                "median": null,
+                "p90": null
+              }
+            }
+          },
+          "C": {
+            "target_row_binder_col": {
+              "all": {
+                "n": 14400,
+                "below10": 8929,
+                "minimum": 1.478697419166565,
+                "median": 6.624688625335693,
+                "p90": 29.376113891601562
+              },
+              "contact": {
+                "n": 4,
+                "below10": 4,
+                "minimum": 1.7726528644561768,
+                "median": 7.5493597984313965,
+                "p90": 7.5680084228515625
+              }
+            },
+            "binder_row_target_col": {
+              "all": {
+                "n": 14400,
+                "below10": 10635,
+                "minimum": 2.0719802379608154,
+                "median": 6.4237236976623535,
+                "p90": 18.985456466674805
+              },
+              "contact": {
+                "n": 4,
+                "below10": 4,
+                "minimum": 2.6404061317443848,
+                "median": 5.5715484619140625,
+                "p90": 5.798817157745361
+              }
+            }
+          }
+        }
+      },
+      "tl_prospective_fixed_2:59": {
+        "folder": "evaluations/two-track-symmetry-review-20261125/TL1A/refold/seed59/tl_prospective_fixed_2",
+        "seed": 59,
+        "loops": 20,
+        "steps": 200,
+        "msa_sha256": "5430628b200b8395cfc37cd31f90aa6c0890f4dc4a6fc2f8881f5e8ad9450ab0",
+        "geometry": {
+          "atom_view": "all_heavy",
+          "target_prefix_removed": 0,
+          "binder_atom_count": 623,
+          "target_atom_count": {
+            "A": 1443,
+            "B": 1443,
+            "C": 1443
+          },
+          "chains": {
+            "A": {
+              "heavy_atom_pairs_lt_1p5": 0,
+              "min_heavy_distance_A": 2.435093413754404,
+              "residue_pairs_le4p5": 40,
+              "target_residues_le4p5": 16,
+              "binder_residues_le4p5": 16,
+              "CA_pairs_lt8": 57,
+              "target_deltaSASA_A2": 612.6399099253941
+            },
+            "B": {
+              "heavy_atom_pairs_lt_1p5": 0,
+              "min_heavy_distance_A": 20.259037161962148,
+              "residue_pairs_le4p5": 0,
+              "target_residues_le4p5": 0,
+              "binder_residues_le4p5": 0,
+              "CA_pairs_lt8": 0,
+              "target_deltaSASA_A2": 0.0
+            },
+            "C": {
+              "heavy_atom_pairs_lt_1p5": 0,
+              "min_heavy_distance_A": 2.3646186795928195,
+              "residue_pairs_le4p5": 8,
+              "target_residues_le4p5": 6,
+              "binder_residues_le4p5": 5,
+              "CA_pairs_lt8": 2,
+              "target_deltaSASA_A2": 194.34156048889358
+            }
+          },
+          "buried_polar_proximity_proxy": {
+            "target": {
+              "interface_buried_NO_atoms": 10,
+              "with_no_opposite_NO_within3p5": 1
+            },
+            "binder": {
+              "interface_buried_NO_atoms": 7,
+              "with_no_opposite_NO_within3p5": 1
+            }
+          },
+          "deltaSASA_A2": {
+            "binder": 817.055348541179,
+            "target": 806.9814704142879
+          },
+          "isolated_binder": {
+            "total_A2": 5344.52440480509,
+            "hydrophobic_pct": 21.304094255390552,
+            "largest_patch": {
+              "area_A2": 572.8688941653292,
+              "residues": [
+                5,
+                7,
+                8,
+                48,
+                53,
+                54,
+                56,
+                57,
+                61,
+                65,
+                69,
+                71
+              ]
+            }
+          }
+        },
+        "directional_PAE": {
+          "A": {
+            "target_row_binder_col": {
+              "all": {
+                "n": 14400,
+                "below10": 9071,
+                "minimum": 0.8440526127815247,
+                "median": 6.36904239654541,
+                "p90": 29.36650848388672
+              },
+              "contact": {
+                "n": 57,
+                "below10": 57,
+                "minimum": 0.8440526127815247,
+                "median": 1.8656291961669922,
+                "p90": 2.3563480377197266
+              }
+            },
+            "binder_row_target_col": {
+              "all": {
+                "n": 14400,
+                "below10": 10683,
+                "minimum": 1.2513043880462646,
+                "median": 6.221163749694824,
+                "p90": 19.12169647216797
+              },
+              "contact": {
+                "n": 57,
+                "below10": 57,
+                "minimum": 1.2513043880462646,
+                "median": 2.3102240562438965,
+                "p90": 3.0421879291534424
+              }
+            }
+          },
+          "B": {
+            "target_row_binder_col": {
+              "all": {
+                "n": 14400,
+                "below10": 8263,
+                "minimum": 2.5857343673706055,
+                "median": 8.340764999389648,
+                "p90": 30.03245735168457
+              },
+              "contact": {
+                "n": 0,
+                "below10": 0,
+                "minimum": null,
+                "median": null,
+                "p90": null
+              }
+            },
+            "binder_row_target_col": {
+              "all": {
+                "n": 14400,
+                "below10": 8516,
+                "minimum": 3.1632752418518066,
+                "median": 8.892660140991211,
+                "p90": 20.329147338867188
+              },
+              "contact": {
+                "n": 0,
+                "below10": 0,
+                "minimum": null,
+                "median": null,
+                "p90": null
+              }
+            }
+          },
+          "C": {
+            "target_row_binder_col": {
+              "all": {
+                "n": 14400,
+                "below10": 8832,
+                "minimum": 1.7464017868041992,
+                "median": 7.1173481941223145,
+                "p90": 29.25749397277832
+              },
+              "contact": {
+                "n": 2,
+                "below10": 2,
+                "minimum": 2.1912755966186523,
+                "median": 4.851470947265625,
+                "p90": 6.97962760925293
+              }
+            },
+            "binder_row_target_col": {
+              "all": {
+                "n": 14400,
+                "below10": 10325,
+                "minimum": 2.3175480365753174,
+                "median": 7.093512535095215,
+                "p90": 18.659894943237305
+              },
+              "contact": {
+                "n": 2,
+                "below10": 2,
+                "minimum": 3.283726215362549,
+                "median": 4.475229263305664,
+                "p90": 5.428431510925293
+              }
+            }
+          }
+        }
+      },
+      "tl1a_surface_followup_1:59": {
+        "folder": "evaluations/two-track-symmetry-review-20261125/TL1A/refold/seed59/tl1a_surface_followup_1",
+        "seed": 59,
+        "loops": 20,
+        "steps": 200,
+        "msa_sha256": "5430628b200b8395cfc37cd31f90aa6c0890f4dc4a6fc2f8881f5e8ad9450ab0",
+        "geometry": {
+          "atom_view": "all_heavy",
+          "target_prefix_removed": 0,
+          "binder_atom_count": 630,
+          "target_atom_count": {
+            "A": 1443,
+            "B": 1443,
+            "C": 1443
+          },
+          "chains": {
+            "A": {
+              "heavy_atom_pairs_lt_1p5": 0,
+              "min_heavy_distance_A": 2.1198944926889283,
+              "residue_pairs_le4p5": 41,
+              "target_residues_le4p5": 16,
+              "binder_residues_le4p5": 16,
+              "CA_pairs_lt8": 56,
+              "target_deltaSASA_A2": 636.1584144549
+            },
+            "B": {
+              "heavy_atom_pairs_lt_1p5": 0,
+              "min_heavy_distance_A": 20.148676279196323,
+              "residue_pairs_le4p5": 0,
+              "target_residues_le4p5": 0,
+              "binder_residues_le4p5": 0,
+              "CA_pairs_lt8": 0,
+              "target_deltaSASA_A2": 0.0
+            },
+            "C": {
+              "heavy_atom_pairs_lt_1p5": 0,
+              "min_heavy_distance_A": 2.8341173624169937,
+              "residue_pairs_le4p5": 5,
+              "target_residues_le4p5": 4,
+              "binder_residues_le4p5": 4,
+              "CA_pairs_lt8": 2,
+              "target_deltaSASA_A2": 150.6720403032279
+            }
+          },
+          "buried_polar_proximity_proxy": {
+            "target": {
+              "interface_buried_NO_atoms": 13,
+              "with_no_opposite_NO_within3p5": 4
+            },
+            "binder": {
+              "interface_buried_NO_atoms": 6,
+              "with_no_opposite_NO_within3p5": 0
+            }
+          },
+          "deltaSASA_A2": {
+            "binder": 808.1694008443898,
+            "target": 786.8304547581279
+          },
+          "isolated_binder": {
+            "total_A2": 5478.3043998612675,
+            "hydrophobic_pct": 16.6572134526212,
+            "largest_patch": {
+              "area_A2": 436.2809671573179,
+              "residues": [
+                48,
+                53,
+                54,
+                56,
+                57,
+                61,
+                65,
+                69,
+                71
+              ]
+            }
+          }
+        },
+        "directional_PAE": {
+          "A": {
+            "target_row_binder_col": {
+              "all": {
+                "n": 14400,
+                "below10": 9073,
+                "minimum": 0.855121910572052,
+                "median": 6.373120307922363,
+                "p90": 29.484447479248047
+              },
+              "contact": {
+                "n": 56,
+                "below10": 56,
+                "minimum": 0.855121910572052,
+                "median": 1.956256628036499,
+                "p90": 2.3641586303710938
+              }
+            },
+            "binder_row_target_col": {
+              "all": {
+                "n": 14400,
+                "below10": 10655,
+                "minimum": 1.2568556070327759,
+                "median": 6.326882362365723,
+                "p90": 19.79553985595703
+              },
+              "contact": {
+                "n": 56,
+                "below10": 56,
+                "minimum": 1.2568556070327759,
+                "median": 2.3961985111236572,
+                "p90": 3.243229389190674
+              }
+            }
+          },
+          "B": {
+            "target_row_binder_col": {
+              "all": {
+                "n": 14400,
+                "below10": 8198,
+                "minimum": 2.552745819091797,
+                "median": 8.386214256286621,
+                "p90": 30.193113327026367
+              },
+              "contact": {
+                "n": 0,
+                "below10": 0,
+                "minimum": null,
+                "median": null,
+                "p90": null
+              }
+            },
+            "binder_row_target_col": {
+              "all": {
+                "n": 14400,
+                "below10": 8441,
+                "minimum": 3.2196712493896484,
+                "median": 8.959085464477539,
+                "p90": 22.095447540283203
+              },
+              "contact": {
+                "n": 0,
+                "below10": 0,
+                "minimum": null,
+                "median": null,
+                "p90": null
+              }
+            }
+          },
+          "C": {
+            "target_row_binder_col": {
+              "all": {
+                "n": 14400,
+                "below10": 8790,
+                "minimum": 1.726151704788208,
+                "median": 7.118391990661621,
+                "p90": 29.303302764892578
+              },
+              "contact": {
+                "n": 2,
+                "below10": 2,
+                "minimum": 2.2886977195739746,
+                "median": 4.965627670288086,
+                "p90": 7.107172012329102
+              }
+            },
+            "binder_row_target_col": {
+              "all": {
+                "n": 14400,
+                "below10": 10353,
+                "minimum": 2.3486104011535645,
+                "median": 7.075749397277832,
+                "p90": 19.986047744750977
+              },
+              "contact": {
+                "n": 2,
+                "below10": 2,
+                "minimum": 3.517199993133545,
+                "median": 4.61085844039917,
+                "p90": 5.485785007476807
+              }
+            }
+          }
+        }
+      },
+      "tl_prospective_fixed_2:46": {
+        "folder": "evaluations/tl1a-rfd4-confirmed-face-20261125/native-sequon-check/ESM/seed46/tl_prospective_fixed_2",
+        "seed": 46,
+        "loops": 20,
+        "steps": 200,
+        "msa_sha256": "5430628b200b8395cfc37cd31f90aa6c0890f4dc4a6fc2f8881f5e8ad9450ab0",
+        "geometry": {
+          "atom_view": "all_heavy",
+          "target_prefix_removed": 0,
+          "binder_atom_count": 623,
+          "target_atom_count": {
+            "A": 1443,
+            "B": 1443,
+            "C": 1443
+          },
+          "chains": {
+            "A": {
+              "heavy_atom_pairs_lt_1p5": 0,
+              "min_heavy_distance_A": 2.164420381615304,
+              "residue_pairs_le4p5": 39,
+              "target_residues_le4p5": 14,
+              "binder_residues_le4p5": 16,
+              "CA_pairs_lt8": 53,
+              "target_deltaSASA_A2": 594.2009758716428
+            },
+            "B": {
+              "heavy_atom_pairs_lt_1p5": 0,
+              "min_heavy_distance_A": 3.128588000851323,
+              "residue_pairs_le4p5": 5,
+              "target_residues_le4p5": 4,
+              "binder_residues_le4p5": 4,
+              "CA_pairs_lt8": 1,
+              "target_deltaSASA_A2": 147.43060783510703
+            },
+            "C": {
+              "heavy_atom_pairs_lt_1p5": 0,
+              "min_heavy_distance_A": 20.38603624301845,
+              "residue_pairs_le4p5": 0,
+              "target_residues_le4p5": 0,
+              "binder_residues_le4p5": 0,
+              "CA_pairs_lt8": 0,
+              "target_deltaSASA_A2": 0.0
+            }
+          },
+          "buried_polar_proximity_proxy": {
+            "target": {
+              "interface_buried_NO_atoms": 9,
+              "with_no_opposite_NO_within3p5": 3
+            },
+            "binder": {
+              "interface_buried_NO_atoms": 6,
+              "with_no_opposite_NO_within3p5": 0
+            }
+          },
+          "deltaSASA_A2": {
+            "binder": 740.2627682256361,
+            "target": 741.63158370675
+          },
+          "isolated_binder": {
+            "total_A2": 5233.649911011888,
+            "hydrophobic_pct": 21.569651252220677,
+            "largest_patch": {
+              "area_A2": 557.2905687182306,
+              "residues": [
+                5,
+                7,
+                8,
+                48,
+                53,
+                54,
+                56,
+                57,
+                61,
+                65,
+                69,
+                71
+              ]
+            }
+          },
+          "backbone_only": {
+            "atom_view": "backbone",
+            "target_prefix_removed": 16,
+            "binder_atom_count": 320,
+            "target_atom_count": {
+              "A": 656,
+              "B": 656,
+              "C": 656
+            },
+            "chains": {
+              "A": {
+                "heavy_atom_pairs_lt_1p5": 0,
+                "min_heavy_distance_A": 2.6024226539530333,
+                "residue_pairs_le4p5": 17,
+                "target_residues_le4p5": 10,
+                "binder_residues_le4p5": 8,
+                "CA_pairs_lt8": 53,
+                "target_deltaSASA_A2": 223.21623701933945
+              },
+              "B": {
+                "heavy_atom_pairs_lt_1p5": 0,
+                "min_heavy_distance_A": 6.599949382734814,
+                "residue_pairs_le4p5": 0,
+                "target_residues_le4p5": 0,
+                "binder_residues_le4p5": 0,
+                "CA_pairs_lt8": 1,
+                "target_deltaSASA_A2": 0.0
+              },
+              "C": {
+                "heavy_atom_pairs_lt_1p5": 0,
+                "min_heavy_distance_A": 23.62842045528162,
+                "residue_pairs_le4p5": 0,
+                "target_residues_le4p5": 0,
+                "binder_residues_le4p5": 0,
+                "CA_pairs_lt8": 0,
+                "target_deltaSASA_A2": 0.0
+              }
+            },
+            "buried_polar_proximity_proxy": {
+              "target": {
+                "interface_buried_NO_atoms": 2,
+                "with_no_opposite_NO_within3p5": 1
+              },
+              "binder": {
+                "interface_buried_NO_atoms": 2,
+                "with_no_opposite_NO_within3p5": 1
+              }
+            },
+            "deltaSASA_A2": {
+              "binder": 260.34881760521347,
+              "target": 223.21623701933953
+            },
+            "isolated_binder": {
+              "total_A2": 4398.646651494728,
+              "hydrophobic_pct": 40.2937997559753,
+              "largest_patch": {
+                "area_A2": 1641.3539845204,
+                "residues": [
+                  5,
+                  7,
+                  8,
+                  9,
+                  10,
+                  13,
+                  14,
+                  15,
+                  16,
+                  17,
+                  20,
+                  23,
+                  29,
+                  32,
+                  33,
+                  35,
+                  38,
+                  44,
+                  47,
+                  48,
+                  50,
+                  51,
+                  53,
+                  54,
+                  56,
+                  57,
+                  61,
+                  65,
+                  68,
+                  69,
+                  71,
+                  72,
+                  75,
+                  76
+                ]
+              }
+            }
+          }
+        },
+        "directional_PAE": {
+          "A": {
+            "target_row_binder_col": {
+              "all": {
+                "n": 14400,
+                "below10": 9106,
+                "minimum": 0.7689824104309082,
+                "median": 6.139725685119629,
+                "p90": 29.504257202148438
+              },
+              "contact": {
+                "n": 53,
+                "below10": 53,
+                "minimum": 0.7689824104309082,
+                "median": 1.5582072734832764,
+                "p90": 2.0364813804626465
+              }
+            },
+            "binder_row_target_col": {
+              "all": {
+                "n": 14400,
+                "below10": 10800,
+                "minimum": 1.0801208019256592,
+                "median": 6.001680850982666,
+                "p90": 18.080078125
+              },
+              "contact": {
+                "n": 53,
+                "below10": 53,
+                "minimum": 1.0801208019256592,
+                "median": 2.0270838737487793,
+                "p90": 2.8451144695281982
+              }
+            }
+          },
+          "B": {
+            "target_row_binder_col": {
+              "all": {
+                "n": 14400,
+                "below10": 8835,
+                "minimum": 1.6600749492645264,
+                "median": 7.139559745788574,
+                "p90": 29.336252212524414
+              },
+              "contact": {
+                "n": 1,
+                "below10": 1,
+                "minimum": 7.120185852050781,
+                "median": 7.120185852050781,
+                "p90": 7.120185852050781
+              }
+            },
+            "binder_row_target_col": {
+              "all": {
+                "n": 14400,
+                "below10": 10354,
+                "minimum": 2.2014501094818115,
+                "median": 6.9906110763549805,
+                "p90": 18.01120948791504
+              },
+              "contact": {
+                "n": 1,
+                "below10": 1,
+                "minimum": 5.653965950012207,
+                "median": 5.653965950012207,
+                "p90": 5.653965950012207
+              }
+            }
+          },
+          "C": {
+            "target_row_binder_col": {
+              "all": {
+                "n": 14400,
+                "below10": 8387,
+                "minimum": 2.4055237770080566,
+                "median": 8.043695449829102,
+                "p90": 29.968584060668945
+              },
+              "contact": {
+                "n": 0,
+                "below10": 0,
+                "minimum": null,
+                "median": null,
+                "p90": null
+              }
+            },
+            "binder_row_target_col": {
+              "all": {
+                "n": 14400,
+                "below10": 8853,
+                "minimum": 3.2958664894104004,
+                "median": 8.521678924560547,
+                "p90": 19.403385162353516
+              },
+              "contact": {
+                "n": 0,
+                "below10": 0,
+                "minimum": null,
+                "median": null,
+                "p90": null
+              }
+            }
+          }
+        }
+      },
+      "tl_rfd4_confirmed_face_altpatch_rfd4_0_0:46": {
+        "folder": "evaluations/tl1a-rfd4-confirmed-face-20261125/native-sequon-check/ESM/seed46/tl_rfd4_confirmed_face_altpatch_rfd4_0_0",
+        "seed": 46,
+        "loops": 20,
+        "steps": 200,
+        "msa_sha256": "5430628b200b8395cfc37cd31f90aa6c0890f4dc4a6fc2f8881f5e8ad9450ab0",
+        "geometry": {
+          "atom_view": "all_heavy",
+          "target_prefix_removed": 0,
+          "binder_atom_count": 618,
+          "target_atom_count": {
+            "A": 1443,
+            "B": 1443,
+            "C": 1443
+          },
+          "chains": {
+            "A": {
+              "heavy_atom_pairs_lt_1p5": 0,
+              "min_heavy_distance_A": 2.1293568921729324,
+              "residue_pairs_le4p5": 21,
+              "target_residues_le4p5": 10,
+              "binder_residues_le4p5": 12,
+              "CA_pairs_lt8": 14,
+              "target_deltaSASA_A2": 367.72893359779226
+            },
+            "B": {
+              "heavy_atom_pairs_lt_1p5": 0,
+              "min_heavy_distance_A": 2.34288927786517,
+              "residue_pairs_le4p5": 4,
+              "target_residues_le4p5": 3,
+              "binder_residues_le4p5": 4,
+              "CA_pairs_lt8": 5,
+              "target_deltaSASA_A2": 128.87366770730526
+            },
+            "C": {
+              "heavy_atom_pairs_lt_1p5": 0,
+              "min_heavy_distance_A": 21.90019476323171,
+              "residue_pairs_le4p5": 0,
+              "target_residues_le4p5": 0,
+              "binder_residues_le4p5": 0,
+              "CA_pairs_lt8": 0,
+              "target_deltaSASA_A2": 0.0
+            }
+          },
+          "buried_polar_proximity_proxy": {
+            "target": {
+              "interface_buried_NO_atoms": 3,
+              "with_no_opposite_NO_within3p5": 1
+            },
+            "binder": {
+              "interface_buried_NO_atoms": 4,
+              "with_no_opposite_NO_within3p5": 2
+            }
+          },
+          "deltaSASA_A2": {
+            "binder": 474.5377666742791,
+            "target": 496.6026013050976
+          },
+          "isolated_binder": {
+            "total_A2": 4821.772709923948,
+            "hydrophobic_pct": 23.17514245732949,
+            "largest_patch": {
+              "area_A2": 234.80963282693693,
+              "residues": [
+                43,
+                45,
+                49,
+                52,
+                54,
+                56
+              ]
+            }
+          },
+          "backbone_only": {
+            "atom_view": "backbone",
+            "target_prefix_removed": 16,
+            "binder_atom_count": 320,
+            "target_atom_count": {
+              "A": 656,
+              "B": 656,
+              "C": 656
+            },
+            "chains": {
+              "A": {
+                "heavy_atom_pairs_lt_1p5": 0,
+                "min_heavy_distance_A": 4.5685572356206094,
+                "residue_pairs_le4p5": 0,
+                "target_residues_le4p5": 0,
+                "binder_residues_le4p5": 0,
+                "CA_pairs_lt8": 14,
+                "target_deltaSASA_A2": 23.108927241275797
+              },
+              "B": {
+                "heavy_atom_pairs_lt_1p5": 0,
+                "min_heavy_distance_A": 3.9690991853305295,
+                "residue_pairs_le4p5": 1,
+                "target_residues_le4p5": 1,
+                "binder_residues_le4p5": 1,
+                "CA_pairs_lt8": 5,
+                "target_deltaSASA_A2": 19.005850156054848
+              },
+              "C": {
+                "heavy_atom_pairs_lt_1p5": 0,
+                "min_heavy_distance_A": 27.496479344371913,
+                "residue_pairs_le4p5": 0,
+                "target_residues_le4p5": 0,
+                "binder_residues_le4p5": 0,
+                "CA_pairs_lt8": 0,
+                "target_deltaSASA_A2": 0.0
+              }
+            },
+            "buried_polar_proximity_proxy": {
+              "target": {
+                "interface_buried_NO_atoms": 0,
+                "with_no_opposite_NO_within3p5": 0
+              },
+              "binder": {
+                "interface_buried_NO_atoms": 0,
+                "with_no_opposite_NO_within3p5": 0
+              }
+            },
+            "deltaSASA_A2": {
+              "binder": 40.35634159531846,
+              "target": 42.11477739733064
+            },
+            "isolated_binder": {
+              "total_A2": 4847.756272983076,
+              "hydrophobic_pct": 38.0429337555,
+              "largest_patch": {
+                "area_A2": 1430.3637815292748,
+                "residues": [
+                  23,
+                  24,
+                  27,
+                  28,
+                  29,
+                  30,
+                  31,
+                  35,
+                  40,
+                  41,
+                  43,
+                  44,
+                  45,
+                  48,
+                  49,
+                  52,
+                  54,
+                  56,
+                  63,
+                  65,
+                  66,
+                  68,
+                  71,
+                  72,
+                  75,
+                  76,
+                  79
+                ]
+              }
+            }
+          }
+        },
+        "directional_PAE": {
+          "A": {
+            "target_row_binder_col": {
+              "all": {
+                "n": 14400,
+                "below10": 0,
+                "minimum": 26.24913787841797,
+                "median": 29.047054290771484,
+                "p90": 30.801044464111328
+              },
+              "contact": {
+                "n": 14,
+                "below10": 0,
+                "minimum": 26.67426300048828,
+                "median": 27.249263763427734,
+                "p90": 28.141735076904297
+              }
+            },
+            "binder_row_target_col": {
+              "all": {
+                "n": 14400,
+                "below10": 0,
+                "minimum": 26.397642135620117,
+                "median": 29.177753448486328,
+                "p90": 30.50640869140625
+              },
+              "contact": {
+                "n": 14,
+                "below10": 0,
+                "minimum": 26.397642135620117,
+                "median": 27.65048599243164,
+                "p90": 28.291889190673828
+              }
+            }
+          },
+          "B": {
+            "target_row_binder_col": {
+              "all": {
+                "n": 14400,
+                "below10": 0,
+                "minimum": 26.397905349731445,
+                "median": 29.030872344970703,
+                "p90": 30.70308494567871
+              },
+              "contact": {
+                "n": 5,
+                "below10": 0,
+                "minimum": 26.85544204711914,
+                "median": 27.826459884643555,
+                "p90": 28.355239868164062
+              }
+            },
+            "binder_row_target_col": {
+              "all": {
+                "n": 14400,
+                "below10": 0,
+                "minimum": 26.621292114257812,
+                "median": 29.719722747802734,
+                "p90": 30.511510848999023
+              },
+              "contact": {
+                "n": 5,
+                "below10": 0,
+                "minimum": 28.131874084472656,
+                "median": 28.504680633544922,
+                "p90": 28.642070770263672
+              }
+            }
+          },
+          "C": {
+            "target_row_binder_col": {
+              "all": {
+                "n": 14400,
+                "below10": 0,
+                "minimum": 26.398344039916992,
+                "median": 29.325172424316406,
+                "p90": 30.904390335083008
+              },
+              "contact": {
+                "n": 0,
+                "below10": 0,
+                "minimum": null,
+                "median": null,
+                "p90": null
+              }
+            },
+            "binder_row_target_col": {
+              "all": {
+                "n": 14400,
+                "below10": 0,
+                "minimum": 28.25169563293457,
+                "median": 30.404544830322266,
+                "p90": 30.911502838134766
+              },
+              "contact": {
+                "n": 0,
+                "below10": 0,
+                "minimum": null,
+                "median": null,
+                "p90": null
+              }
+            }
+          }
+        }
+      }
+    },
+    "pairs": [
+      {
+        "comparison": "fixed2-across-seeds",
+        "reference": "tl_prospective_fixed_2:56",
+        "moving": "tl_prospective_fixed_2:59",
+        "pose": {
+          "map": {
+            "A": "C",
+            "B": "A",
+            "C": "B"
+          },
+          "core_RMSD_A": 1.0786430145489658,
+          "whole_target_RMSD_A": 7.220482832280575,
+          "binder_RMSD_A": 1.4179000469920062,
+          "Jaccard": 0.8548387096774194,
+          "target_fit_pass": true
+        },
+        "all_maps": [
+          {
+            "map": {
+              "A": "C",
+              "B": "A",
+              "C": "B"
+            },
+            "core_RMSD_A": 1.0786430145489658,
+            "whole_target_RMSD_A": 7.220482832280575,
+            "binder_RMSD_A": 1.4179000469920062,
+            "Jaccard": 0.8548387096774194,
+            "target_fit_pass": true
+          },
+          {
+            "map": {
+              "A": "B",
+              "B": "C",
+              "C": "A"
+            },
+            "core_RMSD_A": 1.0709123598489863,
+            "whole_target_RMSD_A": 7.3451347370458535,
+            "binder_RMSD_A": 64.97167344310405,
+            "Jaccard": 0.0,
+            "target_fit_pass": true
+          },
+          {
+            "map": {
+              "A": "A",
+              "B": "B",
+              "C": "C"
+            },
+            "core_RMSD_A": 1.0780354514041135,
+            "whole_target_RMSD_A": 7.10551919827577,
+            "binder_RMSD_A": 64.09845546103612,
+            "Jaccard": 0.0,
+            "target_fit_pass": true
+          },
+          {
+            "map": {
+              "A": "C",
+              "B": "B",
+              "C": "A"
+            },
+            "core_RMSD_A": 22.715544270442706,
+            "whole_target_RMSD_A": 23.391265387438875,
+            "binder_RMSD_A": 68.18364986086993,
+            "Jaccard": 0.796875,
+            "target_fit_pass": false
+          },
+          {
+            "map": {
+              "A": "A",
+              "B": "C",
+              "C": "B"
+            },
+            "core_RMSD_A": 22.651995456003327,
+            "whole_target_RMSD_A": 23.217824602220553,
+            "binder_RMSD_A": 30.776016915066617,
+            "Jaccard": 0.017699115044247787,
+            "target_fit_pass": false
+          },
+          {
+            "map": {
+              "A": "B",
+              "B": "A",
+              "C": "C"
+            },
+            "core_RMSD_A": 22.688286310610426,
+            "whole_target_RMSD_A": 23.259160057800592,
+            "binder_RMSD_A": 67.76253991356765,
+            "Jaccard": 0.0,
+            "target_fit_pass": false
+          }
+        ],
+        "common_contacts": 53,
+        "reference_contacts": 56,
+        "moving_contacts": 59,
+        "union": 62,
+        "directions": {
+          "target_row_binder_col": {
+            "ref": {
+              "n": 53,
+              "below10": 53,
+              "minimum": 0.8804664611816406,
+              "median": 1.5172920227050781,
+              "p90": 1.9923288583755494
+            },
+            "moving": {
+              "n": 53,
+              "below10": 53,
+              "minimum": 0.8440526127815247,
+              "median": 1.820600986480713,
+              "p90": 2.3017587184906008
+            },
+            "moving_minus_ref": {
+              "n": 53,
+              "below10": 53,
+              "minimum": -0.0651860237121582,
+              "median": 0.22522711753845215,
+              "p90": 0.43794038295745863
+            },
+            "crossing_up_10": 0,
+            "crossing_down_10": 0
+          },
+          "binder_row_target_col": {
+            "ref": {
+              "n": 53,
+              "below10": 53,
+              "minimum": 0.9944521188735962,
+              "median": 1.9040749073028564,
+              "p90": 2.6824620246887205
+            },
+            "moving": {
+              "n": 53,
+              "below10": 53,
+              "minimum": 1.2513043880462646,
+              "median": 2.3460638523101807,
+              "p90": 3.1086784362792974
+            },
+            "moving_minus_ref": {
+              "n": 53,
+              "below10": 53,
+              "minimum": 0.02204155921936035,
+              "median": 0.29287004470825195,
+              "p90": 0.685993242263794
+            },
+            "crossing_up_10": 0,
+            "crossing_down_10": 0
+          }
+        }
+      },
+      {
+        "comparison": "followup1-across-seeds",
+        "reference": "tl1a_surface_followup_1:56",
+        "moving": "tl1a_surface_followup_1:59",
+        "pose": {
+          "map": {
+            "A": "A",
+            "B": "B",
+            "C": "C"
+          },
+          "core_RMSD_A": 0.9062089716115198,
+          "whole_target_RMSD_A": 6.395514070579142,
+          "binder_RMSD_A": 1.0479142015681202,
+          "Jaccard": 0.9016393442622951,
+          "target_fit_pass": true
+        },
+        "all_maps": [
+          {
+            "map": {
+              "A": "A",
+              "B": "B",
+              "C": "C"
+            },
+            "core_RMSD_A": 0.9062089716115198,
+            "whole_target_RMSD_A": 6.395514070579142,
+            "binder_RMSD_A": 1.0479142015681202,
+            "Jaccard": 0.9016393442622951,
+            "target_fit_pass": true
+          },
+          {
+            "map": {
+              "A": "B",
+              "B": "C",
+              "C": "A"
+            },
+            "core_RMSD_A": 0.9058574664613706,
+            "whole_target_RMSD_A": 6.657194886296533,
+            "binder_RMSD_A": 64.86421692419599,
+            "Jaccard": 0.0,
+            "target_fit_pass": true
+          },
+          {
+            "map": {
+              "A": "C",
+              "B": "A",
+              "C": "B"
+            },
+            "core_RMSD_A": 0.9142176632826199,
+            "whole_target_RMSD_A": 6.632408729097484,
+            "binder_RMSD_A": 64.39196788580203,
+            "Jaccard": 0.0,
+            "target_fit_pass": true
+          },
+          {
+            "map": {
+              "A": "A",
+              "B": "C",
+              "C": "B"
+            },
+            "core_RMSD_A": 22.667350562437413,
+            "whole_target_RMSD_A": 22.891893508903372,
+            "binder_RMSD_A": 34.689304309497054,
+            "Jaccard": 0.8412698412698413,
+            "target_fit_pass": false
+          },
+          {
+            "map": {
+              "A": "B",
+              "B": "A",
+              "C": "C"
+            },
+            "core_RMSD_A": 22.71337055757974,
+            "whole_target_RMSD_A": 22.944337273377766,
+            "binder_RMSD_A": 64.07344938974934,
+            "Jaccard": 0.017543859649122806,
+            "target_fit_pass": false
+          },
+          {
+            "map": {
+              "A": "C",
+              "B": "B",
+              "C": "A"
+            },
+            "core_RMSD_A": 22.712174466051543,
+            "whole_target_RMSD_A": 23.07715626430986,
+            "binder_RMSD_A": 67.67181466422959,
+            "Jaccard": 0.0,
+            "target_fit_pass": false
+          }
+        ],
+        "common_contacts": 55,
+        "reference_contacts": 58,
+        "moving_contacts": 58,
+        "union": 61,
+        "directions": {
+          "target_row_binder_col": {
+            "ref": {
+              "n": 55,
+              "below10": 55,
+              "minimum": 0.7806466221809387,
+              "median": 1.5715287923812866,
+              "p90": 2.013076162338257
+            },
+            "moving": {
+              "n": 55,
+              "below10": 55,
+              "minimum": 0.855121910572052,
+              "median": 1.9606138467788696,
+              "p90": 2.364997959136963
+            },
+            "moving_minus_ref": {
+              "n": 55,
+              "below10": 55,
+              "minimum": 0.07447528839111328,
+              "median": 0.2740473747253418,
+              "p90": 0.42524883747100833
+            },
+            "crossing_up_10": 0,
+            "crossing_down_10": 0
+          },
+          "binder_row_target_col": {
+            "ref": {
+              "n": 55,
+              "below10": 55,
+              "minimum": 1.055864691734314,
+              "median": 2.008925437927246,
+              "p90": 2.669846248626709
+            },
+            "moving": {
+              "n": 55,
+              "below10": 55,
+              "minimum": 1.2568556070327759,
+              "median": 2.411632776260376,
+              "p90": 3.3516616821289062
+            },
+            "moving_minus_ref": {
+              "n": 55,
+              "below10": 55,
+              "minimum": 0.1431407928466797,
+              "median": 0.39593935012817383,
+              "p90": 0.5924528121948243
+            },
+            "crossing_up_10": 0,
+            "crossing_down_10": 0
+          }
+        }
+      },
+      {
+        "comparison": "lead-v-followup-seed56",
+        "reference": "tl_prospective_fixed_2:56",
+        "moving": "tl1a_surface_followup_1:56",
+        "pose": {
+          "map": {
+            "A": "C",
+            "B": "A",
+            "C": "B"
+          },
+          "core_RMSD_A": 0.4571958578653743,
+          "whole_target_RMSD_A": 2.6227450167602293,
+          "binder_RMSD_A": 1.5410809307097062,
+          "Jaccard": 0.9322033898305084,
+          "target_fit_pass": true
+        },
+        "all_maps": [
+          {
+            "map": {
+              "A": "C",
+              "B": "A",
+              "C": "B"
+            },
+            "core_RMSD_A": 0.4571958578653743,
+            "whole_target_RMSD_A": 2.6227450167602293,
+            "binder_RMSD_A": 1.5410809307097062,
+            "Jaccard": 0.9322033898305084,
+            "target_fit_pass": true
+          },
+          {
+            "map": {
+              "A": "A",
+              "B": "B",
+              "C": "C"
+            },
+            "core_RMSD_A": 0.12377087993003373,
+            "whole_target_RMSD_A": 1.9493629487116702,
+            "binder_RMSD_A": 64.54193530251789,
+            "Jaccard": 0.0,
+            "target_fit_pass": true
+          },
+          {
+            "map": {
+              "A": "B",
+              "B": "C",
+              "C": "A"
+            },
+            "core_RMSD_A": 0.45728565771763147,
+            "whole_target_RMSD_A": 2.9618444371444794,
+            "binder_RMSD_A": 65.17487869633995,
+            "Jaccard": 0.0,
+            "target_fit_pass": true
+          },
+          {
+            "map": {
+              "A": "C",
+              "B": "B",
+              "C": "A"
+            },
+            "core_RMSD_A": 22.73559703172425,
+            "whole_target_RMSD_A": 24.003831173782807,
+            "binder_RMSD_A": 62.1443860664348,
+            "Jaccard": 0.8095238095238095,
+            "target_fit_pass": false
+          },
+          {
+            "map": {
+              "A": "A",
+              "B": "C",
+              "C": "B"
+            },
+            "core_RMSD_A": 22.749068803453778,
+            "whole_target_RMSD_A": 23.637629793724198,
+            "binder_RMSD_A": 57.22260706396165,
+            "Jaccard": 0.03636363636363636,
+            "target_fit_pass": false
+          },
+          {
+            "map": {
+              "A": "B",
+              "B": "A",
+              "C": "C"
+            },
+            "core_RMSD_A": 22.699305719379524,
+            "whole_target_RMSD_A": 23.764379853208656,
+            "binder_RMSD_A": 44.76178840639837,
+            "Jaccard": 0.0,
+            "target_fit_pass": false
+          }
+        ],
+        "common_contacts": 55,
+        "reference_contacts": 56,
+        "moving_contacts": 58,
+        "union": 59,
+        "directions": {
+          "target_row_binder_col": {
+            "ref": {
+              "n": 55,
+              "below10": 55,
+              "minimum": 0.8804664611816406,
+              "median": 1.5272389650344849,
+              "p90": 2.0070566177368163
+            },
+            "moving": {
+              "n": 55,
+              "below10": 55,
+              "minimum": 0.7806466221809387,
+              "median": 1.5715287923812866,
+              "p90": 2.013076162338257
+            },
+            "moving_minus_ref": {
+              "n": 55,
+              "below10": 55,
+              "minimum": -0.2374272346496582,
+              "median": -0.012225627899169922,
+              "p90": 0.12517070770263672
+            },
+            "crossing_up_10": 0,
+            "crossing_down_10": 0
+          },
+          "binder_row_target_col": {
+            "ref": {
+              "n": 55,
+              "below10": 55,
+              "minimum": 0.9944521188735962,
+              "median": 1.9079537391662598,
+              "p90": 2.772114372253418
+            },
+            "moving": {
+              "n": 55,
+              "below10": 55,
+              "minimum": 1.055864691734314,
+              "median": 2.0592763423919678,
+              "p90": 2.7680789947509767
+            },
+            "moving_minus_ref": {
+              "n": 55,
+              "below10": 55,
+              "minimum": -0.574821949005127,
+              "median": 0.02044522762298584,
+              "p90": 0.3111328125
+            },
+            "crossing_up_10": 0,
+            "crossing_down_10": 0
+          }
+        }
+      },
+      {
+        "comparison": "lead-v-followup-seed59",
+        "reference": "tl_prospective_fixed_2:59",
+        "moving": "tl1a_surface_followup_1:59",
+        "pose": {
+          "map": {
+            "A": "A",
+            "B": "B",
+            "C": "C"
+          },
+          "core_RMSD_A": 0.3927569881611692,
+          "whole_target_RMSD_A": 0.9256777349300542,
+          "binder_RMSD_A": 0.8971910053344249,
+          "Jaccard": 0.95,
+          "target_fit_pass": true
+        },
+        "all_maps": [
+          {
+            "map": {
+              "A": "A",
+              "B": "B",
+              "C": "C"
+            },
+            "core_RMSD_A": 0.3927569881611692,
+            "whole_target_RMSD_A": 0.9256777349300542,
+            "binder_RMSD_A": 0.8971910053344249,
+            "Jaccard": 0.95,
+            "target_fit_pass": true
+          },
+          {
+            "map": {
+              "A": "C",
+              "B": "A",
+              "C": "B"
+            },
+            "core_RMSD_A": 0.4711397173534728,
+            "whole_target_RMSD_A": 2.647781043705891,
+            "binder_RMSD_A": 63.951200904107694,
+            "Jaccard": 0.0,
+            "target_fit_pass": true
+          },
+          {
+            "map": {
+              "A": "B",
+              "B": "C",
+              "C": "A"
+            },
+            "core_RMSD_A": 0.47582022127342727,
+            "whole_target_RMSD_A": 2.8440699470090323,
+            "binder_RMSD_A": 64.66396398951743,
+            "Jaccard": 0.0,
+            "target_fit_pass": true
+          },
+          {
+            "map": {
+              "A": "A",
+              "B": "C",
+              "C": "B"
+            },
+            "core_RMSD_A": 22.658743192566945,
+            "whole_target_RMSD_A": 22.164008833760384,
+            "binder_RMSD_A": 3.432982093126125,
+            "Jaccard": 0.8870967741935484,
+            "target_fit_pass": false
+          },
+          {
+            "map": {
+              "A": "B",
+              "B": "A",
+              "C": "C"
+            },
+            "core_RMSD_A": 22.66659899794083,
+            "whole_target_RMSD_A": 21.91235601358653,
+            "binder_RMSD_A": 1.0858772382180668,
+            "Jaccard": 0.017391304347826087,
+            "target_fit_pass": false
+          },
+          {
+            "map": {
+              "A": "C",
+              "B": "B",
+              "C": "A"
+            },
+            "core_RMSD_A": 22.613339308378595,
+            "whole_target_RMSD_A": 21.95187695482877,
+            "binder_RMSD_A": 74.18904061242159,
+            "Jaccard": 0.0,
+            "target_fit_pass": false
+          }
+        ],
+        "common_contacts": 57,
+        "reference_contacts": 59,
+        "moving_contacts": 58,
+        "union": 60,
+        "directions": {
+          "target_row_binder_col": {
+            "ref": {
+              "n": 57,
+              "below10": 57,
+              "minimum": 0.8440526127815247,
+              "median": 1.8656291961669922,
+              "p90": 2.341470241546631
+            },
+            "moving": {
+              "n": 57,
+              "below10": 57,
+              "minimum": 0.855121910572052,
+              "median": 1.9606138467788696,
+              "p90": 2.381704235076904
+            },
+            "moving_minus_ref": {
+              "n": 57,
+              "below10": 57,
+              "minimum": -0.031183242797851562,
+              "median": 0.0690915584564209,
+              "p90": 0.13492515087127685
+            },
+            "crossing_up_10": 0,
+            "crossing_down_10": 0
+          },
+          "binder_row_target_col": {
+            "ref": {
+              "n": 57,
+              "below10": 57,
+              "minimum": 1.2513043880462646,
+              "median": 2.3460638523101807,
+              "p90": 3.0774038314819334
+            },
+            "moving": {
+              "n": 57,
+              "below10": 57,
+              "minimum": 1.2568556070327759,
+              "median": 2.411632776260376,
+              "p90": 3.344046115875244
+            },
+            "moving_minus_ref": {
+              "n": 57,
+              "below10": 57,
+              "minimum": -0.0953667163848877,
+              "median": 0.06742382049560547,
+              "p90": 0.2692968368530273
+            },
+            "crossing_up_10": 0,
+            "crossing_down_10": 0
+          }
+        }
+      }
+    ],
+    "RFD4_coordinate_stages": {
+      "raw": {
+        "path": "evaluations/tl1a-rfd4-confirmed-face-20261125/rfd4-design/inference_samples/tl1a_altpatch80_0/tl1a_altpatch80_0_generated.cif",
+        "full": {
+          "atom_view": "all_heavy",
+          "target_prefix_removed": 0,
+          "binder_atom_count": 618,
+          "target_atom_count": {
+            "A": 1316,
+            "B": 1316,
+            "C": 1316
+          },
+          "chains": {
+            "A": {
+              "heavy_atom_pairs_lt_1p5": 0,
+              "min_heavy_distance_A": 2.049470690184268,
+              "residue_pairs_le4p5": 42,
+              "target_residues_le4p5": 16,
+              "binder_residues_le4p5": 14,
+              "CA_pairs_lt8": 28,
+              "target_deltaSASA_A2": 644.2242493894694
+            },
+            "B": {
+              "heavy_atom_pairs_lt_1p5": 0,
+              "min_heavy_distance_A": 3.035675390848239,
+              "residue_pairs_le4p5": 7,
+              "target_residues_le4p5": 4,
+              "binder_residues_le4p5": 5,
+              "CA_pairs_lt8": 5,
+              "target_deltaSASA_A2": 136.50110124104773
+            },
+            "C": {
+              "heavy_atom_pairs_lt_1p5": 0,
+              "min_heavy_distance_A": 20.735130358236237,
+              "residue_pairs_le4p5": 0,
+              "target_residues_le4p5": 0,
+              "binder_residues_le4p5": 0,
+              "CA_pairs_lt8": 0,
+              "target_deltaSASA_A2": 0.0
+            }
+          },
+          "buried_polar_proximity_proxy": {
+            "target": {
+              "interface_buried_NO_atoms": 13,
+              "with_no_opposite_NO_within3p5": 5
+            },
+            "binder": {
+              "interface_buried_NO_atoms": 9,
+              "with_no_opposite_NO_within3p5": 4
+            }
+          },
+          "deltaSASA_A2": {
+            "binder": 809.0709201262454,
+            "target": 780.7253506305173
+          },
+          "isolated_binder": {
+            "total_A2": 4793.9666539886,
+            "hydrophobic_pct": 22.35977019633807,
+            "largest_patch": {
+              "area_A2": 379.23979976638,
+              "residues": [
+                29,
+                30,
+                31,
+                43,
+                45,
+                49,
+                52,
+                54,
+                56
+              ]
+            }
+          }
+        },
+        "matched_backbone": {
+          "atom_view": "backbone",
+          "target_prefix_removed": 0,
+          "binder_atom_count": 320,
+          "target_atom_count": {
+            "A": 656,
+            "B": 656,
+            "C": 656
+          },
+          "chains": {
+            "A": {
+              "heavy_atom_pairs_lt_1p5": 0,
+              "min_heavy_distance_A": 3.2001840611502668,
+              "residue_pairs_le4p5": 6,
+              "target_residues_le4p5": 3,
+              "binder_residues_le4p5": 4,
+              "CA_pairs_lt8": 28,
+              "target_deltaSASA_A2": 112.77517305658854
+            },
+            "B": {
+              "heavy_atom_pairs_lt_1p5": 0,
+              "min_heavy_distance_A": 6.051634599434548,
+              "residue_pairs_le4p5": 0,
+              "target_residues_le4p5": 0,
+              "binder_residues_le4p5": 0,
+              "CA_pairs_lt8": 5,
+              "target_deltaSASA_A2": 0.0
+            },
+            "C": {
+              "heavy_atom_pairs_lt_1p5": 0,
+              "min_heavy_distance_A": 25.840112316992673,
+              "residue_pairs_le4p5": 0,
+              "target_residues_le4p5": 0,
+              "binder_residues_le4p5": 0,
+              "CA_pairs_lt8": 0,
+              "target_deltaSASA_A2": 0.0
+            }
+          },
+          "buried_polar_proximity_proxy": {
+            "target": {
+              "interface_buried_NO_atoms": 1,
+              "with_no_opposite_NO_within3p5": 0
+            },
+            "binder": {
+              "interface_buried_NO_atoms": 1,
+              "with_no_opposite_NO_within3p5": 1
+            }
+          },
+          "deltaSASA_A2": {
+            "binder": 99.7313667526817,
+            "target": 112.77517305658851
+          },
+          "isolated_binder": {
+            "total_A2": 4783.050020070441,
+            "hydrophobic_pct": 38.05189282401584,
+            "largest_patch": {
+              "area_A2": 1415.0104648020078,
+              "residues": [
+                23,
+                24,
+                27,
+                28,
+                29,
+                30,
+                31,
+                35,
+                40,
+                41,
+                43,
+                44,
+                45,
+                48,
+                49,
+                52,
+                54,
+                56,
+                63,
+                65,
+                66,
+                68,
+                71,
+                72,
+                75,
+                76,
+                79
+              ]
+            }
+          }
+        }
+      },
+      "normalized": {
+        "path": "evaluations/tl1a-rfd4-confirmed-face-20261125/rfd4-normalized/altpatch_rfd4_0.cif",
+        "full": {
+          "atom_view": "all_heavy",
+          "target_prefix_removed": 0,
+          "binder_atom_count": 618,
+          "target_atom_count": {
+            "A": 1316,
+            "B": 1316,
+            "C": 1316
+          },
+          "chains": {
+            "A": {
+              "heavy_atom_pairs_lt_1p5": 0,
+              "min_heavy_distance_A": 2.049470690184268,
+              "residue_pairs_le4p5": 42,
+              "target_residues_le4p5": 16,
+              "binder_residues_le4p5": 14,
+              "CA_pairs_lt8": 28,
+              "target_deltaSASA_A2": 644.2242493894694
+            },
+            "B": {
+              "heavy_atom_pairs_lt_1p5": 0,
+              "min_heavy_distance_A": 3.035675390848239,
+              "residue_pairs_le4p5": 7,
+              "target_residues_le4p5": 4,
+              "binder_residues_le4p5": 5,
+              "CA_pairs_lt8": 5,
+              "target_deltaSASA_A2": 136.50110124104773
+            },
+            "C": {
+              "heavy_atom_pairs_lt_1p5": 0,
+              "min_heavy_distance_A": 20.735130358236237,
+              "residue_pairs_le4p5": 0,
+              "target_residues_le4p5": 0,
+              "binder_residues_le4p5": 0,
+              "CA_pairs_lt8": 0,
+              "target_deltaSASA_A2": 0.0
+            }
+          },
+          "buried_polar_proximity_proxy": {
+            "target": {
+              "interface_buried_NO_atoms": 13,
+              "with_no_opposite_NO_within3p5": 5
+            },
+            "binder": {
+              "interface_buried_NO_atoms": 9,
+              "with_no_opposite_NO_within3p5": 4
+            }
+          },
+          "deltaSASA_A2": {
+            "binder": 809.0709201262454,
+            "target": 780.7253506305173
+          },
+          "isolated_binder": {
+            "total_A2": 4793.9666539886,
+            "hydrophobic_pct": 22.35977019633807,
+            "largest_patch": {
+              "area_A2": 379.23979976638,
+              "residues": [
+                29,
+                30,
+                31,
+                43,
+                45,
+                49,
+                52,
+                54,
+                56
+              ]
+            }
+          }
+        },
+        "matched_backbone": {
+          "atom_view": "backbone",
+          "target_prefix_removed": 0,
+          "binder_atom_count": 320,
+          "target_atom_count": {
+            "A": 656,
+            "B": 656,
+            "C": 656
+          },
+          "chains": {
+            "A": {
+              "heavy_atom_pairs_lt_1p5": 0,
+              "min_heavy_distance_A": 3.2001840611502668,
+              "residue_pairs_le4p5": 6,
+              "target_residues_le4p5": 3,
+              "binder_residues_le4p5": 4,
+              "CA_pairs_lt8": 28,
+              "target_deltaSASA_A2": 112.77517305658854
+            },
+            "B": {
+              "heavy_atom_pairs_lt_1p5": 0,
+              "min_heavy_distance_A": 6.051634599434548,
+              "residue_pairs_le4p5": 0,
+              "target_residues_le4p5": 0,
+              "binder_residues_le4p5": 0,
+              "CA_pairs_lt8": 5,
+              "target_deltaSASA_A2": 0.0
+            },
+            "C": {
+              "heavy_atom_pairs_lt_1p5": 0,
+              "min_heavy_distance_A": 25.840112316992673,
+              "residue_pairs_le4p5": 0,
+              "target_residues_le4p5": 0,
+              "binder_residues_le4p5": 0,
+              "CA_pairs_lt8": 0,
+              "target_deltaSASA_A2": 0.0
+            }
+          },
+          "buried_polar_proximity_proxy": {
+            "target": {
+              "interface_buried_NO_atoms": 1,
+              "with_no_opposite_NO_within3p5": 0
+            },
+            "binder": {
+              "interface_buried_NO_atoms": 1,
+              "with_no_opposite_NO_within3p5": 1
+            }
+          },
+          "deltaSASA_A2": {
+            "binder": 99.7313667526817,
+            "target": 112.77517305658851
+          },
+          "isolated_binder": {
+            "total_A2": 4783.050020070441,
+            "hydrophobic_pct": 38.05189282401584,
+            "largest_patch": {
+              "area_A2": 1415.0104648020078,
+              "residues": [
+                23,
+                24,
+                27,
+                28,
+                29,
+                30,
+                31,
+                35,
+                40,
+                41,
+                43,
+                44,
+                45,
+                48,
+                49,
+                52,
+                54,
+                56,
+                63,
+                65,
+                66,
+                68,
+                71,
+                72,
+                75,
+                76,
+                79
+              ]
+            }
+          }
+        }
+      },
+      "intermediate": {
+        "path": "evaluations/tl1a-rfd4-confirmed-face-20261125/rfd4_arm/outputs/intermediate_designs_inverse_folded/altpatch_rfd4_0_0.cif",
+        "full": {
+          "atom_view": "all_heavy",
+          "target_prefix_removed": 0,
+          "binder_atom_count": 320,
+          "target_atom_count": {
+            "A": 1443,
+            "B": 1443,
+            "C": 1443
+          },
+          "chains": {
+            "A": {
+              "heavy_atom_pairs_lt_1p5": 0,
+              "min_heavy_distance_A": 2.6268412401479164,
+              "residue_pairs_le4p5": 3,
+              "target_residues_le4p5": 1,
+              "binder_residues_le4p5": 3,
+              "CA_pairs_lt8": 5,
+              "target_deltaSASA_A2": 79.16112911884527
+            },
+            "B": {
+              "heavy_atom_pairs_lt_1p5": 0,
+              "min_heavy_distance_A": 3.2657469047599434,
+              "residue_pairs_le4p5": 12,
+              "target_residues_le4p5": 5,
+              "binder_residues_le4p5": 9,
+              "CA_pairs_lt8": 27,
+              "target_deltaSASA_A2": 256.2272679551894
+            },
+            "C": {
+              "heavy_atom_pairs_lt_1p5": 0,
+              "min_heavy_distance_A": 23.148218281276716,
+              "residue_pairs_le4p5": 0,
+              "target_residues_le4p5": 0,
+              "binder_residues_le4p5": 0,
+              "CA_pairs_lt8": 0,
+              "target_deltaSASA_A2": 0.0
+            }
+          },
+          "buried_polar_proximity_proxy": {
+            "target": {
+              "interface_buried_NO_atoms": 2,
+              "with_no_opposite_NO_within3p5": 0
+            },
+            "binder": {
+              "interface_buried_NO_atoms": 1,
+              "with_no_opposite_NO_within3p5": 0
+            }
+          },
+          "deltaSASA_A2": {
+            "binder": 323.873776702226,
+            "target": 335.38839707403486
+          },
+          "isolated_binder": {
+            "total_A2": 4804.003712649593,
+            "hydrophobic_pct": 38.13854076109503,
+            "largest_patch": {
+              "area_A2": 1432.2185071461195,
+              "residues": [
+                23,
+                24,
+                27,
+                28,
+                29,
+                30,
+                31,
+                35,
+                40,
+                41,
+                43,
+                44,
+                45,
+                48,
+                49,
+                52,
+                54,
+                56,
+                63,
+                65,
+                66,
+                68,
+                71,
+                72,
+                75,
+                76,
+                79
+              ]
+            }
+          }
+        },
+        "matched_backbone": {
+          "atom_view": "backbone",
+          "target_prefix_removed": 16,
+          "binder_atom_count": 320,
+          "target_atom_count": {
+            "A": 656,
+            "B": 656,
+            "C": 656
+          },
+          "chains": {
+            "A": {
+              "heavy_atom_pairs_lt_1p5": 0,
+              "min_heavy_distance_A": 6.2474715351178824,
+              "residue_pairs_le4p5": 0,
+              "target_residues_le4p5": 0,
+              "binder_residues_le4p5": 0,
+              "CA_pairs_lt8": 5,
+              "target_deltaSASA_A2": 0.0
+            },
+            "B": {
+              "heavy_atom_pairs_lt_1p5": 0,
+              "min_heavy_distance_A": 3.2657469047599434,
+              "residue_pairs_le4p5": 7,
+              "target_residues_le4p5": 3,
+              "binder_residues_le4p5": 4,
+              "CA_pairs_lt8": 27,
+              "target_deltaSASA_A2": 120.99251129687721
+            },
+            "C": {
+              "heavy_atom_pairs_lt_1p5": 0,
+              "min_heavy_distance_A": 25.87080567771325,
+              "residue_pairs_le4p5": 0,
+              "target_residues_le4p5": 0,
+              "binder_residues_le4p5": 0,
+              "CA_pairs_lt8": 0,
+              "target_deltaSASA_A2": 0.0
+            }
+          },
+          "buried_polar_proximity_proxy": {
+            "target": {
+              "interface_buried_NO_atoms": 1,
+              "with_no_opposite_NO_within3p5": 0
+            },
+            "binder": {
+              "interface_buried_NO_atoms": 1,
+              "with_no_opposite_NO_within3p5": 0
+            }
+          },
+          "deltaSASA_A2": {
+            "binder": 113.47409102821429,
+            "target": 120.99251129687721
+          },
+          "isolated_binder": {
+            "total_A2": 4804.003712649593,
+            "hydrophobic_pct": 38.13854076109503,
+            "largest_patch": {
+              "area_A2": 1432.2185071461195,
+              "residues": [
+                23,
+                24,
+                27,
+                28,
+                29,
+                30,
+                31,
+                35,
+                40,
+                41,
+                43,
+                44,
+                45,
+                48,
+                49,
+                52,
+                54,
+                56,
+                63,
+                65,
+                66,
+                68,
+                71,
+                72,
+                75,
+                76,
+                79
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "IL7RA": {
+    "epitope_core_indices1": [
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199
+    ],
+    "archive": {
+      "il7_long_design_7_1:46": {
+        "folder": "evaluations/il7ra-independent-pilot-20261125/seed46/il7_long_design_7_1",
+        "seed": 46,
+        "loops": 20,
+        "steps": 200,
+        "msa_sha256": "c4630ca68e05214c08207c09e0913d788d6e05f8a0a7a52c9d615281c004ecba",
+        "geometry": {
+          "atom_view": "all_heavy",
+          "target_prefix_removed": 0,
+          "binder_atom_count": 735,
+          "target_atom_count": {
+            "A": 1778
+          },
+          "chains": {
+            "A": {
+              "heavy_atom_pairs_lt_1p5": 0,
+              "min_heavy_distance_A": 2.643138001128454,
+              "residue_pairs_le4p5": 52,
+              "target_residues_le4p5": 21,
+              "binder_residues_le4p5": 24,
+              "CA_pairs_lt8": 53,
+              "target_deltaSASA_A2": 871.7977026317418
+            }
+          },
+          "buried_polar_proximity_proxy": {
+            "target": {
+              "interface_buried_NO_atoms": 8,
+              "with_no_opposite_NO_within3p5": 4
+            },
+            "binder": {
+              "interface_buried_NO_atoms": 9,
+              "with_no_opposite_NO_within3p5": 4
+            }
+          },
+          "deltaSASA_A2": {
+            "binder": 865.7412774822985,
+            "target": 871.797702631742
+          },
+          "isolated_binder": {
+            "total_A2": 5525.099749759383,
+            "hydrophobic_pct": 21.52691243882184,
+            "largest_patch": {
+              "area_A2": 666.0838280642655,
+              "residues": [
+                1,
+                3,
+                5,
+                6,
+                21,
+                23,
+                52,
+                56,
+                58,
+                76,
+                82,
+                84
+              ]
+            }
+          }
+        },
+        "directional_PAE": {
+          "A": {
+            "target_row_binder_col": {
+              "all": {
+                "n": 20367,
+                "below10": 16468,
+                "minimum": 0.8030481934547424,
+                "median": 4.542751312255859,
+                "p90": 29.593280792236328
+              },
+              "contact": {
+                "n": 53,
+                "below10": 53,
+                "minimum": 0.8030481934547424,
+                "median": 1.3296070098876953,
+                "p90": 1.977042555809021
+              }
+            },
+            "binder_row_target_col": {
+              "all": {
+                "n": 20367,
+                "below10": 17023,
+                "minimum": 0.8657999634742737,
+                "median": 5.429739475250244,
+                "p90": 13.53815746307373
+              },
+              "contact": {
+                "n": 53,
+                "below10": 53,
+                "minimum": 0.8657999634742737,
+                "median": 1.394731879234314,
+                "p90": 2.4668290615081787
+              }
+            }
+          }
+        }
+      },
+      "il7_boltz_independent_design_3_0:46": {
+        "folder": "evaluations/il7ra-independent-pilot-20261125/seed46/il7_boltz_independent_design_3_0",
+        "seed": 46,
+        "loops": 20,
+        "steps": 200,
+        "msa_sha256": "c4630ca68e05214c08207c09e0913d788d6e05f8a0a7a52c9d615281c004ecba",
+        "geometry": {
+          "atom_view": "all_heavy",
+          "target_prefix_removed": 0,
+          "binder_atom_count": 630,
+          "target_atom_count": {
+            "A": 1778
+          },
+          "chains": {
+            "A": {
+              "heavy_atom_pairs_lt_1p5": 0,
+              "min_heavy_distance_A": 2.706915815615518,
+              "residue_pairs_le4p5": 49,
+              "target_residues_le4p5": 21,
+              "binder_residues_le4p5": 21,
+              "CA_pairs_lt8": 37,
+              "target_deltaSASA_A2": 885.6297266784527
+            }
+          },
+          "buried_polar_proximity_proxy": {
+            "target": {
+              "interface_buried_NO_atoms": 6,
+              "with_no_opposite_NO_within3p5": 4
+            },
+            "binder": {
+              "interface_buried_NO_atoms": 5,
+              "with_no_opposite_NO_within3p5": 2
+            }
+          },
+          "deltaSASA_A2": {
+            "binder": 889.1535254942785,
+            "target": 885.6297266784529
+          },
+          "isolated_binder": {
+            "total_A2": 5207.261051084522,
+            "hydrophobic_pct": 25.18546499701046,
+            "largest_patch": {
+              "area_A2": 335.0689049551462,
+              "residues": [
+                2,
+                3,
+                7,
+                8,
+                75,
+                76,
+                77
+              ]
+            }
+          }
+        },
+        "directional_PAE": {
+          "A": {
+            "target_row_binder_col": {
+              "all": {
+                "n": 18396,
+                "below10": 15147,
+                "minimum": 0.6427191495895386,
+                "median": 3.941434144973755,
+                "p90": 29.049880981445312
+              },
+              "contact": {
+                "n": 37,
+                "below10": 37,
+                "minimum": 0.6427191495895386,
+                "median": 1.372707724571228,
+                "p90": 1.715306282043457
+              }
+            },
+            "binder_row_target_col": {
+              "all": {
+                "n": 18396,
+                "below10": 15941,
+                "minimum": 0.6278173923492432,
+                "median": 4.111323356628418,
+                "p90": 13.470200538635254
+              },
+              "contact": {
+                "n": 37,
+                "below10": 37,
+                "minimum": 0.659968376159668,
+                "median": 1.2165591716766357,
+                "p90": 1.6132501363754272
+              }
+            }
+          }
+        }
+      },
+      "il7_long_design_7_1:60": {
+        "folder": "evaluations/il7ra-independent-pilot-20261125/seed60/il7_long_design_7_1",
+        "seed": 60,
+        "loops": 20,
+        "steps": 200,
+        "msa_sha256": "c4630ca68e05214c08207c09e0913d788d6e05f8a0a7a52c9d615281c004ecba",
+        "geometry": {
+          "atom_view": "all_heavy",
+          "target_prefix_removed": 0,
+          "binder_atom_count": 735,
+          "target_atom_count": {
+            "A": 1778
+          },
+          "chains": {
+            "A": {
+              "heavy_atom_pairs_lt_1p5": 0,
+              "min_heavy_distance_A": 1.927938037903738,
+              "residue_pairs_le4p5": 54,
+              "target_residues_le4p5": 21,
+              "binder_residues_le4p5": 24,
+              "CA_pairs_lt8": 54,
+              "target_deltaSASA_A2": 870.4631776344418
+            }
+          },
+          "buried_polar_proximity_proxy": {
+            "target": {
+              "interface_buried_NO_atoms": 9,
+              "with_no_opposite_NO_within3p5": 5
+            },
+            "binder": {
+              "interface_buried_NO_atoms": 9,
+              "with_no_opposite_NO_within3p5": 3
+            }
+          },
+          "deltaSASA_A2": {
+            "binder": 852.1160880419183,
+            "target": 870.4631776344418
+          },
+          "isolated_binder": {
+            "total_A2": 5453.995517744006,
+            "hydrophobic_pct": 21.130054040435,
+            "largest_patch": {
+              "area_A2": 649.3911875569203,
+              "residues": [
+                1,
+                3,
+                5,
+                6,
+                21,
+                23,
+                52,
+                56,
+                58,
+                76,
+                82,
+                84
+              ]
+            }
+          }
+        },
+        "directional_PAE": {
+          "A": {
+            "target_row_binder_col": {
+              "all": {
+                "n": 20367,
+                "below10": 16526,
+                "minimum": 0.7959256768226624,
+                "median": 4.354550361633301,
+                "p90": 28.14806365966797
+              },
+              "contact": {
+                "n": 54,
+                "below10": 54,
+                "minimum": 0.7959256768226624,
+                "median": 1.3476924896240234,
+                "p90": 1.8706064224243164
+              }
+            },
+            "binder_row_target_col": {
+              "all": {
+                "n": 20367,
+                "below10": 17313,
+                "minimum": 0.8809892535209656,
+                "median": 5.265809535980225,
+                "p90": 12.690465927124023
+              },
+              "contact": {
+                "n": 54,
+                "below10": 54,
+                "minimum": 0.8809892535209656,
+                "median": 1.3550100326538086,
+                "p90": 2.4474880695343018
+              }
+            }
+          }
+        }
+      },
+      "il7_boltz_independent_design_3_0:60": {
+        "folder": "evaluations/il7ra-independent-pilot-20261125/seed60/il7_boltz_independent_design_3_0",
+        "seed": 60,
+        "loops": 20,
+        "steps": 200,
+        "msa_sha256": "c4630ca68e05214c08207c09e0913d788d6e05f8a0a7a52c9d615281c004ecba",
+        "geometry": {
+          "atom_view": "all_heavy",
+          "target_prefix_removed": 0,
+          "binder_atom_count": 630,
+          "target_atom_count": {
+            "A": 1778
+          },
+          "chains": {
+            "A": {
+              "heavy_atom_pairs_lt_1p5": 0,
+              "min_heavy_distance_A": 2.3105957767627805,
+              "residue_pairs_le4p5": 50,
+              "target_residues_le4p5": 21,
+              "binder_residues_le4p5": 22,
+              "CA_pairs_lt8": 37,
+              "target_deltaSASA_A2": 929.9918423805289
+            }
+          },
+          "buried_polar_proximity_proxy": {
+            "target": {
+              "interface_buried_NO_atoms": 7,
+              "with_no_opposite_NO_within3p5": 4
+            },
+            "binder": {
+              "interface_buried_NO_atoms": 4,
+              "with_no_opposite_NO_within3p5": 2
+            }
+          },
+          "deltaSASA_A2": {
+            "binder": 907.8051218087327,
+            "target": 929.991842380529
+          },
+          "isolated_binder": {
+            "total_A2": 5153.174143177239,
+            "hydrophobic_pct": 25.429401286659097,
+            "largest_patch": {
+              "area_A2": 527.7020202351279,
+              "residues": [
+                2,
+                3,
+                7,
+                8,
+                75,
+                76,
+                77,
+                81,
+                83,
+                84
+              ]
+            }
+          }
+        },
+        "directional_PAE": {
+          "A": {
+            "target_row_binder_col": {
+              "all": {
+                "n": 18396,
+                "below10": 15291,
+                "minimum": 0.7269785404205322,
+                "median": 4.410675048828125,
+                "p90": 28.922008514404297
+              },
+              "contact": {
+                "n": 37,
+                "below10": 37,
+                "minimum": 0.7269785404205322,
+                "median": 1.5200883150100708,
+                "p90": 2.28544545173645
+              }
+            },
+            "binder_row_target_col": {
+              "all": {
+                "n": 18396,
+                "below10": 15700,
+                "minimum": 0.7089645862579346,
+                "median": 4.704351902008057,
+                "p90": 13.530349731445312
+              },
+              "contact": {
+                "n": 37,
+                "below10": 37,
+                "minimum": 0.7452515363693237,
+                "median": 1.4310123920440674,
+                "p90": 2.0300235748291016
+              }
+            }
+          }
+        }
+      }
+    },
+    "independent_paired": {
+      "pose": {
+        "map": {
+          "A": "A"
+        },
+        "core_RMSD_A": 0.3493298262566813,
+        "whole_target_RMSD_A": 6.065269701979191,
+        "binder_RMSD_A": 0.9070031701884843,
+        "Jaccard": 0.8974358974358975,
+        "target_fit_pass": true
+      },
+      "all_maps": [
+        {
+          "map": {
+            "A": "A"
+          },
+          "core_RMSD_A": 0.3493298262566813,
+          "whole_target_RMSD_A": 6.065269701979191,
+          "binder_RMSD_A": 0.9070031701884843,
+          "Jaccard": 0.8974358974358975,
+          "target_fit_pass": true
+        }
+      ],
+      "common_contacts": 35,
+      "reference_contacts": 37,
+      "moving_contacts": 37,
+      "union": 39,
+      "directions": {
+        "target_row_binder_col": {
+          "ref": {
+            "n": 35,
+            "below10": 35,
+            "minimum": 0.6427191495895386,
+            "median": 1.372707724571228,
+            "p90": 1.722760009765625
+          },
+          "moving": {
+            "n": 35,
+            "below10": 35,
+            "minimum": 0.7269785404205322,
+            "median": 1.5180742740631104,
+            "p90": 2.032746982574463
+          },
+          "moving_minus_ref": {
+            "n": 35,
+            "below10": 35,
+            "minimum": -0.1130821704864502,
+            "median": 0.16471338272094727,
+            "p90": 0.3421127796173097
+          },
+          "crossing_up_10": 0,
+          "crossing_down_10": 0
+        },
+        "binder_row_target_col": {
+          "ref": {
+            "n": 35,
+            "below10": 35,
+            "minimum": 0.659968376159668,
+            "median": 1.2165591716766357,
+            "p90": 1.617905640602112
+          },
+          "moving": {
+            "n": 35,
+            "below10": 35,
+            "minimum": 0.7452515363693237,
+            "median": 1.429264783859253,
+            "p90": 2.0324486255645753
+          },
+          "moving_minus_ref": {
+            "n": 35,
+            "below10": 35,
+            "minimum": -0.03553497791290283,
+            "median": 0.15661442279815674,
+            "p90": 0.3622491598129273
+          },
+          "crossing_up_10": 0,
+          "crossing_down_10": 0
+        }
+      }
+    },
+    "lead_paired": {
+      "pose": {
+        "map": {
+          "A": "A"
+        },
+        "core_RMSD_A": 0.17552013315424894,
+        "whole_target_RMSD_A": 8.111751603686647,
+        "binder_RMSD_A": 0.6226700862179663,
+        "Jaccard": 0.9814814814814815,
+        "target_fit_pass": true
+      },
+      "all_maps": [
+        {
+          "map": {
+            "A": "A"
+          },
+          "core_RMSD_A": 0.17552013315424894,
+          "whole_target_RMSD_A": 8.111751603686647,
+          "binder_RMSD_A": 0.6226700862179663,
+          "Jaccard": 0.9814814814814815,
+          "target_fit_pass": true
+        }
+      ],
+      "common_contacts": 53,
+      "reference_contacts": 53,
+      "moving_contacts": 54,
+      "union": 54,
+      "directions": {
+        "target_row_binder_col": {
+          "ref": {
+            "n": 53,
+            "below10": 53,
+            "minimum": 0.8030481934547424,
+            "median": 1.3296070098876953,
+            "p90": 1.9770425319671632
+          },
+          "moving": {
+            "n": 53,
+            "below10": 53,
+            "minimum": 0.7959256768226624,
+            "median": 1.3469125032424927,
+            "p90": 1.8567828655242922
+          },
+          "moving_minus_ref": {
+            "n": 53,
+            "below10": 53,
+            "minimum": -0.3039529323577881,
+            "median": 0.004278659820556641,
+            "p90": 0.04502191543579104
+          },
+          "crossing_up_10": 0,
+          "crossing_down_10": 0
+        },
+        "binder_row_target_col": {
+          "ref": {
+            "n": 53,
+            "below10": 53,
+            "minimum": 0.8657999634742737,
+            "median": 1.394731879234314,
+            "p90": 2.466829061508179
+          },
+          "moving": {
+            "n": 53,
+            "below10": 53,
+            "minimum": 0.8809892535209656,
+            "median": 1.3417335748672485,
+            "p90": 2.313938617706299
+          },
+          "moving_minus_ref": {
+            "n": 53,
+            "below10": 53,
+            "minimum": -0.23358702659606934,
+            "median": -0.0165785551071167,
+            "p90": 0.043949544429779074
+          },
+          "crossing_up_10": 0,
+          "crossing_down_10": 0
+        }
+      }
+    },
+    "archived_N182": [
+      {
+        "seed": 46,
+        "compatible_glycan_conformers": 5,
+        "min_glycan_distance_A": 19.914174172549842,
+        "C_terminal_to_binder_A": 61.588401794433594,
+        "hydrophobic_SASA_pct": 25.328328571269832,
+        "hydrophobic_SASA_parent_pct": 21.553297700940703,
+        "hard_clashes": 0
+      },
+      {
+        "seed": 60,
+        "compatible_glycan_conformers": 472,
+        "min_glycan_distance_A": 22.243983985078604,
+        "C_terminal_to_binder_A": 63.37826156616211,
+        "hydrophobic_SASA_pct": 25.42133387035782,
+        "hydrophobic_SASA_parent_pct": 21.24290662416002,
+        "hard_clashes": 0
+      }
+    ]
+  },
+  "source_files": [
+    {
+      "path": "evaluations/il7ra-holdout-20261125/seed54/il7_long_design_7_1/model.pdb",
+      "sha256": "0d9928a6cd1ea5636d437ed49659065e318d739cce92057c7c7f8eacf6687326",
+      "bytes": 203724
+    },
+    {
+      "path": "evaluations/il7ra-independent-pilot-20261125/seed46/il7_boltz_independent_design_3_0/confidence-native.npz",
+      "sha256": "0ad5222982fd4bf458bf93bcf78b33922430b4bd7ef1b8517eb10436a55a7c14",
+      "bytes": 328134
+    },
+    {
+      "path": "evaluations/il7ra-independent-pilot-20261125/seed46/il7_boltz_independent_design_3_0/model.pdb",
+      "sha256": "b5c748986646bf25d15778e1450c1675244ab0d00cc5c6a821c09c7e76871dcc",
+      "bytes": 195219
+    },
+    {
+      "path": "evaluations/il7ra-independent-pilot-20261125/seed46/il7_boltz_independent_design_3_0/result.json",
+      "sha256": "609aaf1d3601e463184cd228bb38dda6dc9b639472de959e85d7526a96518862",
+      "bytes": 522
+    },
+    {
+      "path": "evaluations/il7ra-independent-pilot-20261125/seed46/il7_long_design_7_1/confidence-native.npz",
+      "sha256": "ecde3b4b8d3b7115d7404c577a0ed89bce8016b1667498da0b5be41d338e00fa",
+      "bytes": 348097
+    },
+    {
+      "path": "evaluations/il7ra-independent-pilot-20261125/seed46/il7_long_design_7_1/model.pdb",
+      "sha256": "6eb15a9aa8754452ee428fbc7232788137b592f2da2a88c7a35e97e91e5c613c",
+      "bytes": 203724
+    },
+    {
+      "path": "evaluations/il7ra-independent-pilot-20261125/seed46/il7_long_design_7_1/result.json",
+      "sha256": "f47baa41f4a63d8dba52d4df2af721864581222d9700276890685b42ade0a22b",
+      "bytes": 509
+    },
+    {
+      "path": "evaluations/il7ra-independent-pilot-20261125/seed60/il7_boltz_independent_design_3_0/confidence-native.npz",
+      "sha256": "1a315569927dea778a1f972ca06a3f0b867197bb24ab7980c886e60fdffa9745",
+      "bytes": 328081
+    },
+    {
+      "path": "evaluations/il7ra-independent-pilot-20261125/seed60/il7_boltz_independent_design_3_0/model.pdb",
+      "sha256": "981b3c296ffae3f60b3f7d86a3083d19f304236d20a44e58a0a3a0e230ac9bbd",
+      "bytes": 195219
+    },
+    {
+      "path": "evaluations/il7ra-independent-pilot-20261125/seed60/il7_boltz_independent_design_3_0/result.json",
+      "sha256": "558e7fd04d1e2c88fc15274daee26f790826c0a6dd69b918c652c533c6533085",
+      "bytes": 519
+    },
+    {
+      "path": "evaluations/il7ra-independent-pilot-20261125/seed60/il7_long_design_7_1/confidence-native.npz",
+      "sha256": "a5576c64c9a5de4e2b48eeafcb9d4d6e2cc3ea620d7ea8c16c1b4d8d4ce73959",
+      "bytes": 348186
+    },
+    {
+      "path": "evaluations/il7ra-independent-pilot-20261125/seed60/il7_long_design_7_1/model.pdb",
+      "sha256": "0ff3c003340d44e1c384e8bffe6a33400f0822c1a20eab098c2aa856f7189d97",
+      "bytes": 203724
+    },
+    {
+      "path": "evaluations/il7ra-independent-pilot-20261125/seed60/il7_long_design_7_1/result.json",
+      "sha256": "f462a127ae08aa95da09e798fc82b0f3f1a1550d6f26d1f8bd780d65ec3c31c8",
+      "bytes": 509
+    },
+    {
+      "path": "evaluations/il7ra-independent-pilot-20261125/seed60-decision.json",
+      "sha256": "d9e29f0cc9e2033a2626ab2f4f72e976bb026682cec829c4aec9c70a189d6efe",
+      "bytes": 1309
+    },
+    {
+      "path": "evaluations/tl1a-rfd4-confirmed-face-20261125/native-sequon-check/ESM/seed46/tl_prospective_fixed_2/confidence-native.npz",
+      "sha256": "26d4e7e8b240cde0ce84e37e67a95495041adfd613075beb3a694253adab4228",
+      "bytes": 1357855
+    },
+    {
+      "path": "evaluations/tl1a-rfd4-confirmed-face-20261125/native-sequon-check/ESM/seed46/tl_prospective_fixed_2/model.pdb",
+      "sha256": "61557c05a53e96a856cf0789f26f5f1245d655b6b18f7f71d3da543e002b4aba",
+      "bytes": 401447
+    },
+    {
+      "path": "evaluations/tl1a-rfd4-confirmed-face-20261125/native-sequon-check/ESM/seed46/tl_prospective_fixed_2/result.json",
+      "sha256": "60d659d518bf53d5f5859e2eb5365f4e65768466cb7c6704f0603afe701b7868",
+      "bytes": 511
+    },
+    {
+      "path": "evaluations/tl1a-rfd4-confirmed-face-20261125/native-sequon-check/ESM/seed46/tl_rfd4_confirmed_face_altpatch_rfd4_0_0/confidence-native.npz",
+      "sha256": "896bd1555844b0162aaee4f1b3eb244867aa17cb7a25f54c284f22831fc735c8",
+      "bytes": 1349341
+    },
+    {
+      "path": "evaluations/tl1a-rfd4-confirmed-face-20261125/native-sequon-check/ESM/seed46/tl_rfd4_confirmed_face_altpatch_rfd4_0_0/model.pdb",
+      "sha256": "855814cf405fd5c2012cb6019820f9275f7e2300d5868ded1a4a4dfa22c55d46",
+      "bytes": 401042
+    },
+    {
+      "path": "evaluations/tl1a-rfd4-confirmed-face-20261125/native-sequon-check/ESM/seed46/tl_rfd4_confirmed_face_altpatch_rfd4_0_0/result.json",
+      "sha256": "68e3bca26f9ea633b7dff675ff678f9c18bd04cf22b11284919261804aaf0c66",
+      "bytes": 519
+    },
+    {
+      "path": "evaluations/tl1a-rfd4-confirmed-face-20261125/rfd4-design/inference_samples/tl1a_altpatch80_0/tl1a_altpatch80_0_generated.cif",
+      "sha256": "fb487a3682ef53c50663e6c13d61c6e0ae9f6c36640aeffea357ac3b9b5e6e73",
+      "bytes": 1647368
+    },
+    {
+      "path": "evaluations/tl1a-rfd4-confirmed-face-20261125/rfd4-normalized/altpatch_rfd4_0.cif",
+      "sha256": "fb487a3682ef53c50663e6c13d61c6e0ae9f6c36640aeffea357ac3b9b5e6e73",
+      "bytes": 1647368
+    },
+    {
+      "path": "evaluations/tl1a-rfd4-confirmed-face-20261125/rfd4_arm/outputs/intermediate_designs_inverse_folded/altpatch_rfd4_0_0.cif",
+      "sha256": "1d796584a3130168547562b9a8d8aeba659fae2418e066b37ec9930a2fe0bbe3",
+      "bytes": 349115
+    },
+    {
+      "path": "evaluations/two-track-surface-followup-20261125/TL1A/refold/seed56/tl1a_surface_followup_1/confidence-native.npz",
+      "sha256": "f1652e78e177fba2d8c1db1961927783efc7ad817416a9476286768ad951100f",
+      "bytes": 1357570
+    },
+    {
+      "path": "evaluations/two-track-surface-followup-20261125/TL1A/refold/seed56/tl1a_surface_followup_1/model.pdb",
+      "sha256": "127ae40b0b117cccdd5fd9ff40e775766c299b217dc3cd0b464c57a293a1232b",
+      "bytes": 402014
+    },
+    {
+      "path": "evaluations/two-track-surface-followup-20261125/TL1A/refold/seed56/tl1a_surface_followup_1/result.json",
+      "sha256": "8bfcb41a2bcf06aa8c7ff99a1e06eb9f7ed5fcc3322574688a4c9566cc63d244",
+      "bytes": 514
+    },
+    {
+      "path": "evaluations/two-track-surface-followup-20261125/TL1A/refold/seed56/tl_prospective_fixed_2/confidence-native.npz",
+      "sha256": "5eb9ea2c0614bec88f52d997d7ac5b08e13dbbe40467334e779d4e0d8f3a2528",
+      "bytes": 1358155
+    },
+    {
+      "path": "evaluations/two-track-surface-followup-20261125/TL1A/refold/seed56/tl_prospective_fixed_2/model.pdb",
+      "sha256": "1385fc0a19b9b0aa5bfafd71e5ea95a889b8a52638aab48384dfcb12c3df7a5e",
+      "bytes": 401447
+    },
+    {
+      "path": "evaluations/two-track-surface-followup-20261125/TL1A/refold/seed56/tl_prospective_fixed_2/result.json",
+      "sha256": "5d0511b205bdf669a8166a8b86a9ba1c9fdcbac6ed80433fcce09f2c26f7d879",
+      "bytes": 513
+    },
+    {
+      "path": "evaluations/two-track-symmetry-review-20261125/TL1A/refold/seed59/tl1a_surface_followup_1/confidence-native.npz",
+      "sha256": "1a5a5599b6632133e4b0db51e279ac49cad22cceda9a7de8e09c8b3e7f2efc1a",
+      "bytes": 1357812
+    },
+    {
+      "path": "evaluations/two-track-symmetry-review-20261125/TL1A/refold/seed59/tl1a_surface_followup_1/model.pdb",
+      "sha256": "0755685051eafd512470cb84bfc6b78e9803bf33a1da9e6e1fca2c20ab3f8631",
+      "bytes": 402014
+    },
+    {
+      "path": "evaluations/two-track-symmetry-review-20261125/TL1A/refold/seed59/tl1a_surface_followup_1/result.json",
+      "sha256": "24cb9d03efddd82f4def71b668171a0972a1bca0679a7c649574fd448b5b7baf",
+      "bytes": 513
+    },
+    {
+      "path": "evaluations/two-track-symmetry-review-20261125/TL1A/refold/seed59/tl_prospective_fixed_2/confidence-native.npz",
+      "sha256": "f42db84f219a6b3974daf222c7bff75714124f28367cf3f0e868446083a99e2d",
+      "bytes": 1357835
+    },
+    {
+      "path": "evaluations/two-track-symmetry-review-20261125/TL1A/refold/seed59/tl_prospective_fixed_2/model.pdb",
+      "sha256": "9cebea8968c5dded7c95c6f4ea84c25d37e395e64d7b28061ace72da0f5f6d6b",
+      "bytes": 401447
+    },
+    {
+      "path": "evaluations/two-track-symmetry-review-20261125/TL1A/refold/seed59/tl_prospective_fixed_2/result.json",
+      "sha256": "baa7ddc6403043ba02a73217016e150aacb2cd3311beb8a31b796326f0bf76e8",
+      "bytes": 512
+    }
+  ]
+}

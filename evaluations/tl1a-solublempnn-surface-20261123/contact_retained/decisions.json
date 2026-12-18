@@ -1,0 +1,73 @@
+[
+  {
+    "id": "tl_solmpnn_a14e",
+    "seed46": 0.603966,
+    "gate46": true,
+    "geometry46": {
+      "anchor_RMSD_A": 1.1488322636896233,
+      "anchor_contact_recovery": 0.9423076923076923,
+      "hard_overlap": 0,
+      "N133_ND2_min_A": 8.947062495129336,
+      "parent_pose_RMSD_A": 1.3277541745747254
+    },
+    "seed47": 0.651005,
+    "seed_pair_pose_A": 1.6507805607973194,
+    "contact_jaccard": 0.8571428571428571,
+    "geometry47": {
+      "anchor_RMSD_A": 0.7247345063466364,
+      "anchor_contact_recovery": 0.9230769230769231,
+      "hard_overlap": 1,
+      "N133_ND2_min_A": 8.98215622345208,
+      "parent_pose_RMSD_A": 1.2000248766491104
+    },
+    "passed": false
+  },
+  {
+    "id": "tl_solmpnn_a11e_a14r",
+    "seed46": 0.639355,
+    "gate46": true,
+    "geometry46": {
+      "anchor_RMSD_A": 0.906513611749906,
+      "anchor_contact_recovery": 0.9423076923076923,
+      "hard_overlap": 0,
+      "N133_ND2_min_A": 9.723108619586414,
+      "parent_pose_RMSD_A": 0.5801534774741303
+    },
+    "seed47": 0.642948,
+    "seed_pair_pose_A": 0.8578469669140114,
+    "contact_jaccard": 0.8153846153846154,
+    "geometry47": {
+      "anchor_RMSD_A": 0.9970934884416173,
+      "anchor_contact_recovery": 0.9038461538461539,
+      "hard_overlap": 0,
+      "N133_ND2_min_A": 8.582635149151708,
+      "parent_pose_RMSD_A": 0.8904447517794153
+    },
+    "passed": true,
+    "seed52": 0.605445,
+    "holdout_pose_A": 1.2968266119746492,
+    "holdout_contact_jaccard": 0.8333333333333334,
+    "N133": [
+      {
+        "seed": 46,
+        "clear": true,
+        "distance_A": 10.846916981915314
+      },
+      {
+        "seed": 47,
+        "clear": true,
+        "distance_A": 8.866306567757444
+      },
+      {
+        "seed": 52,
+        "clear": true,
+        "distance_A": 4.089977344804389
+      }
+    ],
+    "developability": {
+      "GRAVY": -0.44125000000000003,
+      "instability_proxy": 11.697624999999999,
+      "charge_pH7_4": 2.269012760935933
+    }
+  }
+]
