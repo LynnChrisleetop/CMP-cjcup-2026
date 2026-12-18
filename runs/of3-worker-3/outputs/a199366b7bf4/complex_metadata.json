@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "chains": [
+    {
+      "chain_id": "A",
+      "role": "target",
+      "msa_mode": "precomputed"
+    },
+    {
+      "chain_id": "B",
+      "role": "target",
+      "msa_mode": "precomputed"
+    },
+    {
+      "chain_id": "C",
+      "role": "target",
+      "msa_mode": "precomputed"
+    },
+    {
+      "chain_id": "D",
+      "role": "binder",
+      "msa_mode": "single_sequence"
+    }
+  ],
+  "ligands": []
+}
