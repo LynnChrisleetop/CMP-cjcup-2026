@@ -1,0 +1,115 @@
+{
+  "job_id": "406667659bf0",
+  "batch_id": null,
+  "status": "completed",
+  "query_summary": {
+    "queries": {
+      "TL1A_v13_alt80_consensus_03": {
+        "chains": [
+          {
+            "molecule_type": "protein",
+            "chain_ids": [
+              "A"
+            ],
+            "sequence": "LKGQEFAPSHQQVYAPLRADGDKPRAHLTVVRQTPTQHFKNQFPALHWEHELGLAFTKNRMNYTNKFLLIPESGDYFIYSQVTFRGMTSECSEIRQAGRPNKPDSITVVITKVTDSYPEPTQLLMGTKSVCEVGSNWFQPIYLGAMFSLQEGDKLMVNVSDISLVDYTKEDKTFFGAFLL",
+            "main_msa_file_paths": [
+              "/tmp/of3-service/outputs/complex_msa/5430628b200b8395cfc37cd31f90aa6c0890f4dc4a6fc2f8881f5e8ad9450ab0/mmseqs_colabfold.a3m"
+            ]
+          },
+          {
+            "molecule_type": "protein",
+            "chain_ids": [
+              "B"
+            ],
+            "sequence": "LKGQEFAPSHQQVYAPLRADGDKPRAHLTVVRQTPTQHFKNQFPALHWEHELGLAFTKNRMNYTNKFLLIPESGDYFIYSQVTFRGMTSECSEIRQAGRPNKPDSITVVITKVTDSYPEPTQLLMGTKSVCEVGSNWFQPIYLGAMFSLQEGDKLMVNVSDISLVDYTKEDKTFFGAFLL",
+            "main_msa_file_paths": [
+              "/tmp/of3-service/outputs/complex_msa/5430628b200b8395cfc37cd31f90aa6c0890f4dc4a6fc2f8881f5e8ad9450ab0/mmseqs_colabfold.a3m"
+            ]
+          },
+          {
+            "molecule_type": "protein",
+            "chain_ids": [
+              "C"
+            ],
+            "sequence": "LKGQEFAPSHQQVYAPLRADGDKPRAHLTVVRQTPTQHFKNQFPALHWEHELGLAFTKNRMNYTNKFLLIPESGDYFIYSQVTFRGMTSECSEIRQAGRPNKPDSITVVITKVTDSYPEPTQLLMGTKSVCEVGSNWFQPIYLGAMFSLQEGDKLMVNVSDISLVDYTKEDKTFFGAFLL",
+            "main_msa_file_paths": [
+              "/tmp/of3-service/outputs/complex_msa/5430628b200b8395cfc37cd31f90aa6c0890f4dc4a6fc2f8881f5e8ad9450ab0/mmseqs_colabfold.a3m"
+            ]
+          },
+          {
+            "molecule_type": "protein",
+            "chain_ids": [
+              "D"
+            ],
+            "sequence": "EVEELKEEAIRILEQLRERAREAGQPETAAKIEEALKLVKEGRYDEAIEILKKLKFYGEEANAAIRRAIELLEKAKELEE",
+            "main_msa_file_paths": [
+              "/tmp/of3-service/outputs/complex_msa/86f5ca9d7834443b91ede4acf2dd5f4ee666c9a3d5731380dc67cd96ad21aabf/mmseqs_colabfold.a3m"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "options": {
+    "use_msa_server": false,
+    "use_templates": false,
+    "num_diffusion_samples": 1,
+    "seeds": [
+      42,
+      43
+    ],
+    "preset": null,
+    "output_structure_format": "cif",
+    "output_confidence_format": "json",
+    "write_output_mapping": true,
+    "complex_metadata": {
+      "schema_version": "1.0",
+      "chains": [
+        {
+          "chain_id": "A",
+          "role": "target",
+          "msa_mode": "precomputed"
+        },
+        {
+          "chain_id": "B",
+          "role": "target",
+          "msa_mode": "precomputed"
+        },
+        {
+          "chain_id": "C",
+          "role": "target",
+          "msa_mode": "precomputed"
+        },
+        {
+          "chain_id": "D",
+          "role": "binder",
+          "msa_mode": "single_sequence"
+        }
+      ]
+    },
+    "use_local_msa": false,
+    "msa_db": null
+  },
+  "created_at": "2026-11-18T15:27:26.744828+00:00",
+  "started_at": "2026-11-18T15:33:49.957424+00:00",
+  "completed_at": "2026-11-18T15:35:08.321963+00:00",
+  "progress": "cleanup",
+  "error_message": null,
+  "output_files": [
+    "TL1A_v13_alt80_consensus_03/seed_42/TL1A_v13_alt80_consensus_03_seed_42_sample_1_confidences.json",
+    "TL1A_v13_alt80_consensus_03/seed_42/TL1A_v13_alt80_consensus_03_seed_42_sample_1_confidences_aggregated.json",
+    "TL1A_v13_alt80_consensus_03/seed_42/TL1A_v13_alt80_consensus_03_seed_42_sample_1_mapping.json",
+    "TL1A_v13_alt80_consensus_03/seed_42/TL1A_v13_alt80_consensus_03_seed_42_sample_1_model.cif",
+    "TL1A_v13_alt80_consensus_03/seed_42/timing.json",
+    "TL1A_v13_alt80_consensus_03/seed_43/TL1A_v13_alt80_consensus_03_seed_43_sample_1_confidences.json",
+    "TL1A_v13_alt80_consensus_03/seed_43/TL1A_v13_alt80_consensus_03_seed_43_sample_1_confidences_aggregated.json",
+    "TL1A_v13_alt80_consensus_03/seed_43/TL1A_v13_alt80_consensus_03_seed_43_sample_1_mapping.json",
+    "TL1A_v13_alt80_consensus_03/seed_43/TL1A_v13_alt80_consensus_03_seed_43_sample_1_model.cif",
+    "TL1A_v13_alt80_consensus_03/seed_43/timing.json",
+    "complex_metadata.json",
+    "experiment_config.json",
+    "inference_query_set.json",
+    "model_config.json",
+    "summary.txt"
+  ]
+}
