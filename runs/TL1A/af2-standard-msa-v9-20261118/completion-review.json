@@ -1,0 +1,342 @@
+{
+  "time": "2026-11-18T07:03:40.065666+00:00",
+  "AF2": {
+    "parent": {
+      "models": 5,
+      "binder_pair_iPTM_range": [
+        0.5565827126850343,
+        0.6762556619096869
+      ],
+      "mean_binder_pLDDT": 70.67195281982421,
+      "binder_pLDDT_range": [
+        67.60664367675781,
+        72.75390625
+      ],
+      "models_binder_pLDDT_ge80": 0,
+      "state": "complete"
+    },
+    "d20_v8_03": {
+      "models": 5,
+      "binder_pair_iPTM_range": [
+        0.6607401046076016,
+        0.8096178746701544
+      ],
+      "mean_binder_pLDDT": 78.80023345947265,
+      "binder_pLDDT_range": [
+        73.5570297241211,
+        83.92851257324219
+      ],
+      "models_binder_pLDDT_ge80": 2,
+      "state": "complete"
+    },
+    "d20_v9_01": {
+      "models": 2,
+      "binder_pair_iPTM_range": [
+        0.6515735435416432,
+        0.6959576028460545
+      ],
+      "mean_binder_pLDDT": 73.7494125366211,
+      "binder_pLDDT_range": [
+        73.23710632324219,
+        74.26171875
+      ],
+      "models_binder_pLDDT_ge80": 0,
+      "state": "complete"
+    },
+    "d20_v9_02": {
+      "models": 5,
+      "binder_pair_iPTM_range": [
+        0.7199035528147372,
+        0.8094682826580061
+      ],
+      "mean_binder_pLDDT": 79.62820434570312,
+      "binder_pLDDT_range": [
+        76.86250305175781,
+        85.169921875
+      ],
+      "models_binder_pLDDT_ge80": 1,
+      "state": "complete"
+    },
+    "d20_v8_03_queryonly": {
+      "models": 1,
+      "binder_pair_iPTM_range": [
+        0.07080946682815875,
+        0.07080946682815875
+      ],
+      "mean_binder_pLDDT": 55.91484451293945,
+      "binder_pLDDT_range": [
+        55.91484451293945,
+        55.91484451293945
+      ],
+      "models_binder_pLDDT_ge80": 0,
+      "state": "complete"
+    }
+  },
+  "OF3_new_variants": [
+    {
+      "sequence_id": "d20_v9_01",
+      "seed": 42,
+      "CA_mean_plddt": {
+        "A": 86.67874394512195,
+        "B": 86.2682618902439,
+        "C": 86.24900152439025,
+        "D": 88.88575635
+      },
+      "target_trimer_CA_RMSD_best_chain_permutation_A": 3.7941019842851436,
+      "target_monomer_CA_RMSD_A": {
+        "A": 3.4498639341925625,
+        "B": 3.4452548752218335,
+        "C": 3.467285268493397
+      },
+      "global_iptm": 0.841559,
+      "binder_chain_pair_iptm": {
+        "(A, D)": 0.741519,
+        "(B, D)": 0.696482,
+        "(C, D)": 0.632272
+      },
+      "PAE_target_to_binder_mean_A": 11.702649470757112,
+      "PAE_binder_to_target_mean_A": 9.464783351321138,
+      "PAE_target_to_binder_min_A": 3.65498,
+      "PAE_binder_to_target_min_A": 2.60769,
+      "min_interchain_CA_distance_A": 5.98564787750073,
+      "CA_pairs_under10A": 54
+    },
+    {
+      "sequence_id": "d20_v9_01",
+      "seed": 43,
+      "CA_mean_plddt": {
+        "A": 86.4589974390244,
+        "B": 86.08627441463415,
+        "C": 86.05088012195122,
+        "D": 88.830555225
+      },
+      "target_trimer_CA_RMSD_best_chain_permutation_A": 3.9831286569598015,
+      "target_monomer_CA_RMSD_A": {
+        "A": 3.509592798734379,
+        "B": 3.5380583643024495,
+        "C": 3.560872842648367
+      },
+      "global_iptm": 0.833897,
+      "binder_chain_pair_iptm": {
+        "(A, D)": 0.731251,
+        "(B, D)": 0.682396,
+        "(C, D)": 0.615295
+      },
+      "PAE_target_to_binder_mean_A": 11.89475382893801,
+      "PAE_binder_to_target_mean_A": 9.79059323831301,
+      "PAE_target_to_binder_min_A": 3.918752,
+      "PAE_binder_to_target_min_A": 2.827939,
+      "min_interchain_CA_distance_A": 5.784150407121019,
+      "CA_pairs_under10A": 56
+    },
+    {
+      "sequence_id": "d20_v9_02",
+      "seed": 42,
+      "CA_mean_plddt": {
+        "A": 86.5612425,
+        "B": 86.11414908536585,
+        "C": 86.06103109756097,
+        "D": 89.9883161125
+      },
+      "target_trimer_CA_RMSD_best_chain_permutation_A": 3.793919130558696,
+      "target_monomer_CA_RMSD_A": {
+        "A": 3.453133580693387,
+        "B": 3.448650705171252,
+        "C": 3.468598215545144
+      },
+      "global_iptm": 0.838763,
+      "binder_chain_pair_iptm": {
+        "(A, D)": 0.733217,
+        "(B, D)": 0.688675,
+        "(C, D)": 0.618101
+      },
+      "PAE_target_to_binder_mean_A": 12.01753621714939,
+      "PAE_binder_to_target_mean_A": 9.08513411664126,
+      "PAE_target_to_binder_min_A": 4.027438,
+      "PAE_binder_to_target_min_A": 2.567255,
+      "min_interchain_CA_distance_A": 6.022028932817258,
+      "CA_pairs_under10A": 54
+    },
+    {
+      "sequence_id": "d20_v9_02",
+      "seed": 43,
+      "CA_mean_plddt": {
+        "A": 86.33091284146342,
+        "B": 85.95070007317074,
+        "C": 85.8819003902439,
+        "D": 89.9000792875
+      },
+      "target_trimer_CA_RMSD_best_chain_permutation_A": 3.9456781151126283,
+      "target_monomer_CA_RMSD_A": {
+        "A": 3.484362899282619,
+        "B": 3.513825236282083,
+        "C": 3.5392127620137344
+      },
+      "global_iptm": 0.831475,
+      "binder_chain_pair_iptm": {
+        "(A, D)": 0.724303,
+        "(B, D)": 0.676415,
+        "(C, D)": 0.607116
+      },
+      "PAE_target_to_binder_mean_A": 12.147434194029472,
+      "PAE_binder_to_target_mean_A": 9.350226293064026,
+      "PAE_target_to_binder_min_A": 4.246617,
+      "PAE_binder_to_target_min_A": 2.748508,
+      "min_interchain_CA_distance_A": 5.822797997456918,
+      "CA_pairs_under10A": 56
+    }
+  ],
+  "metrics_note": "iPTM is reported for binder chain pairs, separately from target-trimer-dominated global iPTM; pLDDT is 0..100; PAE in Angstroms.",
+  "full_qualification": "Not inferred from confidence alone; existing filters preserved.",
+  "primary_lead": "d20_v8_03",
+  "backup_lead": "d20_v9_02",
+  "qualified_candidates": 0,
+  "decision": "Keep v8_03 primary; v9_02 modest mean and worst-case gain but model_5 regression and slightly lower OF3 confidence; no unambiguous promotion. Reject v9_01.",
+  "v9_02_matched_changes": [
+    {
+      "model": "model_1",
+      "pLDDT_change": 2.4722671508789062,
+      "pair_iPTM_change": 0.02564558051205945
+    },
+    {
+      "model": "model_2",
+      "pLDDT_change": 3.3054733276367188,
+      "pair_iPTM_change": 0.059163448207135594
+    },
+    {
+      "model": "model_3",
+      "pLDDT_change": 0.8117218017578125,
+      "pair_iPTM_change": 0.02740670255974076
+    },
+    {
+      "model": "model_4",
+      "pLDDT_change": 1.8015594482421875,
+      "pair_iPTM_change": 0.013370694963452778
+    },
+    {
+      "model": "model_5",
+      "pLDDT_change": -4.251167297363281,
+      "pair_iPTM_change": -0.044212637836174906
+    }
+  ],
+  "OF3_v9_confirm": [
+    {
+      "sequence_id": "d20_v9_02",
+      "seed": 44,
+      "CA_mean_plddt": {
+        "A": 86.44055533536586,
+        "B": 86.0534426402439,
+        "C": 85.93703281707317,
+        "D": 89.8271626125
+      },
+      "target_trimer_CA_RMSD_best_chain_permutation_A": 4.630932804703921,
+      "target_monomer_CA_RMSD_A": {
+        "A": 3.917467021212646,
+        "B": 3.963946712738059,
+        "C": 3.9712501993384324
+      },
+      "global_iptm": 0.83434,
+      "binder_chain_pair_iptm": {
+        "(A, D)": 0.724405,
+        "(B, D)": 0.682516,
+        "(C, D)": 0.612201
+      },
+      "PAE_target_to_binder_mean_A": 12.070893610696137,
+      "PAE_binder_to_target_mean_A": 9.246020340447155,
+      "PAE_target_to_binder_min_A": 4.199203,
+      "PAE_binder_to_target_min_A": 2.759745,
+      "min_interchain_CA_distance_A": 5.073477868606011,
+      "CA_pairs_under10A": 67
+    },
+    {
+      "sequence_id": "d20_v9_02",
+      "seed": 45,
+      "CA_mean_plddt": {
+        "A": 86.26765546341464,
+        "B": 85.88043572560976,
+        "C": 85.8248235792683,
+        "D": 89.95516119999999
+      },
+      "target_trimer_CA_RMSD_best_chain_permutation_A": 3.9396542036785593,
+      "target_monomer_CA_RMSD_A": {
+        "A": 3.449881749843467,
+        "B": 3.46656949495323,
+        "C": 3.455447547907793
+      },
+      "global_iptm": 0.835849,
+      "binder_chain_pair_iptm": {
+        "(A, D)": 0.732868,
+        "(B, D)": 0.687716,
+        "(C, D)": 0.617775
+      },
+      "PAE_target_to_binder_mean_A": 11.974643348729673,
+      "PAE_binder_to_target_mean_A": 9.104557222637194,
+      "PAE_target_to_binder_min_A": 4.039249,
+      "PAE_binder_to_target_min_A": 2.65129,
+      "min_interchain_CA_distance_A": 5.433062748509443,
+      "CA_pairs_under10A": 57
+    }
+  ],
+  "validation": {
+    "parent": {
+      "models": 5,
+      "native_MSA_shape": [
+        1026,
+        572
+      ],
+      "masked_padding_excluded": true,
+      "four_chains_verified": true,
+      "target_MSA_blocks_identical": true,
+      "binder_unique_sequence_rows": 1,
+      "template_atoms": 0
+    },
+    "d20_v8_03": {
+      "models": 5,
+      "native_MSA_shape": [
+        1026,
+        572
+      ],
+      "masked_padding_excluded": true,
+      "four_chains_verified": true,
+      "target_MSA_blocks_identical": true,
+      "binder_unique_sequence_rows": 1,
+      "template_atoms": 0
+    },
+    "d20_v9_01": {
+      "models": 2,
+      "native_MSA_shape": [
+        1026,
+        572
+      ],
+      "masked_padding_excluded": true,
+      "four_chains_verified": true,
+      "target_MSA_blocks_identical": true,
+      "binder_unique_sequence_rows": 1,
+      "template_atoms": 0
+    },
+    "d20_v9_02": {
+      "models": 5,
+      "native_MSA_shape": [
+        1026,
+        572
+      ],
+      "masked_padding_excluded": true,
+      "four_chains_verified": true,
+      "target_MSA_blocks_identical": true,
+      "binder_unique_sequence_rows": 1,
+      "template_atoms": 0
+    },
+    "d20_v8_03_queryonly": {
+      "models": 1,
+      "native_MSA_shape": [
+        512,
+        572
+      ],
+      "masked_padding_excluded": true,
+      "four_chains_verified": true,
+      "target_MSA_blocks_identical": true,
+      "binder_unique_sequence_rows": 1,
+      "template_atoms": 0
+    }
+  }
+}
