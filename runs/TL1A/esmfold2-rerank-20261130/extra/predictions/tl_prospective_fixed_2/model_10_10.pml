@@ -1,0 +1,43 @@
+# Chn1 Chn2  PAE Dist  Type   ipSAE    ipSAE_d0chn ipSAE_d0dom  ipTM_af  ipTM_d0chn     pDockQ     pDockQ2    LIS      n0res  n0chn  n0dom   d0res   d0chn   d0dom  nres1   nres2   dist1   dist2  Model
+# A    B     10   10   asym  0.819261    0.887834    0.873096    -1.000    0.807723      0.0183     0.0073     0.6498     160    360    292    4.71    6.90    6.28    130     162      42      35   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/esmfold2-rerank-20261130/extra/predictions/tl_prospective_fixed_2/model
+alias color_A_B, color gray80, all; color magenta, chain  A and resi 23-34+43-87+105-115+119-180; color marine, chain  B and resi 15-95+100-180
+
+# B    A     10   10   asym  0.819776    0.888533    0.873781    -1.000    0.808153      0.0183     0.0073     0.6404     160    360    292    4.71    6.90    6.28    131     161      37      46   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/esmfold2-rerank-20261130/extra/predictions/tl_prospective_fixed_2/model
+# A    B     10   10   max   0.819776    0.888533    0.873781    -1.000    0.808153      0.0183     0.0073     0.6451     160    360    292    4.71    6.90    6.28    161     162      46      37   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/esmfold2-rerank-20261130/extra/predictions/tl_prospective_fixed_2/model
+alias color_B_A, color gray80, all; color marine, chain  B and resi 22-33+43-86+103-116+118-133+136-180; color magenta, chain  A and resi 15-94+100-180
+
+# A    C     10   10   asym  0.819968    0.887599    0.872766    -1.000    0.806771      0.0183     0.0073     0.6526     160    360    291    4.71    6.90    6.27    130     161      34      45   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/esmfold2-rerank-20261130/extra/predictions/tl_prospective_fixed_2/model
+alias color_A_C, color gray80, all; color magenta, chain  A and resi 22-33+43-86+104-116+118-133+136-180; color lime, chain  C and resi 15-94+100-180
+
+# C    A     10   10   asym  0.820587    0.890325    0.876058    -1.000    0.806845      0.0183     0.0073     0.6381     159    360    294    4.70    6.90    6.30    132     162      43      33   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/esmfold2-rerank-20261130/extra/predictions/tl_prospective_fixed_2/model
+# A    C     10   10   max   0.820587    0.890325    0.876058    -1.000    0.806845      0.0183     0.0073     0.6454     159    360    294    4.70    6.90    6.30    162     161      34      45   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/esmfold2-rerank-20261130/extra/predictions/tl_prospective_fixed_2/model
+alias color_C_A, color gray80, all; color lime, chain  C and resi 21-34+43-87+105-115+119-180; color magenta, chain  A and resi 15-95+100-180
+
+# A    D     10   10   asym  0.567544    0.795846    0.760272    -1.000    0.795846      0.0183     0.0073     0.5834      80    260    203    3.19    5.96    5.30    123      80      26      23   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/esmfold2-rerank-20261130/extra/predictions/tl_prospective_fixed_2/model
+alias color_A_D, color gray80, all; color magenta, chain  A and resi 23-36+43-86+105-114+120-130+137-180; color orange, chain  D and resi 1-80
+
+# D    A     10   10   asym  0.635384    0.725198    0.707237    -1.000    0.651782      0.0183     0.0073     0.5223     158    260    233    4.68    5.96    5.66     74     159      23      26   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/esmfold2-rerank-20261130/extra/predictions/tl_prospective_fixed_2/model
+# A    D     10   10   max   0.635384    0.795846    0.760272    -1.000    0.795846      0.0183     0.0073     0.5528     158    260    203    4.68    5.96    5.30    159      80      26      23   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/esmfold2-rerank-20261130/extra/predictions/tl_prospective_fixed_2/model
+alias color_D_A, color gray80, all; color orange, chain  D and resi 4-39+41-78; color magenta, chain  A and resi 16-94+101-180
+
+# B    C     10   10   asym  0.815148    0.885331    0.870262    -1.000    0.805006      0.0183     0.0073     0.6431     160    360    292    4.71    6.90    6.28    131     161      43      33   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/esmfold2-rerank-20261130/extra/predictions/tl_prospective_fixed_2/model
+alias color_B_C, color gray80, all; color marine, chain  B and resi 21-34+43-87+105-115+120-180; color lime, chain  C and resi 15-94+100-180
+
+# C    B     10   10   asym  0.819899    0.889776    0.874980    -1.000    0.806113      0.0183     0.0073     0.6437     159    360    292    4.70    6.90    6.28    132     160      36      46   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/esmfold2-rerank-20261130/extra/predictions/tl_prospective_fixed_2/model
+# B    C     10   10   max   0.819899    0.889776    0.874980    -1.000    0.806113      0.0183     0.0073     0.6434     159    360    292    4.70    6.90    6.28    160     161      46      36   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/esmfold2-rerank-20261130/extra/predictions/tl_prospective_fixed_2/model
+alias color_C_B, color gray80, all; color lime, chain  C and resi 15+22-33+43-86+103-116+118-133+136-180; color marine, chain  B and resi 15-94+101-180
+
+# B    D     10   10   asym  0.427702    0.699435    0.652221    -1.000    0.693656      0.0183     0.0073     0.5239      79    260    202    3.16    5.96    5.29    123      79      11       7   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/esmfold2-rerank-20261130/extra/predictions/tl_prospective_fixed_2/model
+alias color_B_D, color gray80, all; color marine, chain  B and resi 23-32+43-85+105-130+137-180; color orange, chain  D and resi 2-80
+
+# D    B     10   10   asym  0.531787    0.636633    0.614816    -1.000    0.576741      0.0183     0.0073     0.4558     159    260    233    4.70    5.96    5.66     74     159       7      11   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/esmfold2-rerank-20261130/extra/predictions/tl_prospective_fixed_2/model
+# B    D     10   10   max   0.531787    0.699435    0.652221    -1.000    0.693656      0.0183     0.0073     0.4899     159    260    202    4.70    5.96    5.29    159      79      11       7   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/esmfold2-rerank-20261130/extra/predictions/tl_prospective_fixed_2/model
+alias color_D_B, color gray80, all; color orange, chain  D and resi 4-39+41-78; color marine, chain  B and resi 16-94+101-180
+
+# C    D     10   10   asym  0.374200    0.662189    0.600767    -1.000    0.656944      0.0000     0.0000     0.4753      79    260    193    3.16    5.96    5.18    114      79       0       0   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/esmfold2-rerank-20261130/extra/predictions/tl_prospective_fixed_2/model
+alias color_C_D, color gray80, all; color lime, chain  C and resi 23-32+44-64+66-85+105-113+120-129+137-180; color orange, chain  D and resi 2-80
+
+# D    C     10   10   asym  0.407965    0.526009    0.495583    -1.000    0.473333      0.0000     0.0000     0.3483     156    260    227    4.65    5.96    5.59     71     156       0       0   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/esmfold2-rerank-20261130/extra/predictions/tl_prospective_fixed_2/model
+# C    D     10   10   max   0.407965    0.662189    0.600767    -1.000    0.656944      0.0000     0.0000     0.4118     156    260    193    4.65    5.96    5.18    156      79       0       0   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/esmfold2-rerank-20261130/extra/predictions/tl_prospective_fixed_2/model
+alias color_D_C, color gray80, all; color orange, chain  D and resi 4-36+38+41-77; color lime, chain  C and resi 17-92+101-180
+

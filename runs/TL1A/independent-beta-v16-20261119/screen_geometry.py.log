@@ -1,0 +1,33 @@
+Traceback (most recent call last):
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/independent-beta-v16-20261119/screen_geometry.py", line 52, in <module>
+    (dest/'geometry.json').write_text(json.dumps(row,indent=2));rows.append(row);coordinates[sid]=ca
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/encoder.py", line 202, in encode
+    chunks = list(chunks)
+             ^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/encoder.py", line 432, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/usr/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/usr/lib/python3.12/json/encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type bool is not JSON serializable
+generated 12 geometry_pass 7 selected 6
+v16_bb01 center beta 30 pass True oldRMSD 11.61
+v16_bb02 center beta 26 pass False oldRMSD 12.26
+v16_bb03 edge163 beta 45 pass True oldRMSD 11.75
+v16_bb04 edge163 beta 18 pass False oldRMSD 12.66
+v16_bb05 edge170 beta 33 pass False oldRMSD 12.87
+v16_bb06 edge170 beta 38 pass True oldRMSD 11.7
+v16_bb07 center beta 33 pass False oldRMSD 10.75
+v16_bb08 center beta 41 pass False oldRMSD 10.37
+v16_bb09 edge163 beta 32 pass True oldRMSD 11.43
+v16_bb10 edge163 beta 37 pass True oldRMSD 12.18
+v16_bb11 edge170 beta 52 pass True oldRMSD 13.61
+v16_bb12 edge170 beta 45 pass True oldRMSD 14.44

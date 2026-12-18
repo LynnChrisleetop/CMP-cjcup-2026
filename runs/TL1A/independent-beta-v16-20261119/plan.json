@@ -1,0 +1,206 @@
+{
+  "purpose": "Independent beta backbones and new TL1A epitope interface geometry, not additional time on V14 backbone",
+  "seeds": [
+    1601,
+    1602
+  ],
+  "backbones_planned": 12,
+  "length": 80,
+  "geometry_conditions": [
+    {
+      "id": "center",
+      "target_PDB_positions": [
+        96,
+        97
+      ],
+      "UniProt_positions": [
+        167,
+        168
+      ],
+      "origin": [
+        24.310409545898438,
+        -10.441545486450195,
+        -28.9394588470459
+      ],
+      "tangential_offset_A": 0,
+      "normal_offset_A": 10,
+      "minimum_origin_to_target_heavy_distance_A": 9.038053512573242
+    },
+    {
+      "id": "edge163",
+      "target_PDB_positions": [
+        92,
+        96
+      ],
+      "UniProt_positions": [
+        163,
+        167
+      ],
+      "origin": [
+        27.878250122070312,
+        -4.131420612335205,
+        -32.81968307495117
+      ],
+      "tangential_offset_A": -4,
+      "normal_offset_A": 14,
+      "minimum_origin_to_target_heavy_distance_A": 7.032281398773193
+    },
+    {
+      "id": "edge170",
+      "target_PDB_positions": [
+        97,
+        99
+      ],
+      "UniProt_positions": [
+        168,
+        170
+      ],
+      "origin": [
+        16.39447021484375,
+        -13.461610794067383,
+        -21.82450294494629
+      ],
+      "tangential_offset_A": 4,
+      "normal_offset_A": 10,
+      "minimum_origin_to_target_heavy_distance_A": 9.628389358520508
+    }
+  ],
+  "fold_gate": {
+    "AF2_monomer_models": [
+      1,
+      3
+    ],
+    "minimum_pLDDT_each": 80,
+    "maximum_CA_RMSD_to_design_A_each": 2.5,
+    "single_query_MSA": true,
+    "templates": false,
+    "minimum_predicted_beta_residues_each": 20,
+    "predicted_beta_exceeds_helix_each": true
+  },
+  "geometry_gate": {
+    "minimum_beta_residues": 24,
+    "beta_exceeds_helix": true,
+    "minimum_target_contact_residues_5A": 5,
+    "maximum_target_CA_RMSD_A": 0.5,
+    "minimum_interchain_backbone_distance_A": 1.8,
+    "new_patch_contact_required": true,
+    "minimum_new_patch_contacts": 2,
+    "maximum_contact_fraction_overlap_old_main": 0.25,
+    "minimum_fold_RMSD_to_V14_and_other_selected_A": 2.5,
+    "maximum_backbones_for_sequence_design": 6
+  },
+  "controls": [
+    "d20_v12_02",
+    "d20_v12_07",
+    "alt80_design_3_0"
+  ],
+  "standard_target_MSA_sha256": "5430628b200b8395cfc37cd31f90aa6c0890f4dc4a6fc2f8881f5e8ad9450ab0",
+  "validation_policy": "Select up to 3 distinct passing backbones; fresh AF2 models1,3 and OF3 seeds42-45, with all original controls. If no folding passes, diagnose and adapt before complex validation.",
+  "sequence_screen": {
+    "contexts": [
+      "RFD3_native",
+      "SolubleMPNN_complex",
+      "SolubleMPNN_monomer"
+    ],
+    "MPNN_proposals_per_backbone": 32,
+    "MPNN_temperatures": [
+      0.1,
+      0.2
+    ],
+    "MPNN_seed": 1616,
+    "fold_screen_per_backbone_max": 5,
+    "maximum_GRAVY": 0.5,
+    "Cys_count": 0,
+    "exclude_NXS_NXT": true,
+    "selection": "one per MPNN context and temperature, plus native if eligible; identity below95% within backbone"
+  },
+  "complex_selection": {
+    "max_new_candidates": 3,
+    "max_per_backbone": 1,
+    "preference": "native/complex-context when minimum two-model pLDDT is within5 of best for backbone",
+    "geometry_diversity": "Choose strongest passing representative per geometry condition first, then fill to3 distinct backbones."
+  },
+  "sequences": {
+    "v16_bb01_c2": "AVAAALEAAGYTIVASERVSPNVRAYVVGGLGERRGSKEAVVVVEASRPLTEEERRRLEEWLKEVSKTAKIAKVVVVSAA",
+    "v16_bb03_c2": "AVRAVAEGRELVITTDAPPGSRVRVVLDAGEITHVGRGVVDADGRVRVRLPPSIPRGTRVRVTVFDENGRELGTAEAVAE",
+    "v16_bb11_m1": "SSTETTTTGVVTITVSSSTKAISSYEVYVDGKKVASGTASSSASKTVTLKTPGTHKITIKTTYSDGTTETTTKDVVVDKK",
+    "d20_v12_02": "DEKVKKEIERLEEKIELLEELIEEGLISKQEALELLKDIKKELEKIKKKIEEGPPEREEAKKKIKELEEKIKKLEKKLEE",
+    "d20_v12_07": "DEKVKKEIERLEEKIELLEELIEEGLISKQEALELLKDIKKELEKIKKKIEEGPPEQEEAKKKIKELEEKIKKLEKKLEE",
+    "alt80_design_3_0": "EVEELKEEAIRILEQLRERAREAGQPETAAKIEEALKLVKEGRYDEAIEILKKLKFYGPRANAAIRRAIELLEKAKELEE"
+  },
+  "new_candidates": [
+    {
+      "backbone_id": "v16_bb01",
+      "sequence": "AVAAALEAAGYTIVASERVSPNVRAYVVGGLGERRGSKEAVVVVEASRPLTEEERRRLEEWLKEVSKTAKIAKVVVVSAA",
+      "context": "complex",
+      "temperature": 0.2,
+      "MPNN_score": 1.0117,
+      "source_header": ">T=0.2, sample=1, score=1.0117, global_score=1.4206, seq_recovery=0.4000",
+      "backbone": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/independent-beta-v16-20261119/backbones/v16_bb01/input.pdb",
+      "GRAVY": 0.03875000000000003,
+      "pI": 9.226537895202636,
+      "Cys": 0,
+      "NXS_NXT": false,
+      "id": "v16_bb01_c2",
+      "fold_gate_pass": true,
+      "minimum_monomer_pLDDT": 83.2453125,
+      "maximum_monomer_RMSD_A": 1.506370040308794,
+      "geometry_condition": "center"
+    },
+    {
+      "backbone_id": "v16_bb03",
+      "sequence": "AVRAVAEGRELVITTDAPPGSRVRVVLDAGEITHVGRGVVDADGRVRVRLPPSIPRGTRVRVTVFDENGRELGTAEAVAE",
+      "context": "complex",
+      "temperature": 0.2,
+      "MPNN_score": 0.8318,
+      "source_header": ">T=0.2, sample=2, score=0.8318, global_score=1.4081, seq_recovery=0.4875",
+      "backbone": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/independent-beta-v16-20261119/backbones/v16_bb03/input.pdb",
+      "GRAVY": -0.11749999999999998,
+      "pI": 6.863103675842285,
+      "Cys": 0,
+      "NXS_NXT": false,
+      "id": "v16_bb03_c2",
+      "fold_gate_pass": true,
+      "minimum_monomer_pLDDT": 93.91328125,
+      "maximum_monomer_RMSD_A": 0.5541449358564218,
+      "geometry_condition": "edge163"
+    },
+    {
+      "backbone_id": "v16_bb11",
+      "sequence": "SSTETTTTGVVTITVSSSTKAISSYEVYVDGKKVASGTASSSASKTVTLKTPGTHKITIKTTYSDGTTETTTKDVVVDKK",
+      "context": "monomer",
+      "temperature": 0.1,
+      "MPNN_score": 0.863,
+      "source_header": ">T=0.1, sample=4, score=0.8630, global_score=0.8630, seq_recovery=0.4750",
+      "backbone": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/independent-beta-v16-20261119/backbones/v16_bb11/input.pdb",
+      "GRAVY": -0.35374999999999995,
+      "pI": 9.260964012145994,
+      "Cys": 0,
+      "NXS_NXT": false,
+      "id": "v16_bb11_m1",
+      "fold_gate_pass": true,
+      "minimum_monomer_pLDDT": 86.24765625,
+      "maximum_monomer_RMSD_A": 0.9773265466579815,
+      "geometry_condition": "edge170"
+    }
+  ],
+  "AF2": {
+    "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/af2-independent-beta-v16-20261119",
+    "models": [
+      1,
+      3
+    ],
+    "seed": 42,
+    "recycles": 6
+  },
+  "OF3": {
+    "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/of3-independent-beta-v16-20261119",
+    "seeds": [
+      42,
+      43,
+      44,
+      45
+    ],
+    "backend_revision": "source-sha256:a0f267b02688aeb1e854018d279ae52222a9cf5b99de6b54ed0cb42ca5574e23"
+  }
+}

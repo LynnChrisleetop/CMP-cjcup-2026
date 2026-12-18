@@ -1,0 +1,19 @@
+{
+  "sequence_mapping_exact": true,
+  "reference_case": "V15 d20_v12_02 OF3 seed42, all3 target chains",
+  "patch_UniProt": [
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170
+  ],
+  "mean_patch_pLDDT": 38.11291666666667,
+  "mean_patch_CA_RMSD_A": 15.036353788011963,
+  "mean_trimmed_core_RMSD_A": 1.0726548875287165,
+  "interpretation": "Prediction uncertainty and target-template mismatch make this loop unreliable as a rigid design anchor; this does not prove the experimental loop conformation or impossibility of binding.",
+  "action": "V17 uses stable exposed non-main anchor pairs221/222,232/233,129/130; preserve V16 unchanged."
+}
