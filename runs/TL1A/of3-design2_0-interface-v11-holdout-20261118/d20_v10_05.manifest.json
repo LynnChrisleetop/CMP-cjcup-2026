@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "job_id": "2e2237d03aeb",
+  "samples": [
+    {
+      "seed": 46,
+      "sample_id": 1,
+      "mapping": "TL1A_d20_v10_05/seed_46/TL1A_d20_v10_05_seed_46_sample_1_mapping.json",
+      "structure": "TL1A_d20_v10_05/seed_46/TL1A_d20_v10_05_seed_46_sample_1_model.cif",
+      "confidence": "TL1A_d20_v10_05/seed_46/TL1A_d20_v10_05_seed_46_sample_1_confidences.json",
+      "summary": "TL1A_d20_v10_05/seed_46/TL1A_d20_v10_05_seed_46_sample_1_confidences_aggregated.json"
+    },
+    {
+      "seed": 47,
+      "sample_id": 1,
+      "mapping": "TL1A_d20_v10_05/seed_47/TL1A_d20_v10_05_seed_47_sample_1_mapping.json",
+      "structure": "TL1A_d20_v10_05/seed_47/TL1A_d20_v10_05_seed_47_sample_1_model.cif",
+      "confidence": "TL1A_d20_v10_05/seed_47/TL1A_d20_v10_05_seed_47_sample_1_confidences.json",
+      "summary": "TL1A_d20_v10_05/seed_47/TL1A_d20_v10_05_seed_47_sample_1_confidences_aggregated.json"
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "chains": [
+      {
+        "chain_id": "A",
+        "role": "target",
+        "msa_mode": "precomputed"
+      },
+      {
+        "chain_id": "B",
+        "role": "target",
+        "msa_mode": "precomputed"
+      },
+      {
+        "chain_id": "C",
+        "role": "target",
+        "msa_mode": "precomputed"
+      },
+      {
+        "chain_id": "D",
+        "role": "binder",
+        "msa_mode": "single_sequence"
+      }
+    ]
+  },
+  "output_dir": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/of3-design2_0-interface-v11-holdout-20261118/results/2e2237d03aeb"
+}

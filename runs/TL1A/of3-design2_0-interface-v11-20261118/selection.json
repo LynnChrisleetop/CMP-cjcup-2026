@@ -1,0 +1,34 @@
+[
+  {
+    "id": "d20_v11_01",
+    "parent": "d20_v10_05",
+    "sequence": "DEKVKKEIERLEEKIELLEELIEEGLISKQEALELLKDIKKELERIKKKIEEGPPNKEEAKKKIKELEEKIKKLEKKLEE",
+    "mutations": [
+      "E56N",
+      "E57K"
+    ],
+    "rationale": "Restore v8 loop-exit residues while retaining PP and v9 helix-3 start"
+  },
+  {
+    "id": "d20_v11_02",
+    "parent": "d20_v10_05",
+    "sequence": "DEKVKKEIERLEEKIELLEELIEEGLISKQEALELLKDIKKELERIKKKIEEGPPEEEEAEAKIKELEEKIKKLEKKLEE",
+    "mutations": [
+      "K61E",
+      "K62A"
+    ],
+    "rationale": "Restore v8 helix-3 start while retaining PP and v9 loop exit"
+  },
+  {
+    "id": "d20_v11_03",
+    "parent": "d20_v10_05",
+    "sequence": "DEKVKKEIERLEEKIELLEELIEEGLISKQEALELLKDIKKELERIKKKIEEGPPNKEEAEAKIKELEEKIKKLEKKLEE",
+    "mutations": [
+      "E56N",
+      "E57K",
+      "K61E",
+      "K62A"
+    ],
+    "rationale": "Combined factorial reversal: v8 background with the convergent PP turn"
+  }
+]

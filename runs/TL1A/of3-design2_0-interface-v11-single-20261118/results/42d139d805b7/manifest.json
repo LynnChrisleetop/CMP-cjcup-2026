@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "job_id": "42d139d805b7",
+  "samples": [
+    {
+      "seed": 42,
+      "sample_id": 1,
+      "mapping": "TL1A_d20_v11_05/seed_42/TL1A_d20_v11_05_seed_42_sample_1_mapping.json",
+      "structure": "TL1A_d20_v11_05/seed_42/TL1A_d20_v11_05_seed_42_sample_1_model.cif",
+      "confidence": "TL1A_d20_v11_05/seed_42/TL1A_d20_v11_05_seed_42_sample_1_confidences.json",
+      "summary": "TL1A_d20_v11_05/seed_42/TL1A_d20_v11_05_seed_42_sample_1_confidences_aggregated.json"
+    },
+    {
+      "seed": 43,
+      "sample_id": 1,
+      "mapping": "TL1A_d20_v11_05/seed_43/TL1A_d20_v11_05_seed_43_sample_1_mapping.json",
+      "structure": "TL1A_d20_v11_05/seed_43/TL1A_d20_v11_05_seed_43_sample_1_model.cif",
+      "confidence": "TL1A_d20_v11_05/seed_43/TL1A_d20_v11_05_seed_43_sample_1_confidences.json",
+      "summary": "TL1A_d20_v11_05/seed_43/TL1A_d20_v11_05_seed_43_sample_1_confidences_aggregated.json"
+    },
+    {
+      "seed": 44,
+      "sample_id": 1,
+      "mapping": "TL1A_d20_v11_05/seed_44/TL1A_d20_v11_05_seed_44_sample_1_mapping.json",
+      "structure": "TL1A_d20_v11_05/seed_44/TL1A_d20_v11_05_seed_44_sample_1_model.cif",
+      "confidence": "TL1A_d20_v11_05/seed_44/TL1A_d20_v11_05_seed_44_sample_1_confidences.json",
+      "summary": "TL1A_d20_v11_05/seed_44/TL1A_d20_v11_05_seed_44_sample_1_confidences_aggregated.json"
+    },
+    {
+      "seed": 45,
+      "sample_id": 1,
+      "mapping": "TL1A_d20_v11_05/seed_45/TL1A_d20_v11_05_seed_45_sample_1_mapping.json",
+      "structure": "TL1A_d20_v11_05/seed_45/TL1A_d20_v11_05_seed_45_sample_1_model.cif",
+      "confidence": "TL1A_d20_v11_05/seed_45/TL1A_d20_v11_05_seed_45_sample_1_confidences.json",
+      "summary": "TL1A_d20_v11_05/seed_45/TL1A_d20_v11_05_seed_45_sample_1_confidences_aggregated.json"
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "chains": [
+      {
+        "chain_id": "A",
+        "role": "target",
+        "msa_mode": "precomputed"
+      },
+      {
+        "chain_id": "B",
+        "role": "target",
+        "msa_mode": "precomputed"
+      },
+      {
+        "chain_id": "C",
+        "role": "target",
+        "msa_mode": "precomputed"
+      },
+      {
+        "chain_id": "D",
+        "role": "binder",
+        "msa_mode": "single_sequence"
+      }
+    ]
+  },
+  "output_dir": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/of3-design2_0-interface-v11-single-20261118/results/42d139d805b7"
+}

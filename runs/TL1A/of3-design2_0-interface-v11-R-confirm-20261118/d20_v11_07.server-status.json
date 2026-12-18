@@ -1,0 +1,115 @@
+{
+  "job_id": "faef7bebff93",
+  "batch_id": null,
+  "status": "completed",
+  "query_summary": {
+    "queries": {
+      "TL1A_d20_v11_07": {
+        "chains": [
+          {
+            "molecule_type": "protein",
+            "chain_ids": [
+              "A"
+            ],
+            "sequence": "LRADGDKPRAHLTVVRQTPTQHFKNQFPALHWEHELGLAFTKNRMNYTNKFLLIPESGDYFIYSQVTFRGMTSECSEIRQAGRPNKPDSITVVITKVTDSYPEPTQLLMGTKSVCEVGSNWFQPIYLGAMFSLQEGDKLMVNVSDISLVDYTKEDKTFFGAFLL",
+            "main_msa_file_paths": [
+              "/tmp/of3-service/outputs/complex_msa/d85b07f9400f620a400e9d830564436a9b27e0b2f9935e975e4beafb6238a370/mmseqs_colabfold.a3m"
+            ]
+          },
+          {
+            "molecule_type": "protein",
+            "chain_ids": [
+              "B"
+            ],
+            "sequence": "LRADGDKPRAHLTVVRQTPTQHFKNQFPALHWEHELGLAFTKNRMNYTNKFLLIPESGDYFIYSQVTFRGMTSECSEIRQAGRPNKPDSITVVITKVTDSYPEPTQLLMGTKSVCEVGSNWFQPIYLGAMFSLQEGDKLMVNVSDISLVDYTKEDKTFFGAFLL",
+            "main_msa_file_paths": [
+              "/tmp/of3-service/outputs/complex_msa/d85b07f9400f620a400e9d830564436a9b27e0b2f9935e975e4beafb6238a370/mmseqs_colabfold.a3m"
+            ]
+          },
+          {
+            "molecule_type": "protein",
+            "chain_ids": [
+              "C"
+            ],
+            "sequence": "LRADGDKPRAHLTVVRQTPTQHFKNQFPALHWEHELGLAFTKNRMNYTNKFLLIPESGDYFIYSQVTFRGMTSECSEIRQAGRPNKPDSITVVITKVTDSYPEPTQLLMGTKSVCEVGSNWFQPIYLGAMFSLQEGDKLMVNVSDISLVDYTKEDKTFFGAFLL",
+            "main_msa_file_paths": [
+              "/tmp/of3-service/outputs/complex_msa/d85b07f9400f620a400e9d830564436a9b27e0b2f9935e975e4beafb6238a370/mmseqs_colabfold.a3m"
+            ]
+          },
+          {
+            "molecule_type": "protein",
+            "chain_ids": [
+              "D"
+            ],
+            "sequence": "DEKVKKEIERLEEKIELLEELIEEGLISKQEALELLKDIKKELERIKKKIEEGPPEREEAKKKIKELEEKIKKLEKKLEE",
+            "main_msa_file_paths": [
+              "/tmp/of3-service/outputs/complex_msa/a3baa5183fca39b08bdddd42c13d4bea8be316762347c4a6690d075b4dce173b/mmseqs_colabfold.a3m"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "options": {
+    "use_msa_server": false,
+    "use_templates": false,
+    "num_diffusion_samples": 1,
+    "seeds": [
+      48,
+      49
+    ],
+    "preset": null,
+    "output_structure_format": "cif",
+    "output_confidence_format": "json",
+    "write_output_mapping": true,
+    "complex_metadata": {
+      "schema_version": "1.0",
+      "chains": [
+        {
+          "chain_id": "A",
+          "role": "target",
+          "msa_mode": "precomputed"
+        },
+        {
+          "chain_id": "B",
+          "role": "target",
+          "msa_mode": "precomputed"
+        },
+        {
+          "chain_id": "C",
+          "role": "target",
+          "msa_mode": "precomputed"
+        },
+        {
+          "chain_id": "D",
+          "role": "binder",
+          "msa_mode": "single_sequence"
+        }
+      ]
+    },
+    "use_local_msa": false,
+    "msa_db": null
+  },
+  "created_at": "2026-11-18T08:33:51.533628+00:00",
+  "started_at": "2026-11-18T08:33:51.534876+00:00",
+  "completed_at": "2026-11-18T08:35:02.180616+00:00",
+  "progress": "cleanup",
+  "error_message": null,
+  "output_files": [
+    "TL1A_d20_v11_07/seed_48/TL1A_d20_v11_07_seed_48_sample_1_confidences.json",
+    "TL1A_d20_v11_07/seed_48/TL1A_d20_v11_07_seed_48_sample_1_confidences_aggregated.json",
+    "TL1A_d20_v11_07/seed_48/TL1A_d20_v11_07_seed_48_sample_1_mapping.json",
+    "TL1A_d20_v11_07/seed_48/TL1A_d20_v11_07_seed_48_sample_1_model.cif",
+    "TL1A_d20_v11_07/seed_48/timing.json",
+    "TL1A_d20_v11_07/seed_49/TL1A_d20_v11_07_seed_49_sample_1_confidences.json",
+    "TL1A_d20_v11_07/seed_49/TL1A_d20_v11_07_seed_49_sample_1_confidences_aggregated.json",
+    "TL1A_d20_v11_07/seed_49/TL1A_d20_v11_07_seed_49_sample_1_mapping.json",
+    "TL1A_d20_v11_07/seed_49/TL1A_d20_v11_07_seed_49_sample_1_model.cif",
+    "TL1A_d20_v11_07/seed_49/timing.json",
+    "complex_metadata.json",
+    "experiment_config.json",
+    "inference_query_set.json",
+    "model_config.json",
+    "summary.txt"
+  ]
+}
