@@ -1,0 +1,76 @@
+{
+  "candidate": "r01_patch_B_d_7_rescued",
+  "sequence": "EEEEKKLLEEKKKKEKEEEERRKKEREEEALKIRQDSLQRLQQELQQQQQAALAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAA",
+  "length": 84,
+  "composition": {
+    "hydrophobic": 0.488,
+    "charged": 0.393
+  },
+  "g1_single_seed_101": 0.633,
+  "g2_multiseed": {
+    "seeds": [
+      101,
+      102,
+      103
+    ],
+    "per_seed": [
+      {
+        "seed": 101,
+        "iptm": 0.632767,
+        "pae_min": 2.0,
+        "pae_t2b": 14.44
+      },
+      {
+        "seed": 102,
+        "iptm": 0.54212,
+        "pae_min": 3.56,
+        "pae_t2b": 16.31
+      },
+      {
+        "seed": 103,
+        "iptm": 0.493086,
+        "pae_min": 4.32,
+        "pae_t2b": 16.93
+      }
+    ],
+    "median": 0.5421,
+    "worst": 0.4931,
+    "best": 0.6328,
+    "elapsed": 140.4
+  },
+  "g3_holdout": {
+    "seeds": [
+      201,
+      202,
+      203
+    ],
+    "per_seed": [
+      {
+        "seed": 201,
+        "iptm": 0.660315,
+        "pae_min": 1.73,
+        "pae_t2b": 14.01
+      },
+      {
+        "seed": 202,
+        "iptm": 0.637805,
+        "pae_min": 2.0,
+        "pae_t2b": 14.48
+      },
+      {
+        "seed": 203,
+        "iptm": 0.324036,
+        "pae_min": 7.56,
+        "pae_t2b": 20.36
+      }
+    ],
+    "median": 0.6378,
+    "worst": 0.324,
+    "best": 0.6603,
+    "elapsed": 140.4
+  },
+  "gate_G2_median_ge_0_40": true,
+  "gate_G2_worst_ge_0_30": true,
+  "gate_G3_holdout_ge_0_40": true,
+  "note": "OF3 ipTM is a computational proxy. It is NOT the project's ipSAE contract metric, and the official three-chain aggregation, official ranking and experimental validation all remain pending."
+}

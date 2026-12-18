@@ -1,0 +1,26 @@
+alt rows to validate: 4
+  il7ra_r03_pd_0_alt: 85 aa
+  il7ra_r03_pd_11_alt: 85 aa
+  il7ra_r03_pd_10_alt: 85 aa
+  il7ra_r03_pd_1_alt: 85 aa
+  il7ra_r03_pd_0_alt G1: 101:0.771
+  il7ra_r03_pd_0_alt G2: 102:0.805  103:0.763
+  il7ra_r03_pd_0_alt G3: 201:0.759  202:0.749  203:0.745
+  il7ra_r03_pd_11_alt G1: 101:0.843
+  il7ra_r03_pd_11_alt G2: 102:0.836  103:0.840
+  il7ra_r03_pd_11_alt G3: 201:0.838  202:0.834  203:0.838
+  il7ra_r03_pd_10_alt G1: 101:0.806
+  il7ra_r03_pd_10_alt G2: 102:0.828  103:0.837
+  il7ra_r03_pd_10_alt G3: 201:0.837  202:0.838  203:0.843
+  il7ra_r03_pd_1_alt G1: 101:0.821
+  il7ra_r03_pd_1_alt G2: 102:0.776  103:0.838
+  il7ra_r03_pd_1_alt G3: 201:0.774  202:0.793  203:0.771
+
+verdicts:
+  il7ra_r03_pd_0_alt       g1 0.770611  G2 med 0.770611 worst 0.763092  G3 med 0.749477  -> PROMOTE
+  il7ra_r03_pd_10_alt      g1 0.806198  G2 med 0.828403 worst 0.806198  G3 med 0.837865  -> PROMOTE
+  il7ra_r03_pd_11_alt      g1 0.84275  G2 med 0.839746 worst 0.836404  G3 med 0.83774  -> PROMOTE
+  il7ra_r03_pd_1_alt       g1 0.821366  G2 med 0.821366 worst 0.775509  G3 med 0.774318  -> PROMOTE
+
+promote: 4/4
+wrote /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-generation-r03-20261128/IL7RA_ALT_VALIDATION.tsv
