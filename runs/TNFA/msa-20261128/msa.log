@@ -1,0 +1,29 @@
+result2msa queryDB /pyg-vepfs/public/database/datasets/msaserver_data/uniref30_2302_db resultDB uniref.a3m --msa-format-mode 6 --threads 64 --db-load-mode 2 
+
+MMseqs Version:           	05ae20cbc628d9911ad0aa421fba029cc457b76e
+Substitution matrix       	aa:blosum62.out,nucl:nucleotide.out
+Gap open cost             	aa:11,nucl:5
+Gap extension cost        	aa:1,nucl:2
+Allow deletions           	false
+Compositional bias        	1
+Compositional bias scale  	1
+MSA format mode           	6
+Summary prefix            	cl
+Skip query                	false
+Filter MSA                	0
+Use filter only at N seqs 	0
+Maximum seq. id. threshold	0.9
+Minimum seq. id.          	0.0
+Minimum score per column  	-20
+Minimum coverage          	0
+Select N most diverse seqs	1000
+Preload mode              	2
+Threads                   	64
+Compressed                	0
+Verbosity                 	3
+
+Query database size: 1 type: Aminoacid
+Target database size: 36293491 type: Aminoacid
+[=================================================================] 1 0s 3ms
+Time for merging to uniref.a3m: 0h 0m 0s 1ms
+Time for processing: 0h 0m 19s 999ms

@@ -1,0 +1,40 @@
+{
+  "template": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/vendor/tnfa-vhh/scaffold/vhh_template.json",
+  "scaffold_entry": "8QF4",
+  "design_sequence": "SEVQLLESGGGLVQAGDSLRLSCAAS,7..13,MGWFRQAPGKEREFVAA,7..11,YYADSVKGRFTISRDNAKNTVYLQMNSLKPEDTAIYYC,8..22,WGQGTQVTVSS",
+  "designable_length_window": [
+    114,
+    138
+  ],
+  "canonical_disulfide_ok": true,
+  "target_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/targets/TNFA/prepared/2026-11-28/TNFA_trimer.pdb",
+  "target_chains": [
+    "A",
+    "B",
+    "C"
+  ],
+  "design_chain": "D",
+  "specs": [
+    {
+      "epitope": "face-1",
+      "path": "runs/TNFA/design-20261128/specs_sasa/face-1.yaml",
+      "n_target_residues": 7
+    },
+    {
+      "epitope": "face-2",
+      "path": "runs/TNFA/design-20261128/specs_sasa/face-2.yaml",
+      "n_target_residues": 7
+    },
+    {
+      "epitope": "face-3",
+      "path": "runs/TNFA/design-20261128/specs_sasa/face-3.yaml",
+      "n_target_residues": 6
+    },
+    {
+      "epitope": "rim-1",
+      "path": "runs/TNFA/design-20261128/specs_sasa/rim-1.yaml",
+      "n_target_residues": 5
+    }
+  ],
+  "cysteine_safeguard": "framework cysteines are literal letters in the sequence field, therefore prespecified and outside the design mask; filter_cysteine stays true and inverse_fold_avoid stays 'C' so no spurious CDR cysteine is introduced"
+}

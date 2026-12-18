@@ -1,0 +1,45 @@
+{
+  "template": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/vendor/tnfa-vhh/scaffold/vhh_template.json",
+  "scaffold_entry": "8QF4",
+  "design_sequence": "SEVQLLESGGGLVQAGDSLRLSCAAS,7..13,MGWFRQAPGKEREFVAA,7..11,YYADSVKGRFTISRDNAKNTVYLQMNSLKPEDTAIYYC,8..22,WGQGTQVTVSS",
+  "designable_length_window": [
+    114,
+    138
+  ],
+  "canonical_disulfide_ok": true,
+  "target_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/targets/TNFA/prepared/2026-11-28/TNFA_trimer.pdb",
+  "target_chains": [
+    "A",
+    "B",
+    "C"
+  ],
+  "design_chain": "D",
+  "specs": [
+    {
+      "epitope": "groove_1",
+      "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TNFA/design-20261128/specs/groove-1.yaml",
+      "n_target_residues": 14
+    },
+    {
+      "epitope": "groove_2",
+      "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TNFA/design-20261128/specs/groove-2.yaml",
+      "n_target_residues": 14
+    },
+    {
+      "epitope": "surface_1",
+      "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TNFA/design-20261128/specs/surface-1.yaml",
+      "n_target_residues": 8
+    },
+    {
+      "epitope": "surface_2",
+      "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TNFA/design-20261128/specs/surface-2.yaml",
+      "n_target_residues": 7
+    },
+    {
+      "epitope": "surface_3",
+      "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TNFA/design-20261128/specs/surface-3.yaml",
+      "n_target_residues": 7
+    }
+  ],
+  "cysteine_safeguard": "framework cysteines are literal letters in the sequence field, therefore prespecified and outside the design mask; filter_cysteine stays true and inverse_fold_avoid stays 'C' so no spurious CDR cysteine is introduced"
+}
