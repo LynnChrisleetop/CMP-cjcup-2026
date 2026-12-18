@@ -1,0 +1,47 @@
+/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/esmfold2-calibration-20261120/biohub-esm/esm/models/esmc/kernels.py:54: UserWarning: ESMC: flash-attn is not installed or failed to import; attention and RoPE fall back to pure PyTorch. PyPI cannot carry our wheel, so install it by hand:
+
+    pip install "flash_attn @ https://github.com/evolutionaryscale/wheels/releases/download/py312-pt211-cu13-sm80-90/flash_attn-2.7.4.post1-cp312-cp312-linux_x86_64.whl"
+
+It needs Linux x86-64, Python 3.12, torch 2.11, CUDA 13, compute capability 8.0-9.0 and libstdc++ from GCC 13+ (Ubuntu 24.04, or LD_PRELOAD a newer libstdc++ on 22.04).
+  warnings.warn(
+torch 2.11.0+cu128 GPU NVIDIA L4
+Loading CCD dictionary from /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/esmfold2-calibration-20261120/weights-xet/ccd.pkl
+loading_model {'inputs': 4}
+predicting {'candidate': 'd20_v12_02'}
+failed {'error': 'mat1 and mat2 must have the same dtype, but got Float and BFloat16', 'traceback': 'Traceback (most recent call last):\n  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/esmfold2-calibration-20261120/run_esmfold2.py", line 82, in <module>\n    result = builder.fold(model, spec, num_loops=loops, num_sampling_steps=steps,\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/esmfold2-calibration-20261120/biohub-esm/esm/models/esmfold2/processor.py", line 428, in fold\n    output = model(\n             ^^^^^^\n  File "/pyg-vepfs/public/qlw/nf-pipelines/tools/esmfold2/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/pyg-vepfs/public/qlw/nf-pipelines/tools/esmfold2/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl\n    return forward_call(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/pyg-vepfs/public/qlw/nf-pipelines/tools/esmfold2/.venv/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context\n    return func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/esmfold2-calibration-20261120/biohub-esm/esm/models/esmfold2/model.py", line 2137, in forward\n    distogram_logits = self._distogram_logits(z)  # ty:ignore[invalid-argument-type]\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/esmfold2-calibration-20261120/biohub-esm/esm/models/esmfold2/model.py", line 1208, in _distogram_logits\n    return self.distogram_head(z + z.transpose(-2, -3))\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/pyg-vepfs/public/qlw/nf-pipelines/tools/esmfold2/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/pyg-vepfs/public/qlw/nf-pipelines/tools/esmfold2/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl\n    return forward_call(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/pyg-vepfs/public/qlw/nf-pipelines/tools/esmfold2/.venv/lib/python3.12/site-packages/torch/nn/modules/linear.py", line 134, in forward\n    return F.linear(input, self.weight, self.bias)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: mat1 and mat2 must have the same dtype, but got Float and BFloat16\n'}
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/esmfold2-calibration-20261120/run_esmfold2.py", line 82, in <module>
+    result = builder.fold(model, spec, num_loops=loops, num_sampling_steps=steps,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/esmfold2-calibration-20261120/biohub-esm/esm/models/esmfold2/processor.py", line 428, in fold
+    output = model(
+             ^^^^^^
+  File "/pyg-vepfs/public/qlw/nf-pipelines/tools/esmfold2/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/nf-pipelines/tools/esmfold2/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/nf-pipelines/tools/esmfold2/.venv/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/esmfold2-calibration-20261120/biohub-esm/esm/models/esmfold2/model.py", line 2137, in forward
+    distogram_logits = self._distogram_logits(z)  # ty:ignore[invalid-argument-type]
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/esmfold2-calibration-20261120/biohub-esm/esm/models/esmfold2/model.py", line 1208, in _distogram_logits
+    return self.distogram_head(z + z.transpose(-2, -3))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/nf-pipelines/tools/esmfold2/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/nf-pipelines/tools/esmfold2/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/nf-pipelines/tools/esmfold2/.venv/lib/python3.12/site-packages/torch/nn/modules/linear.py", line 134, in forward
+    return F.linear(input, self.weight, self.bias)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: mat1 and mat2 must have the same dtype, but got Float and BFloat16

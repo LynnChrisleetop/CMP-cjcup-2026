@@ -1,0 +1,85 @@
+{
+  "job_id": "487cfc4503ae",
+  "batch_id": null,
+  "status": "completed",
+  "query_summary": {
+    "queries": {
+      "V13_self_alt80_mpnn_3_0_t0_s1": {
+        "chains": [
+          {
+            "molecule_type": "protein",
+            "chain_ids": [
+              "A"
+            ],
+            "sequence": "EVERLREEALRILEELIERAKKAGQEETAEKLEEAVRLVREGRLDEAIELLRELKFYGPAAQNAVNRAVELLERAKRLEE",
+            "main_msa_file_paths": [
+              "/tmp/of3-service/outputs/complex_msa/509bfed2452dde7b46edfcc603f5d17eec8b4307c5e00214b51932450dd7d115/mmseqs_colabfold.a3m"
+            ]
+          },
+          {
+            "molecule_type": "protein",
+            "chain_ids": [
+              "B"
+            ],
+            "sequence": "EVERLREEALRILEELIERAKKAGQEETAEKLEEAVRLVREGRLDEAIELLRELKFYGPAAQNAVNRAVELLERAKRLEE",
+            "main_msa_file_paths": [
+              "/tmp/of3-service/outputs/complex_msa/509bfed2452dde7b46edfcc603f5d17eec8b4307c5e00214b51932450dd7d115/mmseqs_colabfold.a3m"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "options": {
+    "use_msa_server": false,
+    "use_templates": false,
+    "num_diffusion_samples": 1,
+    "seeds": [
+      42,
+      43
+    ],
+    "preset": null,
+    "output_structure_format": "cif",
+    "output_confidence_format": "json",
+    "write_output_mapping": true,
+    "complex_metadata": {
+      "schema_version": "1.0",
+      "chains": [
+        {
+          "chain_id": "A",
+          "role": "target",
+          "msa_mode": "single_sequence"
+        },
+        {
+          "chain_id": "B",
+          "role": "binder",
+          "msa_mode": "single_sequence"
+        }
+      ]
+    },
+    "use_local_msa": false,
+    "msa_db": null
+  },
+  "created_at": "2026-11-18T15:24:58.062385+00:00",
+  "started_at": "2026-11-18T15:28:33.499959+00:00",
+  "completed_at": "2026-11-18T15:29:11.341092+00:00",
+  "progress": "cleanup",
+  "error_message": null,
+  "output_files": [
+    "V13_self_alt80_mpnn_3_0_t0_s1/seed_42/V13_self_alt80_mpnn_3_0_t0_s1_seed_42_sample_1_confidences.json",
+    "V13_self_alt80_mpnn_3_0_t0_s1/seed_42/V13_self_alt80_mpnn_3_0_t0_s1_seed_42_sample_1_confidences_aggregated.json",
+    "V13_self_alt80_mpnn_3_0_t0_s1/seed_42/V13_self_alt80_mpnn_3_0_t0_s1_seed_42_sample_1_mapping.json",
+    "V13_self_alt80_mpnn_3_0_t0_s1/seed_42/V13_self_alt80_mpnn_3_0_t0_s1_seed_42_sample_1_model.cif",
+    "V13_self_alt80_mpnn_3_0_t0_s1/seed_42/timing.json",
+    "V13_self_alt80_mpnn_3_0_t0_s1/seed_43/V13_self_alt80_mpnn_3_0_t0_s1_seed_43_sample_1_confidences.json",
+    "V13_self_alt80_mpnn_3_0_t0_s1/seed_43/V13_self_alt80_mpnn_3_0_t0_s1_seed_43_sample_1_confidences_aggregated.json",
+    "V13_self_alt80_mpnn_3_0_t0_s1/seed_43/V13_self_alt80_mpnn_3_0_t0_s1_seed_43_sample_1_mapping.json",
+    "V13_self_alt80_mpnn_3_0_t0_s1/seed_43/V13_self_alt80_mpnn_3_0_t0_s1_seed_43_sample_1_model.cif",
+    "V13_self_alt80_mpnn_3_0_t0_s1/seed_43/timing.json",
+    "complex_metadata.json",
+    "experiment_config.json",
+    "inference_query_set.json",
+    "model_config.json",
+    "summary.txt"
+  ]
+}

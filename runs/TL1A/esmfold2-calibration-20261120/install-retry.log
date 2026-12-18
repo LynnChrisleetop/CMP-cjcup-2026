@@ -1,0 +1,30 @@
+Using Python 3.12.13 environment at: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/esmfold2-calibration-20261120/env
+Resolved 120 packages in 27.17s
+   Building esm @ file:///pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/esmfold2-calibration-20261120/biohub-esm
+Downloading nvidia-nvshmem-cu12 (132.7MiB)
+Downloading nvidia-cusolver-cu12 (255.1MiB)
+Downloading sympy (6.0MiB)
+Downloading nvidia-cufile-cu12 (1.1MiB)
+      Built esm @ file:///pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/esmfold2-calibration-20261120/biohub-esm
+Downloading nvidia-nccl-cu12 (283.0MiB)
+Downloading nvidia-cusparselt-cu12 (273.9MiB)
+Downloading nvidia-nvjitlink-cu12 (37.4MiB)
+Downloading nvidia-cudnn-cu12 (627.4MiB)
+ Downloading sympy
+Downloading nvidia-cusparse-cu12 (274.9MiB)
+ Downloading nvidia-cufile-cu12
+ Downloading nvidia-nvshmem-cu12
+Downloading torch (782.3MiB)
+Downloading nvidia-curand-cu12 (60.7MiB)
+Downloading nvidia-cuda-nvrtc-cu12 (84.0MiB)
+Downloading nvidia-cublas-cu12 (566.8MiB)
+  × Failed to download `networkx==3.7`
+  ├─▶ Failed to fetch:
+  │   `https://files.pythonhosted.org/packages/7e/cd/fe58041e9011f307c490e3e17dd48cc516448f7c698a3f2d9d9d65d7e6a8/networkx-3.7-py3-none-any.whl`
+  ├─▶ Request failed after 5 retries
+  ├─▶ error sending request for url
+  │   (https://files.pythonhosted.org/packages/7e/cd/fe58041e9011f307c490e3e17dd48cc516448f7c698a3f2d9d9d65d7e6a8/networkx-3.7-py3-none-any.whl)
+  ├─▶ client error (Connect)
+  ╰─▶ tunnel error: unsuccessful
+  help: `networkx` (v3.7) was included because `torch` (v2.11.0+cu128) depends
+        on `networkx`

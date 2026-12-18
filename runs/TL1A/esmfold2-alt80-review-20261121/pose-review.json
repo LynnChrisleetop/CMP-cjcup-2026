@@ -1,0 +1,592 @@
+{
+  "alt80": [
+    {
+      "id": "alt80_design_3_0",
+      "seed": 42,
+      "samples": 1,
+      "loops": 20,
+      "sampling_steps": 200,
+      "msa_sha256": "5430628b200b8395cfc37cd31f90aa6c0890f4dc4a6fc2f8881f5e8ad9450ab0",
+      "target_msa_rows": 1024,
+      "binder_msa": "query only",
+      "templates": false,
+      "ipSAE": {
+        "10": 0.556325,
+        "15": 0.545217
+      },
+      "global_ipTM": 0.8371248841285706,
+      "global_pTM": 0.8441101312637329,
+      "precision": "native trunk, BF16 ESMC",
+      "gpu": "NVIDIA L4",
+      "peak_gpu_gib": 18.600455284118652,
+      "contact_count": 64,
+      "contact_PAE_median_A": 3.0923893451690674,
+      "contact_PAE_below_10_fraction": 0.9921875,
+      "minimum_glycosite_ND2_A": 9.365180969238281,
+      "glycosite_distances": [
+        {
+          "chain": "A",
+          "UniProt": 133,
+          "distance_A": 9.365180969238281,
+          "binder_residue": 60
+        },
+        {
+          "chain": "A",
+          "UniProt": 229,
+          "distance_A": 18.558330535888672,
+          "binder_residue": 22
+        },
+        {
+          "chain": "B",
+          "UniProt": 133,
+          "distance_A": 39.516746520996094,
+          "binder_residue": 57
+        },
+        {
+          "chain": "B",
+          "UniProt": 229,
+          "distance_A": 38.9194450378418,
+          "binder_residue": 57
+        },
+        {
+          "chain": "C",
+          "UniProt": 133,
+          "distance_A": 20.63990592956543,
+          "binder_residue": 57
+        },
+        {
+          "chain": "C",
+          "UniProt": 229,
+          "distance_A": 13.326029777526855,
+          "binder_residue": 27
+        }
+      ],
+      "clash_pairs_below_1_5A": 0,
+      "epitope_uniprot": [
+        100,
+        101,
+        102,
+        103,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        183,
+        185,
+        188,
+        190,
+        191,
+        192,
+        219,
+        238,
+        239,
+        240,
+        241
+      ],
+      "target_core_CA_RMSD_A": 1.2093316436022158e-06,
+      "binder_pose_CA_RMSD_A": 3.5412498765462576e-06,
+      "contact_Jaccard": 1.0,
+      "seed_gate_pass": true
+    },
+    {
+      "id": "alt80_design_3_0",
+      "seed": 43,
+      "samples": 1,
+      "loops": 20,
+      "sampling_steps": 200,
+      "msa_sha256": "5430628b200b8395cfc37cd31f90aa6c0890f4dc4a6fc2f8881f5e8ad9450ab0",
+      "target_msa_rows": 1024,
+      "binder_msa": "query only",
+      "templates": false,
+      "ipSAE": {
+        "10": 0.581684,
+        "15": 0.567494
+      },
+      "global_ipTM": 0.8455061912536621,
+      "global_pTM": 0.8511933088302612,
+      "precision": "native trunk, BF16 ESMC",
+      "gpu": "NVIDIA L4",
+      "peak_gpu_gib": 18.600455284118652,
+      "contact_count": 59,
+      "contact_PAE_median_A": 2.2464871406555176,
+      "contact_PAE_below_10_fraction": 0.9915254237288136,
+      "minimum_glycosite_ND2_A": 7.010137557983398,
+      "glycosite_distances": [
+        {
+          "chain": "A",
+          "UniProt": 133,
+          "distance_A": 39.59059524536133,
+          "binder_residue": 57
+        },
+        {
+          "chain": "A",
+          "UniProt": 229,
+          "distance_A": 39.694427490234375,
+          "binder_residue": 57
+        },
+        {
+          "chain": "B",
+          "UniProt": 133,
+          "distance_A": 21.358877182006836,
+          "binder_residue": 55
+        },
+        {
+          "chain": "B",
+          "UniProt": 229,
+          "distance_A": 13.219496726989746,
+          "binder_residue": 27
+        },
+        {
+          "chain": "C",
+          "UniProt": 133,
+          "distance_A": 7.010137557983398,
+          "binder_residue": 60
+        },
+        {
+          "chain": "C",
+          "UniProt": 229,
+          "distance_A": 18.565135955810547,
+          "binder_residue": 22
+        }
+      ],
+      "clash_pairs_below_1_5A": 0,
+      "epitope_uniprot": [
+        100,
+        101,
+        102,
+        103,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        183,
+        185,
+        187,
+        188,
+        190,
+        219,
+        238,
+        239,
+        240,
+        241
+      ],
+      "target_core_CA_RMSD_A": 0.44630660479083206,
+      "binder_pose_CA_RMSD_A": 1.375527776280468,
+      "contact_Jaccard": 0.8923076923076924,
+      "seed_gate_pass": false
+    },
+    {
+      "id": "alt80_design_3_0",
+      "seed": 44,
+      "samples": 1,
+      "loops": 20,
+      "sampling_steps": 200,
+      "msa_sha256": "5430628b200b8395cfc37cd31f90aa6c0890f4dc4a6fc2f8881f5e8ad9450ab0",
+      "target_msa_rows": 1024,
+      "binder_msa": "query only",
+      "templates": false,
+      "ipSAE": {
+        "10": 0.501169,
+        "15": 0.492614
+      },
+      "global_ipTM": 0.8331068754196167,
+      "global_pTM": 0.8417986631393433,
+      "precision": "native trunk, BF16 ESMC",
+      "gpu": "NVIDIA L4",
+      "peak_gpu_gib": 18.600455284118652,
+      "contact_count": 58,
+      "contact_PAE_median_A": 2.8052401542663574,
+      "contact_PAE_below_10_fraction": 0.9913793103448276,
+      "minimum_glycosite_ND2_A": 5.601912021636963,
+      "glycosite_distances": [
+        {
+          "chain": "A",
+          "UniProt": 133,
+          "distance_A": 19.522493362426758,
+          "binder_residue": 55
+        },
+        {
+          "chain": "A",
+          "UniProt": 229,
+          "distance_A": 13.269549369812012,
+          "binder_residue": 27
+        },
+        {
+          "chain": "B",
+          "UniProt": 133,
+          "distance_A": 39.05068588256836,
+          "binder_residue": 57
+        },
+        {
+          "chain": "B",
+          "UniProt": 229,
+          "distance_A": 38.20842361450195,
+          "binder_residue": 57
+        },
+        {
+          "chain": "C",
+          "UniProt": 133,
+          "distance_A": 5.601912021636963,
+          "binder_residue": 60
+        },
+        {
+          "chain": "C",
+          "UniProt": 229,
+          "distance_A": 18.855989456176758,
+          "binder_residue": 22
+        }
+      ],
+      "clash_pairs_below_1_5A": 0,
+      "epitope_uniprot": [
+        100,
+        101,
+        102,
+        103,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        133,
+        183,
+        188,
+        194,
+        218,
+        219,
+        220,
+        221,
+        224,
+        238,
+        239,
+        240,
+        241
+      ],
+      "target_core_CA_RMSD_A": 0.35386227793950753,
+      "binder_pose_CA_RMSD_A": 1.8952817615340596,
+      "contact_Jaccard": 0.7183098591549296,
+      "seed_gate_pass": false
+    },
+    {
+      "id": "alt80_design_3_0",
+      "seed": 45,
+      "samples": 1,
+      "loops": 20,
+      "sampling_steps": 200,
+      "msa_sha256": "5430628b200b8395cfc37cd31f90aa6c0890f4dc4a6fc2f8881f5e8ad9450ab0",
+      "target_msa_rows": 1024,
+      "binder_msa": "query only",
+      "templates": false,
+      "ipSAE": {
+        "10": 0.565353,
+        "15": 0.553642
+      },
+      "global_ipTM": 0.8402300477027893,
+      "global_pTM": 0.8460376262664795,
+      "precision": "native trunk, BF16 ESMC",
+      "gpu": "NVIDIA L4",
+      "peak_gpu_gib": 18.600455284118652,
+      "contact_count": 57,
+      "contact_PAE_median_A": 2.2567334175109863,
+      "contact_PAE_below_10_fraction": 0.9912280701754386,
+      "minimum_glycosite_ND2_A": 6.012723445892334,
+      "glycosite_distances": [
+        {
+          "chain": "A",
+          "UniProt": 133,
+          "distance_A": 39.45713424682617,
+          "binder_residue": 57
+        },
+        {
+          "chain": "A",
+          "UniProt": 229,
+          "distance_A": 39.88203048706055,
+          "binder_residue": 57
+        },
+        {
+          "chain": "B",
+          "UniProt": 133,
+          "distance_A": 20.529632568359375,
+          "binder_residue": 57
+        },
+        {
+          "chain": "B",
+          "UniProt": 229,
+          "distance_A": 14.33509349822998,
+          "binder_residue": 27
+        },
+        {
+          "chain": "C",
+          "UniProt": 133,
+          "distance_A": 6.012723445892334,
+          "binder_residue": 60
+        },
+        {
+          "chain": "C",
+          "UniProt": 229,
+          "distance_A": 18.13245964050293,
+          "binder_residue": 22
+        }
+      ],
+      "clash_pairs_below_1_5A": 0,
+      "epitope_uniprot": [
+        100,
+        101,
+        102,
+        103,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        133,
+        183,
+        188,
+        219,
+        238,
+        239,
+        240,
+        241
+      ],
+      "target_core_CA_RMSD_A": 0.479236277774179,
+      "binder_pose_CA_RMSD_A": 1.2115312083142145,
+      "contact_Jaccard": 0.8333333333333334,
+      "seed_gate_pass": false
+    }
+  ],
+  "seed42_primary_backup": [
+    {
+      "id": "d20_v12_02",
+      "seed": 42,
+      "samples": 1,
+      "loops": 20,
+      "sampling_steps": 200,
+      "msa_sha256": "5430628b200b8395cfc37cd31f90aa6c0890f4dc4a6fc2f8881f5e8ad9450ab0",
+      "target_msa_rows": 1024,
+      "binder_msa": "query only",
+      "templates": false,
+      "ipSAE": {
+        "10": 0.010907,
+        "15": 0.006625
+      },
+      "global_ipTM": 0.7356353998184204,
+      "global_pTM": 0.7702519297599792,
+      "precision": "native trunk, BF16 ESMC",
+      "gpu": "NVIDIA L4",
+      "peak_gpu_gib": 18.600505352020264,
+      "contact_count": 49,
+      "contact_PAE_median_A": 17.479122161865234,
+      "contact_PAE_below_10_fraction": 0.030612244897959183,
+      "minimum_glycosite_ND2_A": 14.969827651977539,
+      "glycosite_distances": [
+        {
+          "chain": "A",
+          "UniProt": 133,
+          "distance_A": 40.23806381225586,
+          "binder_residue": 13
+        },
+        {
+          "chain": "A",
+          "UniProt": 229,
+          "distance_A": 19.611534118652344,
+          "binder_residue": 13
+        },
+        {
+          "chain": "B",
+          "UniProt": 133,
+          "distance_A": 26.7683162689209,
+          "binder_residue": 24
+        },
+        {
+          "chain": "B",
+          "UniProt": 229,
+          "distance_A": 14.969827651977539,
+          "binder_residue": 26
+        },
+        {
+          "chain": "C",
+          "UniProt": 133,
+          "distance_A": 48.290714263916016,
+          "binder_residue": 26
+        },
+        {
+          "chain": "C",
+          "UniProt": 229,
+          "distance_A": 39.638450622558594,
+          "binder_residue": 17
+        }
+      ],
+      "clash_pairs_below_1_5A": 0,
+      "epitope_uniprot": [
+        103,
+        104,
+        105,
+        106,
+        156,
+        157,
+        158,
+        159,
+        163,
+        170,
+        171,
+        172,
+        173,
+        174,
+        206,
+        207,
+        233,
+        234,
+        236,
+        237,
+        238,
+        239
+      ]
+    },
+    {
+      "id": "d20_v12_07",
+      "seed": 42,
+      "samples": 1,
+      "loops": 20,
+      "sampling_steps": 200,
+      "msa_sha256": "5430628b200b8395cfc37cd31f90aa6c0890f4dc4a6fc2f8881f5e8ad9450ab0",
+      "target_msa_rows": 1024,
+      "binder_msa": "query only",
+      "templates": false,
+      "ipSAE": {
+        "10": 0.013823,
+        "15": 0.016
+      },
+      "global_ipTM": 0.7456374168395996,
+      "global_pTM": 0.7778952121734619,
+      "precision": "native trunk, BF16 ESMC",
+      "gpu": "NVIDIA L4",
+      "peak_gpu_gib": 18.600505352020264,
+      "contact_count": 43,
+      "contact_PAE_median_A": 15.268282890319824,
+      "contact_PAE_below_10_fraction": 0.11627906976744186,
+      "minimum_glycosite_ND2_A": 14.887447357177734,
+      "glycosite_distances": [
+        {
+          "chain": "A",
+          "UniProt": 133,
+          "distance_A": 40.334022521972656,
+          "binder_residue": 13
+        },
+        {
+          "chain": "A",
+          "UniProt": 229,
+          "distance_A": 19.70313262939453,
+          "binder_residue": 13
+        },
+        {
+          "chain": "B",
+          "UniProt": 133,
+          "distance_A": 26.880802154541016,
+          "binder_residue": 24
+        },
+        {
+          "chain": "B",
+          "UniProt": 229,
+          "distance_A": 14.887447357177734,
+          "binder_residue": 26
+        },
+        {
+          "chain": "C",
+          "UniProt": 133,
+          "distance_A": 48.29677200317383,
+          "binder_residue": 26
+        },
+        {
+          "chain": "C",
+          "UniProt": 229,
+          "distance_A": 39.730255126953125,
+          "binder_residue": 17
+        }
+      ],
+      "clash_pairs_below_1_5A": 0,
+      "epitope_uniprot": [
+        103,
+        104,
+        105,
+        106,
+        156,
+        157,
+        158,
+        159,
+        166,
+        170,
+        171,
+        172,
+        173,
+        206,
+        207,
+        233,
+        234,
+        237,
+        238,
+        239
+      ]
+    }
+  ],
+  "pairwise_alt80": [
+    {
+      "seed_reference": 42,
+      "seed_prediction": 43,
+      "target_core_RMSD_A": 0.44630660479083206,
+      "binder_pose_RMSD_A": 1.375527776280468,
+      "contact_Jaccard": 0.8923076923076924
+    },
+    {
+      "seed_reference": 42,
+      "seed_prediction": 44,
+      "target_core_RMSD_A": 0.35386227793950753,
+      "binder_pose_RMSD_A": 1.8952817615340596,
+      "contact_Jaccard": 0.7183098591549296
+    },
+    {
+      "seed_reference": 42,
+      "seed_prediction": 45,
+      "target_core_RMSD_A": 0.479236277774179,
+      "binder_pose_RMSD_A": 1.2115312083142145,
+      "contact_Jaccard": 0.8333333333333334
+    },
+    {
+      "seed_reference": 43,
+      "seed_prediction": 44,
+      "target_core_RMSD_A": 0.407604478825891,
+      "binder_pose_RMSD_A": 2.537437908562232,
+      "contact_Jaccard": 0.7205882352941176
+    },
+    {
+      "seed_reference": 43,
+      "seed_prediction": 45,
+      "target_core_RMSD_A": 0.39874653428174817,
+      "binder_pose_RMSD_A": 1.2074736271855164,
+      "contact_Jaccard": 0.8709677419354839
+    },
+    {
+      "seed_reference": 44,
+      "seed_prediction": 45,
+      "target_core_RMSD_A": 0.5208258284119515,
+      "binder_pose_RMSD_A": 1.796501248652253,
+      "contact_Jaccard": 0.796875
+    }
+  ]
+}

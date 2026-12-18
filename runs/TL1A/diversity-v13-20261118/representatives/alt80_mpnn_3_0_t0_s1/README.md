@@ -1,0 +1,1 @@
+All available poses are retained. OF3 PDB files are coordinate adapters of the native CIFs for scoring; native CIFs, confidence and mappings remain in the source result directories. No experimental binding or official qualification claim. Inspect weak/conflicting predictions as well as stronger ones.

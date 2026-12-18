@@ -1,0 +1,7 @@
+# V13 independent scaffold / epitope exploration
+
+Lock v12_02 primary, v12_07 backup, retain all controls. Two de novo arms, four backbones and two native IFold sequences per backbone each: (A) 96-aa four-helix request at established hotspots; (B) 80-aa three-helix request at exposed core164 Q80/A81 (UniProt Q167/A168), with the full V12 consensus epitope, N-terminal positions1-10 and glycosylation sites excluded on all three target copies. Secondary-structure requests and negative binding annotations are hypotheses, not evidence of final fold or orthogonality.
+
+Strict initial search found no three-anchor patch satisfying all margins; use two strictly eligible adjacent anchors rather than claim an unsupported large orthogonal surface. Keep this selection limitation explicit. Final epitope comparison must quotient trimer symmetry (chain switching is not diversity). Generate on observed164-aa coordinates; ALL independent validation uses official full180 target and the verified 1024-row target MSA, binder query-only. Distinct binder length is audited dynamically (80/96); no fixed80 assumptions.
+
+Preserve raw generated/IFold intermediates, filter actual backbone clashes and geometry, check scaffold topology/structural similarity and epitope overlap, then independent AF2-Multimer and OF3. Preserve failures. Computational diversity and confidence are not official qualification or experimental binding.

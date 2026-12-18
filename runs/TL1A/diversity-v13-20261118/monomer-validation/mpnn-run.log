@@ -1,0 +1,7 @@
+2026-11-18 15:42:32.776179: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-11-18 15:42:32.827186: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX512_FP16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795016571.145220 1874079 mlir_graph_optimization_pass.cc:401] MLIR V1 optimization pass is not enabled
+{"id": "alt80_mpnn_3_0_t0_s1", "model": "model_1", "seed": 42, "recycles": 6, "pLDDT": 94.9609375, "length": 80, "ptm": 0.81103515625, "seconds": 38.2118818461895}
+{"id": "alt80_mpnn_3_0_t0_s1", "model": "model_3", "seed": 42, "recycles": 6, "pLDDT": 96.25546875, "length": 80, "ptm": 0.8486328125, "seconds": 7.991757541894913}

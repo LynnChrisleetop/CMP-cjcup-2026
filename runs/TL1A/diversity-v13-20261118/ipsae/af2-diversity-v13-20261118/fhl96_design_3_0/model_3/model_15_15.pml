@@ -1,0 +1,43 @@
+# Chn1 Chn2  PAE Dist  Type   ipSAE    ipSAE_d0chn ipSAE_d0dom  ipTM_af  ipTM_d0chn     pDockQ     pDockQ2    LIS      n0res  n0chn  n0dom   d0res   d0chn   d0dom  nres1   nres2   dist1   dist2  Model
+# B    C     15   15   asym  0.775431    0.853999    0.843935    0.723    0.797784      0.4572     0.3106     0.6396     167    360    319    4.82    6.90    6.54    151     168      95      95   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/ipsae/af2-diversity-v13-20261118/fhl96_design_3_0/model_3/model
+alias color_B_C, color gray80, all; color marine, chain  B and resi 14-36+42-92+104-180; color lime, chain  C and resi 13-180
+
+# C    B     15   15   asym  0.793403    0.864546    0.856856    0.723    0.807623      0.4572     0.3466     0.6433     167    360    325    4.82    6.90    6.59    158     167      94      93   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/ipsae/af2-diversity-v13-20261118/fhl96_design_3_0/model_3/model
+# B    C     15   15   max   0.793403    0.864546    0.856856    0.723    0.807623      0.4572     0.3466     0.6414     167    360    325    4.82    6.90    6.59    167     168      95      95   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/ipsae/af2-diversity-v13-20261118/fhl96_design_3_0/model_3/model
+alias color_C_B, color gray80, all; color lime, chain  C and resi 13-35+40-95+102-180; color marine, chain  B and resi 14-180
+
+# B    D     15   15   asym  0.783468    0.858813    0.850941    0.723    0.802411      0.4618     0.3729     0.6364     167    360    326    4.82    6.90    6.60    158     168      93      93   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/ipsae/af2-diversity-v13-20261118/fhl96_design_3_0/model_3/model
+alias color_B_D, color gray80, all; color marine, chain  B and resi 13-35+40-95+102-180; color orange, chain  D and resi 13-180
+
+# D    B     15   15   asym  0.761262    0.845683    0.834884    0.723    0.790300      0.4618     0.3340     0.6315     167    360    319    4.82    6.90    6.54    151     168      95      93   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/ipsae/af2-diversity-v13-20261118/fhl96_design_3_0/model_3/model
+# B    D     15   15   max   0.783468    0.858813    0.850941    0.723    0.802411      0.4618     0.3729     0.6339     167    360    326    4.82    6.90    6.60    168     168      93      95   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/ipsae/af2-diversity-v13-20261118/fhl96_design_3_0/model_3/model
+alias color_D_B, color gray80, all; color orange, chain  D and resi 14-36+42-92+104-180; color marine, chain  B and resi 13-180
+
+# B    E     15   15   asym  0.004523    0.145601    0.004523    0.723    0.102734      0.0960     0.0107     0.0000       1    276      2    1.00    6.12    1.00      1       1       0       0   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/ipsae/af2-diversity-v13-20261118/fhl96_design_3_0/model_3/model
+alias color_B_E, color gray80, all; color marine, chain  B and resi 125; color yellow, chain  E and resi 34
+
+# E    B     15   15   asym  0.005009    0.158839    0.008756    0.723    0.078260      0.0960     0.0127     0.0000       1    276     31    1.00    6.12    1.32     22       9       5       4   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/ipsae/af2-diversity-v13-20261118/fhl96_design_3_0/model_3/model
+# B    E     15   15   max   0.005009    0.158839    0.008756    0.723    0.102734      0.0960     0.0127     0.0000       1    276     31    1.00    6.12    1.32      9      22       4       5   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/ipsae/af2-diversity-v13-20261118/fhl96_design_3_0/model_3/model
+alias color_E_B, color gray80, all; color yellow, chain  E and resi 14+17+20-21+23+25-26+28-29+36-37+40-42+53+63+66-67+70+75+88+93; color marine, chain  B and resi 90+92-95+129-131+133
+
+# C    D     15   15   asym  0.774044    0.853641    0.843457    0.723    0.797602      0.4668     0.3334     0.6394     167    360    319    4.82    6.90    6.54    151     168      94      94   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/ipsae/af2-diversity-v13-20261118/fhl96_design_3_0/model_3/model
+alias color_C_D, color gray80, all; color lime, chain  C and resi 14-36+42-92+104-180; color orange, chain  D and resi 13-180
+
+# D    C     15   15   asym  0.792612    0.863830    0.856604    0.723    0.806926      0.4668     0.3699     0.6418     167    360    327    4.82    6.90    6.61    160     167      95      94   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/ipsae/af2-diversity-v13-20261118/fhl96_design_3_0/model_3/model
+# C    D     15   15   max   0.792612    0.863830    0.856604    0.723    0.806926      0.4668     0.3699     0.6406     167    360    327    4.82    6.90    6.61    167     168      94      95   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/ipsae/af2-diversity-v13-20261118/fhl96_design_3_0/model_3/model
+alias color_D_C, color gray80, all; color orange, chain  D and resi 13-35+40-96+100+102-180; color lime, chain  C and resi 14-180
+
+# C    E     15   15   asym  0.004462    0.143911    0.004462    0.723    0.103276      0.0470     0.0101     0.0000       1    276      2    1.00    6.12    1.00      1       1       0       0   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/ipsae/af2-diversity-v13-20261118/fhl96_design_3_0/model_3/model
+alias color_C_E, color gray80, all; color lime, chain  C and resi 151; color yellow, chain  E and resi 36
+
+# E    C     15   15   asym  0.004927    0.156639    0.004927    0.723    0.073230      0.0470     0.0118     0.0000       1    276      3    1.00    6.12    1.00      2       1       0       0   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/ipsae/af2-diversity-v13-20261118/fhl96_design_3_0/model_3/model
+# C    E     15   15   max   0.004927    0.156639    0.004927    0.723    0.103276      0.0470     0.0118     0.0000       1    276      3    1.00    6.12    1.00      1       2       0       0   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/ipsae/af2-diversity-v13-20261118/fhl96_design_3_0/model_3/model
+alias color_E_C, color gray80, all; color yellow, chain  E and resi 24-25; color lime, chain  C and resi 129
+
+# D    E     15   15   asym  0.004551    0.146390    0.004551    0.723    0.103385      0.0388     0.0099     0.0000       1    276      3    1.00    6.12    1.00      2       1       0       0   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/ipsae/af2-diversity-v13-20261118/fhl96_design_3_0/model_3/model
+alias color_D_E, color gray80, all; color orange, chain  D and resi 151+179; color yellow, chain  E and resi 36
+
+# E    D     15   15   asym  0.000000    0.000000    0.000000    0.723    0.070851      0.0388     0.0111     0.0000       0    276      0    1.00    6.12    1.00      0       0       0       0   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/ipsae/af2-diversity-v13-20261118/fhl96_design_3_0/model_3/model
+# D    E     15   15   max   0.004551    0.146390    0.004551    0.723    0.103385      0.0388     0.0111     0.0000       1    276      3    1.00    6.12    1.00      2       1       0       0   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/ipsae/af2-diversity-v13-20261118/fhl96_design_3_0/model_3/model
+alias color_E_D, color gray80, all; color yellow, chain  E and resi None; color orange, chain  D and resi None
+

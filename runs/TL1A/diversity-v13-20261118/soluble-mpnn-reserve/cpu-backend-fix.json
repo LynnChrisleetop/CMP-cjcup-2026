@@ -1,0 +1,6 @@
+{
+  "cause": "JAX attempted CUDA initialization when no visible GPU because JAX_PLATFORM_NAME alone did not suppress CUDA backend registration",
+  "fix": "Set process-local JAX_PLATFORMS=cpu before importing JAX; bind process to 8 CPU cores",
+  "GPU_validation_processes_unchanged": true,
+  "retry_pid": 1818206
+}

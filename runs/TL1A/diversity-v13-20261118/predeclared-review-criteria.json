@@ -1,0 +1,24 @@
+{
+  "scope": "Internal exploration triage; not official competition qualification and not experimental binding.",
+  "defined_before_new_independent_predictions": true,
+  "locked_priority": "d20_v12_02",
+  "locked_backup": "d20_v12_07",
+  "generation_geometry": {
+    "max_target_trimer_CA_RMSD_A": 0.5,
+    "min_interchain_CA_A": 3.0,
+    "max_interchain_backbone_pairs_below1_5A": 0,
+    "minimum_CA_pairs_below10A": 10,
+    "sidechains": "Exclude absent zero coordinates; backbone triage only, not final clash acceptance."
+  },
+  "independent_scaffold": {
+    "both_TM_normalizations_below": 0.5,
+    "additional_requirement": "Different actual secondary-structure topology supported by both AF2 and OF3; generated H conditioning alone is not evidence. Report borderline relationships without binary claims."
+  },
+  "alternative_epitope": {
+    "max_position_Jaccard_to_old_union": 0.2,
+    "contacts": "Heavy atoms <5 A, residue positions union across symmetry-equivalent target copies. Use full180 positions consistently; old core positions shifted +16.",
+    "additional_requirement": "New-patch contacts and pose agreement supported by AF2 and OF3; chain switching is not independent."
+  },
+  "validation": "Same full180 target, trimer cardinality, exact standard target.a3m; binder query only; no designed coordinate/template input. AF2 models1/3 seed42 six recycles; OF3 seeds42/43 initial and44/45 for promising finalists.",
+  "promotion": "Do not promote on generation geometry alone. Compare binder-pair ipSAE, pLDDT, interface/pose reproducibility and developability against frozen controls; any lower confidence diversity candidate is explicitly exploratory."
+}

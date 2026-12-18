@@ -1,0 +1,51 @@
+2026-11-18 14:55:17.947150: E external/xla/xla/stream_executor/cuda/cuda_platform.cc:52] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected
+2026-11-18 14:55:17.950323: E external/xla/xla/stream_executor/cuda/cuda_diagnostics.cc:262] kernel version 535.129.3 does not match DSO version 575.51.3 -- cannot find working devices in this configuration
+Traceback (most recent call last):
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/bindcraft-env/lib/python3.10/site-packages/jax/_src/xla_bridge.py", line 896, in backends
+    backend = _init_backend(platform)
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/bindcraft-env/lib/python3.10/site-packages/jax/_src/xla_bridge.py", line 982, in _init_backend
+    backend = registration.factory()
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/bindcraft-env/lib/python3.10/site-packages/jax/_src/xla_bridge.py", line 674, in factory
+    return xla_client.make_c_api_client(plugin_name, updated_options, None)
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/bindcraft-env/lib/python3.10/site-packages/jaxlib/xla_client.py", line 200, in make_c_api_client
+    return _xla.get_c_api_client(plugin_name, options, distributed_client)
+jaxlib.xla_extension.XlaRuntimeError: FAILED_PRECONDITION: No visible GPU devices.
+
+During handling of the above exception, another exception occurred:
+
+jax.errors.SimplifiedTraceback: For simplicity, JAX has removed its internal frames from the traceback of the following exception. Set JAX_TRACEBACK_FILTERING=off to include these.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/prepare_mpnn_reserve.py", line 17, in <module>
+    model=mk_mpnn_model(model_name='v_48_020',weights='soluble',backbone_noise=0.0,seed=218913)
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/bindcraft-env/lib/python3.10/site-packages/colabdesign/mpnn/model.py", line 50, in __init__
+    self.set_seed(seed)
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/bindcraft-env/lib/python3.10/site-packages/colabdesign/mpnn/model.py", line 233, in set_seed
+    self.key = Key(seed=seed).get
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/bindcraft-env/lib/python3.10/site-packages/colabdesign/shared/utils.py", line 81, in __init__
+    self.key = jax.random.PRNGKey(self.seed) 
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/bindcraft-env/lib/python3.10/site-packages/jax/_src/random.py", line 248, in PRNGKey
+    return _return_prng_keys(True, _key('PRNGKey', seed, impl))
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/bindcraft-env/lib/python3.10/site-packages/jax/_src/random.py", line 200, in _key
+    return prng.random_seed(seed, impl=impl)
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/bindcraft-env/lib/python3.10/site-packages/jax/_src/prng.py", line 530, in random_seed
+    seeds_arr = jnp.asarray(np.int64(seeds))
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/bindcraft-env/lib/python3.10/site-packages/jax/_src/numpy/lax_numpy.py", line 5592, in asarray
+    return array(a, dtype=dtype, copy=bool(copy), order=order, device=device)
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/bindcraft-env/lib/python3.10/site-packages/jax/_src/numpy/lax_numpy.py", line 5426, in array
+    out_array: Array = lax_internal._convert_element_type(
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/bindcraft-env/lib/python3.10/site-packages/jax/_src/lax/lax.py", line 587, in _convert_element_type
+    return convert_element_type_p.bind(
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/bindcraft-env/lib/python3.10/site-packages/jax/_src/lax/lax.py", line 2981, in _convert_element_type_bind
+    operand = core.Primitive.bind(convert_element_type_p, operand,
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/bindcraft-env/lib/python3.10/site-packages/jax/_src/core.py", line 438, in bind
+    return self.bind_with_trace(find_top_trace(args), args, params)
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/bindcraft-env/lib/python3.10/site-packages/jax/_src/core.py", line 442, in bind_with_trace
+    out = trace.process_primitive(self, map(trace.full_raise, args), params)
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/bindcraft-env/lib/python3.10/site-packages/jax/_src/core.py", line 955, in process_primitive
+    return primitive.impl(*tracers, **params)
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/bindcraft-env/lib/python3.10/site-packages/jax/_src/dispatch.py", line 91, in apply_primitive
+    outs = fun(*args)
+RuntimeError: Unable to initialize backend 'cuda': FAILED_PRECONDITION: No visible GPU devices. (you may need to uninstall the failing plugin package, or set JAX_PLATFORMS=cpu to skip this backend.)

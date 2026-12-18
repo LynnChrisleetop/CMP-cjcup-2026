@@ -1,0 +1,66 @@
+{
+  "locked_priority": "d20_v12_02",
+  "locked_backup": "d20_v12_07",
+  "new_backbones": 12,
+  "native_IFold_proposals": 24,
+  "MPNN_proposals": 56,
+  "native_representatives_both_engines": [
+    "fh96_design_0_0",
+    "fh96_design_1_0",
+    "fh96_design_2_0",
+    "fh96_design_3_0",
+    "alt80_design_0_0",
+    "alt80_design_1_0",
+    "alt80_design_2_0",
+    "alt80_design_3_0",
+    "fhl96_design_0_0",
+    "fhl96_design_1_0",
+    "fhl96_design_2_0",
+    "fhl96_design_3_0"
+  ],
+  "MPNN_initial_OF3_screen": [
+    "alt80_mpnn_1_0_t1_s2",
+    "alt80_mpnn_2_0_t0_s0",
+    "alt80_mpnn_3_0_t0_s1",
+    "fhl96_mpnn_0_0_t0_s1",
+    "fhl96_mpnn_1_0_t0_s3",
+    "fhl96_mpnn_2_0_t0_s2",
+    "fhl96_mpnn_3_0_t0_s3"
+  ],
+  "MPNN_selected_AF2": [
+    "alt80_mpnn_3_0_t0_s1"
+  ],
+  "conservative_variants_both_engines": [
+    "alt80_consensus_01",
+    "alt80_consensus_02",
+    "alt80_consensus_03"
+  ],
+  "contact_probe_both_engines": [
+    "alt80_contact_01"
+  ],
+  "new_OF3_candidate_count": 23,
+  "holdout_OF3": [
+    {
+      "id": "alt80_design_3_0",
+      "seeds": [
+        44,
+        45
+      ]
+    },
+    {
+      "id": "alt80_mpnn_3_0_t0_s1",
+      "seeds": [
+        44,
+        45
+      ]
+    }
+  ],
+  "fresh_positive_control": "control_v12_02_repeat seeds42/43",
+  "monomer_and_self_association": [
+    "alt80_design_3_0",
+    "alt80_mpnn_3_0_t0_s1"
+  ],
+  "fourhelix_Q34E_proposal": "retained but not launched; native parent lacked OF3 interface support",
+  "stop_expanding_this_round": "Complete these declared evaluations and any necessary bug fixes; additional MPNN cases get AF2 only if OF3 yields meaningful signal. Do not launch more de novo generations in this round.",
+  "official_qualification": "not_assessed"
+}
