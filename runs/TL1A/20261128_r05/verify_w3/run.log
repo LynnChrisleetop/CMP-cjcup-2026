@@ -1,0 +1,5 @@
+target 180 aa; worker http://192.168.1.39:8000
+[round 1] passers 14, unverified 4 -> ['pt10_d_12_T8_d_15', 'pt10_d_12_T8_d_20', 'pt10_d_12_T8_d_23', 'pt14_d_19']
+  pt10_d_12_T8_d_15 -> worker :8010
+  pt10_d_12_T8_d_15 G3: 201:0.707  202:0.707  203:0.707
+  pt10_d_12_T8_d_20 -> worker :8020

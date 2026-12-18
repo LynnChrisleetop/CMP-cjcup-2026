@@ -1,0 +1,21 @@
+r05 G1 passers found: 3 -> ['pt10_d_10', 'pt10_d_12', 'pt10_d_15']
+  pt10_d_10 G2: d9d17009585b seeds [102, 103]
+    102:0.392/8.98  103:0.342/9.64
+  pt10_d_10 G3: b7fb6ad92758 seeds [201, 202, 203]
+    201:0.308/9.61  202:0.386/8.93  203:0.356/9.45
+  pt10_d_12 G2: e29c9dc350f3 seeds [102, 103]
+    102:0.631/5.19  103:0.538/7.08
+  pt10_d_12 G3: 25144f944b22 seeds [201, 202, 203]
+    201:0.590/6.5  202:0.649/4.8  203:0.684/4.07
+  pt10_d_15 G2: db6a69181796 seeds [102, 103]
+    102:0.701/2.31  103:0.602/3.86
+  pt10_d_15 G3: 75691fbde1a7 seeds [201, 202, 203]
+    201:0.701/2.34  202:0.726/1.98  203:0.671/2.59
+
+## verdicts
+  pt10_d_10    G1 0.3084  sel med 0.341806  worst 0.308431  holdout 0.356054  -> hold
+  pt10_d_12    G1 0.6867  sel med 0.631024  worst 0.538458  holdout 0.649256  -> PROMOTE
+  pt10_d_15    G1 0.7221  sel med 0.701408  worst 0.60163  holdout 0.700671  -> PROMOTE
+
+promote 2/3
+wrote /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-generation-r05-tl1a-20261128/TL1A_R05_CONFIRMATION.tsv
