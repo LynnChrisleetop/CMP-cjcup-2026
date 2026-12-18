@@ -1,0 +1,74 @@
+[
+  {
+    "case": "qe_neg",
+    "fixed_and_sequence_masks_verified": true,
+    "polar_sites_verified": [
+      {
+        "chain": "A",
+        "residue": 134,
+        "UniProt": 221,
+        "resname": "GLN",
+        "atom": "NE2",
+        "role": "donor"
+      },
+      {
+        "chain": "A",
+        "residue": 135,
+        "UniProt": 222,
+        "resname": "GLU",
+        "atom": "OE2",
+        "role": "acceptor"
+      }
+    ],
+    "actual_donor_flags": 1,
+    "actual_acceptor_flags": 1
+  },
+  {
+    "case": "qe_zero",
+    "fixed_and_sequence_masks_verified": true,
+    "polar_sites_verified": [
+      {
+        "chain": "A",
+        "residue": 134,
+        "UniProt": 221,
+        "resname": "GLN",
+        "atom": "NE2",
+        "role": "donor"
+      },
+      {
+        "chain": "A",
+        "residue": 135,
+        "UniProt": 222,
+        "resname": "GLU",
+        "atom": "OE2",
+        "role": "acceptor"
+      }
+    ],
+    "actual_donor_flags": 1,
+    "actual_acceptor_flags": 1
+  },
+  {
+    "case": "qe_pos",
+    "fixed_and_sequence_masks_verified": true,
+    "polar_sites_verified": [
+      {
+        "chain": "A",
+        "residue": 134,
+        "UniProt": 221,
+        "resname": "GLN",
+        "atom": "NE2",
+        "role": "donor"
+      },
+      {
+        "chain": "A",
+        "residue": 135,
+        "UniProt": 222,
+        "resname": "GLU",
+        "atom": "OE2",
+        "role": "acceptor"
+      }
+    ],
+    "actual_donor_flags": 1,
+    "actual_acceptor_flags": 1
+  }
+]

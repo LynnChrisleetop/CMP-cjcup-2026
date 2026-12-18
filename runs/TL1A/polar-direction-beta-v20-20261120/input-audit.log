@@ -1,0 +1,21 @@
+verified 3 cases
+Environment variable CCD_MIRROR_PATH not set. Will not be able to use function requiring this variable. To set it you may:
+  (1) add the line 'export VAR_NAME=path/to/variable' to your .bashrc or .zshrc file
+  (2) set it in your current shell with 'export VAR_NAME=path/to/variable'
+  (3) write it to a .env file in the root of the atomworks.io repository
+Environment variable PDB_MIRROR_PATH not set. Will not be able to use function requiring this variable. To set it you may:
+  (1) add the line 'export VAR_NAME=path/to/variable' to your .bashrc or .zshrc file
+  (2) set it in your current shell with 'export VAR_NAME=path/to/variable'
+  (3) write it to a .env file in the root of the atomworks.io repository
+WARNING:atomworks.io:PDB files always build all assemblies; ignoring build_assembly=('1',)
+WARNING:atomworks.io:Found 4 bonds exceeding distance thresholds (CHNO: 1.7A, CHNOPS: 2.4A, other: 3.6A)
+INFO:rfd3.inference.input_parsing:[rank: 0] Partial diffusion: centering on diffused-region COM ([-1.0021135 -0.4904361  2.519701 ]).
+/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/cjcup-toolkit-v14/modern-reuse-env/lib/python3.12/site-packages/rfd3/transforms/conditioning_base.py:164: DeprecationWarning: Setting the dtype on a NumPy array has been deprecated in NumPy 2.5.
+Instead of changing the dtype on an array x, create a new array with x.view(new_dtype)
+  atom_array.get_annotation(annotation).dtype = bool
+WARNING:atomworks.io:PDB files always build all assemblies; ignoring build_assembly=('1',)
+WARNING:atomworks.io:Found 4 bonds exceeding distance thresholds (CHNO: 1.7A, CHNOPS: 2.4A, other: 3.6A)
+INFO:rfd3.inference.input_parsing:[rank: 0] Partial diffusion: centering on diffused-region COM ([-0.9414284 -0.6491319  2.4756904]).
+WARNING:atomworks.io:PDB files always build all assemblies; ignoring build_assembly=('1',)
+WARNING:atomworks.io:Found 4 bonds exceeding distance thresholds (CHNO: 1.7A, CHNOPS: 2.4A, other: 3.6A)
+INFO:rfd3.inference.input_parsing:[rank: 0] Partial diffusion: centering on diffused-region COM ([-0.8285616  -0.78340644  2.4812286 ]).

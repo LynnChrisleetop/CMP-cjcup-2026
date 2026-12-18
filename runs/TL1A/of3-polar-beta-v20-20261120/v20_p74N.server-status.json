@@ -1,0 +1,128 @@
+{
+  "job_id": "7b00a0ed7918",
+  "batch_id": null,
+  "status": "completed",
+  "query_summary": {
+    "queries": {
+      "TL1A_polar_beta_v20_v20_p74N": {
+        "chains": [
+          {
+            "molecule_type": "protein",
+            "chain_ids": [
+              "A"
+            ],
+            "sequence": "LKGQEFAPSHQQVYAPLRADGDKPRAHLTVVRQTPTQHFKNQFPALHWEHELGLAFTKNRMNYTNKFLLIPESGDYFIYSQVTFRGMTSECSEIRQAGRPNKPDSITVVITKVTDSYPEPTQLLMGTKSVCEVGSNWFQPIYLGAMFSLQEGDKLMVNVSDISLVDYTKEDKTFFGAFLL",
+            "main_msa_file_paths": [
+              "/tmp/of3-service/outputs/complex_msa/5430628b200b8395cfc37cd31f90aa6c0890f4dc4a6fc2f8881f5e8ad9450ab0/mmseqs_colabfold.a3m"
+            ]
+          },
+          {
+            "molecule_type": "protein",
+            "chain_ids": [
+              "B"
+            ],
+            "sequence": "LKGQEFAPSHQQVYAPLRADGDKPRAHLTVVRQTPTQHFKNQFPALHWEHELGLAFTKNRMNYTNKFLLIPESGDYFIYSQVTFRGMTSECSEIRQAGRPNKPDSITVVITKVTDSYPEPTQLLMGTKSVCEVGSNWFQPIYLGAMFSLQEGDKLMVNVSDISLVDYTKEDKTFFGAFLL",
+            "main_msa_file_paths": [
+              "/tmp/of3-service/outputs/complex_msa/5430628b200b8395cfc37cd31f90aa6c0890f4dc4a6fc2f8881f5e8ad9450ab0/mmseqs_colabfold.a3m"
+            ]
+          },
+          {
+            "molecule_type": "protein",
+            "chain_ids": [
+              "C"
+            ],
+            "sequence": "LKGQEFAPSHQQVYAPLRADGDKPRAHLTVVRQTPTQHFKNQFPALHWEHELGLAFTKNRMNYTNKFLLIPESGDYFIYSQVTFRGMTSECSEIRQAGRPNKPDSITVVITKVTDSYPEPTQLLMGTKSVCEVGSNWFQPIYLGAMFSLQEGDKLMVNVSDISLVDYTKEDKTFFGAFLL",
+            "main_msa_file_paths": [
+              "/tmp/of3-service/outputs/complex_msa/5430628b200b8395cfc37cd31f90aa6c0890f4dc4a6fc2f8881f5e8ad9450ab0/mmseqs_colabfold.a3m"
+            ]
+          },
+          {
+            "molecule_type": "protein",
+            "chain_ids": [
+              "D"
+            ],
+            "sequence": "MVYVKVVSKEKVGDKWALTLEVLDENMNPTGETLTVITDRPERAEVGDIIKIEKKEGKSLKESVEEALNTGEGNYIVKRA",
+            "main_msa_file_paths": [
+              "/tmp/of3-service/outputs/complex_msa/00d5631eac38db34f7f4ffde8193e0e318ff717a0b898f4abba10752b3a5c21c/mmseqs_colabfold.a3m"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "options": {
+    "use_msa_server": false,
+    "use_templates": false,
+    "num_diffusion_samples": 1,
+    "seeds": [
+      42,
+      43,
+      44,
+      45
+    ],
+    "preset": null,
+    "output_structure_format": "cif",
+    "output_confidence_format": "json",
+    "write_output_mapping": true,
+    "complex_metadata": {
+      "schema_version": "1.0",
+      "chains": [
+        {
+          "chain_id": "A",
+          "role": "target",
+          "msa_mode": "precomputed"
+        },
+        {
+          "chain_id": "B",
+          "role": "target",
+          "msa_mode": "precomputed"
+        },
+        {
+          "chain_id": "C",
+          "role": "target",
+          "msa_mode": "precomputed"
+        },
+        {
+          "chain_id": "D",
+          "role": "binder",
+          "msa_mode": "single_sequence"
+        }
+      ],
+      "ligands": []
+    },
+    "use_local_msa": false,
+    "msa_db": null
+  },
+  "created_at": "2026-11-20T02:52:06.352564+00:00",
+  "started_at": "2026-11-20T02:52:06.354189+00:00",
+  "completed_at": "2026-11-20T02:54:25.596525+00:00",
+  "progress": "cleanup",
+  "error_message": null,
+  "output_files": [
+    "TL1A_polar_beta_v20_v20_p74N/seed_42/TL1A_polar_beta_v20_v20_p74N_seed_42_sample_1_confidences.json",
+    "TL1A_polar_beta_v20_v20_p74N/seed_42/TL1A_polar_beta_v20_v20_p74N_seed_42_sample_1_confidences_aggregated.json",
+    "TL1A_polar_beta_v20_v20_p74N/seed_42/TL1A_polar_beta_v20_v20_p74N_seed_42_sample_1_mapping.json",
+    "TL1A_polar_beta_v20_v20_p74N/seed_42/TL1A_polar_beta_v20_v20_p74N_seed_42_sample_1_model.cif",
+    "TL1A_polar_beta_v20_v20_p74N/seed_42/timing.json",
+    "TL1A_polar_beta_v20_v20_p74N/seed_43/TL1A_polar_beta_v20_v20_p74N_seed_43_sample_1_confidences.json",
+    "TL1A_polar_beta_v20_v20_p74N/seed_43/TL1A_polar_beta_v20_v20_p74N_seed_43_sample_1_confidences_aggregated.json",
+    "TL1A_polar_beta_v20_v20_p74N/seed_43/TL1A_polar_beta_v20_v20_p74N_seed_43_sample_1_mapping.json",
+    "TL1A_polar_beta_v20_v20_p74N/seed_43/TL1A_polar_beta_v20_v20_p74N_seed_43_sample_1_model.cif",
+    "TL1A_polar_beta_v20_v20_p74N/seed_43/timing.json",
+    "TL1A_polar_beta_v20_v20_p74N/seed_44/TL1A_polar_beta_v20_v20_p74N_seed_44_sample_1_confidences.json",
+    "TL1A_polar_beta_v20_v20_p74N/seed_44/TL1A_polar_beta_v20_v20_p74N_seed_44_sample_1_confidences_aggregated.json",
+    "TL1A_polar_beta_v20_v20_p74N/seed_44/TL1A_polar_beta_v20_v20_p74N_seed_44_sample_1_mapping.json",
+    "TL1A_polar_beta_v20_v20_p74N/seed_44/TL1A_polar_beta_v20_v20_p74N_seed_44_sample_1_model.cif",
+    "TL1A_polar_beta_v20_v20_p74N/seed_44/timing.json",
+    "TL1A_polar_beta_v20_v20_p74N/seed_45/TL1A_polar_beta_v20_v20_p74N_seed_45_sample_1_confidences.json",
+    "TL1A_polar_beta_v20_v20_p74N/seed_45/TL1A_polar_beta_v20_v20_p74N_seed_45_sample_1_confidences_aggregated.json",
+    "TL1A_polar_beta_v20_v20_p74N/seed_45/TL1A_polar_beta_v20_v20_p74N_seed_45_sample_1_mapping.json",
+    "TL1A_polar_beta_v20_v20_p74N/seed_45/TL1A_polar_beta_v20_v20_p74N_seed_45_sample_1_model.cif",
+    "TL1A_polar_beta_v20_v20_p74N/seed_45/timing.json",
+    "complex_metadata.json",
+    "experiment_config.json",
+    "inference_query_set.json",
+    "model_config.json",
+    "summary.txt"
+  ]
+}

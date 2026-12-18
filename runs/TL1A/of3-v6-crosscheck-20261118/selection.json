@@ -1,0 +1,53 @@
+[
+  {
+    "id": "original84",
+    "sequence": "SMINIRIRYIEFELDNMDWDVEHFPPDPRNKRWASEQYTVMVTTLTTIMKILRVIDPNSEDHRDLVEMSSEATSYIAMFRKVIS",
+    "origin": "V5 hallucination original"
+  },
+  {
+    "id": "mpnn_best_interface",
+    "sequence": "SEIEKEFQEIEFVIDAAKEELSTNPLDPKNKEKAKELLEKMKETLKKIEEILKKVDPNSELYKELEEYKKEAKEFIKKYEEVIK",
+    "metrics": {
+      "con": 1.991124153137207,
+      "exp_res": 0.10136484354734421,
+      "i_con": 6.756789684295654,
+      "i_pae": 0.9100803136825562,
+      "pae": 0.7974975109100342,
+      "plddt": 0.8342902660369873,
+      "seq_ent": 2.712940216064453,
+      "loss": 6.773360729217529,
+      "i_ptm": 0.17075622081756592,
+      "ptm": 0.8254382610321045,
+      "hard": 1.0,
+      "soft": 0.0,
+      "temp": 1.0,
+      "recycles": 3,
+      "models": [
+        0
+      ]
+    }
+  },
+  {
+    "id": "mpnn_best_fold",
+    "sequence": "SELDKEIQEIEFTIDKLEEEIKTNPPDPSDKEKARELLKIAEETLKRIEELLKVIDPDSEKYKELKELKKEAEEFIKLYREVIE",
+    "metrics": {
+      "con": 1.858048439025879,
+      "exp_res": 0.09349887818098068,
+      "i_con": 6.631258964538574,
+      "i_pae": 0.915291428565979,
+      "pae": 0.7987369298934937,
+      "plddt": 0.8777577057480812,
+      "seq_ent": 2.712940216064453,
+      "loss": 6.6434831619262695,
+      "i_ptm": 0.15609923005104065,
+      "ptm": 0.8260269165039062,
+      "hard": 1.0,
+      "soft": 0.0,
+      "temp": 1.0,
+      "recycles": 3,
+      "models": [
+        0
+      ]
+    }
+  }
+]

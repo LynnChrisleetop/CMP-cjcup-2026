@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "name": "TL1A_polar_beta_v20_v20_p74N",
+  "chains": [
+    {
+      "chain_id": "A",
+      "role": "target",
+      "sequence": "LKGQEFAPSHQQVYAPLRADGDKPRAHLTVVRQTPTQHFKNQFPALHWEHELGLAFTKNRMNYTNKFLLIPESGDYFIYSQVTFRGMTSECSEIRQAGRPNKPDSITVVITKVTDSYPEPTQLLMGTKSVCEVGSNWFQPIYLGAMFSLQEGDKLMVNVSDISLVDYTKEDKTFFGAFLL",
+      "msa_mode": "precomputed",
+      "msa_file": "target.a3m"
+    },
+    {
+      "chain_id": "B",
+      "role": "target",
+      "sequence": "LKGQEFAPSHQQVYAPLRADGDKPRAHLTVVRQTPTQHFKNQFPALHWEHELGLAFTKNRMNYTNKFLLIPESGDYFIYSQVTFRGMTSECSEIRQAGRPNKPDSITVVITKVTDSYPEPTQLLMGTKSVCEVGSNWFQPIYLGAMFSLQEGDKLMVNVSDISLVDYTKEDKTFFGAFLL",
+      "msa_mode": "precomputed",
+      "msa_file": "target.a3m"
+    },
+    {
+      "chain_id": "C",
+      "role": "target",
+      "sequence": "LKGQEFAPSHQQVYAPLRADGDKPRAHLTVVRQTPTQHFKNQFPALHWEHELGLAFTKNRMNYTNKFLLIPESGDYFIYSQVTFRGMTSECSEIRQAGRPNKPDSITVVITKVTDSYPEPTQLLMGTKSVCEVGSNWFQPIYLGAMFSLQEGDKLMVNVSDISLVDYTKEDKTFFGAFLL",
+      "msa_mode": "precomputed",
+      "msa_file": "target.a3m"
+    },
+    {
+      "chain_id": "D",
+      "role": "binder",
+      "sequence": "MVYVKVVSKEKVGDKWALTLEVLDENMNPTGETLTVITDRPERAEVGDIIKIEKKEGKSLKESVEEALNTGEGNYIVKRA",
+      "msa_mode": "single_sequence"
+    }
+  ],
+  "seeds": [
+    42,
+    43,
+    44,
+    45
+  ],
+  "num_samples": 1
+}

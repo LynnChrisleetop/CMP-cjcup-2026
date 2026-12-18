@@ -1,0 +1,79 @@
+{
+  "dG_REU": 5.782808932078183,
+  "total_interface_dSASA_A2": 1138.7001761155093,
+  "shape_complementarity": 0.4834102392196655,
+  "delta_unsatisfied_Hbonds": 7.0,
+  "interface_Hbonds": 2.0,
+  "total_score_REU": -972.6648480159083,
+  "strong_interface_hbonds": [
+    {
+      "donor_chain": "D",
+      "donor_residue": 43,
+      "donor_atom": "NH2",
+      "acceptor_chain": "A",
+      "acceptor_residue": 135,
+      "acceptor_atom": "OE1",
+      "energy_REU": -0.7325427144666096,
+      "donor_acceptor_distance_A": 2.648550967777493,
+      "D_H_A_angle_degrees": 166.2732160182152
+    },
+    {
+      "donor_chain": "D",
+      "donor_residue": 79,
+      "donor_atom": "NH2",
+      "acceptor_chain": "C",
+      "acceptor_residue": 37,
+      "acceptor_atom": "O",
+      "energy_REU": -0.5425013778255943,
+      "donor_acceptor_distance_A": 2.789720670538134,
+      "D_H_A_angle_degrees": 148.34767848148047
+    }
+  ],
+  "strong_interface_hbond_count": 2,
+  "requested_site_matches": [
+    {
+      "site": {
+        "chain": "A",
+        "residue": 134,
+        "UniProt": 221,
+        "resname": "GLN",
+        "atom": "NE2",
+        "role": "donor"
+      },
+      "matched": false,
+      "bonds": []
+    },
+    {
+      "site": {
+        "chain": "A",
+        "residue": 135,
+        "UniProt": 222,
+        "resname": "GLU",
+        "atom": "OE2",
+        "role": "acceptor"
+      },
+      "matched": true,
+      "bonds": [
+        {
+          "donor_chain": "D",
+          "donor_residue": 43,
+          "donor_atom": "NH2",
+          "acceptor_chain": "A",
+          "acceptor_residue": 135,
+          "acceptor_atom": "OE1",
+          "energy_REU": -0.7325427144666096,
+          "donor_acceptor_distance_A": 2.648550967777493,
+          "D_H_A_angle_degrees": 166.2732160182152
+        }
+      ]
+    }
+  ],
+  "matched_requested_sites": 1,
+  "new_donor_site_matched": false,
+  "locked_polar_partner_positions": [
+    43
+  ],
+  "carboxylate_oxygen_equivalence_used": true,
+  "minimum_glycosite_ND2_A": 11.151942862840349,
+  "minimum_interchain_backbone_A": 4.208141989049324
+}

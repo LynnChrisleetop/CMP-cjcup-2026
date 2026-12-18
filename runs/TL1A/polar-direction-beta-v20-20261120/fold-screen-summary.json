@@ -1,0 +1,349 @@
+[
+  {
+    "id": "v20_p74N",
+    "backbone_id": "v20_p74N",
+    "parent_backbone": "v19r2_bb12",
+    "case_id": "qe_zero",
+    "context": "direct_polar_constraint_removed",
+    "geometry_condition": "stableQE",
+    "sequence": "MVYVKVVSKEKVGDKWALTLEVLDENMNPTGETLTVITDRPERAEVGDIIKIEKKEGKSLKESVEEALNTGEGNYIVKRA",
+    "backbone": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/polar-direction-beta-v20-20261120/direct-polar/v20_p74N.pdb",
+    "fixed_positions": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      42,
+      43,
+      47,
+      48,
+      49,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69
+    ],
+    "remodel_positions": [
+      1,
+      2,
+      3,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      38,
+      39,
+      40,
+      41,
+      44,
+      45,
+      46,
+      50,
+      51,
+      52,
+      53,
+      54,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80
+    ],
+    "mutation": {
+      "position": 74,
+      "from": "A",
+      "to": "N"
+    },
+    "requested_polar_sites": [
+      {
+        "chain": "A",
+        "residue": 134,
+        "UniProt": 221,
+        "resname": "GLN",
+        "atom": "NE2",
+        "role": "donor"
+      },
+      {
+        "chain": "A",
+        "residue": 135,
+        "UniProt": 222,
+        "resname": "GLU",
+        "atom": "OE2",
+        "role": "acceptor"
+      }
+    ],
+    "locked_polar_partner_positions": [
+      43,
+      74
+    ],
+    "GRAVY": -0.49874999999999997,
+    "pI": 5.011744117736816,
+    "Cys": 0,
+    "NXS_NXT": false,
+    "polar_metrics": {
+      "dG_REU": -2.036660260849658,
+      "total_interface_dSASA_A2": 1240.1563672164307,
+      "shape_complementarity": 0.503004863858223,
+      "delta_unsatisfied_Hbonds": 7.0,
+      "interface_Hbonds": 6.0,
+      "total_score_REU": -972.0469136880882,
+      "strong_interface_hbonds": [
+        {
+          "donor_chain": "A",
+          "donor_residue": 100,
+          "donor_atom": "OG",
+          "acceptor_chain": "D",
+          "acceptor_residue": 76,
+          "acceptor_atom": "O",
+          "energy_REU": -0.6330448068180008,
+          "donor_acceptor_distance_A": 2.7455506573801545,
+          "D_H_A_angle_degrees": 156.90767808911622
+        },
+        {
+          "donor_chain": "D",
+          "donor_residue": 76,
+          "donor_atom": "N",
+          "acceptor_chain": "A",
+          "acceptor_residue": 134,
+          "acceptor_atom": "OE1",
+          "energy_REU": -1.283875164202212,
+          "donor_acceptor_distance_A": 3.077978436110154,
+          "D_H_A_angle_degrees": 146.24701324422162
+        },
+        {
+          "donor_chain": "A",
+          "donor_residue": 134,
+          "donor_atom": "NE2",
+          "acceptor_chain": "D",
+          "acceptor_residue": 74,
+          "acceptor_atom": "OD1",
+          "energy_REU": -0.5622463907944463,
+          "donor_acceptor_distance_A": 3.110559240120853,
+          "D_H_A_angle_degrees": 155.82212562853852
+        },
+        {
+          "donor_chain": "D",
+          "donor_residue": 43,
+          "donor_atom": "NH2",
+          "acceptor_chain": "A",
+          "acceptor_residue": 135,
+          "acceptor_atom": "OE1",
+          "energy_REU": -0.9851495744854282,
+          "donor_acceptor_distance_A": 2.8799731180921344,
+          "D_H_A_angle_degrees": 166.1200515529643
+        },
+        {
+          "donor_chain": "D",
+          "donor_residue": 79,
+          "donor_atom": "NH2",
+          "acceptor_chain": "C",
+          "acceptor_residue": 37,
+          "acceptor_atom": "O",
+          "energy_REU": -0.8878487319132906,
+          "donor_acceptor_distance_A": 2.8906996295187435,
+          "D_H_A_angle_degrees": 133.9254149454252
+        },
+        {
+          "donor_chain": "D",
+          "donor_residue": 79,
+          "donor_atom": "NH2",
+          "acceptor_chain": "C",
+          "acceptor_residue": 39,
+          "acceptor_atom": "O",
+          "energy_REU": -0.8067591245994039,
+          "donor_acceptor_distance_A": 3.019479000022024,
+          "D_H_A_angle_degrees": 165.92330412224467
+        }
+      ],
+      "strong_interface_hbond_count": 6,
+      "requested_site_matches": [
+        {
+          "site": {
+            "chain": "A",
+            "residue": 134,
+            "UniProt": 221,
+            "resname": "GLN",
+            "atom": "NE2",
+            "role": "donor"
+          },
+          "matched": true,
+          "bonds": [
+            {
+              "donor_chain": "A",
+              "donor_residue": 134,
+              "donor_atom": "NE2",
+              "acceptor_chain": "D",
+              "acceptor_residue": 74,
+              "acceptor_atom": "OD1",
+              "energy_REU": -0.5622463907944463,
+              "donor_acceptor_distance_A": 3.110559240120853,
+              "D_H_A_angle_degrees": 155.82212562853852
+            }
+          ]
+        },
+        {
+          "site": {
+            "chain": "A",
+            "residue": 135,
+            "UniProt": 222,
+            "resname": "GLU",
+            "atom": "OE2",
+            "role": "acceptor"
+          },
+          "matched": true,
+          "bonds": [
+            {
+              "donor_chain": "D",
+              "donor_residue": 43,
+              "donor_atom": "NH2",
+              "acceptor_chain": "A",
+              "acceptor_residue": 135,
+              "acceptor_atom": "OE1",
+              "energy_REU": -0.9851495744854282,
+              "donor_acceptor_distance_A": 2.8799731180921344,
+              "D_H_A_angle_degrees": 166.1200515529643
+            }
+          ]
+        }
+      ],
+      "matched_requested_sites": 2,
+      "new_donor_site_matched": true,
+      "locked_polar_partner_positions": [
+        43,
+        74
+      ],
+      "carboxylate_oxygen_equivalence_used": true,
+      "minimum_glycosite_ND2_A": 11.45370570498019,
+      "minimum_interchain_backbone_A": 4.3094272899648995
+    },
+    "parent_polar_metrics": {
+      "dG_REU": 5.782808932078183,
+      "total_interface_dSASA_A2": 1138.7001761155093,
+      "shape_complementarity": 0.4834102392196655,
+      "delta_unsatisfied_Hbonds": 7.0,
+      "interface_Hbonds": 2.0,
+      "total_score_REU": -972.6648480159083,
+      "strong_interface_hbonds": [
+        {
+          "donor_chain": "D",
+          "donor_residue": 43,
+          "donor_atom": "NH2",
+          "acceptor_chain": "A",
+          "acceptor_residue": 135,
+          "acceptor_atom": "OE1",
+          "energy_REU": -0.7325427144666096,
+          "donor_acceptor_distance_A": 2.648550967777493,
+          "D_H_A_angle_degrees": 166.2732160182152
+        },
+        {
+          "donor_chain": "D",
+          "donor_residue": 79,
+          "donor_atom": "NH2",
+          "acceptor_chain": "C",
+          "acceptor_residue": 37,
+          "acceptor_atom": "O",
+          "energy_REU": -0.5425013778255943,
+          "donor_acceptor_distance_A": 2.789720670538134,
+          "D_H_A_angle_degrees": 148.34767848148047
+        }
+      ],
+      "strong_interface_hbond_count": 2,
+      "requested_site_matches": [
+        {
+          "site": {
+            "chain": "A",
+            "residue": 134,
+            "UniProt": 221,
+            "resname": "GLN",
+            "atom": "NE2",
+            "role": "donor"
+          },
+          "matched": false,
+          "bonds": []
+        },
+        {
+          "site": {
+            "chain": "A",
+            "residue": 135,
+            "UniProt": 222,
+            "resname": "GLU",
+            "atom": "OE2",
+            "role": "acceptor"
+          },
+          "matched": true,
+          "bonds": [
+            {
+              "donor_chain": "D",
+              "donor_residue": 43,
+              "donor_atom": "NH2",
+              "acceptor_chain": "A",
+              "acceptor_residue": 135,
+              "acceptor_atom": "OE1",
+              "energy_REU": -0.7325427144666096,
+              "donor_acceptor_distance_A": 2.648550967777493,
+              "D_H_A_angle_degrees": 166.2732160182152
+            }
+          ]
+        }
+      ],
+      "matched_requested_sites": 1,
+      "new_donor_site_matched": false,
+      "locked_polar_partner_positions": [
+        43
+      ],
+      "carboxylate_oxygen_equivalence_used": true,
+      "minimum_glycosite_ND2_A": 11.151942862840349,
+      "minimum_interchain_backbone_A": 4.208141989049324
+    },
+    "pose_displacement_A": 1.3331701543345755,
+    "constraints_removed_before_scoring": true,
+    "polar_gate_pass": true,
+    "polar_rejection_reasons": [],
+    "fold_gate_pass": true,
+    "minimum_monomer_pLDDT": 88.73046875,
+    "maximum_monomer_RMSD_A": 0.9143662465199918
+  }
+]

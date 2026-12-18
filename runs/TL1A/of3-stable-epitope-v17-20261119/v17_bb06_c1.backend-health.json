@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "model_loading_mode": "lazy",
+  "model_loaded_workers": 1,
+  "models_loaded": true,
+  "job_statistics": {
+    "available": true,
+    "window_hours": 24,
+    "limit": 1000,
+    "truncated": false,
+    "jobs_examined": 20,
+    "by_kind": {
+      "single_chain": {
+        "pending": 0,
+        "running": 0,
+        "completed": 1,
+        "failed": 0,
+        "cancelled": 0,
+        "last_success_at": "2026-11-19T03:00:42.436041+00:00",
+        "last_failure_at": null
+      },
+      "complex": {
+        "pending": 0,
+        "running": 0,
+        "completed": 16,
+        "failed": 0,
+        "cancelled": 0,
+        "last_success_at": "2026-11-19T04:42:05.380922+00:00",
+        "last_failure_at": null
+      },
+      "other": {
+        "pending": 0,
+        "running": 0,
+        "completed": 3,
+        "failed": 0,
+        "cancelled": 0,
+        "last_success_at": "2026-11-19T03:03:03.228456+00:00",
+        "last_failure_at": null
+      }
+    }
+  },
+  "gpu_available": true,
+  "gpu_count": 1,
+  "worker_count": 1,
+  "workers_healthy": true,
+  "queue_size": 0,
+  "mmseqs_available": false,
+  "mmseqs_default_db": "uniref30",
+  "model": "openbind-2025-06-30-174k",
+  "model_file_present": true,
+  "code_commit": "source-sha256:a0f267b02688aeb1e854018d279ae52222a9cf5b99de6b54ed0cb42ca5574e23",
+  "last_success_at": "2026-11-19T04:42:05.380922+00:00",
+  "last_success_age_seconds": 825.7,
+  "last_failure_at": null,
+  "last_failure_age_seconds": null
+}

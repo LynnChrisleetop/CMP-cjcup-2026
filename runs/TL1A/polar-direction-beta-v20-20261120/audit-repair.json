@@ -1,0 +1,6 @@
+{
+  "issue": "Bio.PDB deepcopy(residue) recursively copied parent structure for every residue, causing avoidable quadratic work",
+  "fix": "Entity.copy() detaches parent and copies only residue children",
+  "affected": "audit normalization only, no prediction or design changes",
+  "terminated_pid": 2759208
+}
