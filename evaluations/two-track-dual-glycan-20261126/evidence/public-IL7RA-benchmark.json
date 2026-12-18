@@ -1,0 +1,139 @@
+{
+  "input_rows": 90,
+  "complete_case_excluded": 11,
+  "results": [
+    {
+      "group": [
+        "Mythos Preview",
+        "multi_target"
+      ],
+      "method": "ESMFold2",
+      "n": 30,
+      "positive": 18,
+      "k": 10,
+      "hits": 7,
+      "both_vendor_hits": 6
+    },
+    {
+      "group": [
+        "Mythos Preview",
+        "multi_target"
+      ],
+      "method": "ESMFold2_plus_pose",
+      "n": 30,
+      "positive": 18,
+      "k": 10,
+      "hits": 5,
+      "both_vendor_hits": 4
+    },
+    {
+      "group": [
+        "Mythos Preview",
+        "multi_target"
+      ],
+      "method": "ESMFold2_pose_plus_OF3",
+      "n": 30,
+      "positive": 18,
+      "k": 10,
+      "hits": 6,
+      "both_vendor_hits": 5
+    },
+    {
+      "group": [
+        "Mythos Preview",
+        "single_target"
+      ],
+      "method": "ESMFold2",
+      "n": 30,
+      "positive": 20,
+      "k": 10,
+      "hits": 8,
+      "both_vendor_hits": 5
+    },
+    {
+      "group": [
+        "Mythos Preview",
+        "single_target"
+      ],
+      "method": "ESMFold2_plus_pose",
+      "n": 30,
+      "positive": 20,
+      "k": 10,
+      "hits": 7,
+      "both_vendor_hits": 4
+    },
+    {
+      "group": [
+        "Mythos Preview",
+        "single_target"
+      ],
+      "method": "ESMFold2_pose_plus_OF3",
+      "n": 30,
+      "positive": 20,
+      "k": 10,
+      "hits": 8,
+      "both_vendor_hits": 5
+    },
+    {
+      "group": [
+        "Opus 4.8",
+        "multi_target"
+      ],
+      "method": "ESMFold2",
+      "n": 19,
+      "positive": 9,
+      "k": 10,
+      "hits": 8,
+      "both_vendor_hits": 6
+    },
+    {
+      "group": [
+        "Opus 4.8",
+        "multi_target"
+      ],
+      "method": "ESMFold2_plus_pose",
+      "n": 19,
+      "positive": 9,
+      "k": 10,
+      "hits": 7,
+      "both_vendor_hits": 6
+    },
+    {
+      "group": [
+        "Opus 4.8",
+        "multi_target"
+      ],
+      "method": "ESMFold2_pose_plus_OF3",
+      "n": 19,
+      "positive": 9,
+      "k": 10,
+      "hits": 7,
+      "both_vendor_hits": 6
+    }
+  ],
+  "pooled": {
+    "ESMFold2": {
+      "hits": 23,
+      "k": 30
+    },
+    "ESMFold2_plus_pose": {
+      "hits": 19,
+      "k": 30
+    },
+    "ESMFold2_pose_plus_OF3": {
+      "hits": 21,
+      "k": 30
+    }
+  },
+  "label_agreement": {
+    "both_bind": 35,
+    "neither_bind": 40,
+    "twist_only_bind": 3,
+    "adaptyv_only_bind": 12
+  },
+  "limitations": [
+    "Equal-weight rank fusion is fixed, with no training. Scores are ranked within model/campaign.",
+    "No verified backbone-family IDs; campaign strata are not backbone-disjoint holdouts. This is descriptive.",
+    "These are already selected experimental examples with multi-seed score summaries. Values do not calibrate official single-seed scoring."
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "round": 24,
+  "headline": "TL1A promoted to 9/20, and a data-loss bug in this session's own promotion script was found and fixed before it caused harm",
+  "promotion": {
+    "candidate": "tl1a_r05_pt6_d_12",
+    "draft": "submissions/TL1A/20261128_v31",
+    "G1": 0.3858,
+    "G2": [
+      0.464,
+      0.464
+    ],
+    "G3_holdout": [
+      0.432,
+      0.432,
+      0.432
+    ],
+    "selection_median": 0.4641,
+    "selection_worst": 0.3858,
+    "holdout_median": 0.4322,
+    "note": "the weakest G1 of any promoted row so far (0.386) but the most reproducible: its G3 holdout seeds agree to three decimals",
+    "rejected_together": {
+      "pt6_d_38": "selection median 0.362, holdout median 0.350"
+    }
+  },
+  "own_bug_found_and_fixed": {
+    "severity": "data loss - it produced a draft that was missing a validated row",
+    "how": "the base was pinned to 20261128_v23, but the uniqueness check scanned the whole registry. tl1a_r05_pt10_d_15 had already been promoted into v28 and registered, so the check saw its sequence as 'already present' and silently dropped it from the new draft. The result, v30, contained 8 rows but had lost d_15 while gaining pt6_d_12 - a net regression against the version it replaced.",
+    "fix_1": "the base is now the highest draft carrying a validated_chain marker in FINAL_PREFLIGHT.json, instead of a fixed version number",
+    "fix_2": "the uniqueness check now compares only against the base draft's own rows; a row that is registered but absent from the base is explicitly re-added and reported",
+    "fix_3": "new drafts carry validated_chain: true so the chain is self-describing",
+    "backfill": "v28 was marked retroactively as this session's validated base",
+    "housekeeping": "v30 was not deleted; a SUPERSEDED.md explains exactly what went wrong and points at v31",
+    "lesson": "a rebuild from an older base must not consult global state for membership, or it will drop the very rows it is supposed to preserve"
+  },
+  "verification_of_v31": {
+    "files": 10,
+    "checksums": "9 files, no mismatches",
+    "rows": 9,
+    "unique": 9,
+    "all_rows_in_registry": true,
+    "sequence_mismatches": 0
+  },
+  "state": {
+    "IL7RA": 22,
+    "TL1A": 9,
+    "registry": 331,
+    "r05_union_scored": "42/98",
+    "g1_passes": [
+      "pt10_d_10",
+      "pt10_d_12",
+      "pt10_d_15",
+      "pt6_d_12",
+      "pt6_d_38"
+    ],
+    "r06_generated": "80/240"
+  }
+}

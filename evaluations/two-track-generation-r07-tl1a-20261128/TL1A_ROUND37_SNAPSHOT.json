@@ -1,0 +1,38 @@
+{
+  "round": 37,
+  "headline": "two RFdiffusion runs were competing for one GPU; they are now serialised, and an error in my own yield numerator was corrected",
+  "gpu_contention": {
+    "symptom": "generation collapsed to about one design every few minutes, and the OF3 worker on port 8020 began timing out entirely - so scoring was being harmed too",
+    "cause": "r06's resumed arms and the new r07 batch were both running inference simultaneously. Each wants the whole GPU, so they thrashed.",
+    "fix": "r07 was stopped and re-queued behind r06 by a watcher that waits for the r06 resume to exit. Only one generator runs at a time now.",
+    "lost_work": "none - the nine r07 designs already produced had no G1 result, and the arm restarts from the beginning and overwrites them",
+    "lesson": "before starting any GPU-heavy batch, check what else already holds the device. Launching a second generator does not double throughput; it removes it."
+  },
+  "yield_numerator_corrected": {
+    "old": "6 promotions over 112 designs = 5.45 percent",
+    "why_wrong": "two of those six came from the r03 batch, whose designs are not in that denominator. Counting them inflated the rate by half.",
+    "correct": "4 promotions over 112 designs = 0.0357",
+    "wilson_95": [
+      0.014,
+      0.0882
+    ],
+    "rule": "the numerator may only contain promotions produced by the batches being measured"
+  },
+  "projection": {
+    "candidates_needed": 10,
+    "designs_still_to_score": 347,
+    "at_point": 22.39,
+    "at_low_end": 14.85,
+    "reading": "the point estimate is comfortable at about 22.4. The low end is 14.9, short by 5.1, which would need roughly 368 further designs. r07's 180 are already in flight and are what carry the point estimate; the low end remains uncovered.",
+    "standing_decision_rule": "if the observed rate settles near the low end, change scaffold family rather than generating more of the same lineage"
+  },
+  "state": {
+    "IL7RA": 22,
+    "TL1A": 10,
+    "registry": 332,
+    "r05_scored": "80/98",
+    "r06_scored": 32,
+    "r06_d12": "59/120",
+    "r07": "13/180 (queued behind r06)"
+  }
+}

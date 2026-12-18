@@ -1,0 +1,53 @@
+{
+  "round": 73,
+  "headline": "verifiers confirmed healthy; the T16 arm of the d_12 batch has begun producing passers",
+  "verifier_liveness": {
+    "processes": 4,
+    "all_three_partitions_progressing": true,
+    "p0": {
+      "candidate": "pt14_d_19",
+      "G2": [
+        0.354,
+        0.354
+      ],
+      "G3": "running",
+      "reading": "a selection median of 0.354 is below the 0.40 gate, so this one is likely to be rejected however its holdout lands"
+    },
+    "p1": {
+      "candidate": "pt10_d_12_T8_d_5",
+      "G2": [
+        0.541,
+        0.541
+      ],
+      "G3": "running"
+    },
+    "p2": {
+      "candidate": "pt10_d_15_T16_d_32",
+      "note": "first passer from the T16 arm"
+    }
+  },
+  "new_front": {
+    "what": "the r06 lanes have reached the T16 arm and it is producing G1 passers",
+    "why_it_matters": "T16 is the last of the three d_12 arms. The d_12 lineage has supplied most of the recent promotions, and T16 has not been screened until now - so it is fresh reserve rather than more of the same.",
+    "designs_generated": 40,
+    "screened_so_far": "beginning"
+  },
+  "state": {
+    "IL7RA": 22,
+    "TL1A": 18,
+    "registry": 340,
+    "rate": 0.0702,
+    "r05_scored": "97/98",
+    "r06_scored": 74,
+    "g1_passers": 23,
+    "awaiting_verification": [
+      "pt10_d_12_T8_d_38",
+      "pt10_d_12_T8_d_5",
+      "pt10_d_15_T12_d_27",
+      "pt10_d_15_T16_d_22",
+      "pt10_d_15_T16_d_32",
+      "pt14_d_19"
+    ],
+    "r07": "168/180"
+  }
+}

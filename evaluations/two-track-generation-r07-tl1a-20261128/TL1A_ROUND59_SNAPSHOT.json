@@ -1,0 +1,33 @@
+{
+  "round": 59,
+  "headline": "the partitioned verifiers were repeating finished work; the cause was a check that read the wrong record",
+  "wasted_work_removed": {
+    "defect": "fully_done() consults the union of every state file, so a candidate whose G2 was finished by another partition and whose G3 is not correctly enters the todo list. But the per-group skip test consulted the process's OWN entry, which is empty for that candidate - so the finished G2 was run again.",
+    "cost": "one two-seed job re-spent per partially-verified candidate, on every restart",
+    "fix": "when a partition creates a local entry, it now carries over whatever the union already records, so completed groups are recognised and skipped",
+    "verification": "pt10_d_12_T8_d_23 now shows G2 done=True with its values carried in, so the partition goes straight to G3"
+  },
+  "why_this_kept_happening": {
+    "pattern": "three defects in this parallelisation, each found by reading what the processes actually did rather than assuming the change worked: all partitions choosing the same worker, a NameError from reordering, and this one.",
+    "practice": "after changing a concurrent system, read each process's own output and confirm the processes differ from one another. Identical log lines across processes are the signature of a defect, not of consistency."
+  },
+  "backlog": {
+    "g1_passers": 16,
+    "awaiting": [
+      "pt14_d_19",
+      "pt10_d_12_T8_d_25",
+      "pt10_d_12_T8_d_20",
+      "pt10_d_12_T8_d_23",
+      "pt10_d_12_T8_d_4"
+    ],
+    "count": 5
+  },
+  "state": {
+    "IL7RA": 22,
+    "TL1A": 13,
+    "registry": 335,
+    "r05_scored": "90/98",
+    "r06_scored": 51,
+    "r07": "36/180"
+  }
+}

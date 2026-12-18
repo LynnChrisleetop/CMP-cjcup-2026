@@ -1,0 +1,22 @@
+{
+  "candidate": "r01_patch_B_d_7_rescued",
+  "sequence": "EEEEKKLLEEKKKKEKEEEERRKKEREEEALKIRQDSLQRLQQELQQQQQAALAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAA",
+  "gates_that_passed": [
+    "G1 seed101 0.6330",
+    "G2 median 0.5421 worst 0.4931",
+    "G3 holdout median 0.6378"
+  ],
+  "gate_that_failed": "G4 low-complexity (entropy 2.476, 9 distinct residues, 24-residue poly-alanine run, alanine fraction 0.393)",
+  "verdict": "REJECTED. The candidate is a degenerate MPNN output, not a designed binder.",
+  "why_it_scored_well": "a long poly-alanine helix packs against the receptor, so OF3 reports a confident interface; the confidence reflects packing, not a designed binding surface.",
+  "consequence": "route A for IL-7Ra is closed. Rescue output cannot be promoted on score alone.",
+  "methodological_finding": "OF3 ipTM is gameable by low-complexity sequences. Every future batch must run the low-complexity gate BEFORE any GPU scoring, not after.",
+  "gate_anchored_on": "the ten existing draft candidates: entropy 3.205-3.644, distinct 13-17, longest homopolymer 2-3, max single-residue fraction 0.151-0.262",
+  "gate_thresholds": {
+    "entropy_min": 3.06,
+    "distinct_min": 13,
+    "longest_run_max": 3,
+    "max_aa_frac_max": 0.29
+  },
+  "r01_outcome": "1 of 10 rescue sequences is not degenerate; that one scores 0.186, below the 0.345 floor"
+}

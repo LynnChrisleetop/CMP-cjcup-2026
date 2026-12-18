@@ -1,0 +1,33 @@
+{
+  "round": 43,
+  "headline": "generation confirmed alive with the strongest evidence available; the alarm and the index check were both mine",
+  "alarm_again": {
+    "symptom": "the T12 arm count read 36 in two consecutive rounds, which looked like a stall rather than slowness",
+    "evidence_it_is_running": [
+      "run.log was last modified one second before the check",
+      "the inference process is in state R (running)",
+      "design files were written at 16:30:06, 16:31:00 and 16:31:27 - intervals of 50, 54 and 27 seconds, i.e. 65 to 120 designs per hour",
+      "GPU utilisation 100 percent"
+    ],
+    "conclusion": "no stall. This is the fourth time a short observation interval produced a false alarm.",
+    "the_habit_to_drop": "comparing a counter across two closely spaced rounds. The instruments that work are the process state, the log mtime, and the file mtimes - all of which the system records for you."
+  },
+  "my_index_check_was_wrong": {
+    "what_it_reported": "40 of 40 designs missing from the T12 arm, which contradicted the 36 files plainly present",
+    "cause": "the designs are named pt10_d_12_T12_d_35.pdb, with an underscore. My regex was _d(\\d+)\\.pdb, which requires a digit immediately after _d, so every filename failed to match and every index counted as missing.",
+    "lesson": "when a check's output contradicts a direct observation, suspect the check first. Here the file listing and the check disagreed by construction."
+  },
+  "state": {
+    "IL7RA": 22,
+    "TL1A": 11,
+    "registry": 333,
+    "r05_scored": "82/98",
+    "r06_scored": 37,
+    "r06_d12_arms": {
+      "T8": 40,
+      "T12": 37,
+      "T16": 0
+    },
+    "r07": "13/180"
+  }
+}

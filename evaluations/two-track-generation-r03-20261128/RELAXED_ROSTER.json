@@ -1,0 +1,20 @@
+{
+  "written_at": "2026-11-28T06:50Z",
+  "requested_by_user": "relax thresholds, rescue reasonable structures with slightly low scores, and fill toward 20 sequences per track",
+  "does_not_upload": true,
+  "IL7RA": {
+    "keep_v14": true,
+    "add_single_seed_neighbors_iptm_min": 0.4,
+    "previous_g1_floor": 0.5,
+    "why": "pd_4 scored 0.467 with a retained pose; 0.40 still sits above the failed de novo designs (max 0.267) and below the parent control 0.844",
+    "extra_sequences": "additional soluble-MPNN sequences from a backbone whose sister sequence already passed G1, if composition, complexity, and single-seed ipTM pass the same 0.40 floor",
+    "same_family_allowed": "yes for this roster; these are partial5 neighbors, not new families"
+  },
+  "TL1A": {
+    "geometry": "binder length 45-60, CA interface to chain A >= 6, backbone distance to both neighbour protomers >= 3.2 A",
+    "previous_geometry": "interface >= 8 and neighbour distance >= 3.5",
+    "g1_iptm_min": 0.25,
+    "previous_g1_floor": 0.3,
+    "scoring_receptor": "official O95150 72-251, three copies"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "round": 14,
+  "IL7RA": {
+    "draft": "submissions/IL7RA/20261128_v17",
+    "rows": 22,
+    "target": 20,
+    "status": "met"
+  },
+  "TL1A": {
+    "draft": "submissions/TL1A/20261128_v16",
+    "rows": 5,
+    "target": 20,
+    "remaining": 15,
+    "added_this_round": "tl1a_r03B_pt10_d_12"
+  },
+  "candidate_evidence": {
+    "candidate": "tl1a_r03B_pt10_d_12",
+    "parent": "alt80_design_3_0",
+    "selection_median": 0.492005,
+    "selection_worst": 0.487938,
+    "holdout_median": 0.484129,
+    "per_seed": [
+      {
+        "group": "G1_repeat",
+        "seed": "101",
+        "binder_iptm": 0.487938,
+        "pae_min": 8.82
+      },
+      {
+        "group": "G2",
+        "seed": "102",
+        "binder_iptm": 0.546082,
+        "pae_min": 7.87
+      },
+      {
+        "group": "G2",
+        "seed": "103",
+        "binder_iptm": 0.492005,
+        "pae_min": 9.19
+      },
+      {
+        "group": "G3",
+        "seed": "201",
+        "binder_iptm": 0.451098,
+        "pae_min": 9.25
+      },
+      {
+        "group": "G3",
+        "seed": "202",
+        "binder_iptm": 0.484129,
+        "pae_min": 8.9
+      },
+      {
+        "group": "G3",
+        "seed": "203",
+        "binder_iptm": 0.563499,
+        "pae_min": 7.5
+      }
+    ],
+    "gates": {
+      "G2_median_ge_0.40": true,
+      "G2_worst_ge_0.30": true,
+      "G3_holdout_median_ge_0.40": true
+    }
+  },
+  "excluded_still": {
+    "tl1a_r02_arm1_d_11": "binder chain-pair ipTM 0.068 / PAE 22.34 A",
+    "tl1a_r02_arm1_d_13": "G0 fail, target clash 2.91 A",
+    "tl1a_r02_arm1_d_15": "binder chain-pair ipTM 0.058 / PAE 23.08 A"
+  },
+  "registry": {
+    "rows": 327,
+    "IL7RA": 155,
+    "TL1A": 172
+  },
+  "open": [
+    "ipSAE contract metric not recomputed for any route-B row",
+    "official novelty review not done; no local TL1A or IL-7Ra reference set",
+    "no single-writer agreement on registry/candidates.tsv"
+  ]
+}

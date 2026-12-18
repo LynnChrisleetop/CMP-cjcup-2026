@@ -1,0 +1,40 @@
+{
+  "round": 46,
+  "headline": "the verifier is healthy and a candidate is one gate away from promotion",
+  "pending": {
+    "candidate": "pt10_d_12_T8_d_11",
+    "G2_selection": [
+      0.567,
+      0.567
+    ],
+    "G3": "running",
+    "reading": "G2 already clears 0.40 comfortably. If the G3 holdout median also clears it, this becomes the twelfth TL1A candidate."
+  },
+  "verifier_confirmed_healthy": {
+    "evidence": [
+      "its log advanced with a new line naming the candidate under test",
+      "its state file gained the candidate between checks",
+      "the process is alive",
+      "worker-3 shows the corresponding G3 job running"
+    ],
+    "note": "checked because four passers had been queued without appearing in the promotion table for several rounds. The explanation is simply that each candidate needs five sequential jobs, so a batch of four takes a while under load."
+  },
+  "proxy_fix_validated_in_practice": {
+    "what_changed": "the monitoring probe was rewritten to use requests instead of urllib",
+    "result": "job lists returned immediately for all three workers and show them actively scoring d_12 designs",
+    "why_it_matters": "the previous probe returned 502 from the proxy and made a healthy service look dead. Monitoring that reports falsely is worse than none."
+  },
+  "state": {
+    "IL7RA": 22,
+    "TL1A": 11,
+    "registry": 333,
+    "r05_scored": "85/98",
+    "r06_scored": 40,
+    "r06_d12_arms": {
+      "T8": 40,
+      "T12": 40,
+      "T16": 11
+    },
+    "r07": "13/180"
+  }
+}

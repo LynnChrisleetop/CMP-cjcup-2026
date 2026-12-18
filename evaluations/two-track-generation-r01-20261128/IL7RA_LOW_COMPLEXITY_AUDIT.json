@@ -1,0 +1,15 @@
+{
+  "candidate": "r01_patch_B_d_7_rescued",
+  "sha256": "ba7a4841834641578c023e35dd93d8d64ee91a666f0c6104d265fd518342094a",
+  "length": 84,
+  "longest_homopolymer": {
+    "residue": "A",
+    "length": 24
+  },
+  "distinct_residues": 9,
+  "shannon_entropy_bits": 2.476,
+  "alanine_fraction": 0.393,
+  "duplicate_of_existing": [],
+  "assessment": "REJECT pending low-complexity resolution: a homopolymer run of this length is a degenerate MPNN output on an under-packed region, not a designed surface. It passes ipTM because a long poly-alanine helix can pack, not because it is a credible binder.",
+  "lesson": "the composition gate used hydrophobic fraction, which counts alanine; a separate low-complexity gate is required and must run before any GPU scoring."
+}

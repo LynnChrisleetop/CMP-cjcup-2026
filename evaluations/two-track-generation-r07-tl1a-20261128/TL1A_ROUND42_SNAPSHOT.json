@@ -1,0 +1,41 @@
+{
+  "round": 42,
+  "headline": "the generation is not slow; the per-arm timings prove it, and my repeated impression of slowness was an observation-window artefact",
+  "per_arm_measurement": {
+    "T8": {
+      "designs": 40,
+      "window": "15:46:24 to 16:06:44",
+      "rate_per_hour": 118
+    },
+    "T12": {
+      "designs_completed_so_far": 35,
+      "window": "16:06:44 to 16:31:13",
+      "rate_per_hour": 86,
+      "status": "finishing"
+    },
+    "T16": {
+      "designs": 0,
+      "status": "not started"
+    },
+    "reading": "both finished and in-progress arms run at 86 to 118 designs per hour, consistent with the 90 per hour measured over a 240 second window. There is nothing wrong with the generator."
+  },
+  "the_real_problem_was_my_observation_practice": {
+    "what_i_did": "compared the design count between two consecutive rounds, saw it move by one or two, and inferred slowness three separate times",
+    "why_it_kept_happening": "rounds are only minutes apart, and a few minutes at 90 designs per hour is a handful of designs",
+    "correct_instrument": "the arm start and finish timestamps written into run.log, which give a rate directly and cannot be confused by a short interval",
+    "lesson": "for any rate question, read the timestamps the process itself records. Do not difference two observations taken close together and call the result a rate."
+  },
+  "state": {
+    "IL7RA": 22,
+    "TL1A": 11,
+    "registry": 333,
+    "r05_scored": "82/98",
+    "r06_scored": 37,
+    "r06_d12_arms": {
+      "T8": 40,
+      "T12": 36,
+      "T16": 0
+    },
+    "r07": "13/180"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "round": 85,
+  "headline": "TL1A promoted to 31/20 - more than half again the target",
+  "promotions_added": 3,
+  "new_rows": [
+    "tl1a_r06_pt10_d_12_T12_d_26",
+    "tl1a_r06_pt10_d_12_T12_d_35",
+    "tl1a_r06_pt10_d_12_T12_d_38"
+  ],
+  "remaining_unscreened": {
+    "20261128_r06": {
+      "designs": 240,
+      "scored": 179,
+      "remaining": 61
+    },
+    "20261128_r07": {
+      "designs": 180,
+      "scored": 62,
+      "remaining": 118
+    },
+    "20261128_r08": {
+      "designs": 180,
+      "scored": 0,
+      "remaining": 180
+    }
+  },
+  "r08_not_yet_scored_because": {
+    "reason": "the lane picks designs whose name starts with one of its known seed names (pt10_d_15, pt10_d_12). r08's designs are named pt10_d12t8_d23_T*, which matches neither, so they would be skipped silently.",
+    "needed": "add the r08 seed name to the lane's seed list and give it a reference backbone, then start a lane for it",
+    "urgency": "low - 154 designs remain in r06 and r07 first, about an hour and a half of work"
+  },
+  "integrity": {
+    "files": 10,
+    "checksum_mismatches": 0,
+    "rows": 31,
+    "unique": 31,
+    "registry_agrees": true
+  },
+  "state": {
+    "IL7RA_rows": 22,
+    "TL1A_rows": 31,
+    "registry": 353,
+    "scored": 339,
+    "g1_passers": 46,
+    "awaiting_verification": [
+      "pt10_d_12_T12_d_39",
+      "pt10_d_15_T10_d_12",
+      "pt10_d_15_T10_d_25",
+      "pt10_d_15_T10_d_26",
+      "pt10_d_15_T14_d_37",
+      "pt10_d_15_T14_d_49",
+      "pt10_d_15_T14_d_52",
+      "pt10_d_15_T14_d_59"
+    ]
+  },
+  "corrected": "the first version of this record reported zeros for all three batches because the helper was handed 'r06' instead of '20261128_r06' and each glob returned nothing. An empty glob is not an empty backlog."
+}

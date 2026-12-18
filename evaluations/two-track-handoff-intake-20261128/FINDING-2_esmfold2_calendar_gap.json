@@ -1,0 +1,69 @@
+{
+  "round": 28,
+  "headline": "an ESMFold2 reference number I had put in the handoff turns out to have no artifact behind it; corrected, and the real same-system comparison is established",
+  "unsubstantiated_number": {
+    "value": 0.66,
+    "where_it_was_claimed": "docs/HANDOFF-prompt-20261128.md, in a table asserting the OF3 and ESMFold2 ipSAE calendars agree for il7ra_stable_archive1_partial5_0_1",
+    "who_put_it_there": "this session",
+    "evidence_it_has_none": [
+      "grep for 0.660 across the whole project returns only that handoff document",
+      "there is no ESMFold2 prediction for partial5_0_1 anywhere under runs/IL7RA",
+      "IPSae_ALL_CANDIDATES.tsv has no row for partial5_0_1"
+    ],
+    "what_is_actually_backed": {
+      "artifact": "evaluations/two-track-handoff-intake-20261128/ipsae_crosscheck/CROSSCHECK.json",
+      "entry": "IL7RA_partial5_0_1_seed",
+      "ipsae": 0.636937,
+      "source_kind": "an OpenFold3 complex, not ESMFold2"
+    },
+    "correction": "the honest statement is: OF3 ipSAE for this pair is 0.637 and is backed by CROSSCHECK.json. There is no ESMFold2 measurement of this pair on record. A single-sequence ESMFold2 run produced today gives 0.559."
+  },
+  "same_system_comparison": {
+    "system": "304 tokens - 219 aa receptor plus 85 aa binder, identical in both",
+    "evidence_of_same_system": "the OF3 complex in CROSSCHECK.json reports nres 183/85 over 304 tokens; the ESMFold2 run reports chains A_0 219 and A_1 85",
+    "direction": "binder to receptor in both",
+    "of3_ipsae": 0.6369,
+    "esmfold2_ipsae_single_sequence": 0.5589,
+    "gap": 0.078,
+    "cause_hypothesis": "settings, chiefly MSA. The project runner passes MSA.from_a3m(target.a3m, remove_insertions=True) with msa_max_depth 535; the collagen tool run used a bare sequence.",
+    "status": "hypothesis only - not yet demonstrated, because the project runner cannot be used for this candidate"
+  },
+  "why_the_project_runner_cannot_be_used_here": {
+    "finding": "runs/IL7RA/interface-consensus-20261122/esmfold2-complex/predict.py is hardwired to a 219 + 80 = 299 token complex",
+    "evidence": [
+      "assert audit_chain_order == [(\"A\", 219), (\"D\", 80)]",
+      "assert [x.token_index ...] == list(range(299))"
+    ],
+    "implication": "partial5_0_1 has an 85 aa binder, so this runner never produced a prediction for it. Relaxing the asserts one by one would have produced a run that is emphatically NOT the project calendar while looking like one - so I stopped.",
+    "correct_next_step": "find or reconstruct the settings actually used for this candidate, or accept that no ESMFold2 reference exists and score the OF3 calendar only"
+  },
+  "esmfold2_capability_established": {
+    "gpu": "EnzymeDesign GPU 1, an idle L4 with 22.7 GB free",
+    "runs": "pLDDT 85.53, pTM 0.8454, ipTM 0.818 on the anchor",
+    "pae": "extracted by monkey-patching the tool's own run_folding so all defaults stay identical",
+    "ipsae": "0.5077 receptor-to-binder, 0.5589 binder-to-receptor",
+    "chains_verified": "genuinely two chains, not one chain containing a colon"
+  },
+  "pipeline": {
+    "r05_scored": "71/98",
+    "r05_passes": [
+      "pt10_d_10",
+      "pt10_d_12",
+      "pt10_d_15",
+      "pt6_d_12",
+      "pt6_d_16",
+      "pt6_d_38"
+    ],
+    "r06_scored": 19,
+    "r06_passes": [
+      "pt10_d_15_T12_d_10"
+    ],
+    "r06_generated": "120/240 (stopper stopped generation at 120 as designed)",
+    "verifier_gap_closed": "the verifier read only the r05 lanes, so r06 passers could never be verified. It now reads all six lane state files, and immediately picked up pt10_d_15_T12_d_10."
+  },
+  "state": {
+    "IL7RA": 22,
+    "TL1A": 9,
+    "registry": 331
+  }
+}

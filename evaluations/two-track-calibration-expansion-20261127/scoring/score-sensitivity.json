@@ -1,0 +1,50 @@
+{
+  "tracks": {
+    "TL1A": {
+      "all_rows": {
+        "n": 179,
+        "direction_max_gap_at_least_0_02": 139,
+        "grouped_gap_at_least_0_02": 0,
+        "weakest_gap_at_least_0_02": 138,
+        "mask_8A_gap_at_least_0_02": 138,
+        "mask_15A_gap_at_least_0_02": 138
+      },
+      "draft_rows": {
+        "n": 66,
+        "direction_max_gap_at_least_0_02": 64,
+        "grouped_gap_at_least_0_02": 0,
+        "weakest_gap_at_least_0_02": 64,
+        "mask_8A_gap_at_least_0_02": 64,
+        "mask_15A_gap_at_least_0_02": 64
+      },
+      "draft_missing_raw": []
+    },
+    "IL7RA": {
+      "all_rows": {
+        "n": 61,
+        "direction_max_gap_at_least_0_02": 28,
+        "grouped_gap_at_least_0_02": 0,
+        "weakest_gap_at_least_0_02": 0,
+        "mask_8A_gap_at_least_0_02": 43,
+        "mask_15A_gap_at_least_0_02": 42
+      },
+      "draft_rows": {
+        "n": 23,
+        "direction_max_gap_at_least_0_02": 16,
+        "grouped_gap_at_least_0_02": 0,
+        "weakest_gap_at_least_0_02": 0,
+        "mask_8A_gap_at_least_0_02": 23,
+        "mask_15A_gap_at_least_0_02": 23
+      },
+      "draft_missing_raw": []
+    }
+  },
+  "skipped": {
+    "native_pae_or_model_unavailable": 6
+  },
+  "notes": [
+    "Pair minimum remains ranking proxy; max, worst pair, merged and distance-filtered variants are sensitivity diagnostics.",
+    "No official chain aggregation or threshold assumed.",
+    "Medians use all archived rows within profile and candidate; these are not matched paired comparisons."
+  ]
+}

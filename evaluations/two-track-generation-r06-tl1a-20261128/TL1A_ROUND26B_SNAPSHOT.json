@@ -1,0 +1,45 @@
+{
+  "round": 26,
+  "headline": "the holdout gate caught a candidate the selection seeds liked; lane 0 is alive and the r06 lanes are confirmed submitting",
+  "holdout_catch": {
+    "candidate": "pt6_d_16",
+    "selection_seeds_102_103": [
+      0.4,
+      0.4
+    ],
+    "holdout_seeds_201_202_203": [
+      0.071,
+      0.071,
+      0.071
+    ],
+    "verdict": "REJECT",
+    "why_it_matters": "the selection seeds put this candidate exactly on the 0.40 gate - it would have been promoted on a selection-only protocol. The holdout seeds collapse it to 0.071, a factor of five. This is the strongest evidence yet that the preregistered G3 holdout is doing real work rather than ceremony.",
+    "pattern_note": "the three holdout seeds agree to three decimals (0.071 each), just as pt6_d_12's did (0.432 each). These designs are highly reproducible per seed but the seed identity matters enormously - which is exactly the failure mode a holdout is designed to expose."
+  },
+  "lane0_fix_verified": {
+    "evidence": "worker-1 now runs and completes TL1A_r05w0_* jobs; zero submit errors in the state",
+    "capacity_restored": "three effective scanning lanes instead of two"
+  },
+  "r06_status": {
+    "generated": "107/240",
+    "stopper_target": 120,
+    "g0_passed": "84/92 at gate time (91 percent)",
+    "scoring": "three hash-partitioned lanes launched; each has a job in flight with zero submit errors, confirmed on all three workers",
+    "restart_reminder": "restart each r06 lane after generation stops so the remaining designs are picked up"
+  },
+  "state": {
+    "IL7RA": 22,
+    "TL1A": 9,
+    "registry": 331,
+    "r05_scored": "56/98",
+    "r05_passes": [
+      "pt10_d_10",
+      "pt10_d_12",
+      "pt10_d_15",
+      "pt6_d_12",
+      "pt6_d_16",
+      "pt6_d_38"
+    ],
+    "r06_scored": 2
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "round": 61,
+  "headline": "duplicate verification jobs in the queue, caused by my own repeated restarts",
+  "duplicate_jobs": {
+    "observed": {
+      "worker-1 :8000": "two pending _T8_d_20_G3 jobs",
+      "worker-2 :8010": "three _T8_d_23_G3 jobs (two pending, one running)",
+      "worker-3 :8020": "two _T8_d_25_G2 jobs (one running, one completed)"
+    },
+    "cause": "the verifier submits a group's job and then polls it. When the process is killed mid-poll - which I did several times while landing patches - the submission is orphaned but still queued. The restarted process, seeing the group unfinished, submits again.",
+    "effect": "the same group occupies two or three worker slots and queues behind itself. _T8_d_20_G3 finished on :8010 some 890 seconds before the duplicate on :8000 would have.",
+    "cost": "a handful of wasted two- and three-seed jobs",
+    "fix": "stop restarting the verifiers. The duplicates drain on their own; no further intervention is needed or wanted.",
+    "lesson": "restarting a process that submits jobs mid-flight orphans those jobs. Where a worker queue is shared, every restart has a cost beyond the process's own state. Batch the changes and restart once."
+  },
+  "note_on_my_recent_behaviour": "the last several rounds each landed one patch and restarted. In a queueing system that was the wrong rhythm: the patches were correct but the restarts were the expensive part. Fewer, larger restarts would have cost less.",
+  "state": {
+    "IL7RA": 22,
+    "TL1A": 13,
+    "registry": 335,
+    "g1_passers": 16,
+    "awaiting": 5,
+    "r05_scored": "90/98",
+    "r06_scored": 51,
+    "r07": "40/180"
+  }
+}

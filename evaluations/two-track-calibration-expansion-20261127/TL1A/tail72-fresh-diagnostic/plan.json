@@ -1,0 +1,27 @@
+{
+  "seed": 119,
+  "profile": "history",
+  "variant": "tl_calexp_tail72_a48e",
+  "parent": "tl_dualmotif69_2_variant1_tail72",
+  "pose_reference": "evaluations/two-track-calibration-expansion-20261127/TL1A/tl_calexp_tail72_a48e.pdb",
+  "pose_reference_sha256": "09d54c76581e5f77202fa5c4110eb95af54df55b00eb1f5b2303ccda63f8d34f",
+  "previous_screen_seed": 112,
+  "previous_failure_preserved": true,
+  "diagnostic_only": true,
+  "abi": "complete 3x180 TL1A, same standard target MSA, binder query only, one sample no template or starting coordinates",
+  "raw_gates": {
+    "hard_overlaps_max": 0,
+    "max_RMSD_A": 3,
+    "min_contact_Jaccard": 0.6,
+    "max_score_loss_all_aggregations": 0.02,
+    "total_hydrophobic_fraction_delta": "negative",
+    "max_residue_patch_control_delta_A2": 0
+  },
+  "atomic_patch_radii_A": [
+    4,
+    5,
+    6
+  ],
+  "atomic_radii_outcome": "All three deltas <=0 and at least one negative is radius-robust support. Mixed signs are scale-dependent. Do not rerank or promote from this diagnostic.",
+  "exact_overlap_hypothesis": "The previous shared binder Lys54 CB to target Tyr117 OH overlap may be side-chain sampling. Repacking was CPU diagnostic only and neither previous nor repacked coordinates enter prediction."
+}

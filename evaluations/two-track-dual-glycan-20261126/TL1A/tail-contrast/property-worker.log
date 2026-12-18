@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-dual-glycan-20261126/postcheck.py", line 93, in <module>
+    subprocess.run(cmd,cwd=c.project,stdout=log,stderr=subprocess.STDOUT,check=True)
+  File "/root/.local/share/uv/python/cpython-3.12.11-linux-x86_64-gnu/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/pyg-vepfs/public/qlw/nf-pipelines/tools/esmfold2/.venv/bin/python', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-calibration-20261125/novelty/preflight_candidates.py', '--track', 'TL1A', '--input', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-dual-glycan-20261126/TL1A/tail-contrast/properties/novelty-input.fasta', '--output-name', 'dual-glycan-tl1a-tail-contrast', '--draft-version', '20261125_v09']' returned non-zero exit status 2.

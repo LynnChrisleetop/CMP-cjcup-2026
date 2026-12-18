@@ -1,0 +1,30 @@
+{
+  "round": 38,
+  "headline": "the workers were not down; my diagnostic timeout was too short. Generation is healthy again after serialisation.",
+  "false_alarm": {
+    "what_i_saw": "curl to /api/v1/health on ports 8000, 8010 and 8020 all returned code 000 after a 5 second timeout, and a similar check at 15 seconds also timed out",
+    "what_i_concluded": "the scoring pipeline might be wedged",
+    "what_it_actually_was": "the health endpoint is slow to answer under load - it aggregates job statistics. The workers are up and serving",
+    "evidence_it_is_fine": [
+      "all three ports are in LISTEN state",
+      "the worker logs show continuous HTTP 200 responses to job polls",
+      "the logs show inference completing, e.g. 'Predicting DataLoader 100%|1/1 [01:34]'"
+    ],
+    "lesson": "do not probe a statistics endpoint with a short timeout and conclude a service is down. Check the port, the log and an actual job before drawing that conclusion.",
+    "no_change_made": "nothing was restarted. Restarting on this evidence would have thrown away in-flight work for no reason."
+  },
+  "generation_after_serialisation": {
+    "rate": "about 90 designs per hour, measured over a 240 second window",
+    "comparison": "before serialisation it had collapsed to roughly one design every few minutes",
+    "r06_d12": "69/120",
+    "r07": "13/180, queued behind r06",
+    "note": "90 per hour is with six scoring lanes and the verifier sharing the device, which is the expected steady state"
+  },
+  "state": {
+    "IL7RA": 22,
+    "TL1A": 10,
+    "registry": 332,
+    "r05_scored": "81/98",
+    "r06_scored": 35
+  }
+}

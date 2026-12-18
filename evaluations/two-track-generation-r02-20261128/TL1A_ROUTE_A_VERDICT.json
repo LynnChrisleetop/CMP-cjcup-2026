@@ -1,0 +1,30 @@
+{
+  "round": 8,
+  "track": "TL1A",
+  "generation": {
+    "designs": 23,
+    "g0_pass": 8,
+    "g0_fail": 15
+  },
+  "g0_passer_neighbour_clearance_A": [
+    4.67,
+    20.38
+  ],
+  "g0_passer_interface_residues": [
+    8,
+    13
+  ],
+  "g1_scored": 3,
+  "g1_pass": 0,
+  "binder_iptm_range": [
+    0.051735,
+    0.068365
+  ],
+  "designs_with_no_passing_sequence": [
+    "arm1_d_14"
+  ],
+  "critical_method_note": "For a three-target-chain complex, the global ipTM is dominated by the receptor trimer's own folding confidence. arm1_d_1 returned global ipTM 0.4155 and would have been reported as a TL1A G1 PASS under an ipTM-only gate, while its binder chain-pair ipTM is 0.0517 and the binder PAE floor is 26.55 A. The gate must use the binder chain-pair ipTM plus the binder-specific PAE.",
+  "bias_correction": "The IL-7Ra bias file (E/K -1.2, D/R -0.8, A -0.8) drove TL1A charged fraction to 0.00-0.04 and produced poly-leucine / poly-glutamine sequences (L x30 of 56). TL1A reference candidates sit at hydrophobic 0.412-0.438 and charged 0.375-0.463, so a track-specific mild bias was required: E/K -0.45, D/R -0.30, A -0.55.",
+  "verdict_route_A_TL1A": "de novo trimer-conditioned generation does not produce binders: 0 of 2 scored designs exceed a binder ipTM of 0.07. Same failure family as IL-7Ra route A.",
+  "next_route": "TL1A needs the IL-7Ra route-B recipe, but it has no proven bound pose yet. The four existing draft candidates must first be scored with OF3 on the 3-chain contract to obtain one; the best predicted complex then becomes the partial-diffusion seed."
+}

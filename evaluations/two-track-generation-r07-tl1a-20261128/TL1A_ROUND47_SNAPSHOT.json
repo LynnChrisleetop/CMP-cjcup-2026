@@ -1,0 +1,52 @@
+{
+  "round": 47,
+  "headline": "a verification backlog is building; the funnel is healthy, the verifier is the serial step",
+  "backlog": {
+    "g1_passers": 14,
+    "awaiting_verification": [
+      "pt14_d_19",
+      "pt10_d_12_T8_d_11",
+      "pt10_d_12_T8_d_15",
+      "pt10_d_12_T8_d_20",
+      "pt10_d_12_T8_d_23"
+    ],
+    "count": 5,
+    "in_progress": {
+      "pt10_d_12_T8_d_11": {
+        "G2": [
+          0.567,
+          0.567
+        ],
+        "G3": "running"
+      }
+    },
+    "waiting_to_start": [
+      "pt10_d_12_T8_d_15",
+      "pt10_d_12_T8_d_20",
+      "pt14_d_19"
+    ],
+    "new_passers": [
+      "pt10_d_12_T8_d_23"
+    ],
+    "why_it_queues": "the verifier works one candidate at a time and each needs five sequential jobs (two selection seeds, three holdout seeds). Under shared load a candidate takes ten to twenty five minutes, so a handful of passers forms a visible tail.",
+    "is_it_a_problem": "not yet - every passer is on the list and will be reached. It becomes one only if the backlog grows faster than the verifier drains it, which would call for a second verifier rather than a wait."
+  },
+  "my_check_was_partly_wrong": {
+    "what_it_claimed": "pt10_d_10, pt10_d_12 and pt10_d_15 were awaiting verification",
+    "reality": "all three were verified long ago; their results live in verify/state.json while the check read only verify_w3/state.json",
+    "lesson": "verification results are split across two files. Any backlog count must merge both or it will invent work that does not exist."
+  },
+  "state": {
+    "IL7RA": 22,
+    "TL1A": 11,
+    "registry": 333,
+    "r05_scored": "85/98",
+    "r06_scored": 42,
+    "r06_d12_arms": {
+      "T8": 40,
+      "T12": 40,
+      "T16": 12
+    },
+    "r07": "13/180"
+  }
+}

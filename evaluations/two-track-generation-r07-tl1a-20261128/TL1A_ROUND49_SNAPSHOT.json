@@ -1,0 +1,45 @@
+{
+  "round": 49,
+  "headline": "a health sweep using only previously-reliable instruments; the one anomaly it found was a lane that had finished, not failed",
+  "why_a_sweep": "five false alarms in this session all came from instruments rather than from the system, so the sweep deliberately avoided every instrument that had lied: no counter differencing, no /api/v1/health, no urllib.",
+  "instruments_used": [
+    "process state and uptime from ps",
+    "log mtimes compared against the current clock",
+    "requests for the worker APIs, since urllib ignores a CIDR no_proxy",
+    "disk free"
+  ],
+  "the_one_anomaly": {
+    "symptom": "r05 lane0's log was 5511 seconds old while its two siblings were 56 and 369 seconds old, and only two r05 lane processes were present",
+    "worry": "each lane owns a fixed partition, so a dead lane 0 would leave its designs unscored by anyone, silently",
+    "investigation": "the log's last line was the normal completion banner 'lane 0: scored 46, pass 4', and its partition showed 33 of 33 scored with none remaining",
+    "verdict": "benign. The lane finished and exited.",
+    "what_the_sweep_could_not_tell": "an mtime cannot distinguish 'completed' from 'crashed'. The log's final line is what distinguishes them. Recording that distinction matters, or the next reader will re-investigate the same benign state.",
+    "side_effect": "lane 0 was restarted before the log was read. It found nothing to do, printed its completion line and exited again. No harm; noted for honesty."
+  },
+  "otherwise_healthy": {
+    "processes": "six scoring lanes, the verifier, the generation and the r07 queue watcher all present",
+    "logs": "every other log fresh within six minutes",
+    "workers": "all three responding to requests, with jobs completed and pending",
+    "disk": "8.8 TB free on the data volume"
+  },
+  "state": {
+    "IL7RA": 22,
+    "TL1A": 12,
+    "registry": 334,
+    "r05_scored": "87/98",
+    "r06_scored": 43,
+    "g1_passers": 14,
+    "awaiting_verification": [
+      "pt14_d_19",
+      "pt10_d_12_T8_d_15",
+      "pt10_d_12_T8_d_20",
+      "pt10_d_12_T8_d_23"
+    ],
+    "r06_d12_arms": {
+      "T8": 40,
+      "T12": 40,
+      "T16": 18
+    },
+    "r07": "13/180"
+  }
+}

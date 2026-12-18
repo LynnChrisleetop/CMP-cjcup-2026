@@ -1,0 +1,90 @@
+{
+  "source_matrix": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-protocol-scaffold-20261125/crossover/matrix.tsv",
+  "source_sha256": "42aae83f6d4b6df01db49f0b99a6c0237b96c5a2ee954f260048a6470d57f40f",
+  "matched_developability": [
+    {
+      "candidate": "tl_fixed2_next_a53n",
+      "profile": "paper_schedule",
+      "seed": 67,
+      "candidate_patch_A2": 392.8619418618862,
+      "parent_patch_A2": 473.119384715073,
+      "delta_patch_A2": -80.25744285318683,
+      "hydrophobic_delta_pp": -1.4821191071775424,
+      "pose_pass": true
+    },
+    {
+      "candidate": "tl1a_surface_followup_1",
+      "profile": "paper_schedule",
+      "seed": 67,
+      "candidate_patch_A2": 449.16946097441286,
+      "parent_patch_A2": 473.119384715073,
+      "delta_patch_A2": -23.949923740660154,
+      "hydrophobic_delta_pp": -4.552483420726087,
+      "pose_pass": true
+    },
+    {
+      "candidate": "tl_fixed2_next_a53n",
+      "profile": "paper_schedule",
+      "seed": 68,
+      "candidate_patch_A2": 372.45343341785656,
+      "parent_patch_A2": 451.83215709787106,
+      "delta_patch_A2": -79.3787236800145,
+      "hydrophobic_delta_pp": -1.0556013612628696,
+      "pose_pass": true
+    },
+    {
+      "candidate": "tl1a_surface_followup_1",
+      "profile": "paper_schedule",
+      "seed": 68,
+      "candidate_patch_A2": 698.5151016378403,
+      "parent_patch_A2": 451.83215709787106,
+      "delta_patch_A2": 246.68294453996924,
+      "hydrophobic_delta_pp": -5.1590154337990874,
+      "pose_pass": true
+    },
+    {
+      "candidate": "tl_fixed2_next_a53n",
+      "profile": "history",
+      "seed": 67,
+      "candidate_patch_A2": 511.8652045444919,
+      "parent_patch_A2": 609.8940008665239,
+      "delta_patch_A2": -98.02879632203201,
+      "hydrophobic_delta_pp": -0.9423508602573776,
+      "pose_pass": true
+    },
+    {
+      "candidate": "tl1a_surface_followup_1",
+      "profile": "history",
+      "seed": 67,
+      "candidate_patch_A2": 721.4299255770142,
+      "parent_patch_A2": 609.8940008665239,
+      "delta_patch_A2": 111.53592471049024,
+      "hydrophobic_delta_pp": -4.947069865686814,
+      "pose_pass": true
+    },
+    {
+      "candidate": "tl_fixed2_next_a53n",
+      "profile": "history",
+      "seed": 68,
+      "candidate_patch_A2": 876.0124554818163,
+      "parent_patch_A2": 597.1757185394005,
+      "delta_patch_A2": 278.8367369424159,
+      "hydrophobic_delta_pp": -3.501992887057529,
+      "pose_pass": true
+    },
+    {
+      "candidate": "tl1a_surface_followup_1",
+      "profile": "history",
+      "seed": 68,
+      "candidate_patch_A2": 806.4324456821463,
+      "parent_patch_A2": 597.1757185394005,
+      "delta_patch_A2": 209.25672714274583,
+      "hydrophobic_delta_pp": -5.090219409388958,
+      "pose_pass": true
+    }
+  ],
+  "raw_interface_report": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-protocol-scaffold-20261125/TL1A/rfd3/dual-motif-full-reproduction.json",
+  "raw_interface_sha256": "813c1d067e221dc7dddcce89c4000aa61961195801965380ce762f14cb76e467",
+  "patch_interpretation": "Largest connected C-alpha patch is a proxy; retention/conditional roles unchanged, only compare within matched profiles.",
+  "protocol_positions": "Historical seed 68 A53N discordance requires confirmation by alternate raw surface methods before expansion."
+}

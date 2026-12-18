@@ -1,0 +1,48 @@
+{
+  "round": 48,
+  "headline": "TL1A promoted to 12/20 - the d_12 lineage has now produced two candidates",
+  "promotion": {
+    "candidate": "tl1a_r06_pt10_d_12_T8_d_11",
+    "draft": "20261128_v34",
+    "G1": 0.5154,
+    "G2": [
+      0.567,
+      0.567
+    ],
+    "G3_holdout": [
+      0.451,
+      0.451,
+      0.451
+    ],
+    "selection_median": 0.5667,
+    "holdout_median": 0.4508
+  },
+  "verifier_was_not_stuck": {
+    "my_worry": "its log mtime read as frozen at 16:40:22 across two rounds",
+    "reality": "the mtime had advanced to 16:46:59, seventeen seconds before the check",
+    "note": "the earlier reading was a stale snapshot rather than a stall. Checking the mtime against the current clock - not against a remembered value - is what settled it."
+  },
+  "integrity": {
+    "files": 10,
+    "checksum_mismatches": 0,
+    "rows": 12,
+    "unique": 12,
+    "registry_agrees": true
+  },
+  "state": {
+    "IL7RA": 22,
+    "TL1A": 12,
+    "registry": 334,
+    "rate": 0.0469,
+    "r05_scored": "86/98",
+    "r06_scored": 42,
+    "g1_passers": 14,
+    "awaiting_verification": 4,
+    "r06_d12_arms": {
+      "T8": 40,
+      "T12": 40,
+      "T16": 14
+    },
+    "r07": "13/180"
+  }
+}

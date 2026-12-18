@@ -1,0 +1,551 @@
+{
+  "state": "pass",
+  "synthetic": [
+    {
+      "name": "TL1A_asymmetric_with_distinct_aggregates",
+      "verdict": "pass",
+      "expected": {
+        "A_to_D": 0.5,
+        "D_to_A": 0.2,
+        "AD_min": 0.2,
+        "B_to_D": 0.058823529411764705,
+        "D_to_B": 0.5,
+        "BD_min": 0.058823529411764705,
+        "C_to_D": 0,
+        "D_to_C": 0,
+        "CD_min": 0,
+        "best_pair_min": 0.2,
+        "worst_pair_min": 0,
+        "merged_min": 0.5
+      },
+      "observed": {
+        "A_to_D": 0.5,
+        "D_to_A": 0.2,
+        "AD_min": 0.2,
+        "B_to_D": 0.058823529411764705,
+        "D_to_B": 0.5,
+        "BD_min": 0.058823529411764705,
+        "C_to_D": 0.0,
+        "D_to_C": 0.0,
+        "CD_min": 0.0,
+        "best_pair_min": 0.2,
+        "worst_pair_min": 0.0,
+        "merged_min": 0.5
+      }
+    },
+    {
+      "name": "transpose_swaps_directions_not_minima",
+      "verdict": "pass",
+      "observed": {
+        "A_to_D": 0.2,
+        "D_to_A": 0.5,
+        "AD_min": 0.2,
+        "B_to_D": 0.5,
+        "D_to_B": 0.058823529411764705,
+        "BD_min": 0.058823529411764705,
+        "C_to_D": 0.0,
+        "D_to_C": 0.0,
+        "CD_min": 0.0,
+        "best_pair_min": 0.2,
+        "worst_pair_min": 0.0,
+        "merged_min": 0.5
+      }
+    },
+    {
+      "name": "C3_cycle",
+      "verdict": "pass",
+      "observed": {
+        "A_to_D": 0.058823529411764705,
+        "D_to_A": 0.5,
+        "AD_min": 0.058823529411764705,
+        "B_to_D": 0.0,
+        "D_to_B": 0.0,
+        "BD_min": 0.0,
+        "C_to_D": 0.5,
+        "D_to_C": 0.2,
+        "CD_min": 0.2,
+        "best_pair_min": 0.2,
+        "worst_pair_min": 0.0,
+        "merged_min": 0.5
+      }
+    },
+    {
+      "name": "B_C_swap",
+      "verdict": "pass",
+      "observed": {
+        "A_to_D": 0.5,
+        "D_to_A": 0.2,
+        "AD_min": 0.2,
+        "B_to_D": 0.0,
+        "D_to_B": 0.0,
+        "BD_min": 0.0,
+        "C_to_D": 0.058823529411764705,
+        "D_to_C": 0.5,
+        "CD_min": 0.058823529411764705,
+        "best_pair_min": 0.2,
+        "worst_pair_min": 0.0,
+        "merged_min": 0.5
+      }
+    },
+    {
+      "name": "exactly_10_angstrom_no_support",
+      "verdict": "pass",
+      "observed": {
+        "A_to_D": 0.0,
+        "D_to_A": 0.0,
+        "AD_min": 0.0,
+        "best_pair_min": 0.0,
+        "worst_pair_min": 0.0,
+        "merged_min": 0.0
+      }
+    },
+    {
+      "name": "just_below_10_admitted_just_above_10_excluded",
+      "verdict": "pass",
+      "observed": {
+        "A_to_D": 0.0,
+        "D_to_A": 0.009900990099009905,
+        "AD_min": 0.0,
+        "best_pair_min": 0.0,
+        "worst_pair_min": 0.0,
+        "merged_min": 0.0
+      }
+    },
+    {
+      "name": "IL7RA_pair_and_merged_identical",
+      "verdict": "pass",
+      "observed": {
+        "A_to_D": 0.009900990099009905,
+        "D_to_A": 0.009900990099009905,
+        "AD_min": 0.009900990099009905,
+        "best_pair_min": 0.009900990099009905,
+        "worst_pair_min": 0.009900990099009905,
+        "merged_min": 0.009900990099009905
+      }
+    },
+    {
+      "name": "per_row_d0_uses_observed_pae_support",
+      "verdict": "pass",
+      "observed": {
+        "A_to_D": 0.21248916240177654,
+        "D_to_A": 1.0,
+        "AD_min": 0.21248916240177654,
+        "best_pair_min": 0.21248916240177654,
+        "worst_pair_min": 0.21248916240177654,
+        "merged_min": 0.21248916240177654
+      }
+    },
+    {
+      "name": "rectangular_PAE",
+      "verdict": "pass",
+      "rejection": "pae_dimensions_do_not_match_coordinate_chains",
+      "legacy_behavior": "accepted_invalid_input_or_had_no_chain_metadata"
+    },
+    {
+      "name": "short_square_PAE",
+      "verdict": "pass",
+      "rejection": "pae_dimensions_do_not_match_coordinate_chains",
+      "legacy_behavior": "accepted_invalid_input_or_had_no_chain_metadata"
+    },
+    {
+      "name": "oversized_square_PAE",
+      "verdict": "pass",
+      "rejection": "pae_dimensions_do_not_match_coordinate_chains",
+      "legacy_behavior": "accepted_invalid_input_or_had_no_chain_metadata"
+    },
+    {
+      "name": "batched_PAE_is_not_a_single_sample",
+      "verdict": "pass",
+      "rejection": "pae_dimensions_do_not_match_coordinate_chains",
+      "legacy_behavior": "rejected_invalid_input"
+    },
+    {
+      "name": "NaN_in_PAE",
+      "verdict": "pass",
+      "rejection": "pae_must_be_finite_nonnegative_numeric",
+      "legacy_behavior": "accepted_invalid_input_or_had_no_chain_metadata"
+    },
+    {
+      "name": "negative_PAE",
+      "verdict": "pass",
+      "rejection": "pae_must_be_finite_nonnegative_numeric",
+      "legacy_behavior": "accepted_invalid_input_or_had_no_chain_metadata"
+    },
+    {
+      "name": "unknown_track",
+      "verdict": "pass",
+      "rejection": "unknown_track",
+      "legacy_behavior": "accepted_invalid_input_or_had_no_chain_metadata"
+    },
+    {
+      "name": "wrong_coordinate_chain_order",
+      "verdict": "pass",
+      "rejection": "unexpected_target_chain_order_or_length",
+      "legacy_behavior": "accepted_invalid_input_or_had_no_chain_metadata"
+    },
+    {
+      "name": "predictor_vs_coordinate_chain_order",
+      "verdict": "pass",
+      "rejection": "predictor_token_chain_order_mismatch",
+      "legacy_behavior": "accepted_invalid_input_or_had_no_chain_metadata"
+    },
+    {
+      "name": "wrong_binder_chain",
+      "verdict": "pass",
+      "rejection": "unexpected_binder_chain_or_length",
+      "legacy_behavior": "accepted_invalid_input_or_had_no_chain_metadata"
+    }
+  ],
+  "synthetic_cases": 18,
+  "historical_fixtures": [
+    {
+      "candidate": "tl_prospective_fixed_2",
+      "track": "TL1A",
+      "seed": 61,
+      "chain_order": [
+        [
+          "A",
+          180
+        ],
+        [
+          "B",
+          180
+        ],
+        [
+          "C",
+          180
+        ],
+        [
+          "D",
+          80
+        ]
+      ],
+      "source": "evaluations/two-track-calibration-20261125/independent/TL1A/seed61/tl_prospective_fixed_2/result.json",
+      "model_SHA256": "0da0ef5782178baed830d8fa41b80e0a86a0077b5367f15d7f1889efc87ee6b6",
+      "raw_PAE_SHA256": "a3686aa13e53236ede67b68827807e45ef40ba199f1b02093a0f6b36e8371c30",
+      "ipsae2_report_SHA256": "6d2525dca8093ddece2abb63aec2f7bff5020202df4406e54f9b323276e20411",
+      "comparator": "archived IPSAE2 v0.1.11 output",
+      "directions_and_aggregates": {
+        "A_to_D": 0.4289533239460347,
+        "D_to_A": 0.5132675041985348,
+        "AD_min": 0.4289533239460347,
+        "B_to_D": 0.37584953104270846,
+        "D_to_B": 0.4131247528514328,
+        "BD_min": 0.37584953104270846,
+        "C_to_D": 0.513261903587283,
+        "D_to_C": 0.6272585081133298,
+        "CD_min": 0.513261903587283,
+        "best_pair_min": 0.513261903587283,
+        "worst_pair_min": 0.37584953104270846,
+        "merged_min": 0.513261903587283
+      },
+      "old_producer_max_rounded": 0.627259,
+      "old_max_minus_verified_min": 0.113997
+    },
+    {
+      "candidate": "tl_fixed2_next_a53e",
+      "track": "TL1A",
+      "seed": 62,
+      "chain_order": [
+        [
+          "A",
+          180
+        ],
+        [
+          "B",
+          180
+        ],
+        [
+          "C",
+          180
+        ],
+        [
+          "D",
+          80
+        ]
+      ],
+      "source": "evaluations/two-track-calibration-20261125/TL1A-interface/inference/seed62/tl_fixed2_next_a53e/result.json",
+      "model_SHA256": "724ccdb521443e15bb4b91044432f0f83fa061de37a38bd40c0e8c97e5706273",
+      "raw_PAE_SHA256": "b335a4c23f174aa26735453d7fe009df27193c0a07f839f1b8a8d05636de6d02",
+      "ipsae2_report_SHA256": "8d2c52000e01314e83aeca4b17abdb09640f94e6ccb28455a82337bd036f456b",
+      "comparator": "archived IPSAE2 v0.1.11 output",
+      "directions_and_aggregates": {
+        "A_to_D": 0.6108547201946861,
+        "D_to_A": 0.6769709417005276,
+        "AD_min": 0.6108547201946861,
+        "B_to_D": 0.423383260019925,
+        "D_to_B": 0.4702878749804112,
+        "BD_min": 0.423383260019925,
+        "C_to_D": 0.5074535693602821,
+        "D_to_C": 0.595995444619686,
+        "CD_min": 0.5074535693602821,
+        "best_pair_min": 0.6108547201946861,
+        "worst_pair_min": 0.423383260019925,
+        "merged_min": 0.6108547201946861
+      },
+      "old_producer_max_rounded": 0.676971,
+      "old_max_minus_verified_min": 0.066116
+    },
+    {
+      "candidate": "tl_fixed2_next_a53q",
+      "track": "TL1A",
+      "seed": 62,
+      "chain_order": [
+        [
+          "A",
+          180
+        ],
+        [
+          "B",
+          180
+        ],
+        [
+          "C",
+          180
+        ],
+        [
+          "D",
+          80
+        ]
+      ],
+      "source": "evaluations/two-track-calibration-20261125/TL1A-interface/inference/seed62/tl_fixed2_next_a53q/result.json",
+      "model_SHA256": "073765c43f7a6bfa8ff2893e19b635798c2b9050d4650dde494c99baff026171",
+      "raw_PAE_SHA256": "99a10eeb9c90e5b3f2c06ccdb4fa6132ce4a1e921b3dcdfdf01f9dffa1707353",
+      "ipsae2_report_SHA256": "710f78fc47bb8b4812be6ef42c746e30f3378ce32db666d443fcdf85ff8023a9",
+      "comparator": "archived IPSAE2 v0.1.11 output",
+      "directions_and_aggregates": {
+        "A_to_D": 0.6020903456339249,
+        "D_to_A": 0.6734488569706645,
+        "AD_min": 0.6020903456339249,
+        "B_to_D": 0.41998788737603443,
+        "D_to_B": 0.4689008462784165,
+        "BD_min": 0.41998788737603443,
+        "C_to_D": 0.5027110766656847,
+        "D_to_C": 0.5924533471872483,
+        "CD_min": 0.5027110766656847,
+        "best_pair_min": 0.6020903456339249,
+        "worst_pair_min": 0.41998788737603443,
+        "merged_min": 0.6020903456339249
+      },
+      "old_producer_max_rounded": 0.673449,
+      "old_max_minus_verified_min": 0.071359
+    },
+    {
+      "candidate": "tl1a_c25_boltz_design_0_1",
+      "track": "TL1A",
+      "seed": 61,
+      "chain_order": [
+        [
+          "A",
+          180
+        ],
+        [
+          "B",
+          180
+        ],
+        [
+          "C",
+          180
+        ],
+        [
+          "D",
+          80
+        ]
+      ],
+      "source": "evaluations/two-track-calibration-20261125/independent/TL1A/seed61/tl1a_c25_boltz_design_0_1/result.json",
+      "model_SHA256": "c5e8b7086e8f12e5d43c71d4e0a18624164e8b5860bb6c3c23210d3a615d17e5",
+      "raw_PAE_SHA256": "844fda032c83003fc4da568e3eacb93926d3eece1bbea43beeb55617c51450df",
+      "ipsae2_report_SHA256": "3ac3d24a8b3ad51f5cc2dce35829c487b92224a78a6490390bea6ed0c22358ed",
+      "comparator": "archived IPSAE2 v0.1.11 output",
+      "directions_and_aggregates": {
+        "A_to_D": 0.0,
+        "D_to_A": 0.0,
+        "AD_min": 0.0,
+        "B_to_D": 0.0,
+        "D_to_B": 0.0,
+        "BD_min": 0.0,
+        "C_to_D": 0.0,
+        "D_to_C": 0.0,
+        "CD_min": 0.0,
+        "best_pair_min": 0.0,
+        "worst_pair_min": 0.0,
+        "merged_min": 0.0
+      },
+      "old_producer_max_rounded": 0.0,
+      "old_max_minus_verified_min": 0.0
+    },
+    {
+      "candidate": "tl1a_c25_boltz_design_3_1",
+      "track": "TL1A",
+      "seed": 61,
+      "chain_order": [
+        [
+          "A",
+          180
+        ],
+        [
+          "B",
+          180
+        ],
+        [
+          "C",
+          180
+        ],
+        [
+          "D",
+          80
+        ]
+      ],
+      "source": "evaluations/two-track-calibration-20261125/independent/TL1A/seed61/tl1a_c25_boltz_design_3_1/result.json",
+      "model_SHA256": "9c4972a691221e78fa95d64876bb6a1ce999a6d93767192afbb25cae193c10c0",
+      "raw_PAE_SHA256": "5131a0ad55fa769e8b9a77f702996ab9449cfe6b40a8e8c9932e65e882c1884c",
+      "ipsae2_report_SHA256": "1e10115caff3b23f82f6cbc603610bfb16fbb4d1fbc7e7ad9849b9be3e915a1c",
+      "comparator": "archived IPSAE2 v0.1.11 output",
+      "directions_and_aggregates": {
+        "A_to_D": 0.0,
+        "D_to_A": 0.0,
+        "AD_min": 0.0,
+        "B_to_D": 0.0,
+        "D_to_B": 0.0,
+        "BD_min": 0.0,
+        "C_to_D": 0.0,
+        "D_to_C": 0.0,
+        "CD_min": 0.0,
+        "best_pair_min": 0.0,
+        "worst_pair_min": 0.0,
+        "merged_min": 0.0
+      },
+      "old_producer_max_rounded": 0.0,
+      "old_max_minus_verified_min": 0.0
+    },
+    {
+      "candidate": "il7_long_design_3_1",
+      "track": "IL7RA",
+      "seed": 55,
+      "chain_order": [
+        [
+          "A",
+          219
+        ],
+        [
+          "D",
+          91
+        ]
+      ],
+      "source": "evaluations/il7ra-holdout-20261125/seed55/il7_long_design_3_1/result.json",
+      "model_SHA256": "94823030d0059b09e585f03211b9f10622fab6966fe60b1a79d91803e75f7352",
+      "raw_PAE_SHA256": "3f3c568eedcf41daaf9d3a7fc047c64baccb25428597d193217db97181b904c0",
+      "ipsae2_report_SHA256": "7b17534305969bf79785c6af8491bf9e8c72f41ed9b05905b05a6aff006ef91e",
+      "comparator": "archived IPSAE2 v0.1.11 output",
+      "directions_and_aggregates": {
+        "A_to_D": 0.0,
+        "D_to_A": 0.0,
+        "AD_min": 0.0,
+        "best_pair_min": 0.0,
+        "worst_pair_min": 0.0,
+        "merged_min": 0.0
+      },
+      "old_producer_max_rounded": 0.0,
+      "old_max_minus_verified_min": 0.0
+    },
+    {
+      "candidate": "il7_independent_surface_f847376e8d",
+      "track": "IL7RA",
+      "seed": 63,
+      "chain_order": [
+        [
+          "A",
+          219
+        ],
+        [
+          "D",
+          84
+        ]
+      ],
+      "source": "evaluations/two-track-calibration-20261125/IL7RA-surface/inference/seed63/il7_independent_surface_f847376e8d/result.json",
+      "model_SHA256": "ad5c3d82d7d0c9ef11a468a24bf32f88643115308b35a9441282663566cb4055",
+      "raw_PAE_SHA256": "575ea4612089527d0eedf430d380cc76502aa916b7794514e24295b6a020b6a0",
+      "ipsae2_report_SHA256": "77e94abfa3f9fd47b02ba23fbcf0d8abab4417e34116b79bf93df632714504c3",
+      "comparator": "archived IPSAE2 v0.1.11 output",
+      "directions_and_aggregates": {
+        "A_to_D": 0.7622379595570437,
+        "D_to_A": 0.7722859588238666,
+        "AD_min": 0.7622379595570437,
+        "best_pair_min": 0.7622379595570437,
+        "worst_pair_min": 0.7622379595570437,
+        "merged_min": 0.7622379595570437
+      },
+      "old_producer_max_rounded": 0.772286,
+      "old_max_minus_verified_min": 0.010048
+    },
+    {
+      "candidate": "il7ra_c25_boltz_design_2_1",
+      "track": "IL7RA",
+      "seed": 61,
+      "chain_order": [
+        [
+          "A",
+          219
+        ],
+        [
+          "D",
+          83
+        ]
+      ],
+      "source": "evaluations/two-track-calibration-20261125/independent/IL7RA/seed61/il7ra_c25_boltz_design_2_1/result.json",
+      "model_SHA256": "a6be8abf1bb2ff8aea7493213c28a3b0adc7399aa00bac6a45a22b02fe0dfd39",
+      "raw_PAE_SHA256": "bb2abf2073510e91c816a919bdb63bf1acea1ed16593446119d61b523bb1ab92",
+      "ipsae2_report_SHA256": "a193cbaebfb38ea5bb38d68b7bc371398f3e7eb68dc78c57216247427bba5c02",
+      "comparator": "archived IPSAE2 v0.1.11 output",
+      "directions_and_aggregates": {
+        "A_to_D": 0.37089000797827437,
+        "D_to_A": 0.45358109395527363,
+        "AD_min": 0.37089000797827437,
+        "best_pair_min": 0.37089000797827437,
+        "worst_pair_min": 0.37089000797827437,
+        "merged_min": 0.37089000797827437
+      },
+      "old_producer_max_rounded": 0.453581,
+      "old_max_minus_verified_min": 0.082691
+    },
+    {
+      "candidate": "il7ra_c25_boltz_design_3_1",
+      "track": "IL7RA",
+      "seed": 61,
+      "chain_order": [
+        [
+          "A",
+          219
+        ],
+        [
+          "D",
+          80
+        ]
+      ],
+      "source": "evaluations/two-track-calibration-20261125/independent/IL7RA/seed61/il7ra_c25_boltz_design_3_1/result.json",
+      "model_SHA256": "b7515d3f4f4df9710c268bea3124eb972b9884a2de7f6997ea1478d948cde875",
+      "raw_PAE_SHA256": "11a877fec13fb602560eaf470678eb32c560cbe03bc61e87b471b157a54f5bbb",
+      "ipsae2_report_SHA256": "31fa18d703d283667cf5e064ced7905e80619fd112d24905a04a4910b69cac76",
+      "comparator": "archived IPSAE2 v0.1.11 output",
+      "directions_and_aggregates": {
+        "A_to_D": 0.377953257699571,
+        "D_to_A": 0.4220256402055445,
+        "AD_min": 0.377953257699571,
+        "best_pair_min": 0.377953257699571,
+        "worst_pair_min": 0.377953257699571,
+        "merged_min": 0.377953257699571
+      },
+      "old_producer_max_rounded": 0.422026,
+      "old_max_minus_verified_min": 0.044073
+    }
+  ],
+  "historical_cases": 9,
+  "scorer_SHA256": "7267d9a6c669fb38413e2bf7c65f18b347323a61288e022206b4001a3e5e38c6",
+  "adapter_SHA256": "413b7567823e483113eb33ab031cee9fc6ebf6723bf2c941c4285b5de36f4ec3",
+  "limitations": [
+    "Archived raw arrays contain no self-certifying per-axis token labels.",
+    "Independent check reuses fixed IPSAE2 comparator outputs from the pinned earlier run.",
+    "Primary local score is directional minimum. Old result.json['ipSAE'] may contain direction maximum.",
+    "Official scoring configuration and three-chain aggregation remain unverified."
+  ]
+}

@@ -1,0 +1,402 @@
+{
+  "rules_url": "https://aiprotein.sjtu.edu.cn/",
+  "augmentation": {
+    "anthropic-il7ra-design-summary.json": {
+      "url": "https://datasets-server.huggingface.co/filter?dataset=Anthropic%2Fclaude-protein-binder-design&config=design_summary&split=full&where=%22target%22%3D%27IL-7Ra%27&offset=0&length=100",
+      "sha256": "e76673d186f18047c4425ae5d89f8b04c8d95e0e5e4606e6187e1d7a3b7224ed"
+    },
+    "pxdesign-designed-binders.zip": {
+      "url": "https://protenix.github.io/pxdesign/assets/designed_binders.csv.zip",
+      "sha256": "874e2d0e5182949685f7512554694b21ada2bb6d813b57344d360680dc7d08a2"
+    }
+  },
+  "pinned_baseline_manifest_sha256": "8bcd3a00105bca82720a96b2298e24f494598f022ce4ef9a08e7e65abaad5359",
+  "limitations": {
+    "TL1A": "Pinned patent mixed extractions and broad databases; no comprehensively verified same-target positive library.",
+    "IL7RA": "No verified per-sequence positive assets for Protein CREATE, TorchCraft or OpenAI report in this audit.",
+    "official": "Official database/alignment unverified; report is local only."
+  },
+  "track": "IL7RA",
+  "input_sha256": "4bb4a5ac4a83b76b628bd5a5b10c04eaf60512ad00418c9857c24d3b89579f91",
+  "draft_sha256": "4bb4a5ac4a83b76b628bd5a5b10c04eaf60512ad00418c9857c24d3b89579f91",
+  "reference_sha256": {
+    "evaluations/TL1A/developability-novelty-v11-20261118/novelty/pdb-proteins.fasta": "503283fbf8e554dd9003fab3c772232a8c8bb818d97849c4ee6dbd79030b45a4",
+    "evaluations/TL1A/developability-novelty-v11-20261118/novelty/swissprot.fasta": "a9134aede671854f8377f109840ed075dd017d597df0f5ddbe3d259b787afbdf",
+    "evaluations/two-track-calibration-20261125/novelty/public/rfdiff-screening.csv": "48a25c7e930b42ac80530e237a4eacaf3bf8a2ca0b5cbc37a82667d214a2244b",
+    "runs/IL7RA/interface-n182-20261122/patents/references.fasta": "af4795c76642569551cf94bd7237939105581ff33e12e3a35aea0a840f040412",
+    "evaluations/two-track-calibration-20261125/novelty/public/rfdiff-sequences.fasta": "02a7eec2cee9ef3dc34dffb23821724aa7dfda3e90ce4597f9ae80f756bf029f",
+    "evaluations/two-track-calibration-20261125/novelty/public/cao-7OPB.fasta": "4bec95c77b7c3c30af71cfa43049791485f1b6d132ea8cc52180c026a309d2a3",
+    "evaluations/two-track-calibration-20261125/novelty/public/maksymenko-FigS20-curated.fasta": "af7cc5594418056b1f7a97034a09e9aae1e055207030f40349b29cf024f9b7a8",
+    "evaluations/two-track-calibration-20261125/novelty/public/alphaproteo-IL7RA.fasta": "2e41080c893feefcfad1aeada732b97b6726931bb24ffd586955afe70f199db7"
+  },
+  "reference_counts": {
+    "pdb-proteins": {
+      "records": 1120028,
+      "exact_scanned": 162702,
+      "excluded_short_fragment": 25581
+    },
+    "swissprot": {
+      "records": 576073,
+      "exact_scanned": 60225,
+      "excluded_short_fragment": 2771
+    },
+    "IL7RA_patents_mixed_extractions": {
+      "compared": 177,
+      "confirmed_positive": 0,
+      "excluded": 128
+    },
+    "IL7RA_Watson2023_RFdiffusion": {
+      "compared": 95,
+      "confirmed_positive": 32
+    },
+    "IL7RA_Cao2022_PDB_7OPB": {
+      "compared": 1,
+      "confirmed_positive": 1
+    },
+    "IL7RA_Maksymenko2025_FigS20": {
+      "compared": 8,
+      "confirmed_positive": 6
+    },
+    "IL7RA_AlphaProteo2024_TableS7": {
+      "compared": 3,
+      "confirmed_positive": 3
+    }
+  },
+  "candidates": [
+    {
+      "candidate": "il7_long_design_7_1",
+      "sequence_sha256": "b8457337ee35c8ba16e45679e066fecca63d5467aa360f9e5debc0473ab2cbbb",
+      "length": 93,
+      "decision": "no_conflict_with_available_local_refs",
+      "draft_or_batch_exact": [],
+      "broad_exact": [],
+      "targeted_exact": [],
+      "known_70_80": [],
+      "other_70_80_review": [],
+      "strongest_covered_targeted": {
+        "other_targeted": {
+          "matches": 7,
+          "alignment_columns": 17,
+          "identity": 0.4117647058823529,
+          "query_coverage": 0.16129032258064516,
+          "reference_coverage": 1.0,
+          "query_start": 78,
+          "query_end": 92,
+          "reference_start": 1,
+          "reference_end": 17,
+          "reference": "p00239",
+          "source": "IL7RA_patents_mixed_extractions",
+          "alignment_mode": "global",
+          "known_same_target": false
+        },
+        "known_same_target": {
+          "matches": 23,
+          "alignment_columns": 70,
+          "identity": 0.32857142857142857,
+          "query_coverage": 0.6559139784946236,
+          "reference_coverage": 1.0,
+          "query_start": 29,
+          "query_end": 89,
+          "reference_start": 1,
+          "reference_end": 65,
+          "reference": "IL7Ra_binder_AF2_55",
+          "source": "IL7RA_Watson2023_RFdiffusion",
+          "alignment_mode": "global",
+          "known_same_target": true
+        }
+      },
+      "added_references": {
+        "Anthropic_IL7RA_experimental_positive": {
+          "n": 49,
+          "exact": [],
+          "above70_and_cov80": [],
+          "strongest": {
+            "matches": 24,
+            "alignment_columns": 79,
+            "identity": 0.3037974683544304,
+            "query_coverage": 0.7311827956989247,
+            "reference_coverage": 0.8533333333333334,
+            "query_start": 26,
+            "query_end": 93,
+            "reference_start": 1,
+            "reference_end": 64,
+            "reference": "5d69c3b8-8a15-53e6-b14c-5833142b4c18",
+            "alignment_mode": "global",
+            "known_same_target": true
+          }
+        },
+        "PXDesign_IL7RA_labels_unavailable": {
+          "n": 10,
+          "exact": [],
+          "above70_and_cov80": [],
+          "strongest": {
+            "matches": 21,
+            "alignment_columns": 80,
+            "identity": 0.2625,
+            "query_coverage": 0.8387096774193549,
+            "reference_coverage": 0.8941176470588236,
+            "query_start": 16,
+            "query_end": 93,
+            "reference_start": 1,
+            "reference_end": 76,
+            "reference": "IL-7RA_Binder_01",
+            "alignment_mode": "global",
+            "known_same_target": false
+          }
+        }
+      }
+    },
+    {
+      "candidate": "il7ra_surface_followup_1",
+      "sequence_sha256": "9ad463b66dcdaa73be8e3afb51d64cfcc4e0064d55b33f2ca3091f50833d0b25",
+      "length": 93,
+      "decision": "no_conflict_with_available_local_refs",
+      "draft_or_batch_exact": [],
+      "broad_exact": [],
+      "targeted_exact": [],
+      "known_70_80": [],
+      "other_70_80_review": [],
+      "strongest_covered_targeted": {
+        "other_targeted": {
+          "matches": 8,
+          "alignment_columns": 15,
+          "identity": 0.5333333333333333,
+          "query_coverage": 0.13978494623655913,
+          "reference_coverage": 0.8823529411764706,
+          "query_start": 79,
+          "query_end": 91,
+          "reference_start": 2,
+          "reference_end": 16,
+          "reference": "p00239",
+          "source": "IL7RA_patents_mixed_extractions",
+          "alignment_mode": "local",
+          "known_same_target": false
+        },
+        "known_same_target": {
+          "matches": 23,
+          "alignment_columns": 70,
+          "identity": 0.32857142857142857,
+          "query_coverage": 0.6559139784946236,
+          "reference_coverage": 1.0,
+          "query_start": 29,
+          "query_end": 89,
+          "reference_start": 1,
+          "reference_end": 65,
+          "reference": "IL7Ra_binder_AF2_55",
+          "source": "IL7RA_Watson2023_RFdiffusion",
+          "alignment_mode": "global",
+          "known_same_target": true
+        }
+      },
+      "added_references": {
+        "Anthropic_IL7RA_experimental_positive": {
+          "n": 49,
+          "exact": [],
+          "above70_and_cov80": [],
+          "strongest": {
+            "matches": 23,
+            "alignment_columns": 79,
+            "identity": 0.2911392405063291,
+            "query_coverage": 0.7956989247311828,
+            "reference_coverage": 0.9113924050632911,
+            "query_start": 20,
+            "query_end": 93,
+            "reference_start": 1,
+            "reference_end": 72,
+            "reference": "0ffee0cf-25b7-56b1-a315-054a29529a20",
+            "alignment_mode": "global",
+            "known_same_target": true
+          }
+        },
+        "PXDesign_IL7RA_labels_unavailable": {
+          "n": 10,
+          "exact": [],
+          "above70_and_cov80": [],
+          "strongest": {
+            "matches": 20,
+            "alignment_columns": 80,
+            "identity": 0.25,
+            "query_coverage": 0.8387096774193549,
+            "reference_coverage": 0.8941176470588236,
+            "query_start": 16,
+            "query_end": 93,
+            "reference_start": 1,
+            "reference_end": 76,
+            "reference": "IL-7RA_Binder_01",
+            "alignment_mode": "global",
+            "known_same_target": false
+          }
+        }
+      }
+    },
+    {
+      "candidate": "il7_boltz_independent_design_3_0",
+      "sequence_sha256": "a5aec24871096f17d455de77f4868762b1f31aa0e0814572b2f796543308994d",
+      "length": 84,
+      "decision": "no_conflict_with_available_local_refs",
+      "draft_or_batch_exact": [],
+      "broad_exact": [],
+      "targeted_exact": [],
+      "known_70_80": [],
+      "other_70_80_review": [],
+      "strongest_covered_targeted": {
+        "other_targeted": {
+          "matches": 22,
+          "alignment_columns": 61,
+          "identity": 0.36065573770491804,
+          "query_coverage": 0.6547619047619048,
+          "reference_coverage": 0.9384615384615385,
+          "query_start": 30,
+          "query_end": 84,
+          "reference_start": 1,
+          "reference_end": 61,
+          "reference": "IL7Ra_binder_AF2_75",
+          "source": "IL7RA_Watson2023_RFdiffusion",
+          "alignment_mode": "global",
+          "known_same_target": false
+        },
+        "known_same_target": {
+          "matches": 31,
+          "alignment_columns": 79,
+          "identity": 0.3924050632911392,
+          "query_coverage": 0.9166666666666666,
+          "reference_coverage": 0.7731958762886598,
+          "query_start": 5,
+          "query_end": 81,
+          "reference_start": 11,
+          "reference_end": 85,
+          "reference": "IL7Ra_binder_AF2_48",
+          "source": "IL7RA_Watson2023_RFdiffusion",
+          "alignment_mode": "local",
+          "known_same_target": true
+        }
+      },
+      "added_references": {
+        "Anthropic_IL7RA_experimental_positive": {
+          "n": 49,
+          "exact": [],
+          "above70_and_cov80": [],
+          "strongest": {
+            "matches": 29,
+            "alignment_columns": 87,
+            "identity": 0.3333333333333333,
+            "query_coverage": 1.0,
+            "reference_coverage": 0.7473684210526316,
+            "query_start": 1,
+            "query_end": 84,
+            "reference_start": 19,
+            "reference_end": 89,
+            "reference": "24bc1724-f301-5b98-8815-ef4c57dc43d3",
+            "alignment_mode": "global",
+            "known_same_target": true
+          }
+        },
+        "PXDesign_IL7RA_labels_unavailable": {
+          "n": 10,
+          "exact": [],
+          "above70_and_cov80": [],
+          "strongest": {
+            "matches": 27,
+            "alignment_columns": 89,
+            "identity": 0.30337078651685395,
+            "query_coverage": 0.9761904761904762,
+            "reference_coverage": 0.8571428571428571,
+            "query_start": 3,
+            "query_end": 84,
+            "reference_start": 1,
+            "reference_end": 78,
+            "reference": "IL-7RA_Binder_09",
+            "alignment_mode": "global",
+            "known_same_target": false
+          }
+        }
+      }
+    },
+    {
+      "candidate": "il7_independent_surface_f847376e8d",
+      "sequence_sha256": "f847376e8d9a9fc372387561941e9345b9d2c02a2e26c7b18fc534c7e9b0e6e9",
+      "length": 84,
+      "decision": "no_conflict_with_available_local_refs",
+      "draft_or_batch_exact": [],
+      "broad_exact": [],
+      "targeted_exact": [],
+      "known_70_80": [],
+      "other_70_80_review": [],
+      "strongest_covered_targeted": {
+        "other_targeted": {
+          "matches": 23,
+          "alignment_columns": 61,
+          "identity": 0.3770491803278688,
+          "query_coverage": 0.6547619047619048,
+          "reference_coverage": 0.9384615384615385,
+          "query_start": 30,
+          "query_end": 84,
+          "reference_start": 1,
+          "reference_end": 61,
+          "reference": "IL7Ra_binder_AF2_75",
+          "source": "IL7RA_Watson2023_RFdiffusion",
+          "alignment_mode": "global",
+          "known_same_target": false
+        },
+        "known_same_target": {
+          "matches": 32,
+          "alignment_columns": 82,
+          "identity": 0.3902439024390244,
+          "query_coverage": 0.9523809523809523,
+          "reference_coverage": 0.8041237113402062,
+          "query_start": 2,
+          "query_end": 81,
+          "reference_start": 8,
+          "reference_end": 85,
+          "reference": "IL7Ra_binder_AF2_48",
+          "source": "IL7RA_Watson2023_RFdiffusion",
+          "alignment_mode": "local",
+          "known_same_target": true
+        }
+      },
+      "added_references": {
+        "Anthropic_IL7RA_experimental_positive": {
+          "n": 49,
+          "exact": [],
+          "above70_and_cov80": [],
+          "strongest": {
+            "matches": 27,
+            "alignment_columns": 80,
+            "identity": 0.3375,
+            "query_coverage": 0.9285714285714286,
+            "reference_coverage": 0.6736842105263158,
+            "query_start": 7,
+            "query_end": 84,
+            "reference_start": 26,
+            "reference_end": 89,
+            "reference": "24bc1724-f301-5b98-8815-ef4c57dc43d3",
+            "alignment_mode": "local",
+            "known_same_target": true
+          }
+        },
+        "PXDesign_IL7RA_labels_unavailable": {
+          "n": 10,
+          "exact": [],
+          "above70_and_cov80": [],
+          "strongest": {
+            "matches": 25,
+            "alignment_columns": 80,
+            "identity": 0.3125,
+            "query_coverage": 0.9047619047619048,
+            "reference_coverage": 0.7692307692307693,
+            "query_start": 6,
+            "query_end": 81,
+            "reference_start": 3,
+            "reference_end": 72,
+            "reference": "IL-7RA_Binder_09",
+            "alignment_mode": "local",
+            "known_same_target": false
+          }
+        }
+      }
+    }
+  ],
+  "official_novelty": "unverified",
+  "uploaded": false,
+  "submitted": false
+}

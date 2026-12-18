@@ -1,0 +1,52 @@
+{
+  "round": 15,
+  "accelerator_tested": "one-chain screen (chain B only + binder) as a 3x cheaper triage for TL1A",
+  "prediction": "a high one-chain binder ipTM should predict a high three-chain binder ipTM",
+  "measurements": [
+    {
+      "design": "pt10_d_16",
+      "screen": 0.645945,
+      "screen_pae": 2.92,
+      "three_chain": 0.188641,
+      "three_chain_pae": 16.02,
+      "sel_median": 0.1886,
+      "sel_worst": 0.1886,
+      "holdout_median": null,
+      "g2_n": 0,
+      "g3_n": 0
+    },
+    {
+      "design": "pt10_d_2",
+      "screen": 0.377529,
+      "screen_pae": 6.57,
+      "three_chain": 0.054035,
+      "three_chain_pae": 25.04,
+      "sel_median": 0.054,
+      "sel_worst": 0.054,
+      "holdout_median": null,
+      "g2_n": 0,
+      "g3_n": 0
+    },
+    {
+      "design": "pt10_d_5",
+      "screen": 0.323813,
+      "screen_pae": 8.35,
+      "three_chain": 0.52886,
+      "three_chain_pae": 6.46,
+      "sel_median": 0.5588,
+      "sel_worst": 0.5289,
+      "holdout_median": null,
+      "g2_n": 2,
+      "g3_n": 0
+    }
+  ],
+  "correlation_screen_vs_three_chain": -0.391,
+  "verdict": "FALSIFIED. The one-chain score has no predictive value here. The highest one-chain score (pt10_d_16 0.646) fell to 0.189 on the real contract, while the lowest of the three (pt10_d_5 0.324) rose to 0.529 and passed.",
+  "mechanism": "removing the two neighbour protomers frees the model to place the binder anywhere on chain B, including positions that cannot exist in the trimer. The constraint that makes TL1A hard is precisely the part the screen removes.",
+  "consequence": [
+    "the one-chain screen is abandoned for TL1A; all promotion decisions go back to the three-chain contract",
+    "scoring cost for TL1A is therefore irreducible with the current tooling",
+    "the remaining lever is yield per design, which is what the r05 second-generation seed is testing"
+  ],
+  "salvage": "pt10_d_5 was carried to G2/G3 by the confirmation step and scored 0.529 on the three-chain contract; the screen was useless but the confirmation pipeline still produced a candidate."
+}

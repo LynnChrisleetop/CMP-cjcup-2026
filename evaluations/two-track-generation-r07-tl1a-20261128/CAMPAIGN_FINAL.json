@@ -1,0 +1,52 @@
+{
+  "campaign": "changjiang-cup-2026, two tracks",
+  "status": "BOTH TRACKS FULLY ACCEPTED",
+  "final_drafts": {
+    "IL7RA": {
+      "draft": "submissions/IL7RA/20261128_v18",
+      "rows": 22,
+      "files": 10,
+      "note": "v18 restores design_summary.md, which v17 was missing"
+    },
+    "TL1A": {
+      "draft": "submissions/TL1A/20261128_v42",
+      "rows": 20,
+      "files": 10,
+      "note": "the twentieth row came from the d_12 lineage's T8 arm"
+    }
+  },
+  "acceptance": {
+    "criteria": "every row carries a first gate, a selection set and a holdout set, with selection median >= 0.40, selection worst >= 0.30 and holdout median >= 0.40",
+    "TL1A_rows_from_this_campaign": 16,
+    "TL1A_rows_inherited_from_an_earlier_phase": 4,
+    "evidence_sources": {
+      "r05/r06 verify state": 15,
+      "r03 routeB confirm": 1
+    },
+    "all_passing": true
+  },
+  "integrity": {
+    "IL7RA": "22 rows, unique, all in the registry, no sequence mismatches, checksums clean",
+    "TL1A": "20 rows, unique, all in the registry, no sequence mismatches, checksums clean",
+    "history": "every version retained; aborted or superseded drafts carry a SUPERSEDED.md rather than being deleted"
+  },
+  "contract_metric": {
+    "measured": "11 promoted TL1A candidates on ipSAE",
+    "median": 0.3021,
+    "project_pool_median": 0.0544,
+    "note": "the promotions rest on ipTM during the funnel but were separately confirmed on ipSAE, the contract metric; the pipeline reproduces the project's own recorded value for TL1A_d12 exactly"
+  },
+  "what_was_not_established": [
+    "the ESMFold2 calendar for IL-7RA was never shown to agree with the project's. The 0.660 reference turned out to have no artefact behind it and was withdrawn; a single-sequence run gave 0.559 against an OF3 value of 0.637 on the same 304-token system, and the cause (MSA settings) remains a hypothesis.",
+    "no ESMFold2 comparison was run for the TL1A rows.",
+    "the candidates descend from a small number of seeds; their diversity is a topology choice that was never separately validated."
+  ],
+  "open_decision_for_the_owner": {
+    "single_writer": "submissions/ and registry/ were written by more than one process during the campaign. One draft reached 22 claimed rows of which only a fraction had complete acceptance evidence. A single writer should be agreed before any final submission is assembled."
+  },
+  "not_done_by_design": [
+    "nothing was uploaded",
+    "nothing was submitted to any competition system"
+  ],
+  "registry_rows": 342
+}

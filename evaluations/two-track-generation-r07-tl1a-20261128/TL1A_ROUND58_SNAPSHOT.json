@@ -1,0 +1,32 @@
+{
+  "round": 58,
+  "headline": "a defect in my own parallelisation defeated its purpose; found by reading the logs",
+  "defect": {
+    "symptom": "all three verifier partitions logged '-> worker :8010'",
+    "cause": "the worker rotation counter was a module-level _wk = 0, so every process began at the same index and every partition chose the same worker. They then queued behind one another - exactly the serialisation the partitioning was meant to remove.",
+    "fix": "seed the rotation with the partition index, so partition i starts at worker i",
+    "verification": "after the restart the three partitions logged :8010, :8020 and :8000",
+    "second_defect_introduced_and_fixed": "the first attempt removed the placeholder _wk = 0 from above its first use, producing a NameError on import. Both are now present: a placeholder before use, the partition seed once PIDX is known.",
+    "how_it_was_caught": "by reading the partition logs rather than assuming the patch worked. The same log line appearing three times was the tell."
+  },
+  "backlog": {
+    "g1_passers": 16,
+    "awaiting": [
+      "pt14_d_19",
+      "pt10_d_12_T8_d_25",
+      "pt10_d_12_T8_d_20",
+      "pt10_d_12_T8_d_23",
+      "pt10_d_12_T8_d_4"
+    ],
+    "count": 5,
+    "new_passer": "pt10_d_12_T8_d_4"
+  },
+  "state": {
+    "IL7RA": 22,
+    "TL1A": 13,
+    "registry": 335,
+    "r05_scored": "89/98",
+    "r06_scored": 51,
+    "r07": "27/180"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "round": 68,
+  "headline": "the two-readings disagreement is resolved: it was my diagnostic typing keys by hand",
+  "resolution": {
+    "real_key": "pt10_d_12_T8_d_25",
+    "what_i_queried": "pt10_d_12_T8_25 - missing the _d_ before the number",
+    "consequence": "every lookup returned absent, so I twice reported 'no results' and once 'the partitions wrote nothing', when the data had been there all along",
+    "why_the_promotion_script_was_right": "it derives keys from the lane state files rather than constructing them, so it cannot mistype them",
+    "proof": "_T8_d_25 holds G1 0.6554, G2 0.6458 and G3 0.7407, and promoted into v37",
+    "same_class_as": "an earlier defect where a regex _d(\\d+) failed to match _d_35 and reported 40 of 40 designs missing",
+    "rule": "never type an identifier a second time. Derive it from the same source the producer used, or the two will drift and the drift will look like missing data."
+  },
+  "corrected_finding": "the partitioned verifiers have been working correctly throughout",
+  "state": {
+    "IL7RA": 22,
+    "TL1A": 15,
+    "registry": 340,
+    "rate": 0.0529,
+    "r05_scored": "97/98",
+    "r06_scored": 73,
+    "g1_passers": 23,
+    "awaiting_verification": [
+      "pt10_d_12_T8_d_38",
+      "pt10_d_12_T8_d_5",
+      "pt10_d_15_T12_d_27",
+      "pt10_d_15_T16_d_22",
+      "pt10_d_15_T16_d_32",
+      "pt14_d_19"
+    ],
+    "r07": "168/180"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "batch_id": "two-track-generation-r03-20261128",
+  "written_at": "2026-11-28T04:35Z",
+  "written_before_any_run": true,
+  "track": "IL7RA",
+  "route": "B_partial_diffusion_from_partial5",
+  "this_round_can_change": "whether a low-noise partial diffusion of the OF3 ipTM 0.844 complex can produce new backbones that stay on the same epitope, after receptor-conditioned de novo r01 failed G1",
+  "rationale": "r01 receptor-conditioned designs that passed G0 still scored OF3 ipTM 0.057-0.133 with binder pose far from the design. The only strong OF3 control in the same stack is il7ra_stable_archive1_partial5_0_1 (ipTM 0.844, PAE min 1.11 A). Route B starts from that complex and only partially noises it, instead of sampling a new dock.",
+  "parent": {
+    "candidate": "il7ra_stable_archive1_partial5_0_1",
+    "complex_pdb": "evaluations/two-track-tail72-stability-20261127/IL7RA/partial-backbone/inverse/archive1_partial5_0/il7ra_stable_archive1_partial5_0_1.pdb",
+    "sha256": "fee5ae98a676ffad5556335345d6f47992997f37a5b1d6f7766371ddd0245f9f",
+    "chains": "A receptor 1-219 (219 res), D binder 1-85 (85 res), backbone-only binder (4 atoms/res), no HET"
+  },
+  "generation": {
+    "engine": "RFdiffusion 1.1.0 Complex_base_ckpt",
+    "python": "/pyg-vepfs/public/yw/algorithms/conda_envs/rfdiffusion/bin/python",
+    "weights_sha256": "76e4e260aefee3b582bd76b77ab95d2592e64f00c51bf344968ab9239f3250bc",
+    "device": "this host L4 index 1; does not share the A100 running TL1A r02",
+    "contigs": "[85-85/0 A1-219]",
+    "input_pdb_reordered": "runs/IL7RA/20261128_r03_l4/parent_binder_then_receptor.pdb",
+    "why_this_contig": "Partial diffusion needs the diffused chain first and the fixed receptor second, with output indices equal to input indices. The parent file is receptor-then-binder, so it is rewritten binder-then-receptor. A fully chain-fixed contig leaves an empty diffusion mask. See AMENDMENT-1_contig.md.",
+    "partial_T": 20,
+    "T": 50,
+    "designs_planned": 12,
+    "smoke_first": 1,
+    "write_trajectory": false,
+    "hotspots": ["A54", "A55", "A56", "A57", "A58", "A59", "A60", "A61", "A80", "A81", "A82", "A83", "A84", "A85", "A138", "A139", "A192"],
+    "hotspot_source": "receptor interface residues within 8 A CA-CA, from ROUTE_B_INTERFACE.json"
+  },
+  "gates": {
+    "G0_stay_near_parent": {
+      "binder_ca_rmsd_to_parent_max_A": 4.0,
+      "receptor_ca_rmsd_to_parent_max_A": 1.5,
+      "min_backbone_distance_binder_receptor_A": 3.2,
+      "min_binder_interface_residues_CA_8A": 8,
+      "binder_length": 85
+    },
+    "G1_of3_single_seed": {
+      "not_in_this_launch": "do not submit to the shared OF3 queue until G0 passes; r01 already showed G0-pass / G1-fail",
+      "iptm_floor": 0.5,
+      "anchor": "parent control was 0.844; 0.50 is below the parent and above the failed r01 designs (max 0.133)"
+    }
+  },
+  "what_would_falsify": [
+    "smoke crashes or the binder CA RMSD to the parent exceeds 8 A at partial_T=20 -> partial_T is too high, rerun at 10",
+    "G0 pass rate 0/12 -> this parent cannot be diversified at partial_T=20 without leaving the epitope"
+  ],
+  "not_permitted": [
+    "changing thresholds after the run starts",
+    "writing into runs/IL7RA/20261128_r03 or runs/TL1A/20261128_r02",
+    "counting these designs toward the draft of 20 before G0 and a later G1",
+    "uploading or submitting"
+  ],
+  "output_root": "runs/IL7RA/20261128_r03_l4"
+}

@@ -1,0 +1,71 @@
+[
+  {
+    "name": "tl_calexp_fixed2_a15e",
+    "parent": "tl_prospective_fixed_2",
+    "position": 15,
+    "from_aa": "A",
+    "to_aa": "E",
+    "structure_context": {
+      "position": 15,
+      "aa": "A",
+      "min_sasa_A2": 43.47461577743699,
+      "average_sasa_A2": 43.47461577743699,
+      "min_clearance_A": 7.437184065859315
+    },
+    "conditional_probability_anchors": [
+      0.1531725525856018,
+      0.15608848631381989
+    ],
+    "archived_raw_sources": [
+      "evaluations/two-track-paired-codesign-20261126/TL1A/history/inference/seed80/tl_prospective_fixed_2/model.pdb",
+      "evaluations/two-track-paired-codesign-20261126/TL1A/history/inference/seed84/tl_prospective_fixed_2/model.pdb"
+    ],
+    "rationale": "Replace an exposed hydrophobic contribution by a locally tolerated acidic side chain. Distal in both aligned archived full trimers; all other positions fixed."
+  },
+  {
+    "name": "tl_calexp_tail72_a48e",
+    "parent": "tl_dualmotif69_2_variant1_tail72",
+    "position": 48,
+    "from_aa": "A",
+    "to_aa": "E",
+    "structure_context": {
+      "position": 48,
+      "aa": "A",
+      "min_sasa_A2": 39.85173112931724,
+      "average_sasa_A2": 42.26698756139707,
+      "min_clearance_A": 7.762162195162022
+    },
+    "conditional_probability_anchors": [
+      0.44707629084587097,
+      0.33740025758743286
+    ],
+    "archived_raw_sources": [
+      "evaluations/two-track-paired-codesign-20261126/TL1A/history/inference/seed81/tl_dualmotif69_2_variant1_tail72/model.pdb",
+      "evaluations/two-track-paired-codesign-20261126/TL1A/history/inference/seed84/tl_dualmotif69_2_variant1_tail72/model.pdb"
+    ],
+    "rationale": "Replace an exposed hydrophobic contribution by a locally tolerated acidic side chain. Distal in both aligned archived full trimers; all other positions fixed."
+  },
+  {
+    "name": "tl_calexp_alt80_a30e",
+    "parent": "alt80_design_3_0",
+    "position": 30,
+    "from_aa": "A",
+    "to_aa": "E",
+    "structure_context": {
+      "position": 30,
+      "aa": "A",
+      "min_sasa_A2": 43.47461577743699,
+      "average_sasa_A2": 43.47461577743699,
+      "min_clearance_A": 8.615775011554614
+    },
+    "conditional_probability_anchors": [
+      0.4021837115287781,
+      0.2966814637184143
+    ],
+    "archived_raw_sources": [
+      "evaluations/two-track-portfolio-20261126/TL1A/archive-complex/inference/seed86/alt80_design_3_0/model.pdb",
+      "evaluations/two-track-portfolio-20261126/TL1A/archive-complex/inference/seed87/alt80_design_3_0/model.pdb"
+    ],
+    "rationale": "Replace an exposed hydrophobic contribution by a locally tolerated acidic side chain. Distal in both aligned archived full trimers; all other positions fixed."
+  }
+]

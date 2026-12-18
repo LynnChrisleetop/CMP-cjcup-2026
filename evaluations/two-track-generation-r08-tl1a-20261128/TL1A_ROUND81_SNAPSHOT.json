@@ -1,0 +1,39 @@
+{
+  "round": 81,
+  "request": "generate more",
+  "batch": {
+    "id": "two-track-generation-r08-tl1a-20261128",
+    "track": "TL1A",
+    "seed": "pt10_d_12_T8_d_23, the strongest candidate of the campaign (G1 0.7888, selection median 0.7851, holdout median 0.7736)",
+    "arms": [
+      4,
+      8,
+      12
+    ],
+    "designs_per_arm": 60,
+    "total": 180,
+    "why_this_seed": "the best of the twenty TL1A rows, in the r06 d_12 T8 sub-lineage while r07 seeded from pt10_d_15 - so the two newest batches are not the same line",
+    "why_these_T": "r06 used 8/12/16 and r07 used 6/10/14; stepping again keeps the three batches at different distances from their seeds",
+    "purpose": "margin, not necessity. TL1A is at exactly 20 of 20, so this makes the twentieth row the floor rather than the ceiling",
+    "progress_at_close": "21 of 180 designs, about 285 per hour, no errors"
+  },
+  "first_attempt_failed": {
+    "error": "AssertionError: length of input PDB != length of contig string: 260 != 80",
+    "cause": "I passed the two-chain complex (180 target + 80 binder) as the generation seed while the contig was [80-80]. Partial diffusion asserts that the seed length matches the contig, so all three arms aborted immediately.",
+    "second_error_in_the_same_moment": "my progress counter was ls *.pdb in the batch directory, which counted the seed and frame files as designs and reported 2 of 180. There were zero.",
+    "how_found": "the log, not the counter. Reading the assertion is what identified both.",
+    "fix": "rebuilt the seed as the binder chain alone at 80 residues, which is exactly what the r06 and r07 batches used - I checked their seeds rather than assuming",
+    "cost": "about five minutes of wall time and no GPU work of consequence",
+    "lesson": "the earlier batches had two separate files, an 80-residue binder seed for generation and a complex for scoring. A batch that needs both must keep them distinct; conflating them produced a silent zero."
+  },
+  "reserve_already_on_disk": {
+    "r07": "180 of 180 designs generated, none screened",
+    "r06_remaining": "the third lane finished; 33 designs were unscreened at the last count",
+    "reading": "these are generated and cost nothing further to screen, so they are the faster route to more candidates than waiting on a new batch"
+  },
+  "state": {
+    "IL7RA_rows": 22,
+    "TL1A_rows": 20,
+    "r08_progress": "21/180"
+  }
+}

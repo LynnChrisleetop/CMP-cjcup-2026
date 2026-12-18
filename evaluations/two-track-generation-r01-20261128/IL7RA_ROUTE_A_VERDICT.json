@@ -1,0 +1,13 @@
+{
+  "scored": 7,
+  "iptm_min": 0.057211,
+  "iptm_max": 0.132519,
+  "iptm_mean": 0.1008,
+  "above_0_345_weakest_existing_candidate": 0,
+  "above_0_55_independent_floor": 0,
+  "preregistered_falsification_hit": true,
+  "falsification_condition": "G0 pass rate high but G1 pass rate 0 -> the geometry gate is not capturing what matters",
+  "route_A_verdict": "FAILED for IL-7Ra. 10/24 passed G0 backbone geometry, 0/7 passed G1. OF3 ipTM 0.057-0.133 versus 0.345-0.844 for the three real project candidates.",
+  "root_cause": "sequence composition, not backbone: r01 MPNN output is hydrophobic 0.203-0.304 / charged 0.646-0.759, while all ten existing draft candidates sit at hydrophobic 0.409-0.524 / charged 0.323-0.463. Without a hydrophobic core the chain does not fold, so OF3 sees no interface.",
+  "action": "route A generation for IL-7Ra is stopped. Route B (diversify around the proven partial5_0_1 complex) plus a free CPU composition gate before any GPU spend."
+}

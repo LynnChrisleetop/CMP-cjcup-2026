@@ -1,0 +1,193 @@
+{
+  "rules_url": "https://aiprotein.sjtu.edu.cn/",
+  "augmentation": {
+    "anthropic-il7ra-design-summary.json": {
+      "url": "https://datasets-server.huggingface.co/filter?dataset=Anthropic%2Fclaude-protein-binder-design&config=design_summary&split=full&where=%22target%22%3D%27IL-7Ra%27&offset=0&length=100",
+      "sha256": "e76673d186f18047c4425ae5d89f8b04c8d95e0e5e4606e6187e1d7a3b7224ed"
+    },
+    "pxdesign-designed-binders.zip": {
+      "url": "https://protenix.github.io/pxdesign/assets/designed_binders.csv.zip",
+      "sha256": "874e2d0e5182949685f7512554694b21ada2bb6d813b57344d360680dc7d08a2"
+    }
+  },
+  "pinned_baseline_manifest_sha256": "8bcd3a00105bca82720a96b2298e24f494598f022ce4ef9a08e7e65abaad5359",
+  "limitations": {
+    "TL1A": "Pinned patent mixed extractions and broad databases; no comprehensively verified same-target positive library.",
+    "IL7RA": "No verified per-sequence positive assets for Protein CREATE, TorchCraft or OpenAI report in this audit.",
+    "official": "Official database/alignment unverified; report is local only."
+  },
+  "track": "TL1A",
+  "input_sha256": "41bb0520970ed7a7e2153035e05089a4f17ee48ea7e32da7f5581bf7e91ff6d7",
+  "draft_sha256": "41bb0520970ed7a7e2153035e05089a4f17ee48ea7e32da7f5581bf7e91ff6d7",
+  "reference_sha256": {
+    "evaluations/TL1A/developability-novelty-v11-20261118/novelty/pdb-proteins.fasta": "503283fbf8e554dd9003fab3c772232a8c8bb818d97849c4ee6dbd79030b45a4",
+    "evaluations/TL1A/developability-novelty-v11-20261118/novelty/swissprot.fasta": "a9134aede671854f8377f109840ed075dd017d597df0f5ddbe3d259b787afbdf",
+    "evaluations/TL1A/developability-novelty-v11-20261118/novelty/patent-supplement.fasta": "7a15a4edf6091358e8684726fe4413e70f15c0ce1fe96c76fa8b00a38e4184e2"
+  },
+  "reference_counts": {
+    "pdb-proteins": {
+      "records": 1120028,
+      "exact_scanned": 116654,
+      "excluded_short_fragment": 25581
+    },
+    "swissprot": {
+      "records": 576073,
+      "exact_scanned": 41610,
+      "excluded_short_fragment": 2771
+    },
+    "TL1A_patents_mixed_extractions": {
+      "compared": 592,
+      "confirmed_positive": 0
+    }
+  },
+  "candidates": [
+    {
+      "candidate": "alt80_design_3_0",
+      "sequence_sha256": "ef13d386a79d8f56fba4c414a1a200bbb55be033dbd14103ce1b6d3e90ce4885",
+      "length": 80,
+      "decision": "no_conflict_with_available_local_refs",
+      "draft_or_batch_exact": [],
+      "broad_exact": [],
+      "targeted_exact": [],
+      "known_70_80": [],
+      "other_70_80_review": [],
+      "strongest_covered_targeted": {
+        "other_targeted": {
+          "matches": 18,
+          "alignment_columns": 82,
+          "identity": 0.21951219512195122,
+          "query_coverage": 1.0,
+          "reference_coverage": 0.7102803738317757,
+          "query_start": 1,
+          "query_end": 80,
+          "reference_start": 14,
+          "reference_end": 89,
+          "reference": "US20260062492A1_table37_col1_row2_labelNone",
+          "source": "TL1A_patents_mixed_extractions",
+          "alignment_mode": "global",
+          "known_same_target": false
+        }
+      },
+      "added_references": {}
+    },
+    {
+      "candidate": "alt80_R60K",
+      "sequence_sha256": "6e4aa1f21657262df6ec31ec355576f388a98fe921e8c92887f57d86ccf83dad",
+      "length": 80,
+      "decision": "no_conflict_with_available_local_refs",
+      "draft_or_batch_exact": [],
+      "broad_exact": [],
+      "targeted_exact": [],
+      "known_70_80": [],
+      "other_70_80_review": [],
+      "strongest_covered_targeted": {
+        "other_targeted": {
+          "matches": 18,
+          "alignment_columns": 82,
+          "identity": 0.21951219512195122,
+          "query_coverage": 1.0,
+          "reference_coverage": 0.35514018691588783,
+          "query_start": 1,
+          "query_end": 80,
+          "reference_start": 121,
+          "reference_end": 196,
+          "reference": "US20260062492A1_table19_col0_row24_label340",
+          "source": "TL1A_patents_mixed_extractions",
+          "alignment_mode": "global",
+          "known_same_target": false
+        }
+      },
+      "added_references": {}
+    },
+    {
+      "candidate": "tl_prospective_fixed_2",
+      "sequence_sha256": "e8242d7f81269946321b03e874eccaea89992e94ba6205696c9f7590a2a2da76",
+      "length": 80,
+      "decision": "no_conflict_with_available_local_refs",
+      "draft_or_batch_exact": [],
+      "broad_exact": [],
+      "targeted_exact": [],
+      "known_70_80": [],
+      "other_70_80_review": [],
+      "strongest_covered_targeted": {
+        "other_targeted": {
+          "matches": 20,
+          "alignment_columns": 73,
+          "identity": 0.273972602739726,
+          "query_coverage": 0.825,
+          "reference_coverage": 0.6635514018691588,
+          "query_start": 1,
+          "query_end": 66,
+          "reference_start": 37,
+          "reference_end": 107,
+          "reference": "US20260103531A1_table23_col4_row95_label2391",
+          "source": "TL1A_patents_mixed_extractions",
+          "alignment_mode": "global",
+          "known_same_target": false
+        }
+      },
+      "added_references": {}
+    },
+    {
+      "candidate": "tl1a_surface_followup_1",
+      "sequence_sha256": "67c076ffcacec0af8ea26213e1ec5ce03e4c89de93761584070ff4f71de58b75",
+      "length": 80,
+      "decision": "no_conflict_with_available_local_refs",
+      "draft_or_batch_exact": [],
+      "broad_exact": [],
+      "targeted_exact": [],
+      "known_70_80": [],
+      "other_70_80_review": [],
+      "strongest_covered_targeted": {
+        "other_targeted": {
+          "matches": 19,
+          "alignment_columns": 73,
+          "identity": 0.2602739726027397,
+          "query_coverage": 0.825,
+          "reference_coverage": 0.6635514018691588,
+          "query_start": 1,
+          "query_end": 66,
+          "reference_start": 37,
+          "reference_end": 107,
+          "reference": "US20260103531A1_table23_col4_row95_label2391",
+          "source": "TL1A_patents_mixed_extractions",
+          "alignment_mode": "global",
+          "known_same_target": false
+        }
+      },
+      "added_references": {}
+    },
+    {
+      "candidate": "tl_fixed2_next_a53n",
+      "sequence_sha256": "d104e4a7e38a521f5da997e1b5ed7946816684929109b63ac64c21d9a3403779",
+      "length": 80,
+      "decision": "no_conflict_with_available_local_refs",
+      "draft_or_batch_exact": [],
+      "broad_exact": [],
+      "targeted_exact": [],
+      "known_70_80": [],
+      "other_70_80_review": [],
+      "strongest_covered_targeted": {
+        "other_targeted": {
+          "matches": 20,
+          "alignment_columns": 73,
+          "identity": 0.273972602739726,
+          "query_coverage": 0.825,
+          "reference_coverage": 0.6635514018691588,
+          "query_start": 1,
+          "query_end": 66,
+          "reference_start": 37,
+          "reference_end": 107,
+          "reference": "US20260103531A1_table23_col4_row95_label2391",
+          "source": "TL1A_patents_mixed_extractions",
+          "alignment_mode": "global",
+          "known_same_target": false
+        }
+      },
+      "added_references": {}
+    }
+  ],
+  "official_novelty": "unverified",
+  "uploaded": false,
+  "submitted": false
+}

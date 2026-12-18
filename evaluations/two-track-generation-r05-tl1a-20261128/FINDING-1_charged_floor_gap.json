@@ -1,0 +1,88 @@
+{
+  "id": "FINDING-1",
+  "written_at": "2026-11-28T13:0xZ",
+  "topic": "the composition gate has no LOWER bound on charged fraction",
+  "how_it_was_found": "QA of the three r05 G1 passers against the same gates that admitted them",
+  "reference_candidates": {
+    "source": "submissions/TL1A/20261128_v22/sequences.csv",
+    "hydrophobic_range": [
+      0.412,
+      0.487
+    ],
+    "charged_range": [
+      0.263,
+      0.463
+    ]
+  },
+  "gate_as_preregistered": {
+    "hydrophobic_min": 0.39,
+    "charged_max": 0.49,
+    "entropy_min": 3.06,
+    "distinct_min": 13,
+    "run_max": 3,
+    "aa_frac_max": 0.29
+  },
+  "r05_passers": [
+    {
+      "design": "pt10_d_10",
+      "len": 80,
+      "hydro": 0.45,
+      "charged": 0.388,
+      "entropy": 3.114,
+      "distinct": 13,
+      "run": 2,
+      "aa_frac": 0.225,
+      "top": [
+        "L:18",
+        "K:16",
+        "E:13"
+      ],
+      "g1": 0.3084,
+      "pae": 10.56
+    },
+    {
+      "design": "pt10_d_12",
+      "len": 80,
+      "hydro": 0.438,
+      "charged": 0.388,
+      "entropy": 3.266,
+      "distinct": 14,
+      "run": 2,
+      "aa_frac": 0.2,
+      "top": [
+        "K:16",
+        "E:14",
+        "L:14"
+      ],
+      "g1": 0.6867,
+      "pae": 3.87
+    },
+    {
+      "design": "pt10_d_15",
+      "len": 80,
+      "hydro": 0.425,
+      "charged": 0.175,
+      "entropy": 3.123,
+      "distinct": 13,
+      "run": 2,
+      "aa_frac": 0.25,
+      "top": [
+        "Q:20",
+        "L:15",
+        "A:12"
+      ],
+      "g1": 0.7221,
+      "pae": 2.13
+    }
+  ],
+  "observation": "pt10_d_15 scores highest of the batch (binder ipTM 0.722, PAE 2.13 A) while carrying a charged fraction of 0.175 against a reference range of 0.263-0.463. It also sits exactly on the distinct-residue floor (13) and 1.06 above the entropy floor. Its composition (Q20, A12, L15) is the closest of any r05 passer to the degenerate region that produced the earlier 0.633-ipTM poly-alanine artefact.",
+  "is_this_a_rule_violation": false,
+  "why_not": "the sequence passed every pre-registered gate. Excluding it now because it looks unusual would be exactly the after-the-fact tuning this project forbids.",
+  "what_is_changed": {
+    "retroactive": "nothing - pt10_d_15 remains eligible",
+    "prospective": "future batches additionally require charged_frac >= 0.30, anchored at the low end of the project's own candidate range, so a low-charge outlier cannot score high and be promoted unchallenged",
+    "flag_for_reviewers": "any promoted row whose charged fraction falls below the reference range must be annotated in the draft preflight"
+  },
+  "secondary_observation": "the passers are compositionally distinct from each other (charged 0.388 / 0.388 / 0.175) but all derive from the single alt80 -> d12 partial-diffusion lineage. Sequence identity between them runs 0.4-0.5, so they are unique sequences, yet they share one scaffold. The scaffold-concentration caveat already raised for IL-7Ra applies to TL1A as well and should be stated with any count.",
+  "verification_of_the_claimed_concern": "an independent check is to re-score pt10_d_15 under ESMFold2 once a GPU frees up. If the 0.722 does not reproduce under a second model it was likely composition-driven."
+}

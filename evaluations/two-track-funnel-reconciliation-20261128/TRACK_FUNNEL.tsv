@@ -1,0 +1,25 @@
+track	stage	numerator	denominator	unit	denominator_definition
+TL1A	中央登记行	171	171	登记行	中央候选数据行；包含别名
+TL1A	中央去重后候选	171	171	唯一序列	赛道 + 序列 SHA-256；分母是登记行
+TL1A	中央有完成评估	89	171	唯一序列	至少一条成功中央评估，按序列去重
+TL1A	中央未见完成评估	82	171	唯一序列	反查历史档案；缺记录不算已评估
+TL1A	中央缺评估但找到完整旧结果	0	82	唯一序列	精确身份 + 已完成归档
+TL1A	表外另有完成历史评估	103	103	唯一序列	该侧池来自已有结构/评估产物；与中央按序列哈希去重
+TL1A	当前草稿就绪	4	171	唯一序列	现有本地草稿；分母为中央已登记池，不作单批筛选通过率
+TL1A	本次新证明可以直接入稿	0	185	唯一序列	待归档和缺评估池；旧模型/前筛/缺复评均保留
+TL1A	EXPLICIT_NOT_NOMINATED	1	82	唯一序列	Central reason explicitly says not selected/nominated for the subsequent stage
+TL1A	PENDING_OR_INSUFFICIENT_EVIDENCE	16	82	唯一序列	No checked complex output and no conclusive non-run disposition
+TL1A	PREFILTER_REJECTION	65	82	唯一序列	Central registry has explicit prior first-stage rejection (geometry, sequence, family or monomer); no checked complex result found
+IL7RA	中央登记行	138	138	登记行	中央候选数据行；包含别名
+IL7RA	中央去重后候选	135	138	唯一序列	赛道 + 序列 SHA-256；分母是登记行
+IL7RA	中央有完成评估	36	135	唯一序列	至少一条成功中央评估，按序列去重
+IL7RA	中央未见完成评估	99	135	唯一序列	反查历史档案；缺记录不算已评估
+IL7RA	中央缺评估但找到完整旧结果	0	99	唯一序列	精确身份 + 已完成归档
+IL7RA	表外另有完成历史评估	13	13	唯一序列	该侧池来自已有结构/评估产物；与中央按序列哈希去重
+IL7RA	当前草稿就绪	5	135	唯一序列	现有本地草稿；分母为中央已登记池，不作单批筛选通过率
+IL7RA	本次新证明可以直接入稿	0	112	唯一序列	待归档和缺评估池；旧模型/前筛/缺复评均保留
+IL7RA	ALIAS_STATUS_CONFLICT	1	99	唯一序列	Same sequence has aliases with conflicting archive statuses; no verified complex result
+IL7RA	EXPLICIT_NOT_NOMINATED	22	99	唯一序列	Central reason explicitly says not selected/nominated for the subsequent stage
+IL7RA	PENDING_OR_INSUFFICIENT_EVIDENCE	25	99	唯一序列	No checked complex output and no conclusive non-run disposition
+IL7RA	PENDING_REFERENCE_REVIEW	2	99	唯一序列	Central record has unresolved reference review; no complex result verified
+IL7RA	PREFILTER_REJECTION	49	99	唯一序列	Central registry has explicit prior first-stage rejection (geometry, sequence, family or monomer); no checked complex result found

@@ -1,0 +1,332 @@
+{
+  "state": {
+    "stage": "complete",
+    "pid": 3619777,
+    "predictions": 6,
+    "ran_seeds": [
+      112
+    ],
+    "qualified": [],
+    "monomer_pass": 3,
+    "exit_status": 0
+  },
+  "proposals": 6,
+  "index": [
+    {
+      "id": "tl_prospective_fixed_2",
+      "seed": 112,
+      "score": {
+        "A_to_D": 0.4165608542093954,
+        "D_to_A": 0.4983737440100726,
+        "AD_min": 0.4165608542093954,
+        "B_to_D": 0.3639250229858403,
+        "D_to_B": 0.39718658388328326,
+        "BD_min": 0.3639250229858403,
+        "C_to_D": 0.5057650441120642,
+        "D_to_C": 0.6161467136682879,
+        "CD_min": 0.5057650441120642,
+        "best_pair_min": 0.5057650441120642,
+        "worst_pair_min": 0.3639250229858403,
+        "merged_min": 0.5057650441120642
+      },
+      "summary": "evaluations/two-track-calibration-expansion-20261127/TL1A/archive-complex/inference/seed112/tl_prospective_fixed_2/portfolio-record.json",
+      "observation": null
+    },
+    {
+      "id": "tl_dualmotif69_2_variant1_tail72",
+      "seed": 112,
+      "score": {
+        "A_to_D": 0.4171195663496352,
+        "D_to_A": 0.5176448048645815,
+        "AD_min": 0.4171195663496352,
+        "B_to_D": 0.5275077494717084,
+        "D_to_B": 0.6439933001344629,
+        "BD_min": 0.5275077494717084,
+        "C_to_D": 0.3486847481797872,
+        "D_to_C": 0.4132653866069466,
+        "CD_min": 0.3486847481797872,
+        "best_pair_min": 0.5275077494717084,
+        "worst_pair_min": 0.3486847481797872,
+        "merged_min": 0.5275077494717084
+      },
+      "summary": "evaluations/two-track-calibration-expansion-20261127/TL1A/archive-complex/inference/seed112/tl_dualmotif69_2_variant1_tail72/portfolio-record.json",
+      "observation": null
+    },
+    {
+      "id": "alt80_design_3_0",
+      "seed": 112,
+      "score": {
+        "A_to_D": 0.309715057296126,
+        "D_to_A": 0.4052486957800589,
+        "AD_min": 0.309715057296126,
+        "B_to_D": 0.27108350332899034,
+        "D_to_B": 0.30821301004505497,
+        "BD_min": 0.27108350332899034,
+        "C_to_D": 0.39543212255894644,
+        "D_to_C": 0.5327835731411505,
+        "CD_min": 0.39543212255894644,
+        "best_pair_min": 0.39543212255894644,
+        "worst_pair_min": 0.27108350332899034,
+        "merged_min": 0.39543212255894644
+      },
+      "summary": "evaluations/two-track-calibration-expansion-20261127/TL1A/archive-complex/inference/seed112/alt80_design_3_0/portfolio-record.json",
+      "observation": null
+    },
+    {
+      "id": "tl_calexp_fixed2_a15e",
+      "seed": 112,
+      "score": {
+        "A_to_D": 0.39967625353805103,
+        "D_to_A": 0.4854937609996692,
+        "AD_min": 0.39967625353805103,
+        "B_to_D": 0.35177490678359796,
+        "D_to_B": 0.38534049604879794,
+        "BD_min": 0.35177490678359796,
+        "C_to_D": 0.48505565668903416,
+        "D_to_C": 0.6048245053044866,
+        "CD_min": 0.48505565668903416,
+        "best_pair_min": 0.48505565668903416,
+        "worst_pair_min": 0.35177490678359796,
+        "merged_min": 0.48505565668903416
+      },
+      "summary": "evaluations/two-track-calibration-expansion-20261127/TL1A/archive-complex/inference/seed112/tl_calexp_fixed2_a15e/portfolio-record.json",
+      "observation": {
+        "id": "tl_calexp_fixed2_a15e",
+        "seed": 112,
+        "comparison": "tl_prospective_fixed_2",
+        "lane": "property",
+        "design_pose": {
+          "chain_map": "CBA",
+          "target_rmsd_A": 1.0327406579585359,
+          "binder_rmsd_A": 0.9550311683482714,
+          "jaccard": 0.8793103448275862,
+          "all_maps": [
+            {
+              "chain_map": "ABC",
+              "target_rmsd_A": 22.65407689147489,
+              "binder_rmsd_A": 62.110040804555645,
+              "jaccard": 0.0
+            },
+            {
+              "chain_map": "ACB",
+              "target_rmsd_A": 1.037536908823735,
+              "binder_rmsd_A": 64.69111250954685,
+              "jaccard": 0.0
+            },
+            {
+              "chain_map": "BAC",
+              "target_rmsd_A": 1.0654383958214968,
+              "binder_rmsd_A": 65.04460798358816,
+              "jaccard": 0.0
+            },
+            {
+              "chain_map": "BCA",
+              "target_rmsd_A": 22.661978457196458,
+              "binder_rmsd_A": 4.145639436421799,
+              "jaccard": 0.8166666666666667
+            },
+            {
+              "chain_map": "CAB",
+              "target_rmsd_A": 22.651239990037734,
+              "binder_rmsd_A": 61.89232851458546,
+              "jaccard": 0.018691588785046728
+            },
+            {
+              "chain_map": "CBA",
+              "target_rmsd_A": 1.0327406579585359,
+              "binder_rmsd_A": 0.9550311683482714,
+              "jaccard": 0.8793103448275862
+            }
+          ],
+          "passed": true
+        },
+        "repeat_pose": null,
+        "score_delta": {
+          "best_pair_min": -0.02070938742303008,
+          "worst_pair_min": -0.012150116202242323,
+          "merged_min": -0.02070938742303008
+        },
+        "property_delta": {
+          "pct": -1.3478878240024628,
+          "patch_A2": 8.7418035718606
+        },
+        "passed": false,
+        "pose_pass": true,
+        "merit_pass": false,
+        "hard_overlap": 0
+      }
+    },
+    {
+      "id": "tl_calexp_tail72_a48e",
+      "seed": 112,
+      "score": {
+        "A_to_D": 0.42285578561836196,
+        "D_to_A": 0.5242798767165514,
+        "AD_min": 0.42285578561836196,
+        "B_to_D": 0.5324820541372508,
+        "D_to_B": 0.6501341216190741,
+        "BD_min": 0.5324820541372508,
+        "C_to_D": 0.3533796984950206,
+        "D_to_C": 0.42003540096385467,
+        "CD_min": 0.3533796984950206,
+        "best_pair_min": 0.5324820541372508,
+        "worst_pair_min": 0.3533796984950206,
+        "merged_min": 0.5324820541372508
+      },
+      "summary": "evaluations/two-track-calibration-expansion-20261127/TL1A/archive-complex/inference/seed112/tl_calexp_tail72_a48e/portfolio-record.json",
+      "observation": {
+        "id": "tl_calexp_tail72_a48e",
+        "seed": 112,
+        "comparison": "tl_dualmotif69_2_variant1_tail72",
+        "lane": "property",
+        "design_pose": {
+          "chain_map": "BAC",
+          "target_rmsd_A": 0.7710064023869695,
+          "binder_rmsd_A": 1.5456100095851344,
+          "jaccard": 0.8771929824561403,
+          "all_maps": [
+            {
+              "chain_map": "ABC",
+              "target_rmsd_A": 22.592277162737137,
+              "binder_rmsd_A": 70.82728783127479,
+              "jaccard": 0.0
+            },
+            {
+              "chain_map": "ACB",
+              "target_rmsd_A": 0.7773781930906608,
+              "binder_rmsd_A": 61.54104512632699,
+              "jaccard": 0.0
+            },
+            {
+              "chain_map": "BAC",
+              "target_rmsd_A": 0.7710064023869695,
+              "binder_rmsd_A": 1.5456100095851344,
+              "jaccard": 0.8771929824561403
+            },
+            {
+              "chain_map": "BCA",
+              "target_rmsd_A": 22.562803272619604,
+              "binder_rmsd_A": 46.209942917828265,
+              "jaccard": 0.01904761904761905
+            },
+            {
+              "chain_map": "CAB",
+              "target_rmsd_A": 22.56947779768406,
+              "binder_rmsd_A": 38.81944284647398,
+              "jaccard": 0.8135593220338984
+            },
+            {
+              "chain_map": "CBA",
+              "target_rmsd_A": 0.7605461446060813,
+              "binder_rmsd_A": 62.475259935612506,
+              "jaccard": 0.0
+            }
+          ],
+          "passed": true
+        },
+        "repeat_pose": null,
+        "score_delta": {
+          "best_pair_min": 0.004974304665542384,
+          "worst_pair_min": 0.004694950315233426,
+          "merged_min": 0.004974304665542384
+        },
+        "property_delta": {
+          "pct": -1.3150088335030503,
+          "patch_A2": -81.93454282139771
+        },
+        "passed": false,
+        "pose_pass": true,
+        "merit_pass": true,
+        "hard_overlap": 1
+      }
+    },
+    {
+      "id": "tl_calexp_alt80_a30e",
+      "seed": 112,
+      "score": {
+        "A_to_D": 0.3189154406039153,
+        "D_to_A": 0.4144837350699847,
+        "AD_min": 0.3189154406039153,
+        "B_to_D": 0.27780652314616894,
+        "D_to_B": 0.3159246929972897,
+        "BD_min": 0.27780652314616894,
+        "C_to_D": 0.4042938620645982,
+        "D_to_C": 0.541564848270745,
+        "CD_min": 0.4042938620645982,
+        "best_pair_min": 0.4042938620645982,
+        "worst_pair_min": 0.27780652314616894,
+        "merged_min": 0.4042938620645982
+      },
+      "summary": "evaluations/two-track-calibration-expansion-20261127/TL1A/archive-complex/inference/seed112/tl_calexp_alt80_a30e/portfolio-record.json",
+      "observation": {
+        "id": "tl_calexp_alt80_a30e",
+        "seed": 112,
+        "comparison": "alt80_design_3_0",
+        "lane": "property",
+        "design_pose": {
+          "chain_map": "ABC",
+          "target_rmsd_A": 0.7108251428514952,
+          "binder_rmsd_A": 1.350602752146224,
+          "jaccard": 0.8421052631578947,
+          "all_maps": [
+            {
+              "chain_map": "ABC",
+              "target_rmsd_A": 0.7108251428514952,
+              "binder_rmsd_A": 1.350602752146224,
+              "jaccard": 0.8421052631578947
+            },
+            {
+              "chain_map": "ACB",
+              "target_rmsd_A": 22.66528197464388,
+              "binder_rmsd_A": 54.40189580751789,
+              "jaccard": 0.009615384615384616
+            },
+            {
+              "chain_map": "BAC",
+              "target_rmsd_A": 22.681264885709535,
+              "binder_rmsd_A": 29.606033606718615,
+              "jaccard": 0.8103448275862069
+            },
+            {
+              "chain_map": "BCA",
+              "target_rmsd_A": 0.720239489792476,
+              "binder_rmsd_A": 64.36936546575244,
+              "jaccard": 0.0
+            },
+            {
+              "chain_map": "CAB",
+              "target_rmsd_A": 0.694285035823014,
+              "binder_rmsd_A": 64.69550545186847,
+              "jaccard": 0.0
+            },
+            {
+              "chain_map": "CBA",
+              "target_rmsd_A": 22.67874890935778,
+              "binder_rmsd_A": 65.73596398572062,
+              "jaccard": 0.0
+            }
+          ],
+          "passed": true
+        },
+        "repeat_pose": null,
+        "score_delta": {
+          "best_pair_min": 0.008861739505651778,
+          "worst_pair_min": 0.006723019817178599,
+          "merged_min": 0.008861739505651778
+        },
+        "property_delta": {
+          "pct": -1.5734487809936137,
+          "patch_A2": -7.491756001015574
+        },
+        "passed": false,
+        "pose_pass": true,
+        "merit_pass": true,
+        "hard_overlap": 1
+      }
+    }
+  ],
+  "wall_s": 1562.76,
+  "postcheck_required": [],
+  "uploaded": false,
+  "submitted": false
+}

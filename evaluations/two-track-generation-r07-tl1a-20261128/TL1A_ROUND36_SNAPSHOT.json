@@ -1,0 +1,50 @@
+{
+  "round": 36,
+  "headline": "the two-gate rule was tested from the opposite direction and held; the r06 lanes were brought onto the newly generated designs",
+  "pt14_d_15_held": {
+    "G1": 0.516,
+    "G2_selection": [
+      0.294,
+      0.294
+    ],
+    "G3_holdout": [
+      0.548,
+      0.548,
+      0.548
+    ],
+    "selection_median": 0.294,
+    "holdout_median": 0.5477,
+    "verdict": "HOLD - fails the selection median, which must also clear 0.40",
+    "why_this_case_matters": "pt6_d_16 failed the other way: selection 0.400 but holdout 0.071. pt14_d_15 has a good holdout (0.548) and a bad selection set (0.294). Together they show the gate is not one-sided. The temptation with this candidate is to accept it because the holdout is the harder test - the preregistered rule requires both, and changing it now, after seeing the result, is exactly the move the freeze on thresholds exists to prevent.",
+    "no_amendment": "no threshold was changed. The rule was written before the run and applied as written."
+  },
+  "r06_lanes_widened": {
+    "before": "the lanes snapshotted 120 designs at launch; the d_12 arms generated afterwards were invisible to them",
+    "after": "restarted, now covering 160 designs, partitioned 53 / 53 / 54",
+    "safety": "the partition is a hash of the design name, so no design moves lane, and each lane skips anything with a G1 already recorded",
+    "verifier": "still alive and reading all six lane state files, so it will pick up r06 passers"
+  },
+  "generation": {
+    "r06_d12": "42/120",
+    "r07": "7/180"
+  },
+  "state": {
+    "IL7RA": 22,
+    "TL1A": 10,
+    "registry": 332,
+    "r05_scored": "78/98",
+    "r05_passes": [
+      "pt10_d_10",
+      "pt10_d_12",
+      "pt10_d_15",
+      "pt14_d_15",
+      "pt6_d_12",
+      "pt6_d_16",
+      "pt6_d_38"
+    ],
+    "r06_scored": 29,
+    "r06_passes": [
+      "pt10_d_15_T12_d_10"
+    ]
+  }
+}

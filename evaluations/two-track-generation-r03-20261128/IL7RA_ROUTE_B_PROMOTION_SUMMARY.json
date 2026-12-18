@@ -1,0 +1,45 @@
+{
+  "track": "IL7RA",
+  "before": 5,
+  "after": 19,
+  "added": 14,
+  "target": 20,
+  "remaining": 1,
+  "families_after": 17,
+  "family_composition": {
+    "il7_long_design_7_1": 2,
+    "il7_boltz_independent_design_3_0": 2,
+    "il7ra_stable_archive1_partial5_0_1": 1,
+    "new_only:il7ra_r03_pd10_d1": 1,
+    "new_only:il7ra_r03_pd10_d10": 1,
+    "new_only:il7ra_r03_pd10_d11": 1,
+    "new_only:il7ra_r03_pd10_d12": 1,
+    "new_only:il7ra_r03_pd10_d13": 1,
+    "new_only:il7ra_r03_pd10_d17": 1,
+    "new_only:il7ra_r03_pd10_d18": 1,
+    "new_only:il7ra_r03_pd10_d19": 1,
+    "new_only:il7ra_r03_pd10_d2": 1,
+    "new_only:il7ra_r03_pd10_d3": 1,
+    "new_only:il7ra_r03_pd10_d5": 1,
+    "new_only:il7ra_r03_pd10_d7": 1,
+    "new_only:il7ra_r03_pd10_d8": 1,
+    "new_only:il7ra_r03_pd10_d9": 1
+  },
+  "identity_threshold": 0.9,
+  "family_note": "clusters are by pairwise sequence identity >= 0.90; structurally every new row is a partial-diffusion variant of the same parent backbone, so sequence identity understates the shared-scaffold count",
+  "route_B_backbones_generated": 60,
+  "g0_pass": 18,
+  "g1_pass": 14,
+  "g2_g3_promote": 14,
+  "g1_range": [
+    0.425119,
+    0.893138
+  ],
+  "g3_range": [
+    0.4353,
+    0.8942
+  ],
+  "novelty_status": "NOT CHECKED - references/novelty_db has no IL-7Ra reference",
+  "metric": "OF3 ipTM proxy on the 219 aa contract receptor; project ipSAE contract metric not recomputed",
+  "family_caveat": "candidate count rose 5 -> 19 but independent scaffolds remain 3. Portfolio defensibility did not rise proportionally; this is the frozen route-B tradeoff."
+}

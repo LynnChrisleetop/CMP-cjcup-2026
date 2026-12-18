@@ -1,0 +1,49 @@
+{
+  "round": 56,
+  "headline": "the partitioned verifiers are producing; the d_12 batch finished and r07 started itself",
+  "partitioned_verification_working": {
+    "processes": 3,
+    "all_alive": true,
+    "in_flight": {
+      "pt10_d_12_T8_d_23": {
+        "worker": "8010",
+        "G2": [
+          0.785,
+          0.785
+        ]
+      },
+      "pt10_d_12_T8_d_20": {
+        "worker": "8010",
+        "G2": [
+          0.276,
+          0.276
+        ]
+      }
+    },
+    "reading": "_T8_d_23 looks like a promotion; _T8_d_20 is already below the 0.40 selection gate and will not be.",
+    "partition_1_idle": "its share of candidates is already verified, so it loops on empty rounds. Harmless, and it will pick up new passers that hash to it.",
+    "throughput_note": "two candidates are now advancing simultaneously where the serial verifier would have done them one after another."
+  },
+  "generation_chain_handed_over": {
+    "d12_batch": "T8, T12 and T16 all complete at 40 designs each",
+    "r07_started": "17:12:29 UTC, without intervention",
+    "how": "the queue watcher polls for the r06 resume process and starts r07 when it exits",
+    "why_it_matters": "the handover happened unattended. Had it not, the machine would have sat idle between batches, which is the failure this watcher was written to prevent.",
+    "r07_progress": "17/180"
+  },
+  "state": {
+    "IL7RA": 22,
+    "TL1A": 13,
+    "registry": 335,
+    "rate": 0.0504,
+    "r05_scored": "89/98",
+    "r06_scored": 50,
+    "g1_passers": 15,
+    "awaiting_verification": [
+      "pt14_d_19",
+      "pt10_d_12_T8_d_25",
+      "pt10_d_12_T8_d_20",
+      "pt10_d_12_T8_d_23"
+    ]
+  }
+}

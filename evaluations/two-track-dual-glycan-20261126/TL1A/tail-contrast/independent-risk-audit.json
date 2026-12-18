@@ -1,0 +1,126 @@
+{
+  "source": "Unrelaxed local prediction coordinate checks. Attachment distances cannot establish glycan occupancy or full compatibility.",
+  "candidate": "tl_dualmotif69_2_variant1_tail72",
+  "sequence_properties": {
+    "length": 72,
+    "potential_N_sequons": [],
+    "charge_at_7_4": -4.708812608703976,
+    "pI": 4.965818214416504,
+    "instability_index": 48.17930555555555
+  },
+  "geometry": [
+    {
+      "seed": 72,
+      "file": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-dual-glycan-20261126/TL1A/tail-contrast/inference/seed72/tl_dualmotif69_2_variant1_tail72/model.pdb",
+      "distances": {
+        "A": {
+          "N133_attachment_A": 8.710898330750371,
+          "N229_attachment_A": 18.371754595116066,
+          "tag_attachment_A": 38.34749922521447
+        },
+        "B": {
+          "N133_attachment_A": 39.98554693224959,
+          "N229_attachment_A": 40.512039389844915,
+          "tag_attachment_A": 38.236899126596136
+        },
+        "C": {
+          "N133_attachment_A": 20.157066728924942,
+          "N229_attachment_A": 15.380135312959698,
+          "tag_attachment_A": 25.74422589530837
+        }
+      },
+      "atomic_exposed_patch_delta_A2": {
+        "4": -7.324937431109987,
+        "5": 147.44876624064477,
+        "6": 13.402034260214123
+      }
+    },
+    {
+      "seed": 73,
+      "file": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-dual-glycan-20261126/TL1A/tail-contrast/inference/seed73/tl_dualmotif69_2_variant1_tail72/model.pdb",
+      "distances": {
+        "A": {
+          "N133_attachment_A": 39.91557079272545,
+          "N229_attachment_A": 40.29487001143081,
+          "tag_attachment_A": 45.643788255297544
+        },
+        "B": {
+          "N133_attachment_A": 8.825412489406364,
+          "N229_attachment_A": 19.23797701459631,
+          "tag_attachment_A": 42.539674292373356
+        },
+        "C": {
+          "N133_attachment_A": 19.294984873641152,
+          "N229_attachment_A": 14.590750792618822,
+          "tag_attachment_A": 12.102097639507964
+        }
+      },
+      "atomic_exposed_patch_delta_A2": {
+        "4": 1.2076282160399217,
+        "5": 149.6076687121917,
+        "6": 21.875537965476497
+      }
+    },
+    {
+      "seed": 74,
+      "file": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-dual-glycan-20261126/TL1A/tail-contrast/inference/seed74/tl_dualmotif69_2_variant1_tail72/model.pdb",
+      "distances": {
+        "A": {
+          "N133_attachment_A": 39.81320193573983,
+          "N229_attachment_A": 40.11189459802556,
+          "tag_attachment_A": 31.384957366195984
+        },
+        "B": {
+          "N133_attachment_A": 20.02141993934622,
+          "N229_attachment_A": 15.426567791349825,
+          "tag_attachment_A": 19.226952154546755
+        },
+        "C": {
+          "N133_attachment_A": 7.032800038359423,
+          "N229_attachment_A": 18.769375907981633,
+          "tag_attachment_A": 36.837628234973735
+        }
+      },
+      "atomic_exposed_patch_delta_A2": {
+        "4": -10.868653944359238,
+        "5": 97.3039209411059,
+        "6": -64.00429545011559
+      }
+    }
+  ],
+  "developability_by_seed": [
+    {
+      "seed": 72,
+      "candidate": {
+        "pct": 20.02888009417091,
+        "patch_area_A2": 687.4828571100271
+      },
+      "parent": {
+        "pct": 21.680198349762655,
+        "patch_area_A2": 607.2589664663806
+      }
+    },
+    {
+      "seed": 73,
+      "candidate": {
+        "pct": 18.922437851594193,
+        "patch_area_A2": 661.258569513819
+      },
+      "parent": {
+        "pct": 21.416016988885463,
+        "patch_area_A2": 461.44626313990904
+      }
+    },
+    {
+      "seed": 74,
+      "candidate": {
+        "pct": 20.00200789141475,
+        "patch_area_A2": 923.4939292154764
+      },
+      "parent": {
+        "pct": 21.26646059368435,
+        "patch_area_A2": 557.710803859538
+      }
+    }
+  ]
+}

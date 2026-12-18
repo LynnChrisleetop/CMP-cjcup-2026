@@ -1,0 +1,37 @@
+{
+  "round": 65,
+  "headline": "TL1A promoted to 14/20; the queue drained on its own and no intervention was needed",
+  "promotion": {
+    "candidate": "tl1a_r06_pt10_d_12_T8_d_23",
+    "draft": "20261128_v36"
+  },
+  "the_wait_was_correct": {
+    "last_round_i_said": "if _T8_d_23 still has not promoted, I would consider reading the result from a completed duplicate job",
+    "what_happened": "the verifier's own job completed and it promoted normally. The duplicates drained as predicted because no new ones were being created once I stopped restarting processes.",
+    "lesson": "measuring the cost before intervening - and finding it finite and self-clearing - was the right call. The previous several rounds had each restarted something, which is what created the duplicates in the first place."
+  },
+  "integrity": {
+    "files": 10,
+    "checksum_mismatches": 0,
+    "rows": 14,
+    "unique": 14,
+    "registry_agrees": true
+  },
+  "state": {
+    "IL7RA": 22,
+    "TL1A": 14,
+    "registry": 336,
+    "rate": 0.0559,
+    "r05_scored": "90/98",
+    "r06_scored": 53,
+    "g1_passers": 17,
+    "awaiting_verification": [
+      "pt14_d_19",
+      "pt10_d_12_T8_d_20",
+      "pt10_d_12_T8_d_23",
+      "pt10_d_12_T8_d_4",
+      "pt10_d_12_T8_d_5"
+    ],
+    "r07": "60/180"
+  }
+}

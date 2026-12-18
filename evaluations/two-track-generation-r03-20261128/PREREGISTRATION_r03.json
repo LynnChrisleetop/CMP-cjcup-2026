@@ -1,0 +1,113 @@
+{
+  "batch_id": "two-track-generation-r03-20261128",
+  "written_at": "2026-11-28T05:05Z",
+  "written_before_any_run": true,
+  "track": "IL7RA",
+  "route": "B_local_diversification_around_proven_pose",
+  "why_this_route": "Route A (fresh receptor-conditioned generation) was closed after 0/7 at G1 with ipTM 0.057-0.133. Sequence rescue on the same backbones raised ipTM only to 0.19-0.27, still below the weakest existing candidate (0.345), so the backbones themselves are inadequate. The only asset in the project that reliably produces a real interface is il7ra_stable_archive1_partial5_0_1 (OF3 ipTM 0.844, PAE min 1.11 A, 33 binder interface residues, min cross-interface distance 2.86 A). This batch diversifies around it.",
+  "explicit_tradeoff": "Outputs will be FAMILY NEIGHBOURS of partial5_0_1, not new families. That is accepted deliberately: the immediate constraint is getting anything through G1, and no other asset does. Family diversification is a separate, later objective and must not be quietly dropped.",
+  "calibration_evidence": {
+    "source": "runs/IL7RA/20261128_r03/_pd_mono2",
+    "partial_T_vs_backbone_rmsd": {
+      "3": "0.43-0.56",
+      "10": "0.76-0.97",
+      "15": "0.91-1.55",
+      "20": "1.13-2.26"
+    },
+    "chosen": [
+      10,
+      15,
+      20
+    ],
+    "rationale": "T=3 changes almost nothing; 10-20 keeps the proven fold while introducing real variation"
+  },
+  "negative_results_recorded": {
+    "all_motif_partial_diffusion": "contigs [A1-219/0 B1-85] on a complex fails: 'Invalid shape in axis 0: 0' - the diffused region is empty",
+    "motif_scaffolding_rebuild_flanks": "contigs [A1-219/0 14-14 D15-53 32-32] runs but emits B/C/D as separate chains; join gaps measured 28-81 A, so the fragments cannot be ligated into one binder",
+    "chain_labeled_monomer": "contigs [A1-85] on an 85-mer also fails with the empty-region error",
+    "working_form": "bare length [85-85] with input_pdb = the 85-mer seed, diffuser.partial_T in 10..20"
+  },
+  "frozen_inputs": {
+    "seed_binder": {
+      "path": "runs/IL7RA/20261128_r03/_pd_mono2/binder85.pdb",
+      "sha256": "9911f4841a485efcac2c87ae098b86fa7544f956be28133ac7b232cc26120c4c"
+    },
+    "source_complex": {
+      "path": "evaluations/two-track-tail72-stability-20261127/IL7RA/partial-backbone/inverse/archive1_partial5_0/il7ra_stable_archive1_partial5_0_1.pdb",
+      "sha256": "fee5ae98a676ffad5556335345d6f47992997f37a5b1d6f7766371ddd0245f9f"
+    }
+  },
+  "generation": {
+    "engine": "RFdiffusion 1.1.0 Complex_base_ckpt",
+    "weights_sha256": "76e4e260aefee3b582bd76b77ab95d2592e64f00c51bf344968ab9239f3250bc",
+    "contigs": "[85-85]",
+    "partial_T_values": [
+      10,
+      15,
+      20
+    ],
+    "designs_per_T": 20,
+    "total_backbones": 60,
+    "sequence_design": {
+      "engine": "ProteinMPNN v_48_020",
+      "num_seq_per_backbone": 8,
+      "sampling_temp": 0.1,
+      "soluble_weights": true,
+      "composition_gate": {
+        "hydrophobic_frac_min": 0.39,
+        "charged_frac_max": 0.49
+      }
+    }
+  },
+  "gates": {
+    "G0_backbone_geometry_backbone_only": {
+      "backbone_rmsd_to_seed_A": [
+        0.8,
+        4.0
+      ],
+      "min_backbone_distance_binder_receptor_A": 3.2,
+      "min_binder_interface_residues_CA_8A": 12,
+      "rationale": "12 rather than 8 because partial5_0_1 itself has 18 at 8 A; a variant that loses half the interface has already failed the thing it was supposed to preserve"
+    },
+    "G1_of3_single_seed": {
+      "receptor": "219 aa ECD contract",
+      "iptm_floor": 0.345,
+      "pae_min_ceiling_A": 12.0,
+      "anchor": "0.345 is the weakest existing candidate, not an invented number"
+    },
+    "G2_multiseed": {
+      "seeds": [
+        101,
+        102,
+        103
+      ],
+      "median_iptm_floor": 0.4,
+      "worst_seed_iptm_floor": 0.3
+    },
+    "G3_holdout": {
+      "seeds": [
+        201,
+        202,
+        203
+      ],
+      "holdout_iptm_floor": 0.4
+    },
+    "G4_preflight": "unique sha256, tools/check_sequence_compliance.py, NOVELTY_PREFLIGHT no blocking overlap"
+  },
+  "promotion_requires_all_four": [
+    "pose retained on the full receptor",
+    "interface confidence at or above the track primary under the same contract",
+    "raw geometry free of inter-chain hard clashes",
+    "holdout above floor, local preflight passes, sequence unique"
+  ],
+  "what_would_falsify": [
+    "0 backbones pass G0 -> partial_T range is wrong or the seed cannot tolerate diffusion",
+    "G0 passes but G1 0/10 -> the 0.844 prediction does not survive resequencing; then partial5_0_1 itself needs re-examination",
+    "G1 passes widely -> good, but check family collapse before claiming portfolio progress"
+  ],
+  "not_permitted": [
+    "threshold changes after the run starts",
+    "counting family neighbours as independent families",
+    "uploading or submitting"
+  ]
+}

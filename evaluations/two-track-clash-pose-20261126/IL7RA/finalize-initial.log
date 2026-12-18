@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-clash-pose-20261126/IL7RA/pose-audit.py", line 80, in <module>
+    if (af/'model.pdb').exists():entries[condition]=audit(item,af/'model.pdb',af/'confidence.npz')
+                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-clash-pose-20261126/IL7RA/pose-audit.py", line 51, in audit
+    ot,ob=ca(obs['A']),ca(obs[oc])
+             ~~~^^^^^
+  File "/pyg-vepfs/public/qlw/nf-pipelines/tools/esmfold2/.venv/lib/python3.12/site-packages/Bio/PDB/Entity.py", line 65, in __getitem__
+    return self.child_dict[id]
+           ~~~~~~~~~~~~~~~^^^^
+KeyError: 'A'
+Traceback (most recent call last):
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-clash-pose-20261126/IL7RA/finalize.py", line 13, in <module>
+    subprocess.run([sys.executable,str(r/'pose-audit.py')],check=True)
+  File "/root/.local/share/uv/python/cpython-3.12.11-linux-x86_64-gnu/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/pyg-vepfs/public/qlw/nf-pipelines/tools/esmfold2/.venv/bin/python', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-clash-pose-20261126/IL7RA/pose-audit.py']' returned non-zero exit status 1.

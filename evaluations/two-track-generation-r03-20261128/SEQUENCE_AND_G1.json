@@ -1,0 +1,26 @@
+{
+  "written_at": "2026-11-28T05:48Z",
+  "written_before_sequence_design": true,
+  "applies_to": "runs/IL7RA/20261128_r03_l4/pd_*.pdb that passed G0",
+  "excluded": ["pd_5"],
+  "sequence_design": {
+    "engine": "ProteinMPNN soluble v_48_020",
+    "designed_chain": "B",
+    "fixed_chain": "A",
+    "omit_AAs": "C",
+    "temperatures": [0.15, 0.25, 0.35],
+    "num_seq_per_temperature": 8,
+    "selection": "lowest MPNN score among sequences that pass both screens"
+  },
+  "screens_before_gpu": {
+    "composition": {"hydrophobic_frac_min": 0.39, "charged_frac_max": 0.49, "source": "IL7RA_COMPOSITION_GATE.json"},
+    "complexity": {"entropy_min": 3.06, "distinct_residues_min": 13, "longest_homopolymer_max": 3, "max_single_residue_frac_max": 0.29, "source": "round-summary low-complexity gate anchored on the ten draft candidates"}
+  },
+  "G1": {
+    "endpoint": "http://192.168.1.39:8000",
+    "seed": 101,
+    "iptm_floor": 0.5,
+    "one_sequence_per_backbone": true,
+    "no_submission_to_contest": true
+  }
+}

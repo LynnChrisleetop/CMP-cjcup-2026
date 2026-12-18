@@ -1,0 +1,464 @@
+[
+  {
+    "id": "il7ra_boltz72_dual_glyco_no_exclusion",
+    "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-dual-glycan-20261126/IL7RA/boltz-contrast/normalized/no_exclusion/seed_726182/predictions/no_exclusion_sample_0.cif",
+    "source_backbone": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-dual-glycan-20261126/IL7RA/boltz-contrast/no_exclusion/raw/intermediate_designs/design.cif",
+    "backbone": "il7ra_boltz72_dual_glyco_no_exclusion",
+    "generator": "BoltzGen paired",
+    "parent": "il7_long_design_7_1",
+    "source_conformer": "lead62",
+    "observed_N151_min_A": 0.9493547987024415,
+    "observed_N151_pairs_under_2A": 18,
+    "observed_N65_min_A": 43.82195903493548,
+    "observed_N65_pairs_under_2A": 0,
+    "observed_N49_min_A": 13.774814894972952,
+    "observed_N49_pairs_under_2A": 0,
+    "reference_target_core_rmsd_A": 0.052006210388262426,
+    "max_peptide_CN_A": 1.3604769251552888,
+    "interface_geometry": {
+      "target_residues": 3,
+      "binder_residues": 2,
+      "ca_pairs": 21,
+      "backbone_clashes": 0,
+      "binder_backbone_burial_A2": 64.32333046727217,
+      "target_backbone_burial_A2": 65.76507016785763
+    },
+    "geometry_across_frames": {
+      "independent62": {
+        "footprint": [
+          133,
+          134,
+          136,
+          138,
+          151,
+          185,
+          186,
+          187
+        ],
+        "anchor_hits": [
+          136,
+          138,
+          187
+        ],
+        "anchor_binder_contacts": {
+          "136": [
+            8,
+            9
+          ],
+          "138": [
+            7,
+            8,
+            9,
+            10
+          ],
+          "187": [
+            44,
+            45,
+            46,
+            47
+          ]
+        },
+        "min_heavy_A": 2.461397727282991,
+        "min_glycan_attachment_A": 2.5976279213254054,
+        "min_tail_attachment_A": 28.701772685917202,
+        "domain_core_fit_A": 0.4306157061290172,
+        "fraction_home_contacts_retained": 0.7777777777777778,
+        "both_independently_contacted_clusters": true
+      },
+      "independent63": {
+        "footprint": [
+          133,
+          134,
+          136,
+          138,
+          149,
+          151,
+          185,
+          186,
+          187
+        ],
+        "anchor_hits": [
+          136,
+          138,
+          187
+        ],
+        "anchor_binder_contacts": {
+          "136": [
+            8
+          ],
+          "138": [
+            7,
+            8,
+            9,
+            10
+          ],
+          "187": [
+            44,
+            45,
+            46,
+            47,
+            67,
+            68
+          ]
+        },
+        "min_heavy_A": 2.5827332283354867,
+        "min_glycan_attachment_A": 2.5970137859452436,
+        "min_tail_attachment_A": 38.86574660556652,
+        "domain_core_fit_A": 0.3083646164560038,
+        "fraction_home_contacts_retained": 0.8888888888888888,
+        "both_independently_contacted_clusters": true
+      },
+      "lead62": {
+        "footprint": [
+          133,
+          134,
+          136,
+          138,
+          149,
+          151,
+          156,
+          185,
+          187
+        ],
+        "anchor_hits": [
+          136,
+          138,
+          187
+        ],
+        "anchor_binder_contacts": {
+          "136": [
+            8,
+            9
+          ],
+          "138": [
+            7,
+            8,
+            9,
+            10
+          ],
+          "187": [
+            44,
+            45,
+            46,
+            47,
+            66,
+            68
+          ]
+        },
+        "min_heavy_A": 2.3607921042143727,
+        "min_glycan_attachment_A": 2.3607921042143727,
+        "min_tail_attachment_A": 33.6910464237951,
+        "domain_core_fit_A": 7.499902208289901e-07,
+        "fraction_home_contacts_retained": 1.0,
+        "both_independently_contacted_clusters": true
+      },
+      "lead63": {
+        "footprint": [
+          133,
+          134,
+          136,
+          138,
+          149,
+          151,
+          156,
+          185,
+          186,
+          187
+        ],
+        "anchor_hits": [
+          136,
+          138,
+          187
+        ],
+        "anchor_binder_contacts": {
+          "136": [
+            8
+          ],
+          "138": [
+            7,
+            8,
+            9,
+            10
+          ],
+          "187": [
+            44,
+            45,
+            46,
+            47,
+            66,
+            68
+          ]
+        },
+        "min_heavy_A": 2.408038193035842,
+        "min_glycan_attachment_A": 2.408038193035842,
+        "min_tail_attachment_A": 31.472295637737357,
+        "domain_core_fit_A": 0.21548936241735525,
+        "fraction_home_contacts_retained": 1.0,
+        "both_independently_contacted_clusters": true
+      }
+    },
+    "robust_frames": [],
+    "previous_max_footprint_jaccard": 0.0,
+    "rejection_reasons": [
+      "insufficient_backbone_interface",
+      "glycan_attachment_proximity",
+      "observed_N151_sugar_overlap",
+      "surface_not_maintained_across_conformers"
+    ],
+    "geometry_pass": false,
+    "arm": "no_exclusion",
+    "raw_seed": 726182,
+    "glycan_attachment_sites_A": {
+      "independent62": {
+        "49": 16.51094419705756,
+        "65": 43.35717929542132,
+        "151": 2.5976279213254054,
+        "182": 15.556010461828112,
+        "232": 25.425801536948445,
+        "233": 15.538008935043306
+      },
+      "independent63": {
+        "49": 16.62340877034067,
+        "65": 44.05131794257438,
+        "151": 2.5970137859452436,
+        "182": 15.411845894082372,
+        "232": 22.3965458436622,
+        "233": 27.793707130404407
+      },
+      "lead62": {
+        "49": 17.648765967007773,
+        "65": 44.81617598555217,
+        "151": 2.3607921042143727,
+        "182": 15.367221782974946,
+        "232": 24.584134530593808,
+        "233": 24.27098916216817
+      },
+      "lead63": {
+        "49": 17.24354753194368,
+        "65": 44.13932000913565,
+        "151": 2.408038193035842,
+        "182": 15.376845154584947,
+        "232": 21.912776784372504,
+        "233": 26.066886060393696
+      }
+    }
+  },
+  {
+    "id": "il7ra_boltz72_dual_glyco_exclude_n151_n182_neighborhood",
+    "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-dual-glycan-20261126/IL7RA/boltz-contrast/normalized/exclude_n151_n182_neighborhood/seed_726182/predictions/exclude_n151_n182_neighborhood_sample_0.cif",
+    "source_backbone": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-dual-glycan-20261126/IL7RA/boltz-contrast/exclude_n151_n182_neighborhood/raw/intermediate_designs/design.cif",
+    "backbone": "il7ra_boltz72_dual_glyco_exclude_n151_n182_neighborhood",
+    "generator": "BoltzGen paired",
+    "parent": "il7_long_design_7_1",
+    "source_conformer": "lead62",
+    "observed_N151_min_A": 7.3223868035482145,
+    "observed_N151_pairs_under_2A": 0,
+    "observed_N65_min_A": 47.76147033378052,
+    "observed_N65_pairs_under_2A": 0,
+    "observed_N49_min_A": 17.953696596871417,
+    "observed_N49_pairs_under_2A": 0,
+    "reference_target_core_rmsd_A": 0.05104842588170999,
+    "max_peptide_CN_A": 1.3466384342324356,
+    "interface_geometry": {
+      "target_residues": 3,
+      "binder_residues": 1,
+      "ca_pairs": 14,
+      "backbone_clashes": 0,
+      "binder_backbone_burial_A2": 36.193057457687246,
+      "target_backbone_burial_A2": 39.38275417799014
+    },
+    "geometry_across_frames": {
+      "independent62": {
+        "footprint": [
+          138,
+          139,
+          140,
+          141,
+          187
+        ],
+        "anchor_hits": [
+          138,
+          140,
+          187
+        ],
+        "anchor_binder_contacts": {
+          "138": [
+            70,
+            71
+          ],
+          "140": [
+            8
+          ],
+          "187": [
+            44,
+            47,
+            48,
+            49
+          ]
+        },
+        "min_heavy_A": 3.283646272854064,
+        "min_glycan_attachment_A": 8.681219384571738,
+        "min_tail_attachment_A": 20.36618474572777,
+        "domain_core_fit_A": 0.4306157061290172,
+        "fraction_home_contacts_retained": 1.0,
+        "both_independently_contacted_clusters": true
+      },
+      "independent63": {
+        "footprint": [
+          138,
+          139,
+          140,
+          141,
+          187
+        ],
+        "anchor_hits": [
+          138,
+          140,
+          187
+        ],
+        "anchor_binder_contacts": {
+          "138": [
+            70,
+            71
+          ],
+          "140": [
+            8,
+            44,
+            47
+          ],
+          "187": [
+            47,
+            48,
+            49
+          ]
+        },
+        "min_heavy_A": 3.028049478293186,
+        "min_glycan_attachment_A": 10.609069079915647,
+        "min_tail_attachment_A": 29.99622807554278,
+        "domain_core_fit_A": 0.3083646164560038,
+        "fraction_home_contacts_retained": 1.0,
+        "both_independently_contacted_clusters": true
+      },
+      "lead62": {
+        "footprint": [
+          138,
+          139,
+          140,
+          141,
+          187
+        ],
+        "anchor_hits": [
+          138,
+          140,
+          187
+        ],
+        "anchor_binder_contacts": {
+          "138": [
+            70,
+            71
+          ],
+          "140": [
+            8,
+            44,
+            47
+          ],
+          "187": [
+            44,
+            47,
+            48,
+            49
+          ]
+        },
+        "min_heavy_A": 3.1899953271468515,
+        "min_glycan_attachment_A": 10.332324302493182,
+        "min_tail_attachment_A": 29.69642791560453,
+        "domain_core_fit_A": 7.499902208289901e-07,
+        "fraction_home_contacts_retained": 1.0,
+        "both_independently_contacted_clusters": true
+      },
+      "lead63": {
+        "footprint": [
+          138,
+          139,
+          140,
+          141,
+          187
+        ],
+        "anchor_hits": [
+          138,
+          140,
+          187
+        ],
+        "anchor_binder_contacts": {
+          "138": [
+            70,
+            71
+          ],
+          "140": [
+            8,
+            47
+          ],
+          "187": [
+            44,
+            47,
+            48,
+            49
+          ]
+        },
+        "min_heavy_A": 3.233031144624641,
+        "min_glycan_attachment_A": 10.413563208017827,
+        "min_tail_attachment_A": 25.234744909184403,
+        "domain_core_fit_A": 0.21548936241735525,
+        "fraction_home_contacts_retained": 1.0,
+        "both_independently_contacted_clusters": true
+      }
+    },
+    "robust_frames": [
+      "independent62",
+      "independent63",
+      "lead62",
+      "lead63"
+    ],
+    "previous_max_footprint_jaccard": 0.0,
+    "rejection_reasons": [
+      "insufficient_backbone_interface"
+    ],
+    "geometry_pass": false,
+    "arm": "exclude_n151_n182_neighborhood",
+    "raw_seed": 726182,
+    "glycan_attachment_sites_A": {
+      "independent62": {
+        "49": 22.41952034205761,
+        "65": 46.96115893005192,
+        "151": 10.570497632036565,
+        "182": 19.27660333993247,
+        "232": 19.05166349342715,
+        "233": 8.681219384571738
+      },
+      "independent63": {
+        "49": 22.56571529970062,
+        "65": 47.94057177482956,
+        "151": 10.609069079915647,
+        "182": 19.137659187169813,
+        "232": 14.701349665761489,
+        "233": 21.583532804933537
+      },
+      "lead62": {
+        "49": 23.77959793655487,
+        "65": 49.35421417975117,
+        "151": 10.332324302493182,
+        "182": 19.110248235676305,
+        "232": 19.075686502527127,
+        "233": 18.66013850086602
+      },
+      "lead63": {
+        "49": 23.218947940685627,
+        "65": 48.448771108719484,
+        "151": 10.413563208017827,
+        "182": 19.07153053286799,
+        "232": 14.307773149993455,
+        "233": 20.107515070915802
+      }
+    }
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "batch_id": "two-track-generation-r08-tl1a-20261128",
+  "track": "TL1A",
+  "route": "B5_fifth_generation_margin_thickening",
+  "written_before_any_run": true,
+  "seed": "pt10_d_12_T8_d_23, the strongest candidate of the campaign (G1 0.7888, selection median 0.7851, holdout median 0.7736)",
+  "why_this_seed": "it is the best of the twenty TL1A rows, and it sits in the r06 d_12 T8 sub-lineage while r07 seeded from pt10_d_15 - so the two newest batches are not the same line",
+  "generation": {"contigs": "[80-80]", "arms": [4, 8, 12], "designs_per_arm": 60,
+                 "total_designs": 180, "engine": "RFdiffusion 1.1.0 Complex_base_ckpt"},
+  "why": "both tracks have met their targets. TL1A is at exactly 20 of 20 with no margin, so this batch exists to make the twentieth row the floor rather than the ceiling.",
+  "scoring": "identical three-chain contract and gates as r05, r06 and r07; nothing relaxed",
+  "falsification": ["yield no better than the low end -> the lineage is exhausted at this seed too",
+                    "yield at or above the earlier batches -> confirm the strongest-seed hypothesis"],
+  "not_permitted": ["global ipTM as a binder metric", "promotion without G2 and G3", "uploading or submitting"]
+}

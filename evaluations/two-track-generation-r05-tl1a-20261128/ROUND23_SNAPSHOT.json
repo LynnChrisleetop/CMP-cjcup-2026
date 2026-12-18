@@ -1,0 +1,57 @@
+{
+  "round": 23,
+  "IL7RA": {
+    "rows": 22,
+    "target": 20,
+    "status": "met"
+  },
+  "TL1A": {
+    "rows": 7,
+    "target": 20,
+    "remaining": 13,
+    "promoted_this_round": [
+      "tl1a_r05_pt10_d_12"
+    ]
+  },
+  "promotion_evidence": {
+    "candidate": "tl1a_r05_pt10_d_12",
+    "note": "r05 stem pt10_d_12 collides with an r03 stem but is a different sequence (identity 0.375); the promoted id carries the r05 prefix",
+    "G1": 0.6867,
+    "G2": [
+      0.631,
+      0.538
+    ],
+    "G3_holdout": [
+      0.59,
+      0.649,
+      0.684
+    ],
+    "selection_median": 0.631,
+    "selection_worst": 0.538,
+    "holdout_median": 0.6493,
+    "gates": {
+      "G2_median_ge_0.40": true,
+      "G2_worst_ge_0.30": true,
+      "G3_holdout_median_ge_0.40": true
+    }
+  },
+  "rejected_this_round": {
+    "pt10_d_10": "selection median 0.342 and holdout median 0.356, both below 0.40"
+  },
+  "measured_throughput": {
+    "single_sample_seconds_median": 157,
+    "two_seed_job_seconds": 280,
+    "three_seed_job_seconds": 400,
+    "samples_per_hour_per_worker": 23.0,
+    "workers": 2,
+    "combined_samples_per_hour": 46.0,
+    "correction": "the earlier 5-7 minute per job figure was wrong by roughly 2.5x; the real cost is about 150 s per sample. The completion estimate was corrected from 8-11 hours to about 4"
+  },
+  "contention": "the other writer is also scoring on worker-1 (jobs named TL1A_r05_arm2_*, TL1A_r04_arm1_*), so real wall clock will exceed the 4 hour figure",
+  "projection": {
+    "remaining_g1_scans": 86,
+    "expected_additional_g1_passers": 21,
+    "estimated_samples_left": 191,
+    "estimated_hours": 4.2
+  }
+}

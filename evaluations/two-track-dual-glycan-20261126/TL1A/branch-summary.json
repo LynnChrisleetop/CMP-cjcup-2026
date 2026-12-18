@@ -1,0 +1,502 @@
+{
+  "status": "complete",
+  "routes": {
+    "fixed-backbone": {
+      "proposals": 2,
+      "generated_structural_families": 1,
+      "geometry_pass": 2,
+      "geometry_reasons": {},
+      "monomer_pass": 1,
+      "monomer": {
+        "tl_dualmotif69_2_archived_variant1": {
+          "plddt": 70.98473358154297,
+          "design_CA_RMSD_A": 1.2103868178585067,
+          "passed": true,
+          "prediction_path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-dual-glycan-20261126/TL1A/fixed-backbone/monomer/tl_dualmotif69_2_archived_variant1.cif",
+          "schedule_profile": "history"
+        },
+        "tl_dualmotif69_2_archived_variant2": {
+          "plddt": 65.9261245727539,
+          "design_CA_RMSD_A": 1.4386205326697212,
+          "passed": false,
+          "prediction_path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-dual-glycan-20261126/TL1A/fixed-backbone/monomer/tl_dualmotif69_2_archived_variant2.cif",
+          "schedule_profile": "history"
+        }
+      },
+      "ran_seeds": [
+        69
+      ],
+      "qualified": [],
+      "observations": [
+        {
+          "candidate": "tl_dualmotif69_2_archived_variant1",
+          "parent": "tl_prospective_fixed_2",
+          "seed": 69,
+          "delta": {
+            "best_pair_min": 0.11847413182528133,
+            "worst_pair_min": 0.0656246373419423,
+            "merged_min": 0.11847413182528133
+          },
+          "pose_to_source": {
+            "chain_map": "ACB",
+            "target_rmsd_A": 1.606695025525061,
+            "binder_rmsd_A": 5.6495999318886865,
+            "jaccard": 0.8387096774193549,
+            "all_maps": [
+              {
+                "chain_map": "ABC",
+                "target_rmsd_A": 22.863071540287578,
+                "binder_rmsd_A": 51.905924371484666,
+                "jaccard": 0.78125
+              },
+              {
+                "chain_map": "ACB",
+                "target_rmsd_A": 1.606695025525061,
+                "binder_rmsd_A": 5.6495999318886865,
+                "jaccard": 0.8387096774193549
+              },
+              {
+                "chain_map": "BAC",
+                "target_rmsd_A": 1.5985193124532868,
+                "binder_rmsd_A": 62.198589894982554,
+                "jaccard": 0.0
+              },
+              {
+                "chain_map": "BCA",
+                "target_rmsd_A": 22.85396310132147,
+                "binder_rmsd_A": 31.5534368389909,
+                "jaccard": 0.017857142857142856
+              },
+              {
+                "chain_map": "CAB",
+                "target_rmsd_A": 22.879442854505115,
+                "binder_rmsd_A": 71.14998329346545,
+                "jaccard": 0.0
+              },
+              {
+                "chain_map": "CBA",
+                "target_rmsd_A": 1.590160895999531,
+                "binder_rmsd_A": 61.314339775450925,
+                "jaccard": 0.0
+              }
+            ],
+            "passed": false
+          },
+          "pose_to_screen": null,
+          "target_chain_contradiction": false,
+          "hard_overlaps": 0,
+          "candidate_props": {
+            "pct": 25.43572700486146,
+            "patch_area_A2": 694.6438505285095
+          },
+          "parent_props": {
+            "pct": 22.29826043532121,
+            "patch_area_A2": 629.4493312856549
+          },
+          "remaining_lanes": [],
+          "absolute_scores": {
+            "A_to_D": 0.6366549996519312,
+            "D_to_A": 0.6993740355600117,
+            "AD_min": 0.6366549996519312,
+            "B_to_D": 0.4924037344215018,
+            "D_to_B": 0.5992083235113954,
+            "BD_min": 0.4924037344215018,
+            "C_to_D": 0.40892052045737143,
+            "D_to_C": 0.48497198051194,
+            "CD_min": 0.40892052045737143,
+            "best_pair_min": 0.6366549996519312,
+            "worst_pair_min": 0.40892052045737143,
+            "merged_min": 0.6366549996519312
+          }
+        }
+      ]
+    },
+    "alternate": {
+      "proposals": 4,
+      "generated_structural_families": 2,
+      "geometry_pass": 0,
+      "geometry_reasons": {
+        "insufficient_new_patch": 4,
+        "sequence_gate": 2
+      },
+      "monomer_pass": 0,
+      "monomer": {},
+      "ran_seeds": [],
+      "qualified": [],
+      "observations": []
+    },
+    "tail-contrast": {
+      "proposals": 1,
+      "generated_structural_families": 1,
+      "geometry_pass": 1,
+      "geometry_reasons": {},
+      "monomer_pass": 1,
+      "monomer": {
+        "tl_dualmotif69_2_variant1_tail72": {
+          "plddt": 75.52411651611328,
+          "design_CA_RMSD_A": 0.9934554873283452,
+          "passed": true,
+          "prediction_path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-dual-glycan-20261126/TL1A/tail-contrast/monomer/tl_dualmotif69_2_variant1_tail72.cif",
+          "schedule_profile": "history"
+        }
+      },
+      "ran_seeds": [
+        72,
+        73,
+        74
+      ],
+      "qualified": [
+        {
+          "id": "tl_dualmotif69_2_variant1_tail72",
+          "lanes": [
+            "independent"
+          ]
+        }
+      ],
+      "observations": [
+        {
+          "candidate": "tl_dualmotif69_2_variant1_tail72",
+          "parent": "tl_prospective_fixed_2",
+          "seed": 72,
+          "delta": {
+            "best_pair_min": 0.14438953618046757,
+            "worst_pair_min": 0.08281320792834124,
+            "merged_min": 0.14438953618046757
+          },
+          "pose_to_source": {
+            "chain_map": "ABC",
+            "target_rmsd_A": 1.76002464267372,
+            "binder_rmsd_A": 0.7621037384505234,
+            "jaccard": 0.9152542372881356,
+            "all_maps": [
+              {
+                "chain_map": "ABC",
+                "target_rmsd_A": 1.76002464267372,
+                "binder_rmsd_A": 0.7621037384505234,
+                "jaccard": 0.9152542372881356
+              },
+              {
+                "chain_map": "ACB",
+                "target_rmsd_A": 22.76480183020469,
+                "binder_rmsd_A": 29.39774693827614,
+                "jaccard": 0.8524590163934426
+              },
+              {
+                "chain_map": "BAC",
+                "target_rmsd_A": 22.84490998784869,
+                "binder_rmsd_A": 70.8823940002056,
+                "jaccard": 0.018018018018018018
+              },
+              {
+                "chain_map": "BCA",
+                "target_rmsd_A": 1.7593628159991503,
+                "binder_rmsd_A": 62.05438747672346,
+                "jaccard": 0.0
+              },
+              {
+                "chain_map": "CAB",
+                "target_rmsd_A": 1.7665301095387553,
+                "binder_rmsd_A": 62.11159875003126,
+                "jaccard": 0.0
+              },
+              {
+                "chain_map": "CBA",
+                "target_rmsd_A": 22.779484294133088,
+                "binder_rmsd_A": 63.80539548950581,
+                "jaccard": 0.0
+              }
+            ],
+            "passed": true
+          },
+          "pose_to_screen": null,
+          "target_chain_contradiction": false,
+          "hard_overlaps": 0,
+          "candidate_props": {
+            "pct": 20.02888009417091,
+            "patch_area_A2": 687.4828571100271
+          },
+          "parent_props": {
+            "pct": 21.680198349762655,
+            "patch_area_A2": 607.2589664663806
+          },
+          "remaining_lanes": [
+            "independent"
+          ],
+          "absolute_scores": {
+            "A_to_D": 0.6411075868212961,
+            "D_to_A": 0.7062591339387642,
+            "AD_min": 0.6411075868212961,
+            "B_to_D": 0.44244735187508977,
+            "D_to_B": 0.501950699072548,
+            "BD_min": 0.44244735187508977,
+            "C_to_D": 0.52608660224448,
+            "D_to_C": 0.6175751511207312,
+            "CD_min": 0.52608660224448,
+            "best_pair_min": 0.6411075868212961,
+            "worst_pair_min": 0.44244735187508977,
+            "merged_min": 0.6411075868212961
+          }
+        },
+        {
+          "candidate": "tl_dualmotif69_2_variant1_tail72",
+          "parent": "tl_prospective_fixed_2",
+          "seed": 73,
+          "delta": {
+            "best_pair_min": 0.04554062256467528,
+            "worst_pair_min": 0.07310494543719015,
+            "merged_min": 0.04554062256467528
+          },
+          "pose_to_source": {
+            "chain_map": "BAC",
+            "target_rmsd_A": 2.033354010816946,
+            "binder_rmsd_A": 2.496921057626107,
+            "jaccard": 0.8,
+            "all_maps": [
+              {
+                "chain_map": "ABC",
+                "target_rmsd_A": 22.837515602366505,
+                "binder_rmsd_A": 52.41342059400302,
+                "jaccard": 0.018867924528301886
+              },
+              {
+                "chain_map": "ACB",
+                "target_rmsd_A": 2.037955268132334,
+                "binder_rmsd_A": 62.80129144399996,
+                "jaccard": 0.0
+              },
+              {
+                "chain_map": "BAC",
+                "target_rmsd_A": 2.033354010816946,
+                "binder_rmsd_A": 2.496921057626107,
+                "jaccard": 0.8
+              },
+              {
+                "chain_map": "BCA",
+                "target_rmsd_A": 22.817885336239417,
+                "binder_rmsd_A": 60.476642322027686,
+                "jaccard": 0.0
+              },
+              {
+                "chain_map": "CAB",
+                "target_rmsd_A": 22.787256693119183,
+                "binder_rmsd_A": 41.88983604743616,
+                "jaccard": 0.7419354838709677
+              },
+              {
+                "chain_map": "CBA",
+                "target_rmsd_A": 2.034232150244014,
+                "binder_rmsd_A": 60.81510494793418,
+                "jaccard": 0.0
+              }
+            ],
+            "passed": true
+          },
+          "pose_to_screen": {
+            "chain_map": "BAC",
+            "target_rmsd_A": 1.7466614698950784,
+            "binder_rmsd_A": 2.3205006523171856,
+            "jaccard": 0.8727272727272727,
+            "all_maps": [
+              {
+                "chain_map": "ABC",
+                "target_rmsd_A": 22.59634557406022,
+                "binder_rmsd_A": 71.17142632176008,
+                "jaccard": 0.019801980198019802
+              },
+              {
+                "chain_map": "ACB",
+                "target_rmsd_A": 1.7487025527139841,
+                "binder_rmsd_A": 63.200355382642066,
+                "jaccard": 0.0
+              },
+              {
+                "chain_map": "BAC",
+                "target_rmsd_A": 1.7466614698950784,
+                "binder_rmsd_A": 2.3205006523171856,
+                "jaccard": 0.8727272727272727
+              },
+              {
+                "chain_map": "BCA",
+                "target_rmsd_A": 22.649609290517922,
+                "binder_rmsd_A": 27.82474601315027,
+                "jaccard": 0.0
+              },
+              {
+                "chain_map": "CAB",
+                "target_rmsd_A": 22.622350312757977,
+                "binder_rmsd_A": 2.052054927850483,
+                "jaccard": 0.8070175438596491
+              },
+              {
+                "chain_map": "CBA",
+                "target_rmsd_A": 1.7545630096246077,
+                "binder_rmsd_A": 61.43944354700522,
+                "jaccard": 0.0
+              }
+            ],
+            "passed": true
+          },
+          "target_chain_contradiction": false,
+          "hard_overlaps": 0,
+          "candidate_props": {
+            "pct": 18.922437851594193,
+            "patch_area_A2": 661.258569513819
+          },
+          "parent_props": {
+            "pct": 21.416016988885463,
+            "patch_area_A2": 461.44626313990904
+          },
+          "remaining_lanes": [
+            "independent"
+          ],
+          "absolute_scores": {
+            "A_to_D": 0.4363786139390434,
+            "D_to_A": 0.46272856472733115,
+            "AD_min": 0.4363786139390434,
+            "B_to_D": 0.5874323419949632,
+            "D_to_B": 0.6958560949418217,
+            "BD_min": 0.5874323419949632,
+            "C_to_D": 0.5152625750900468,
+            "D_to_C": 0.5893023980248461,
+            "CD_min": 0.5152625750900468,
+            "best_pair_min": 0.5874323419949632,
+            "worst_pair_min": 0.4363786139390434,
+            "merged_min": 0.5874323419949632
+          }
+        },
+        {
+          "candidate": "tl_dualmotif69_2_variant1_tail72",
+          "parent": "tl_prospective_fixed_2",
+          "seed": 74,
+          "delta": {
+            "best_pair_min": -0.015392638618802468,
+            "worst_pair_min": 0.0051696318563837496,
+            "merged_min": -0.015392638618802468
+          },
+          "pose_to_source": {
+            "chain_map": "BCA",
+            "target_rmsd_A": 1.5112416233116988,
+            "binder_rmsd_A": 1.152093661557772,
+            "jaccard": 0.8666666666666667,
+            "all_maps": [
+              {
+                "chain_map": "ABC",
+                "target_rmsd_A": 1.5182200447147733,
+                "binder_rmsd_A": 61.78961425557492,
+                "jaccard": 0.0
+              },
+              {
+                "chain_map": "ACB",
+                "target_rmsd_A": 22.90551898648002,
+                "binder_rmsd_A": 20.735267366961374,
+                "jaccard": 0.01818181818181818
+              },
+              {
+                "chain_map": "BAC",
+                "target_rmsd_A": 22.887804350434106,
+                "binder_rmsd_A": 70.68595107831058,
+                "jaccard": 0.0
+              },
+              {
+                "chain_map": "BCA",
+                "target_rmsd_A": 1.5112416233116988,
+                "binder_rmsd_A": 1.152093661557772,
+                "jaccard": 0.8666666666666667
+              },
+              {
+                "chain_map": "CAB",
+                "target_rmsd_A": 1.5309702639707659,
+                "binder_rmsd_A": 61.688612242299854,
+                "jaccard": 0.0
+              },
+              {
+                "chain_map": "CBA",
+                "target_rmsd_A": 22.902791348175715,
+                "binder_rmsd_A": 34.73082766309549,
+                "jaccard": 0.8064516129032258
+              }
+            ],
+            "passed": true
+          },
+          "pose_to_screen": {
+            "chain_map": "BCA",
+            "target_rmsd_A": 1.1020850143633907,
+            "binder_rmsd_A": 1.1639994859790923,
+            "jaccard": 0.9107142857142857,
+            "all_maps": [
+              {
+                "chain_map": "ABC",
+                "target_rmsd_A": 1.106891580015631,
+                "binder_rmsd_A": 62.255923469825355,
+                "jaccard": 0.0
+              },
+              {
+                "chain_map": "ACB",
+                "target_rmsd_A": 22.720644172108592,
+                "binder_rmsd_A": 71.02826240924765,
+                "jaccard": 0.01904761904761905
+              },
+              {
+                "chain_map": "BAC",
+                "target_rmsd_A": 22.712311786019317,
+                "binder_rmsd_A": 59.10838356584418,
+                "jaccard": 0.0
+              },
+              {
+                "chain_map": "BCA",
+                "target_rmsd_A": 1.1020850143633907,
+                "binder_rmsd_A": 1.1639994859790923,
+                "jaccard": 0.9107142857142857
+              },
+              {
+                "chain_map": "CAB",
+                "target_rmsd_A": 1.101599147820189,
+                "binder_rmsd_A": 62.23586179848539,
+                "jaccard": 0.0
+              },
+              {
+                "chain_map": "CBA",
+                "target_rmsd_A": 22.695356305142152,
+                "binder_rmsd_A": 18.76185948393139,
+                "jaccard": 0.8448275862068966
+              }
+            ],
+            "passed": true
+          },
+          "target_chain_contradiction": false,
+          "hard_overlaps": 0,
+          "candidate_props": {
+            "pct": 20.00200789141475,
+            "patch_area_A2": 923.4939292154764
+          },
+          "parent_props": {
+            "pct": 21.26646059368435,
+            "patch_area_A2": 557.710803859538
+          },
+          "remaining_lanes": [
+            "independent"
+          ],
+          "absolute_scores": {
+            "A_to_D": 0.44423386628681893,
+            "D_to_A": 0.47112019689335505,
+            "AD_min": 0.44423386628681893,
+            "B_to_D": 0.5135117662967534,
+            "D_to_B": 0.6046587599658196,
+            "BD_min": 0.5135117662967534,
+            "C_to_D": 0.6000810297636153,
+            "D_to_C": 0.6825741502478233,
+            "CD_min": 0.6000810297636153,
+            "best_pair_min": 0.6000810297636153,
+            "worst_pair_min": 0.44423386628681893,
+            "merged_min": 0.6000810297636153
+          }
+        }
+      ]
+    }
+  },
+  "atomic_patch_method": "Fixed physical atom-SASA 4/5/6 \u00c5 graph crosscheck; prior residue-graph area is threshold sensitive",
+  "previous_raw_legacy_score_excluded": true,
+  "official_profile_verified": false,
+  "uploaded": false,
+  "submitted": false
+}

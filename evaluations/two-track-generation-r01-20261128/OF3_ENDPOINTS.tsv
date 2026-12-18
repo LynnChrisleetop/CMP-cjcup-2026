@@ -1,0 +1,5 @@
+endpoint	role	health	models_loaded	queue	key_that_works	measured_job_seconds	verdict
+http://127.0.0.1:8000	local API frontend	ok	yes	0-7 (varies)	service key	540-615	CONTENDED - foreign cv_t5b5-* jobs interleave on the single worker
+http://192.168.1.39:8000	internal VPC address (of3_cli PRIVATE_URL)	ok	yes	0	service key (NOT the team trisol key)	45	WORKS AND IS FAST - 12x faster than 127.0.0.1; use this
+https://c2kv8sxu2.w1.inference.trisol.dp.tech	Trisol public endpoint	degraded	no	1	team key reads jobs	never completed (pending >50 min)	WEDGED - single worker held by job 88335f831a80 'pfNOX_unknown_0424' running since 2026-11-26T16:26
+http://115.190.203.3:18001	legacy public	ok	yes	0	service key	not separately timed	same backend as local; no advantage

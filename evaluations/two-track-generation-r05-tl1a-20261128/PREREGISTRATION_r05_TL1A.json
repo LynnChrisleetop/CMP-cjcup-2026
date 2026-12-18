@@ -1,0 +1,84 @@
+{
+  "batch_id": "two-track-generation-r05-tl1a-20261128",
+  "written_at": "2026-11-28T10:1xZ",
+  "written_before_any_run": true,
+  "track": "TL1A",
+  "route": "B2_second_generation_partial_diffusion",
+  "why": "r03 route B from alt80_design_3_0 yields about 1 in 7 on the three-chain contract. d12 scored 0.488-0.546 there, the best TL1A binder measured in this project. Iterating the winning branch is expected to raise the fraction of variants that still score well, which is the only lever that does not require relaxing a gate.",
+  "seed_evidence": {
+    "parent_candidate": "tl1a_r03B_pt10_d_12",
+    "grandparent": "alt80_design_3_0",
+    "three_chain_selection_median": 0.492005,
+    "three_chain_selection_worst": 0.487938,
+    "three_chain_holdout_median": 0.484129,
+    "verdict_file": "runs/TL1A/20261128_r03/routeB/verify_d12/VERDICT.json"
+  },
+  "frozen_inputs": {
+    "seed": {
+      "path": "runs/TL1A/20261128_r05/seed_d12_80.pdb",
+      "sha256": "2628c84ad1189e38b05670a4ffc20c397ad43c7f973b538f67d3e464016e6155"
+    },
+    "frame_complex": {
+      "path": "runs/TL1A/20261128_r05/seed_complex_d12.pdb",
+      "sha256": "03e3278d3d654e6e32a9fb6268002c993ede45c5083f2d9dc506721606767589"
+    }
+  },
+  "generation": {
+    "contigs": "[80-80]",
+    "partial_T_values": [
+      6,
+      10,
+      14
+    ],
+    "designs_per_T": 40,
+    "engine": "RFdiffusion 1.1.0 Complex_base_ckpt"
+  },
+  "scoring": {
+    "tier_1": "chain-B-only screen, same as r03 (binder contacts one protomer)",
+    "tier_2": "three-chain official contract for survivors"
+  },
+  "gates": {
+    "G0": {
+      "backbone_rmsd_to_seed_A": [
+        0.5,
+        3.0
+      ],
+      "min_iface": 10,
+      "min_neighbour_clearance_A": 6.0
+    },
+    "G1_tier1": {
+      "binder_iptm_min": 0.35,
+      "pae_min_max_A": 12.0,
+      "note": "floor raised from 0.30 because the seed itself is at 0.49; a variant that drops below 0.35 has not iterated the branch, it has left it"
+    },
+    "G1_tier2": {
+      "binder_iptm_min": 0.3,
+      "pae_min_max_A": 12.0
+    },
+    "G2": {
+      "seeds": [
+        102,
+        103
+      ],
+      "median_min": 0.4,
+      "worst_min": 0.3
+    },
+    "G3": {
+      "seeds": [
+        201,
+        202,
+        203
+      ],
+      "holdout_median_min": 0.4
+    }
+  },
+  "what_would_falsify": [
+    "yield no better than 1/7 -> second-generation seeding does not help; the epitope is the ceiling",
+    "yield clearly higher -> iterate one more generation from the best new candidate"
+  ],
+  "not_permitted": [
+    "global ipTM as a binder metric",
+    "promotion without G2 and G3",
+    "uploading or submitting"
+  ]
+}

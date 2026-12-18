@@ -1,0 +1,48 @@
+{
+  "round": 45,
+  "headline": "the 502 that looked like a service outage was my own HTTP client being sent through a proxy. Root cause identified precisely.",
+  "root_cause": {
+    "environment": {
+      "http_proxy": "http://192.168.1.113:18082",
+      "no_proxy": "localhost,127.0.0.1,::1,10.0.0.0/8,172.16.0.0/12,192.168.0.0/16,..."
+    },
+    "the_bug": "the no_proxy list expresses internal networks as CIDR ranges. Python's urllib does not understand CIDR in no_proxy - it only matches literal suffixes - so it sent requests for 192.168.1.39 to the proxy, which answered 502 'No server is available'. The requests library DOES understand CIDR, so the scoring lanes, which use requests, were unaffected and kept working the whole time.",
+    "evidence": {
+      "urllib default opener": "HTTP 502 with an HTML gateway error page",
+      "requests trust_env False": "200",
+      "requests trust_env True (default)": "200",
+      "worker-2 service log": "200 OK responses and completed inference, written seconds before",
+      "listening ports": "8000, 8010, 8020 all owned by their openfold python processes"
+    },
+    "diagnostic_rule": "a 502 carrying an HTML body is a gateway's page, not FastAPI's. When that appears for an internal address, suspect the proxy before the service.",
+    "fix": "monitoring scripts must use requests, not urllib, on this host. urllib cannot be made to honour a CIDR no_proxy without explicit ProxyHandler configuration."
+  },
+  "fifth_false_alarm": {
+    "count": 5,
+    "sequence": [
+      "a non-monotonic counter read as a stalled pipeline",
+      "a slow /health read as dead workers",
+      "a short observation window read as stalled generation (twice)",
+      "a proxy misroute read as a service outage"
+    ],
+    "common_thread": "in every case the system was working and the instrument was wrong. The practical rule that has held throughout: verify against something the system itself records - process state, log mtime, file mtimes, and the service's own log lines - before concluding anything is broken."
+  },
+  "also_corrected": {
+    "claim": "the T16 arm had not started",
+    "reality": "it had started about 2.5 minutes earlier; a new inference process was running",
+    "cause": "same short-interval habit"
+  },
+  "state": {
+    "IL7RA": 22,
+    "TL1A": 11,
+    "registry": 333,
+    "r05_scored": "85/98",
+    "r06_scored": 40,
+    "r06_d12_arms": {
+      "T8": 40,
+      "T12": 40,
+      "T16": 8
+    },
+    "r07": "13/180"
+  }
+}

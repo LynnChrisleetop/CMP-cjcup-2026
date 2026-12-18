@@ -1,0 +1,58 @@
+{
+  "state": "complete",
+  "uploaded": false,
+  "submitted": false,
+  "runs": {
+    "TL1A": {
+      "finished": 5,
+      "planned": 5,
+      "sum_runner_wall_seconds": 1239.75
+    },
+    "IL7RA": {
+      "finished": 6,
+      "planned": 6,
+      "sum_prediction_wall_seconds": 224.6640477590263
+    }
+  },
+  "ledger": "ledger-apply.json",
+  "draft_evidence": {
+    "TL1A": {
+      "kept_roles": {
+        "fixed_2": "priority_candidate",
+        "tail72": "independent_backup"
+      },
+      "new_candidates": 0,
+      "original_seed_75_distance_A": 0.884,
+      "same_seed_replay_distance_A": 0.876,
+      "independent_seed_distances_A": {
+        "78": 1.787,
+        "79": 1.907
+      },
+      "hard_overlap_threshold_A": 1.5,
+      "independent_same_site_hard_overlap_count": 0,
+      "independent_seed_count": 2,
+      "risk": "same-seed reproducible; short distances persist on independent seeds",
+      "decision": "no repair batch under preregistered independent recurrence gate",
+      "sources": [
+        "TL1A/branch-summary.json",
+        "TL1A/rotamer-diagnostics/mechanism-summary.json"
+      ]
+    },
+    "IL7RA": {
+      "kept_existing_roles": true,
+      "new_candidates": 0,
+      "diagnostic_seed": 78,
+      "failed_design_ids": [
+        "il7ra_fixed75_scan000_3",
+        "il7ra_fixed75_scan002_1"
+      ],
+      "decision": "stop expanding both old interfaces; both arms lost intended contacts with positive control recovery",
+      "prediction_postprocessing": "PDB chain letters remapped using exact sequences; raw predictions unchanged",
+      "sources": [
+        "IL7RA/archival-diagnosis.md",
+        "IL7RA/pair-outcomes.json",
+        "IL7RA/pair-assessment.json"
+      ]
+    }
+  }
+}

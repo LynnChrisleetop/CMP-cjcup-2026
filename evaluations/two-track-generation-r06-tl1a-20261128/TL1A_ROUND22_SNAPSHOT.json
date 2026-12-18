@@ -1,0 +1,65 @@
+{
+  "round": 22,
+  "headline": "the r05 queue is not large enough to reach 20; a third generation was launched",
+  "yield_measurement": {
+    "first_11_designs": {
+      "scored": 11,
+      "pass": 3,
+      "rate": 0.273
+    },
+    "first_30_designs": {
+      "scored": 30,
+      "pass": 4,
+      "rate": 0.1333
+    },
+    "reading": "the G1 pass rate fell by half as the queue progressed. The early figure was optimistic."
+  },
+  "sufficiency_check": {
+    "candidates_now": 8,
+    "target": 20,
+    "still_needed": 12,
+    "g1_passers_needed_at_2_of_3_promotion": 18,
+    "designs_to_scan_at_measured_rate": 135,
+    "designs_still_queued_in_r05": 68,
+    "conclusion": "r05 can supply roughly 6 more candidates. That is short of the target, so more backbones were generated rather than hoping the rate recovers."
+  },
+  "r06_launch": {
+    "batch": "two-track-generation-r06-tl1a-20261128",
+    "preregistration_sha256": "bc649a738a38b10ca7d2524810668e82202ffccaca196e6f7eb9c94cfff7518a",
+    "seeds": [
+      "pt10_d_15",
+      "pt10_d_12"
+    ],
+    "designs_planned": 240,
+    "generated_so_far": 4,
+    "arms": "each seed at partial_T 8, 12, 16, 40 designs per arm",
+    "why_two_seeds": "pt10_d_15 scores highest (holdout median 0.701) but has an unusual charged fraction of 0.175; pt10_d_12 is slightly weaker (0.649) with 0.388, inside the project's reference range. Two sub-lineages hedge the composition risk.",
+    "cost": "about 100 minutes of shared GPU, roughly 40-50 scoring samples. It unlocks 240 backbones."
+  },
+  "r06_g0_ready": {
+    "script": "/tmp/r06_g0.py",
+    "multi_seed": "each design picks its frame and seed from the filename prefix, because the two sub-lineages have different receptor frames",
+    "amendment_2_in_action": {
+      "pt10_d_15_own_clearance_A": 7.54,
+      "gate_floor_A": 7.04,
+      "pt10_d_12_own_clearance_A": 5.83,
+      "gate_floor_A_2": 5.33,
+      "note": "the two seeds differ by 1.7 A of clearance, so an absolute clearance floor would have rejected one whole sub-lineage. This is the same defect AMENDMENT-2 fixed for r05, and it shows up again the moment a batch has more than one seed."
+    }
+  },
+  "pipeline_state": {
+    "r05_scored": 30,
+    "r05_g0_passers": 98,
+    "r05_g1_passers": [
+      "pt10_d_10",
+      "pt10_d_12",
+      "pt10_d_15",
+      "pt6_d_38"
+    ]
+  },
+  "counts": {
+    "IL7RA": 22,
+    "TL1A": 8,
+    "registry": 330
+  }
+}

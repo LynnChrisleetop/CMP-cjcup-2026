@@ -1,0 +1,25 @@
+{
+  "experiment": "same RFdiffusion backbones, ProteinMPNN re-run with soluble weights at T=0.3, best composition in band selected",
+  "paired_results": [
+    {
+      "v1": 0.132519,
+      "v2": 0.185733
+    },
+    {
+      "v1": 0.081112,
+      "v2": 0.267214
+    },
+    {
+      "v1": 0.115786,
+      "v2": 0.084271
+    },
+    {
+      "v1": 0.099196,
+      "v2": 0.126406
+    }
+  ],
+  "improvement": "ipTM rose 2-3x (0.081->0.267, 0.133->0.186) when composition was fixed",
+  "ceiling": "0.267 still below the weakest existing project candidate (0.345) and far below the 0.55 independent floor",
+  "conclusion": "sequence composition was a real defect but not the only one; the route-A backbones do not encode an adequate interface. Route A for IL-7Ra is closed, not retuned.",
+  "what_this_does_not_say": "it does not say RFdiffusion cannot design IL-7Ra binders; it says these particular backbones, generated without a proven starting pose, do not."
+}

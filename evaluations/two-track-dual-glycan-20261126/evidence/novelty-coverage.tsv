@@ -1,0 +1,11 @@
+track	source	library_status	label_status	url
+TL1A	pinned patent/reference audit	covered	mixed; distinct verified minibinder positives not established	local:two-track-calibration-20261125/novelty/novelty-audit.json
+TL1A	Sidereus RFD4 technical demonstration	not added	computational only; no validated positives shown	https://sidereus-ai.com/news/42
+TL1A	WO2026184568A1	not added	bispecific antibody-format disclosure; no matched standalone 40-100 aa minibinder-positive set verified	https://patents.google.com/patent/WO2026184568A1/en
+IL7RA	pinned targeted audit	covered	patents and previously tracked public experiments	local:two-track-calibration-20261125/novelty/novelty-audit.json
+IL7RA	Anthropic design_summary	covered	49 integrated per-design positives in 90 rows	https://huggingface.co/datasets/Anthropic/claude-protein-binder-design
+IL7RA	PXDesign sequences	covered	10 target-specific candidate sequences; per-sequence labels unavailable in source	https://protenix.github.io/pxdesign/assets/designed_binders.csv.zip
+IL7RA	Protein CREATE	coverage gap	per-sequence positive asset not verified	https://pmc.ncbi.nlm.nih.gov/articles/PMC11722223/
+IL7RA	TorchCraft	coverage gap	per-sequence positive asset not verified	https://arxiv.org/abs/2609.19770
+IL7RA	OpenAI/Onava report	coverage gap	per-sequence positive asset not verified	https://cdn.openai.com/pdf/gpt-6-a-universal-foundation-model-for-protein-biology.pdf
+BOTH	organizer official database and alignment	coverage gap	official decision pending	https://aiprotein.sjtu.edu.cn/

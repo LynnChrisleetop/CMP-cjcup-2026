@@ -1,0 +1,52 @@
+{
+  "round": 29,
+  "headline": "TL1A promoted to 10/20 - the first candidate from the third generation",
+  "promotion": {
+    "candidate": "tl1a_r06_pt10_d_15_T12_d_10",
+    "draft": "submissions/TL1A/20261128_v32",
+    "batch": "r06, the third generation, seeded from pt10_d_15 at partial_T 12",
+    "G1": 0.7081,
+    "G2": [
+      0.706,
+      0.706
+    ],
+    "G3_holdout": [
+      0.676,
+      0.676,
+      0.676
+    ],
+    "selection_median": 0.7063,
+    "holdout_median": 0.6758,
+    "note": "the strongest candidate promoted so far on the holdout, and its selection seeds and holdout seeds agree to three decimals each. Unlike pt6_d_16, whose selection seeds said 0.400 and whose holdout said 0.071, this one holds up across both."
+  },
+  "why_it_was_invisible": {
+    "defect": "the promotion script read G1 only from the r05 lanes and hardcoded the tl1a_r05_ prefix, so no r06 candidate could ever be promoted however good its holdout",
+    "fix": "it now reads all six lane state files and derives the id prefix from the batch",
+    "matters_because": "r05 and r06 stems can look alike; a fixed prefix would have mislabelled provenance or collided"
+  },
+  "verification": {
+    "files": 10,
+    "checksums": "9 files, 0 mismatches",
+    "rows": 10,
+    "unique": 10,
+    "all_in_registry": true
+  },
+  "state": {
+    "IL7RA": 22,
+    "TL1A": 10,
+    "registry": 332,
+    "r05_scored": "71/98",
+    "r05_passes": [
+      "pt10_d_10",
+      "pt10_d_12",
+      "pt10_d_15",
+      "pt6_d_12",
+      "pt6_d_16",
+      "pt6_d_38"
+    ],
+    "r06_scored": 21,
+    "r06_passes": [
+      "pt10_d_15_T12_d_10"
+    ]
+  }
+}

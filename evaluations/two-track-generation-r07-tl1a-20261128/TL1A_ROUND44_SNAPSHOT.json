@@ -1,0 +1,33 @@
+{
+  "round": 44,
+  "headline": "the verifier was extended to the r07 lanes before they exist, preventing a known failure mode; restarting it also freed four passers that were sitting unverified",
+  "prevention": {
+    "failure_mode": "the verifier selects work by reading a fixed list of lane state files. Twice already, a lane restructure moved those files and the verifier silently stopped seeing new passers: once when results moved from pipeline/ to pipeline_w0..w2, and once when the r06 lanes were not listed at all.",
+    "action": "the r07 lane paths were added to the list now, while r07 has no lanes yet. Missing files are skipped, so this costs nothing and removes the third occurrence by construction.",
+    "general_rule": "whenever a new batch is created, add its lane paths to every watcher at creation time, not after someone notices a gap."
+  },
+  "four_passers_freed": {
+    "found": [
+      "pt10_d_12_T8_d_11",
+      "pt10_d_12_T8_d_15",
+      "pt10_d_12_T8_d_20",
+      "pt14_d_19"
+    ],
+    "how": "restarting the verifier caused it to recompute its work list; four G1 passers were not in its completed set and went straight into G2",
+    "note": "pt14_d_19 is a new passer from the r05 batch. The other three come from the d_12 lineage, which is where the newest promotion came from.",
+    "why_it_matters": "a passer without G2/G3 cannot be promoted. Any gap in the verifier's work list holds candidates at the door."
+  },
+  "state": {
+    "IL7RA": 22,
+    "TL1A": 11,
+    "registry": 333,
+    "r05_scored": "83/98",
+    "r06_scored": 37,
+    "r06_d12_arms": {
+      "T8": 40,
+      "T12": 40,
+      "T16": 0
+    },
+    "r07": "13/180"
+  }
+}

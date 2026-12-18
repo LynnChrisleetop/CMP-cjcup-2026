@@ -1,0 +1,70 @@
+{
+  "id": "INFRA-1",
+  "written_at": "2026-11-28T12:5xZ",
+  "what": "a second, independent OpenFold3 inference worker was started on the same host",
+  "why": "scoring throughput was the hard limit on TL1A: one shared worker, 5-7 min per three-chain job, 89 designs queued. Trisol's abundant A100 quota was not usable because its OF3 service is evicted, so throughput was added locally instead.",
+  "how": {
+    "mechanism": "the service launcher already supports port / env-file / cache overrides, so a second instance runs from the same checkout without touching the shared production service",
+    "borrowed_read_only": [
+      "the shared model cache .openfold3",
+      "the shared mmseqs project dir and database"
+    ],
+    "owned_by_this_project": [
+      "jobs.db",
+      "outputs/",
+      "runtime-cache/",
+      "logs/",
+      "the env file"
+    ],
+    "location": "runs/of3-worker-2",
+    "port": 8010,
+    "shared_service_untouched": true,
+    "launch": "OF3_SERVICE_ENV_FILE=<w>/of3-worker-2.env OF3_SERVICE_PORT=8010 OF3_LOG_DIR=<w>/logs OPENFOLD3_RUNTIME_CACHE=<w>/runtime-cache setsid nohup bash api/run_service.sh",
+    "env_highlights": {
+      "OPENFOLD3_OPENFOLD_CACHE": "shared, read-only",
+      "OPENFOLD3_BASE_OUTPUT_DIR": "under this project",
+      "OPENFOLD3_DB_PATH": "under this project",
+      "OPENFOLD3_RUNTIME_CACHE": "under this project (keeps bulky caches off the ephemeral disk)",
+      "OPENFOLD3_WORKER_COUNT": 1
+    }
+  },
+  "api_difference": {
+    "worker_1_code_commit": "9aea23341f3a",
+    "worker_2_code_commit": "650645c061e4",
+    "service_commit_subject": "fix: harden worker recovery and safe storage retention",
+    "schema_change": "worker-2 takes the MSA inline as msa_a3m (max 8 MB per chain, 16 MB total) instead of msa_file (a server-side path); the response code for a created job is 201, and results are listed in the job's output_files field",
+    "practical_impact": "requests must be built per worker. This is an infrastructure change only; the inference stack is the same model and checkpoint."
+  },
+  "comparability_evidence": {
+    "anchor_candidate": "il7ra_stable_archive1_partial5_0_1 on the 219 aa contract receptor",
+    "worker_1_old_code": {
+      "binder_iptm": 0.844,
+      "binder_pae_min_A": 1.11
+    },
+    "worker_2_new_code": {
+      "binder_iptm": 0.843804,
+      "binder_pae_min_A": 1.11
+    },
+    "delta": 0.0002,
+    "verdict": "COMPARABLE. The two workers may both be used, and their scores combined, without introducing an endpoint-dependent bias.",
+    "why_this_test_was_necessary": "two different code commits serving the same metric could in principle disagree. A measured delta of 0.0002 on a known anchor is the only way to justify pooling their results.",
+    "raw_output": "runs/of3-worker-2/outputs"
+  },
+  "throughput_effect": {
+    "before": "1 worker, roughly 5-7 min per three-chain job",
+    "after": "2 independent workers, so roughly double the jobs per hour",
+    "gpu": "a single A100-80GB holds both; ~25 GB free with both loaded",
+    "expected_time_to_clear_the_r05_queue": "about 5-6 hours instead of 11-13"
+  },
+  "how_the_next_agent_uses_it": {
+    "lane_1": "the original pipeline runs forward through the queue and talks to worker-1 (http://192.168.1.39:8000, msa_file schema)",
+    "lane_2": "runs/TL1A/20261128_r05/pipeline_w2 walks the same queue in REVERSE order and talks to worker-2 (http://192.168.1.39:8010, msa_a3m schema); it skips anything lane 1 already scored, so the two meet in the middle",
+    "script": "runs/TL1A/20261128_r05/pipeline_w2/run.log is its log; re-running the same command resumes it",
+    "merge": "combine runs/TL1A/20261128_r05/pipeline/state.json and runs/TL1A/20261128_r05/pipeline_w2/state.json by design name; both use the same gate (binder chain-pair ipTM >= 0.30 and binder PAE <= 12 A)",
+    "caveat": "if either worker is restarted it must serve the same code commit, or the comparability test above has to be repeated"
+  },
+  "recovery_if_worker_2_is_gone": [
+    "check `ss -ltn | grep 8010`; if absent, re-run the launch block in this file",
+    "then re-run the comparability anchor before trusting pooled numbers"
+  ]
+}

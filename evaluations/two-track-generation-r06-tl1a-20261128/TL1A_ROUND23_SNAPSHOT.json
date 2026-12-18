@@ -1,0 +1,65 @@
+{
+  "round": 23,
+  "headline": "the pipeline was never stalled; two of my own measurements and two of my own watchers were wrong, and worker-3 was idle. All four were fixed.",
+  "corrections": [
+    {
+      "what": "I reported '0 jobs completed in 300 s, producers are the limit'",
+      "why_wrong": "I measured health.job_statistics.completed, which is not monotonic - it went 323 -> 322 on worker-1 within the same window. The job list shows jobs completing normally throughout.",
+      "measured_instead": "worker-1 completion intervals: 143 s per job earlier, 279-313 s now. Worker-3 was genuinely idle, which is what misled the reading."
+    },
+    {
+      "what": "the three lanes were actually two lanes plus an idle worker",
+      "fix": "the queue is now split explicitly into three contiguous partitions; each lane skips anything any lane already scored, and the 36 results already earned were carried forward into all three lane state files",
+      "layout": {
+        "pipeline_w0": "worker-1, 33 designs, path-based MSA schema",
+        "pipeline_w1": "worker-2, 33 designs, inline MSA schema",
+        "pipeline_w2": "worker-3, 32 designs, inline MSA schema"
+      }
+    },
+    {
+      "what": "the verifier watched the old lane paths",
+      "impact": "after the lane restructure it would have seen only one of three lanes and silently skipped most new G1 passers. pt6_d_12 was nearly lost this way.",
+      "fix": "it now reads pipeline_w0, pipeline_w1 and pipeline_w2"
+    },
+    {
+      "what": "the verifier skipped partially-verified candidates",
+      "impact": "its rule was 'a passer not yet in my state file'. pt6_d_12 had G2 finished (0.464 / 0.464) and G3 missing, so it was excluded from work every round - it would have stayed permanently half-verified.",
+      "fix": "the rule is now 'any passer whose G2 or G3 is not done', which resumes rather than restarts"
+    }
+  ],
+  "generation_contention": {
+    "measured": "with r06 running, per-job time rose from about 143 s to about 290 s and the aggregate rate fell to roughly 17 jobs/hour",
+    "countermeasure": "a watcher stops the r06 generation once 120 backbones exist and hands the GPU back to scoring",
+    "why_120": "the target needs about 138 scannable designs; r05 already supplies 68 unscanned, so 120 r06 backbones covers it with margin. Generating all 240 would have cost roughly 90 minutes of scoring capacity for backbones that would only queue.",
+    "script": "runs/TL1A/20261128_r06/stop-watcher.log"
+  },
+  "new_g1_passer": {
+    "pt6_d_12": {
+      "G2": [
+        0.464,
+        0.464
+      ],
+      "G3": "running",
+      "note": "if G3's median clears 0.40 this becomes the 9th TL1A candidate"
+    }
+  },
+  "state": {
+    "lane_union_scored": 40,
+    "g1_passes": [
+      "pt10_d_10",
+      "pt10_d_12",
+      "pt10_d_15",
+      "pt6_d_12",
+      "pt6_d_38"
+    ],
+    "r06_generated": "68/240",
+    "IL7RA": 22,
+    "TL1A": 8,
+    "registry": 330
+  },
+  "processes": {
+    "lanes": 3,
+    "verifier": "verify_w3 on worker-3",
+    "generation": "r06, will stop itself at 120"
+  }
+}

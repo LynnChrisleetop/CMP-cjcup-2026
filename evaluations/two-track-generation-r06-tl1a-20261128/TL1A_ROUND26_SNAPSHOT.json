@@ -1,0 +1,51 @@
+{
+  "round": 26,
+  "headline": "lane 0 confirmed alive after the schema fix; the r06 batch passed its geometry gate at 91 percent and its scoring lanes are running",
+  "lane0_fix_confirmed": {
+    "before": "every submission returned 422 and lane 0 silently walked its whole partition",
+    "after": "worker-1 job list now shows TL1A_r05w0_* jobs running and completing",
+    "capacity": "effective scanning capacity is back to the designed three lanes"
+  },
+  "r06_geometry": {
+    "designs_gated": 92,
+    "passed": 84,
+    "rate": 0.913,
+    "failure_modes": "two designs had RMSD below the 0.5 A floor (too close to the seed to count as new) and two missed the clearance floor by 0.02 A",
+    "why_so_high": "these come from partial diffusion at T of 8-16 from a seed that already scores 0.70, so the pose is largely preserved. r05's 91 percent contrasts with r03's 35 percent, where the seed was a weaker pose.",
+    "note": "only the pt10_d_15 arm has been gated so far; the pt10_d_12 arms have not generated yet"
+  },
+  "r06_scoring_launched": {
+    "lanes": {
+      "lane0": "worker-1",
+      "lane1": "worker-2",
+      "lane2": "worker-3"
+    },
+    "partition": "by sha1 of the design name modulo 3, so a growing file set never shifts a boundary",
+    "ownership_at_launch": "30 / 28 / 35 of the 93 designs then present",
+    "restart_note": "restarting a lane after generation stops picks up designs generated in between, and skips anything already scored",
+    "script": "/tmp/r06_lane.py"
+  },
+  "producer_topology": {
+    "lanes": 6,
+    "workers": 3,
+    "why_more_lanes_than_workers": "the workers serialise; extra lanes only keep the queue non-empty so a worker never waits on MPNN. Total throughput is still set by the GPU.",
+    "caveat": "MPNN itself runs on the GPU, so six concurrent lanes add some contention. Worth watching if per-job time rises again."
+  },
+  "state": {
+    "IL7RA": 22,
+    "TL1A": 9,
+    "registry": 331,
+    "r05_scored": "50/98",
+    "r05_passes": [
+      "pt10_d_10",
+      "pt10_d_12",
+      "pt10_d_15",
+      "pt6_d_12",
+      "pt6_d_16",
+      "pt6_d_38"
+    ],
+    "r06_scored": 0,
+    "r06_generated": "95/240",
+    "stopper_target": 120
+  }
+}

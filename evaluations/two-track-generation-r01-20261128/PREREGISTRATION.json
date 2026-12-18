@@ -1,0 +1,183 @@
+{
+  "batch_id": "two-track-generation-r01-20261128",
+  "written_at": "2026-11-28T02:55Z",
+  "written_before_any_run": true,
+  "tracks_in_scope": [
+    "IL7RA",
+    "TL1A"
+  ],
+  "status": "preregistered_pilot_only",
+  "frozen_inputs": {
+    "IL7RA_receptor_protein_only.pdb": {
+      "path": "targets/IL7RA/prepared/2026-11-28/IL7RA_receptor_protein_only.pdb",
+      "sha256": "1e486c01e4afe52d92dd6926a628a25c34749a9de0d6b3de0ba2c49bf4a1a582",
+      "content": "chain B auth 17-209, protein only, 193 res"
+    },
+    "IL7RA_receptor_only.pdb": {
+      "path": "targets/IL7RA/prepared/2026-11-28/IL7RA_receptor_only.pdb",
+      "sha256": "2325a683198f3f437a4b9398f19dcd73d75d9ec31e869b898889d2fd406a9031",
+      "content": "chain B + resolved NAG chains C/D/E"
+    },
+    "IL7RA_receptor_with_partner.pdb": {
+      "path": "targets/IL7RA/prepared/2026-11-28/IL7RA_receptor_with_partner.pdb",
+      "sha256": "94b47080c8f651f437b80a5c1a7f4bc5b8bdd18e3e3cc3ab7789b029b577cffe",
+      "content": "chains A (partner) + B + NAG"
+    },
+    "official_human.fasta": {
+      "path": "targets/IL7RA/official_human.fasta",
+      "sha256": "4782e3192e85bf8c29574a3d10af0d29de0a0c374067ccf3341cd0c09586ebd8",
+      "content": "P16871-1, 236 aa, competition construct 1-236"
+    }
+  },
+  "numbering_contract": {
+    "official_position": "crystal_index_within_chain_B + 37 (1-based)",
+    "verified_by": "global alignment vs official_human.fasta; single mismatch = crystal auth 46 T vs official 66 I (documented I66T)",
+    "crystal_coverage": "auth 17-209 == official 37-229",
+    "open_discrepancy": "internal scoring notes say 'Glu21-Asp239' but the competition construct has only 236 residues; 239 does not exist in this numbering. Must be reconciled before any 'full receptor' claim."
+  },
+  "glycan_contract": {
+    "resolved": {
+      "N49": "NAG chain E, C1-ND2 1.45 A",
+      "N65": "NAG chain D, 1.457 A",
+      "N151": "NAG chain C, 1.45 A"
+    },
+    "sequon_without_resolved_glycan": {
+      "N182": "NLS sequon present, no NAG within 1.8 A in 3DI3",
+      "N232": "outside crystal coverage",
+      "N233": "outside crystal coverage"
+    },
+    "rule": "N49/N65/N151 may be called resolved glycan atoms. N182 may only be called a modelled scenario. No statement may upgrade N182 to observed occupancy without new structural evidence.",
+    "generation_constraint": "RFdiffusion cannot condition on carbohydrate. Glycan awareness is therefore enforced two ways: (a) hotspot eligibility requires min 10 A from any NAG atom; (b) scoring includes NAG as explicit ligands."
+  },
+  "epitope_patches": {
+    "rule": "exposure_rank in top 50% by CA neighbour count within 12 A, AND >=10 A from any NAG heavy atom, AND >=5 A from partner chain A",
+    "patch_A": {
+      "auth_range": "119-209",
+      "official_range": "139-229",
+      "eligible_residues": 38,
+      "hotspots_auth": [
+        122,
+        155,
+        156,
+        153
+      ],
+      "hotspots_official": [
+        142,
+        175,
+        176,
+        173
+      ]
+    },
+    "patch_B": {
+      "auth_range": "17-100",
+      "official_range": "37-120",
+      "eligible_residues": 26,
+      "hotspots_auth": [
+        69,
+        41,
+        17,
+        93
+      ],
+      "hotspots_official": [
+        89,
+        61,
+        37,
+        113
+      ]
+    },
+    "analysis_file": "evaluations/two-track-generation-r01-20261128/IL7RA_EPITOPE_ANALYSIS.tsv"
+  },
+  "generation": {
+    "engine": "RFdiffusion 1.1.0, Complex_base_ckpt.pt",
+    "weights_sha256": "76e4e260aefee3b582bd76b77ab95d2592e64f00c51bf344968ab9239f3250bc",
+    "smoke_test": "2026-11-28T02:51Z, 1 design, 15 timesteps, 0.34 min, motif RMSD 0.13 A -> PASS",
+    "binder_length_range": [
+      70,
+      90
+    ],
+    "timesteps": 50,
+    "pilot_designs_total": 24,
+    "pilot_split": {
+      "patch_A": 12,
+      "patch_B": 12
+    },
+    "sequence_design": "ProteinMPNN v_48_020, 8 sequences per backbone, interface fixed"
+  },
+  "gates": {
+    "G0_backbone_geometry": {
+      "applies": "before any folding; CPU only",
+      "criteria": {
+        "min_heavy_atom_distance_binder_receptor_A": 2.2,
+        "min_binder_interface_residues": 8,
+        "binder_length_within_preregistered_range": true,
+        "no_glycan_atom_within_A": 3.0
+      },
+      "anchor": "newly proposed; clash floor 2.2 A chosen from standard steric criteria, not project history"
+    },
+    "G1_of3_single_seed": {
+      "applies": "1 seed via OF3 complex job",
+      "criteria": {
+        "ipSAE_min_floor": 0.55,
+        "binder_interface_rmsd_to_design_A": 3.0,
+        "full_complex_placement_offset_A": 5.0
+      },
+      "anchor": "0.55 floor is the documented precedent for an independent IL-7Ra candidate (85 aa route passed at first-screen 0.65962 with holdouts 0.64086/0.64847). The 3.0 A and 5.0 A values are newly proposed: historical failures were 39-63 A, so 5.0 A is far inside the failure distribution."
+    },
+    "G2_multiseed": {
+      "applies": ">=3 seeds",
+      "criteria": {
+        "median_ipsae_min": 0.55,
+        "worst_seed_ipsae_min": 0.45,
+        "pose_retained_in_seeds": "2 of 3"
+      },
+      "anchor": "newly proposed; median/worst pair mirrors the project's existing per-seed bookkeeping but the numbers need calibration"
+    },
+    "G3_holdout": {
+      "applies": "pre-declared holdout seeds never used in selection",
+      "criteria": {
+        "holdout_ipsae_min_floor": 0.55
+      },
+      "anchor": "documented precedent, same 0.55 absolute floor"
+    },
+    "G4_local_preflight": {
+      "applies": "before draft inclusion",
+      "criteria": {
+        "sequence_unique_sha256": true,
+        "format_check": "tools/check_sequence_compliance.py PASS",
+        "novelty_preflight": "NOVELTY_PREFLIGHT.tsv no blocking overlap"
+      },
+      "anchor": "existing project tooling"
+    }
+  },
+  "promotion_requires_all_four": [
+    "pose retained on the full receptor (design contacts not lost)",
+    "interface confidence at or above the track primary under the same contract",
+    "raw geometry free of inter-chain hard clashes",
+    "holdout above preregistered floor AND local preflight passes AND sequence unique"
+  ],
+  "negative_controls": [
+    {
+      "id": "nc_83aa_successor",
+      "expectation": "G1 FAIL on placement offset (~39.31 A) and ipSAE_min (~0.17529)",
+      "purpose": "confirms the funnel rejects a known failure"
+    },
+    {
+      "id": "nc_d1_only_input",
+      "expectation": "G1 FAIL on placement offset (historical 59/63 A)",
+      "purpose": "confirms that receptor-conditioned input actually changed the failure mode"
+    }
+  ],
+  "negative_control_rule": "If both negative controls PASS, the funnel is broken; stop and repair before any promotion.",
+  "holdout_assignment": "seeds 201-203 reserved as holdout and excluded from every selection step; selection uses seeds 101-103 only",
+  "what_would_falsify_this_round": [
+    "pilot yields 0 backbones passing G0 -> generation parameters are wrong, not the science",
+    "G0 pass rate high but G1 pass rate 0 -> the geometry gate is not capturing what matters",
+    "negative controls pass -> funnel invalid"
+  ],
+  "not_permitted": [
+    "changing any threshold in this file after a run starts",
+    "counting conditional or historical candidates toward the 20",
+    "uploading or submitting to either competition track",
+    "reporting local scores as official"
+  ]
+}

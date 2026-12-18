@@ -1,0 +1,55 @@
+{
+  "round": 83,
+  "request": "continue screening",
+  "screening_resumed": {
+    "backlog": {
+      "r06_unscreened": 80,
+      "r07_unscreened": 180,
+      "total": 260
+    },
+    "lanes": {
+      "lane0": {
+        "batch": "r06 remainder",
+        "worker": "8010"
+      },
+      "r07_lane0": {
+        "batch": "r07 half",
+        "worker": "8020"
+      },
+      "r07_lane1": {
+        "batch": "r07 half",
+        "worker": "8000"
+      }
+    },
+    "why_r07_lanes_write_under_r06": "batch_lane.py builds its output directory from R06 as a constant; the lanes are named r07_lane* so they stay distinguishable, and the promotion script now lists them"
+  },
+  "two_hardcoded_paths_found": {
+    "first": {
+      "where": "batch_lane.py line 191",
+      "was": "pdb=R06/fn",
+      "effect": "designs were enumerated from RUNDIR (which honours LANE_RUNDIR) but read from R06, so pointing LANE_RUNDIR at r07 would have looked for r07's designs in the r06 directory and found nothing",
+      "fix": "pdb=RUNDIR/fn"
+    },
+    "second": {
+      "where": "batch_lane.py OUT_BASE map",
+      "was": "only 8010 and 8020",
+      "effect": "a lane on port 8000 got None and could never read a result, so every design would have been scored as a failure - silently",
+      "fix": "added 8000 -> openfold-3-local/outputs, which the verifier already knew",
+      "how_found": "the lane's own header line printed outbase=None"
+    },
+    "pattern": "both were one line each and both would have produced plausible-looking zeros rather than errors. The header line stating its own configuration is what exposed the second."
+  },
+  "first_r07_result": {
+    "candidate": "pt10_d_15_T14_d_37",
+    "g1_binder_iptm": 0.7288,
+    "pae_min": 2.25,
+    "note": "the first r07 design ever scored, and it passes G1 comfortably - among the highest first-gate values of the campaign"
+  },
+  "state": {
+    "IL7RA_rows": 22,
+    "TL1A_rows": 20,
+    "scored_union": 152,
+    "g1_passers": 24,
+    "r08_designs": 180
+  }
+}

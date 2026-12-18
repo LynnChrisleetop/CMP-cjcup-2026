@@ -1,0 +1,41 @@
+{
+  "round": 34,
+  "headline": "no new promotion; the resumed d_12 arms clear the geometry gate at 94 percent, a positive leading indicator",
+  "verifier_confirmed_healthy": {
+    "checked_because": "pt14_d_15 passed G1 but did not appear in the promotion table, which could have meant the verifier had stopped seeing passers",
+    "found_instead": "the verifier is working correctly. pt14_d_15 is in verify_w3/state.json with G2 done; it is absent from the promotion table only because its G3 has not finished, which is the intended guard.",
+    "pt14_d_15_G2": [
+      0.294,
+      0.294
+    ],
+    "early_read": "a G2 of 0.294 means the selection median can only clear 0.40 if G1 is above it. This candidate is likely to be rejected on the selection median."
+  },
+  "d12_geometry": {
+    "passed": 30,
+    "of": 35,
+    "rate": 0.857,
+    "d15_for_comparison": "111 passed",
+    "reading": "both lineages clear G0 at about the same rate, so the resumed arms are geometrically viable and the bottleneck remains scoring, not generation quality",
+    "failure_modes": "rmsd below the 0.5 A floor (the variant is too close to its seed to count as new) and one clearance miss"
+  },
+  "state": {
+    "IL7RA": 22,
+    "TL1A": 10,
+    "registry": 332,
+    "r05_scored": "76/98",
+    "r05_passes": [
+      "pt10_d_10",
+      "pt10_d_12",
+      "pt10_d_15",
+      "pt14_d_15",
+      "pt6_d_12",
+      "pt6_d_16",
+      "pt6_d_38"
+    ],
+    "r06_scored": 27,
+    "r06_passes": [
+      "pt10_d_15_T12_d_10"
+    ],
+    "r06_d12_generated": "35/120"
+  }
+}

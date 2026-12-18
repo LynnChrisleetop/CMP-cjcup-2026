@@ -1,0 +1,301 @@
+{
+  "tool": "\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n\u2502                                  PyRosetta-4                                  \u2502\n\u2502               Created in JHU by Sergey Lyskov and PyRosetta Team              \u2502\n\u2502               (C) Copyright Rosetta Commons Member Institutions               \u2502\n\u2502                                                                               \u2502\n\u2502 NOTE: USE OF PyRosetta FOR COMMERCIAL PURPOSES REQUIRES PURCHASE OF A LICENSE \u2502\n\u2502          See LICENSE.PyRosetta.md or email license@uw.edu for details         \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\nPyRosetta-4 2026 [Rosetta PyRosetta4.Release.python310.ubuntu.cxx11thread.serialization 2026.29+releasequarterly.80a0635615099e1b918474a63acba7b1de6fd107 2026-07-14T16:24:11] retrieved from: http://www.pyrosetta.org",
+  "score": "ref2015",
+  "method": "PackRotamersMover, only specified side chains unlocked",
+  "rows": {
+    "original": {
+      "min_crosschain_heavy_A": 0.8841791561567764,
+      "hard_overlap_total": 1,
+      "atom_pair_A": 0.8841791749000549,
+      "local_polar_SASA": [
+        {
+          "atom": [
+            "D",
+            30,
+            "ARG",
+            "NE"
+          ],
+          "complex_A2": 2.1871768054292144,
+          "isolated_chain_A2": 2.1871768054292144,
+          "delta_buried_A2": 0.0
+        },
+        {
+          "atom": [
+            "D",
+            30,
+            "ARG",
+            "NH1"
+          ],
+          "complex_A2": 5.467942013573036,
+          "isolated_chain_A2": 41.55635930315508,
+          "delta_buried_A2": 36.08841728958204
+        },
+        {
+          "atom": [
+            "D",
+            30,
+            "ARG",
+            "NH2"
+          ],
+          "complex_A2": 17.497414443433716,
+          "isolated_chain_A2": 21.871768054292144,
+          "delta_buried_A2": 4.374353610858428
+        },
+        {
+          "atom": [
+            "B",
+            117,
+            "TYR",
+            "OH"
+          ],
+          "complex_A2": 0.0,
+          "isolated_chain_A2": 47.1441970587597,
+          "delta_buried_A2": 47.1441970587597
+        }
+      ],
+      "neighbor_contacts_retained": 6,
+      "neighbor_contacts_denominator": 6
+    },
+    "arg30_only": {
+      "min_crosschain_heavy_A": 2.557505121779757,
+      "hard_overlap_total": 0,
+      "atom_pair_A": 4.565837383270264,
+      "local_polar_SASA": [
+        {
+          "atom": [
+            "D",
+            30,
+            "ARG",
+            "NE"
+          ],
+          "complex_A2": 0.0,
+          "isolated_chain_A2": 2.1871768054292144,
+          "delta_buried_A2": 2.1871768054292144
+        },
+        {
+          "atom": [
+            "D",
+            30,
+            "ARG",
+            "NH1"
+          ],
+          "complex_A2": 33.90124048415282,
+          "isolated_chain_A2": 37.18200569229665,
+          "delta_buried_A2": 3.2807652081438263
+        },
+        {
+          "atom": [
+            "D",
+            30,
+            "ARG",
+            "NH2"
+          ],
+          "complex_A2": 9.842295624431465,
+          "isolated_chain_A2": 9.842295624431465,
+          "delta_buried_A2": 0.0
+        },
+        {
+          "atom": [
+            "B",
+            117,
+            "TYR",
+            "OH"
+          ],
+          "complex_A2": 18.214803409066246,
+          "isolated_chain_A2": 47.1441970587597,
+          "delta_buried_A2": 28.929393649693456
+        }
+      ],
+      "neighbor_contacts_retained": 6,
+      "neighbor_contacts_denominator": 6,
+      "new_hard": [],
+      "removed_hard": [
+        [
+          [
+            "D",
+            30,
+            "ARG",
+            "NH1"
+          ],
+          [
+            "B",
+            117,
+            "TYR",
+            "OH"
+          ]
+        ]
+      ],
+      "fixed_atom_max_shift_A": 0.0,
+      "selected": [
+        [
+          "D",
+          30
+        ]
+      ],
+      "raw_REF2015": 2018.2272054100822,
+      "repacked_REF2015": 1548.8891810340451
+    },
+    "tyr117_only": {
+      "min_crosschain_heavy_A": 2.268875014695036,
+      "hard_overlap_total": 0,
+      "atom_pair_A": 2.2688748836517334,
+      "local_polar_SASA": [
+        {
+          "atom": [
+            "D",
+            30,
+            "ARG",
+            "NE"
+          ],
+          "complex_A2": 2.1871768054292144,
+          "isolated_chain_A2": 2.1871768054292144,
+          "delta_buried_A2": 0.0
+        },
+        {
+          "atom": [
+            "D",
+            30,
+            "ARG",
+            "NH1"
+          ],
+          "complex_A2": 5.467942013573036,
+          "isolated_chain_A2": 41.55635930315508,
+          "delta_buried_A2": 36.08841728958204
+        },
+        {
+          "atom": [
+            "D",
+            30,
+            "ARG",
+            "NH2"
+          ],
+          "complex_A2": 12.029472429860679,
+          "isolated_chain_A2": 21.871768054292144,
+          "delta_buried_A2": 9.842295624431465
+        },
+        {
+          "atom": [
+            "B",
+            117,
+            "TYR",
+            "OH"
+          ],
+          "complex_A2": 9.643131216564484,
+          "isolated_chain_A2": 37.50106584219522,
+          "delta_buried_A2": 27.857934625630733
+        }
+      ],
+      "neighbor_contacts_retained": 6,
+      "neighbor_contacts_denominator": 6,
+      "new_hard": [],
+      "removed_hard": [
+        [
+          [
+            "D",
+            30,
+            "ARG",
+            "NH1"
+          ],
+          [
+            "B",
+            117,
+            "TYR",
+            "OH"
+          ]
+        ]
+      ],
+      "fixed_atom_max_shift_A": 0.0,
+      "selected": [
+        [
+          "B",
+          117
+        ]
+      ],
+      "raw_REF2015": 2018.2272054100822,
+      "repacked_REF2015": 1570.8415005050142
+    },
+    "both": {
+      "min_crosschain_heavy_A": 2.557505121779757,
+      "hard_overlap_total": 0,
+      "atom_pair_A": 5.410154342651367,
+      "local_polar_SASA": [
+        {
+          "atom": [
+            "D",
+            30,
+            "ARG",
+            "NE"
+          ],
+          "complex_A2": 0.0,
+          "isolated_chain_A2": 2.1871768054292144,
+          "delta_buried_A2": 2.1871768054292144
+        },
+        {
+          "atom": [
+            "D",
+            30,
+            "ARG",
+            "NH1"
+          ],
+          "complex_A2": 33.90124048415282,
+          "isolated_chain_A2": 37.18200569229665,
+          "delta_buried_A2": 3.2807652081438263
+        },
+        {
+          "atom": [
+            "D",
+            30,
+            "ARG",
+            "NH2"
+          ],
+          "complex_A2": 9.842295624431465,
+          "isolated_chain_A2": 9.842295624431465,
+          "delta_buried_A2": 0.0
+        },
+        {
+          "atom": [
+            "B",
+            117,
+            "TYR",
+            "OH"
+          ],
+          "complex_A2": 27.85793462563073,
+          "isolated_chain_A2": 37.50106584219522,
+          "delta_buried_A2": 9.643131216564488
+        }
+      ],
+      "neighbor_contacts_retained": 5,
+      "neighbor_contacts_denominator": 6,
+      "new_hard": [],
+      "removed_hard": [
+        [
+          [
+            "D",
+            30,
+            "ARG",
+            "NH1"
+          ],
+          [
+            "B",
+            117,
+            "TYR",
+            "OH"
+          ]
+        ]
+      ],
+      "fixed_atom_max_shift_A": 0.0,
+      "selected": [
+        [
+          "B",
+          117
+        ],
+        [
+          "D",
+          30
+        ]
+      ],
+      "raw_REF2015": 2018.2272054100822,
+      "repacked_REF2015": 1554.1223413282032
+    }
+  }
+}

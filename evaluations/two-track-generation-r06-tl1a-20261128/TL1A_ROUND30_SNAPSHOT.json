@@ -1,0 +1,45 @@
+{
+  "round": 30,
+  "headline": "no new promotion; generation resumed for the three r06 arms that were never run, sized from measured candidate yield rather than a guess",
+  "sizing_arithmetic": {
+    "promoted_total": 4,
+    "designs_scored_total": 96,
+    "candidates_per_design": 0.0417,
+    "candidates_still_needed": 10,
+    "designs_required_to_reach_20": 240,
+    "designs_already_in_the_queue": 122,
+    "shortfall": 118,
+    "reading": "reaching 20 needs about 240 designs at the measured rate of 0.0417 candidates per design. Only 122 are already queued, so there is a genuine shortfall of about 118. The three resumed pt10_d_12 arms supply 120 designs, which closes it.",
+    "correction_note": "an earlier draft of this record described the existing queue as sufficient. That contradicted its own numbers and has been corrected. The resume is justified precisely because the queue is insufficient."
+  },
+  "generation_resumed": {
+    "what": "the r06 preregistration covered six arms; the stopper halted at 120 designs, which completed the three pt10_d_15 arms. The three pt10_d_12 arms (partial_T 8, 12, 16, 40 designs each) had never started.",
+    "why_no_new_preregistration": "these arms are inside the existing r06 preregistration, so the protocol did not change",
+    "integrity_check": {
+      "risk": "inference.output_prefix would overwrite existing designs if an already-completed arm were re-run, destroying scored results",
+      "mitigation": "the resume script lists only the three unrun arms",
+      "verified": "pt10_d_15 still holds 120 designs after the resume started; pt10_d_12 now has 11 and climbing"
+    },
+    "new_total_if_complete": 240
+  },
+  "state": {
+    "IL7RA": 22,
+    "TL1A": 10,
+    "registry": 332,
+    "r05_scored": "73/98",
+    "r05_passes": [
+      "pt10_d_10",
+      "pt10_d_12",
+      "pt10_d_15",
+      "pt6_d_12",
+      "pt6_d_16",
+      "pt6_d_38"
+    ],
+    "r06_scored": 23,
+    "r06_passes": [
+      "pt10_d_15_T12_d_10"
+    ],
+    "r06_d15_designs": 120,
+    "r06_d12_designs": 11
+  }
+}

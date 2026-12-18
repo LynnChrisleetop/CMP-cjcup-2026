@@ -1,0 +1,38 @@
+{
+  "round": 51,
+  "headline": "no promotion; the verifier is polling, and its log is silent only because it writes on group completion",
+  "verifier_silence_explained": {
+    "observation": "no new log line for 307 seconds while four candidates remained unverified",
+    "mechanism": "the verifier prints one line per completed group. While it is polling an in-flight job it writes nothing. The log is therefore an event record, not a heartbeat.",
+    "evidence_it_is_working": [
+      "its most recent line recorded _T8_d_11's full G3 result",
+      "the next candidate's G2 job was seen pending on worker-3",
+      "the log mtime is minutes old, not hours"
+    ],
+    "consequence_for_monitoring": "do not use this log as a liveness signal. Process state and the worker job list are the signals; a quiet log during polling is the expected shape."
+  },
+  "backlog": {
+    "g1_passers": 14,
+    "awaiting": [
+      "pt14_d_19",
+      "pt10_d_12_T8_d_15",
+      "pt10_d_12_T8_d_20",
+      "pt10_d_12_T8_d_23"
+    ],
+    "count": 4,
+    "trend": "four for a third consecutive round; the second-verifier trigger has still not fired"
+  },
+  "state": {
+    "IL7RA": 22,
+    "TL1A": 12,
+    "registry": 334,
+    "r05_scored": "87/98",
+    "r06_scored": 45,
+    "r06_d12_arms": {
+      "T8": 40,
+      "T12": 40,
+      "T16": 20
+    },
+    "r07": "13/180"
+  }
+}

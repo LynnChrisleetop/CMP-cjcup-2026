@@ -1,0 +1,45 @@
+{
+  "round": 16,
+  "IL7RA": {
+    "draft": "submissions/IL7RA/20261128_v17",
+    "rows": 22,
+    "target": 20,
+    "status": "met"
+  },
+  "TL1A": {
+    "draft": "submissions/TL1A/20261128_v17",
+    "rows": 6,
+    "target": 20,
+    "remaining": 14,
+    "added_this_round": "tl1a_r03B_pt10_d_5",
+    "candidates_so_far": [
+      "tl1a_r03B_pt10_d_12",
+      "tl1a_r03B_pt10_d_5"
+    ]
+  },
+  "one_chain_screen_final": {
+    "passers_screened_on_full_contract": 5,
+    "promoted": [
+      "pt10_d_5"
+    ],
+    "positive_predictive_value": "1/5",
+    "correlation_screen_vs_three_chain": -0.198,
+    "rank_of_the_one_that_worked": 5,
+    "verdict": "closed. Not a usable filter for TL1A."
+  },
+  "pools": {
+    "r03_alt80_seed": 169,
+    "r05_d12_second_generation": 93
+  },
+  "bottleneck": "three-chain complex jobs take roughly 5-7 minutes each on the single OF3 worker (observed 540-615 s). At the measured route-B yield (2 candidates from 29 scored backbones) 14 more TL1A candidates need roughly 200 more three-chain scores, i.e. about 20 hours of wall clock on this endpoint.",
+  "registry": {
+    "rows": 328,
+    "IL7RA": 155,
+    "TL1A": 173
+  },
+  "open": [
+    "ipSAE contract metric not recomputed for any route-B row",
+    "official novelty review not done; no local reference set for either track",
+    "registry ownership still unagreed with the other writer"
+  ]
+}

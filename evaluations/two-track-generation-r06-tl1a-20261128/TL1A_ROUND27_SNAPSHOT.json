@@ -1,0 +1,77 @@
+{
+  "round": 27,
+  "headline": "the ESMFold2 GPU blocker is solved - it now runs on EnzymeDesign's idle L4 - but the run does NOT reproduce the project's calendar, and the cause is identified",
+  "the_opportunity": {
+    "found": "EnzymeDesign GPU 1 was completely idle: L4, 22.7 GB free, 0 percent utilisation",
+    "earlier_error": "an earlier probe printed an A100 line and I misread it as EnzymeDesign; that line came from OpenFold3's output. The host is di-20260304150614-pbrdq with 2 x L4 (23 GB each)."
+  },
+  "esmfold2_now_runs": {
+    "tool": "/pyg-vepfs/public/lyl/collagen/tools/esmfold2/esmfold2.py",
+    "anchor": "il7ra_219_partial5_0_1 (219 aa receptor : 85 aa binder)",
+    "outputs": [
+      "pLDDT 85.53",
+      "pTM 0.8454",
+      "ipTM 0.818"
+    ],
+    "chains_verified": "the complex really is two chains (A_0 219 aa, A_1 85 aa); the tool does split the colon notation, so the run is a genuine complex, not one chain containing a colon",
+    "pae_extraction": {
+      "problem": "the tool persists PAE only for LIGAND cases (protein_to_ligand_pae). For a protein-protein complex it computes pLDDT/pTM/ipTM and discards the matrix, and ipSAE needs the matrix.",
+      "solution": "monkey-patch the tool's own run_folding rather than reimplementing it, so every code path and default stays identical and the numbers remain comparable",
+      "script": "scripts/dump_pae.py (local), /tmp/dump_pae.py (EnzymeDesign)",
+      "gotcha": "the signature is run_folding(model, sequence, seq_id, ...). I first wrote the second argument as seq_id, and the dump then tried to write a file named after an entire sequence and hit 'File name too long'.",
+      "result": "il7ra_219_partial5_0_1.pae.json, PAE 304 x 304, in AF3 layout"
+    }
+  },
+  "calendar_does_not_reproduce": {
+    "anchor": "il7ra_stable_archive1_partial5_0_1",
+    "project_reports": {
+      "ESMFold2 ipSAE": 0.66,
+      "OF3 ipSAE": 0.637
+    },
+    "my_esmfold2_run": {
+      "receptor_to_binder": 0.5077,
+      "binder_to_receptor": 0.5589,
+      "max": 0.5589
+    },
+    "gap": "about 0.10 below the reported value",
+    "verdict": "DO NOT claim the calendars agree. On this evidence they do not.",
+    "identified_cause": {
+      "setting": "MSA",
+      "project": "MSA.from_a3m(target.a3m, remove_insertions=True) with msa_max_depth=1024",
+      "mine": "single sequence, no MSA",
+      "evidence": "the project's own input directory for the calibration run contains target.a3m, and its runner passes msa=msa on every target chain"
+    },
+    "other_differences": {
+      "loops": "project 20, mine 1",
+      "steps": "project 200, mine 24",
+      "seed": "project 42"
+    },
+    "why_this_matters": "ipSAE is the metric on which every promotion's contract compliance rests. Comparing a single-sequence ESMFold2 number against an MSA-based project number would manufacture a difference that is an artefact of settings."
+  },
+  "exact_next_step": {
+    "use": "the project's own runner, not the collagen tool",
+    "runner": "runs/TL1A/esmfold2-calibration-20261120/run_esmfold2.py",
+    "interpreter": "runs/TL1A/esmfold2-calibration-20261120/env/bin/python",
+    "invocation": "python run_esmfold2.py <weights> [subset of ids]",
+    "locked_settings": "seed 42, 1 sample, 20 loops, 200 diffusion steps, no templates, msa_max_depth 1024",
+    "pinned_versions": "Biohub/esm 42fc6babbfe499aeb42beaba232376d4e811bd71, Biohub/ESMFold2 69869f737beffec5294845ede23db5fc0b4f509e",
+    "note": "that runner is written for the TL1A 3-chain target; the IL-7RA equivalent lives under runs/IL7RA/interface-consensus-20261122/esmfold2-complex/predict.py. Use the IL-7RA one for the IL-7RA anchor.",
+    "device": "point it at EnzymeDesign GPU 1 while that L4 stays idle"
+  },
+  "state": {
+    "IL7RA": 22,
+    "TL1A": 9,
+    "registry": 331,
+    "r05_scored": "65/98",
+    "r05_passes": [
+      "pt10_d_10",
+      "pt10_d_12",
+      "pt10_d_15",
+      "pt6_d_12",
+      "pt6_d_16",
+      "pt6_d_38"
+    ],
+    "r06_scored": 13,
+    "r06_generated": "120/240"
+  }
+}

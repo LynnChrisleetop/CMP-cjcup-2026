@@ -1,0 +1,82 @@
+{
+  "scope": "existing archive metadata only",
+  "latest_local_drafts": {
+    "TL1A": "submissions/TL1A/20261128_v14",
+    "IL7RA": "submissions/IL7RA/20261127_v14"
+  },
+  "track_counts": {
+    "TL1A": {
+      "candidate_registry_rows": 171,
+      "distinct_registered_sequences": 171,
+      "registered_completed_unique": 89,
+      "registered_completed_eval_rows": 198,
+      "registered_no_completed_eval": 82,
+      "missing_disposition_counts": {
+        "PREFILTER_REJECTION": 65,
+        "PENDING_OR_INSUFFICIENT_EVIDENCE": 16,
+        "EXPLICIT_NOT_NOMINATED": 1
+      },
+      "verified_outside_unique": 103,
+      "outside_by_method_class": {
+        "AF2_OF3_ONLY": 90,
+        "ESM_ONLY": 12,
+        "BOTH": 1
+      },
+      "outside_in_prior_ESM_audit": 13,
+      "outside_AF2_wrapper_prefilter_failed": 21,
+      "legacy_bundle_counts": {
+        "AF2_COMPLEX": 66,
+        "OF3_COMPLEX": 116,
+        "AF2_UNSPECIFIED": 8,
+        "AF2_COMPLEX_BATCH": 21
+      },
+      "legacy_outside_unique": 91,
+      "proposal_exact_records": 56,
+      "proposal_pending_metadata_records": 0,
+      "verified_evidence_index_unique_pool": 274,
+      "local_draft_ready": 4,
+      "new_ready_verified": 0
+    },
+    "IL7RA": {
+      "candidate_registry_rows": 138,
+      "distinct_registered_sequences": 135,
+      "registered_completed_unique": 36,
+      "registered_completed_eval_rows": 88,
+      "registered_no_completed_eval": 99,
+      "missing_disposition_counts": {
+        "PENDING_OR_INSUFFICIENT_EVIDENCE": 25,
+        "PREFILTER_REJECTION": 49,
+        "EXPLICIT_NOT_NOMINATED": 22,
+        "PENDING_REFERENCE_REVIEW": 2,
+        "ALIAS_STATUS_CONFLICT": 1
+      },
+      "verified_outside_unique": 13,
+      "outside_by_method_class": {
+        "ESM_ONLY": 5,
+        "BOTH": 8
+      },
+      "outside_in_prior_ESM_audit": 13,
+      "outside_AF2_wrapper_prefilter_failed": 0,
+      "legacy_bundle_counts": {
+        "AF2_COMPLEX": 14,
+        "OF3_COMPLEX": 14
+      },
+      "legacy_outside_unique": 8,
+      "proposal_exact_records": 34,
+      "proposal_pending_metadata_records": 0,
+      "verified_evidence_index_unique_pool": 148,
+      "local_draft_ready": 5,
+      "new_ready_verified": 0
+    }
+  },
+  "origin_batches": 66,
+  "decision_rows": 297,
+  "outside_evidence_links": 224,
+  "documented_stage_rows": 164,
+  "changes": {
+    "registry": false,
+    "drafts": false,
+    "uploaded": false,
+    "submitted": false
+  }
+}

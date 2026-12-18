@@ -1,0 +1,8 @@
+track	item	value	status	implication
+TL1A	official_construct	O95150 residues 72-251, 180 aa (80+80+20)	confirmed	scoring contract target
+TL1A	design_input	2RE9_assembly_ABC.pdb, chains A/B/C, 164 res each, 17-180, no HET	mismatch_with_scoring_contract	design input numbering/range differs from the 72-251 scoring construct; every new run must declare which construct it designed on
+TL1A	oligomer_state	3 identical chains	confirmed	adjacent-protomer clash must be evaluated against the two symmetry mates, not chain-pair only
+IL7RA	official_construct	P16871-1 residues 1-236, 236 aa (80+80+76)	confirmed	scoring contract target; note Glu21-Asp239 naming must be mapped onto this numbering before use
+IL7RA	derived_design_input	3DI3_chain_B.observed.pdb, D1 only, 193 res, 17-209, no HET	insufficient	README itself states no glycan/partner context; this is the physical cause of the 59/63 A full-receptor offset
+IL7RA	raw_assembly	3DI3-assembly1.cif: chain A 118 res (7-147) partner, chain B 193 res (17-209) receptor, NAG x3 on chains C/D/E, HOH on A/B; entry reports branched_entity_instance_count=3	glycan_available	N151/N182 NAG atoms exist in the raw file and can be used as resolved glycan atoms instead of modelled scenario; partner chain A occupies receptor surface and must be an explicit design decision
+IL7RA	glycan_linkage	NAG chains C/D/E present; residue linkage not yet resolved	next_step	extract _struct_conn / _pdbx_entity_branch_link to confirm N151 and N182 occupancy

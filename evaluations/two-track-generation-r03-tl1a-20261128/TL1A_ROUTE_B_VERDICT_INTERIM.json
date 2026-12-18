@@ -1,0 +1,69 @@
+{
+  "round": 9,
+  "track": "TL1A",
+  "seed_discovery": {
+    "table": "evaluations/two-track-generation-r03-20261128/TL1A_SEED_POSE.tsv",
+    "ranking_by_binder_iptm": [
+      {
+        "candidate": "alt80_design_3_0",
+        "binder_iptm": "0.724117",
+        "pae_min": "3.32",
+        "project_role": "additional_candidate"
+      },
+      {
+        "candidate": "alt80_R60K",
+        "binder_iptm": "0.336552",
+        "pae_min": "13.81",
+        "project_role": "alt80_single_site"
+      },
+      {
+        "candidate": "tl1a_surface_followup_1",
+        "binder_iptm": "0.290494",
+        "pae_min": "13.16",
+        "project_role": "developability_backup"
+      },
+      {
+        "candidate": "tl_prospective_fixed_2",
+        "binder_iptm": "0.272595",
+        "pae_min": "13.67",
+        "project_role": "priority_candidate"
+      }
+    ],
+    "finding": "alt80_design_3_0 scores binder ipTM 0.724 / PAE 3.32 A; the project's designated priority candidate tl_prospective_fixed_2 scores 0.273 / 13.67 A, the weakest of the four. A 2.7x inversion against the recorded role assignment. Roles are NOT changed here."
+  },
+  "single_protomer_binding": {
+    "measured": {
+      "chain_A": {
+        "interface": 0,
+        "min_CA": 23.49
+      },
+      "chain_B": {
+        "interface": 13,
+        "min_CA": 3.9
+      },
+      "chain_C": {
+        "interface": 1,
+        "min_CA": 6.61
+      }
+    },
+    "why_it_matters": "the successful TL1A binder binds ONE protomer and stays 23.5 A from the next one and 6.6 A from the third. That is exactly what the clearance analysis said was required: the trimer leaves at most 23 A of room at its only viable epitope, so a binder must sit on a single protomer and not span the groove. The track's historical cross-chain clashes were a topology choice, not a designability limit."
+  },
+  "g0_correction": {
+    "defect": "the first G0 fixed the interface to chain A, so all 25 variants reported iface:0 even though they were placed correctly (neighbour clearance 3.2-4.2 A told the real story).",
+    "fix": "bound_protomer = chain with the most binder contacts; iface measured against it; clearance measured against the other two; clearance floor tightened from r02's 3.5 A to 6.0 A.",
+    "result": "24 of 27 pass, all binding chain B (13-15 interface residues, clearance 6.07-8.66 A)",
+    "table": "evaluations/two-track-generation-r03-tl1a-20261128/TL1A_ROUTE_B_G0.tsv"
+  },
+  "route_B_status": {
+    "backbones_generated": 58,
+    "g0_pass": 24,
+    "g1_scored": 3,
+    "g1_pass": 0,
+    "binder_iptm_observed": [
+      0.065757,
+      0.186889
+    ],
+    "contrast": "IL-7Ra route B passed 14/18 at binder ipTM 0.42-0.89. TL1A route B is passing 0 so far.",
+    "hypothesis": "the IL-7Ra seed was the project's own DESIGN backbone; the TL1A seed is an OF3 PREDICTED conformation. Predicted structures are relaxed/minimised and need not be designable, so partial diffusion around them may not produce backbones that MPNN can make specific."
+  }
+}

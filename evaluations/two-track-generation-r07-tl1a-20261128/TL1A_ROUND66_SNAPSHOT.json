@@ -1,0 +1,57 @@
+{
+  "round": 66,
+  "headline": "TL1A promoted to 15/20 with its strongest candidate yet; one promotable candidate is being skipped for a reason I have not yet identified",
+  "promotion": {
+    "candidate": "tl1a_r06_pt10_d_12_T8_d_23",
+    "draft": "20261128_v37",
+    "G1": 0.7888,
+    "G2": [
+      0.785,
+      0.785
+    ],
+    "G3": [
+      0.774,
+      0.774,
+      0.774
+    ],
+    "selection_median": 0.7851,
+    "holdout_median": 0.7736,
+    "note": "the highest holdout of any TL1A candidate so far"
+  },
+  "open_issue": {
+    "what": "tl1a_r06_pt10_d_12_T8_d_25 reads PROMOTE in the table but was not among the rows added by this run",
+    "resolution": "it is already in the draft. The check confirms 'in the new draft: True'. It had been added by an earlier version, so this run correctly had nothing to add for it. The table lists every verified candidate, not only the new ones - which is what made it look skipped.",
+    "status": "closed, not a defect",
+    "lesson": "the table shows the state of all verified candidates; the 'new rows to add' line shows only the delta. Reading the first as if it were the second invents a discrepancy."
+  },
+  "my_reading_error_again": {
+    "claim": "the partitioned verifiers had written no results since starting",
+    "reality": "state_p0.json had been written five seconds earlier with _T8_d_23's G3. I had queried other candidate keys and not that one, so I saw empty entries and concluded the partitions were stuck.",
+    "pattern": "the sixth false alarm of the session, again from reading a narrow slice and generalising"
+  },
+  "integrity": {
+    "files": 10,
+    "checksum_mismatches": 0,
+    "rows": 15,
+    "unique": 15,
+    "registry_agrees": true
+  },
+  "state": {
+    "IL7RA": 22,
+    "TL1A": 15,
+    "registry": 337,
+    "rate": 0.0616,
+    "r05_scored": "90/98",
+    "r06_scored": 56,
+    "g1_passers": 17,
+    "awaiting_verification": [
+      "pt14_d_19",
+      "pt10_d_12_T8_d_20",
+      "pt10_d_12_T8_d_4",
+      "pt10_d_12_T8_d_5"
+    ],
+    "r07": "76/180"
+  },
+  "corrected": true,
+  "correction_note": "the original record flagged this as an open issue. Inspection showed the candidate is present in the draft, so the flag was withdrawn in place rather than deleted."
+}

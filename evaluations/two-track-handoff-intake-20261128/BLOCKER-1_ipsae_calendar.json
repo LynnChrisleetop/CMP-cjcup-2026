@@ -1,0 +1,74 @@
+{
+  "id": "BLOCKER-1",
+  "written_at": "2026-11-28T12:0xZ",
+  "topic": "cannot recompute ipSAE under the project's ESMFold2 calendar",
+  "why_it_matters": "Every promotion made in this session rests on OF3 binder chain-pair ipTM. The project's own contract metric is ipSAE, and ipSAE is strongly model-dependent: il7_long_design_7_1 scores 0.731 on the project's calendar but 0.010 on an OF3 complex, while il7ra_stable_archive1_partial5_0_1 scores 0.660 there and 0.637 here. Without a same-calendar measurement, the 22 IL-7Ra and 6 TL1A route-B rows cannot be called contract-compliant, only ipTM-compliant.",
+  "what_was_checked": {
+    "esm_package_in_esmfold_env": "esm 2.0.1 but has no esm.models submodule, so the ESMFold2 import fails",
+    "biohub_esm_clone": "runs/TL1A/esmfold2-calibration-20261120/biohub-esm",
+    "clone_size": "48 MB - source only, no weights",
+    "esmfold2_source_present": "esm/models/esmfold2 exists inside the clone",
+    "checkpoints_on_disk": [
+      "/pyg-vepfs/public/yw/data/checkpoints/esm2 (ESM2, not ESMFold2)",
+      "/pyg-vepfs/public/yw/data/checkpoints/esmfold/esmfold_3B_v1.pt (ESMFold v1, not v2)"
+    ],
+    "esmfold2_weights_found": false,
+    "existing_esmfold2_archive": "runs/TL1A/esmfold2-calibration-20261120/predictions/ contains model.cif and model.pdb for 4 candidates but NO PAE file, so ipSAE cannot be back-computed",
+    "correction": "The earlier statement that ESMFold2 could not run here was wrong in one respect: the model package, the weights and a working CLI all exist on EnzymeDesign. Only the GPU was unavailable at the time of the attempt."
+  },
+  "consequence": "The ipSAE-vs-ipTM question cannot be closed on this machine. Either obtain ESMFold2 weights (network access exists via the proxy), or obtain the organizer's scoring calendar, or accept that the route-B rows are ipTM-qualified internal candidates only.",
+  "what_this_does_not_mean": "It does not mean the route-B rows fail the contract. partial5_0_1 reproducing at 0.637 versus 0.660 shows the OF3 calendar is not systematically deflated; the 7_1 discrepancy looks sequence-specific.",
+  "recommended_action": [
+    "try downloading ESMFold2 weights through the existing proxy before discarding the comparison",
+    "if unavailable, label every route-B row in the draft preflight as 'ipTM-qualified, ipSAE pending'",
+    "do not describe any route-B row as meeting the project's 0.55 ipSAE floor until it is measured"
+  ],
+  "evidence": [
+    "evaluations/two-track-handoff-intake-20261128/IPSae_ALL_CANDIDATES.tsv (51 complexes, max 0.487)",
+    "evaluations/two-track-handoff-intake-20261128/ipsae_crosscheck/CROSSCHECK.json"
+  ],
+  "resolution_found": {
+    "status": "UNBLOCKED IN PRINCIPLE on EnzymeDesign; blocked only by GPU occupancy right now",
+    "date": "2026-11-28",
+    "host": "EnzymeDesign (di-20260304150614-pbrdq), 192 cores, 2 x NVIDIA L4 23 GB",
+    "what_makes_it_possible": {
+      "tool": "/pyg-vepfs/public/lyl/collagen/tools/esmfold2/esmfold2.py",
+      "also_at": [
+        "/pyg-vepfs/public/lyl/ESMfold2/main.py",
+        "/pyg-vepfs/public/lyl/md-workflow/tools/esmfold2/esmfold2.py"
+      ],
+      "venv": "/pyg-vepfs/public/lyl/collagen/tools/esmfold2/.venv (python 3.12)",
+      "run_command": "cd /pyg-vepfs/public/lyl/collagen/tools/esmfold2 && uv run python esmfold2.py --input <csv> --output_dir <dir> --id_col id --seq_col sequence --device cuda:0 --num_loops 1 --num_sampling_steps 24",
+      "model_id": "biohub/ESMFold2",
+      "model_cache": "/pyg-vepfs/public/database/huggingface/models--biohub--ESMFold2/snapshots/623490563d9e25221074976b586a303a4a1cc301",
+      "ccd_pickle": ".../snapshots/623490563d9e25221074976b586a303a4a1cc301/ccd.pkl",
+      "outputs": "PDB and/or CIF, scores.csv with plddt_mean / ptm / iptm, per-case confidence JSON",
+      "pae": "the tool reads result.pae and persists protein-to-ligand PAE in a ligand confidence json; for protein-protein complexes PAE has to be pulled from the result object directly"
+    },
+    "environment_notes": [
+      "set HF_HOME=/pyg-vepfs/public/database/huggingface (the real cache), NOT lyl/tmp",
+      "HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 work; the model loads with local_files_only=True",
+      "input CSV columns are id,sequence; a two-chain complex is written as receptor: binder",
+      "the ESMFold2 package also exists in runs/TL1A/esmfold2-calibration-20261120/env but its bin/python is a dangling symlink - do not use that env",
+      "the esmfold conda env has esm 2.0.1 with no esm.models, so it cannot run ESMFold2"
+    ],
+    "what_still_blocks_it": {
+      "cause": "flash-attn has CUDA kernels only; a CPU run fails with 'Could not run flash_attn::_flash_attn_varlen_forward with arguments from the CPU backend'",
+      "consequence": "a GPU is mandatory, and the ESMC-6B backbone needs more free memory than is currently available",
+      "measured_gpu_state_at_attempt": {
+        "gpu0": "12,536 MiB free (9.92 GiB held by pid 195458, not this agent)",
+        "gpu1": "8,062 MiB free (14.63 GiB held by pid 2870518, not this agent)",
+        "result": "torch.OutOfMemoryError while moving the model to cuda:0"
+      },
+      "not_a_capability_problem": true
+    },
+    "next_step_when_a_card_frees": [
+      "run one case end to end and confirm pLDDT/ipTM appear in scores.csv",
+      "extract the PAE matrix for the binder/target chain pair",
+      "feed PAE + CIF into runs/TL1A/tool-expansion-v14-20261118/artifacts/ipsae-pinned.py at 10/10",
+      "score il7ra_stable_archive1_partial5_0_1 first: the project reports 0.660 and the OF3 complex gives 0.637, so it is the calibration anchor for any ESMFold2 number",
+      "then score the 22 IL-7Ra and 6 TL1A route-B rows and compare against the 0.55 floor"
+    ],
+    "why_this_matters_for_the_objective": "It decides whether the route-B promotions are contract-compliant or only ipTM-compliant. Until it runs, no route-B row may be described as meeting the project's ipSAE floor."
+  }
+}

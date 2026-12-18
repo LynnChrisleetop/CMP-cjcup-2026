@@ -1,0 +1,60 @@
+{
+  "detected_at": "2026-11-28T08:1xZ",
+  "what_happened": "A second writer produced submissions/IL7RA/20261128_v16 and submissions/TL1A/20261128_v15 at 2026-11-28T07:11:34Z, while this agent's IL7RA/20261128_v15 was written at 07:09:58Z.",
+  "nothing_deleted": "Both the other writer's drafts and this agent's v15 are left in place. History is preserved.",
+  "TL1A_v15_claims": "adds tl1a_r02_arm1_d_11/d_13/d_15 with 'OpenFold3 ipTM 0.421/0.439/0.454 above this round's relaxed 0.25'.",
+  "TL1A_v15_rebuttal": {
+    "metric_error": "those three numbers are the GLOBAL ipTM of a 4-chain complex, which is dominated by the receptor trimer. On the binder chain pair they are 0.068 / not-measured / 0.058.",
+    "evidence": [
+      {
+        "candidate": "tl1a_r02_arm1_d_11",
+        "design": "arm1_d_11",
+        "g0_verdict": "G0_PASS",
+        "g0_reason": "ok",
+        "global_iptm": "",
+        "binder_iptm": "0.068365",
+        "pae_min": "22.34",
+        "my_g1_verdict": "False"
+      },
+      {
+        "candidate": "tl1a_r02_arm1_d_13",
+        "design": "arm1_d_13",
+        "g0_verdict": "G0_FAIL",
+        "g0_reason": "target_clash:2.91",
+        "global_iptm": "",
+        "binder_iptm": "",
+        "pae_min": "",
+        "my_g1_verdict": "not_scored"
+      },
+      {
+        "candidate": "tl1a_r02_arm1_d_15",
+        "design": "arm1_d_15",
+        "g0_verdict": "G0_PASS",
+        "g0_reason": "ok",
+        "global_iptm": "",
+        "binder_iptm": "0.058045",
+        "pae_min": "23.08",
+        "my_g1_verdict": "False"
+      }
+    ],
+    "g0_error": "arm1_d_13 failed G0 in this agent's own table with target_clash 2.91 A, so it should never have reached scoring at all.",
+    "verdict": "all three additions are unsupported. The track remains at its previous count."
+  },
+  "IL7RA_v16_rebuttal": {
+    "holdout_missing": "the other writer states 'holdout not done' and used a relaxed 0.40 floor. PREREGISTRATION_r03 requires G2 and G3 before promotion.",
+    "dropped_rows": [
+      "il7ra_r03_pd10_d7",
+      "il7ra_r03_pd10_d8",
+      "il7ra_r03_pd10_d9"
+    ],
+    "dropped_impact": "il7ra_r03_pd10_d9 was this agent's strongest candidate (G1 0.893, G2 median 0.894, G3 median 0.894). Dropping it removes the best validated row from the draft.",
+    "row_count_discrepancy": "v16 describes v15 as having 16 rows; this agent's v15 has 19.",
+    "verdict": "the four added rows are plausible but unvalidated (no G3); the three dropped rows were fully validated. Net effect of adopting v16 would be a worse-validated draft."
+  },
+  "recommended_resolution": [
+    "treat this agent's IL7RA/20261128_v15 (19 rows, all with G2+G3) as the validated baseline",
+    "withdraw the three TL1A v15 additions until a binder-metric scoring says otherwise",
+    "if the 4 il7ra_r03_pd_*_alt rows are wanted, run G2+G3 on them first and add them to v15 as v16-for-real",
+    "agree on a single writer for registry/candidates.tsv before any further promotion"
+  ]
+}

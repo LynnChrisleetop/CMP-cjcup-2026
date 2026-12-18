@@ -1,0 +1,42 @@
+{
+  "round": 11,
+  "hypothesis_tested": "TL1A route B underperforms IL-7Ra route B because the TL1A seed came from an OF3-predicted (relaxed) conformation while the IL-7Ra seed was the project's own designed backbone.",
+  "measurement": {
+    "design_backbone": "evaluations/tl1a-independent-20261122/binder-structures/alt80_design_3_0.pdb",
+    "predicted_binder": "runs/TL1A/20261128_r03/routeB/seed_binder80.pdb",
+    "ca_atoms_compared": 80,
+    "rmsd_A": 0.33
+  },
+  "verdict": "FALSIFIED. The prediction reproduced the design backbone to 0.33 A, so the two seeds are the same conformation. Seed provenance cannot explain a 14% versus 78% yield difference.",
+  "consequence": "r04 (regenerate from the design backbone) was cancelled before running. No compute was spent on it.",
+  "what_actually_differs": {
+    "interface_size": {
+      "IL7RA_seed": "18 binder residues within CA<=8 A of the receptor (33 within 10 A)",
+      "TL1A_seed": "13 binder residues within CA<=8 A of chain B"
+    },
+    "target_topology": {
+      "IL7RA": "monomeric ECD, two-chain complex",
+      "TL1A": "trimer, four-chain complex; the binder must also stay clear of two symmetry mates"
+    },
+    "implication": "TL1A's smaller interface sits in a cramped groove, so a larger fraction of partial-diffusion variants lose the interface. Yield is limited by the epitope, not the seed."
+  },
+  "route_B_status_r03": {
+    "backbones_generated": 62,
+    "g1_scored": 7,
+    "g1_pass": 1,
+    "binder_iptm_range": [
+      0.065757,
+      0.487667
+    ],
+    "yield": "1/7"
+  },
+  "accelerators_that_survive_scrutiny": {
+    "one_chain_screen": "score on chain B alone (180 aa) + binder instead of all three chains. The binder contacts only chain B (13 interface residues, 23.49 A from chain A), so this is a sound screen and about 3x cheaper. Three-chain scoring is kept for survivors only.",
+    "scale": "generation costs ~20 s per backbone, so the pool can be 5-10x larger at negligible cost. The binding constraint is scoring, which the one-chain screen relieves.",
+    "batch_submit": "submit the whole queue then poll, instead of submit-wait-submit."
+  },
+  "accelerators_rejected": {
+    "design_backbone_seed": "falsified above",
+    "relaxing_gates": "would repeat the concurrent writer's error; the gates are what make the numbers mean anything"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "round": 50,
+  "headline": "no promotion and no backlog growth; the second-verifier trigger has not fired",
+  "backlog": {
+    "g1_passers": 14,
+    "fully_verified": 10,
+    "awaiting": [
+      "pt14_d_19",
+      "pt10_d_12_T8_d_15",
+      "pt10_d_12_T8_d_20",
+      "pt10_d_12_T8_d_23"
+    ],
+    "count": 4,
+    "trend": "four awaiting last round, four now. Stable, not growing.",
+    "decision": "a second verifier would have to be given a disjoint partition, or it would duplicate every G2/G3 job. Building that is only warranted if the backlog grows, which it has not. The trigger stands: build it when the count rises across consecutive rounds."
+  },
+  "state": {
+    "IL7RA": 22,
+    "TL1A": 12,
+    "registry": 334,
+    "rate": 0.0455,
+    "r05_scored": "87/98",
+    "r06_scored": 45,
+    "r06_d12_arms": {
+      "T8": 40,
+      "T12": 40,
+      "T16": 19
+    },
+    "r07": "13/180"
+  }
+}

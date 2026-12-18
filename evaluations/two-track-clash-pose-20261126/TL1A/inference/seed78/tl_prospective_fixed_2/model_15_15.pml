@@ -1,0 +1,43 @@
+# Chn1 Chn2  PAE Dist  Type   ipSAE    ipSAE_d0chn ipSAE_d0dom  ipTM_af  ipTM_d0chn     pDockQ     pDockQ2    LIS      n0res  n0chn  n0dom   d0res   d0chn   d0dom  nres1   nres2   dist1   dist2  Model
+# A    B     15   15   asym  0.797256    0.859928    0.852341    -1.000    0.808868      0.0183     0.0073     0.6543     168    360    323    4.83    6.90    6.57    154     169      92      98   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-clash-pose-20261126/TL1A/inference/seed78/tl_prospective_fixed_2/model
+alias color_A_B, color gray80, all; color magenta, chain  A and resi 13-34+40-87+91-94+100-134+136-180; color marine, chain  B and resi 12-180
+
+# B    A     15   15   asym  0.791467    0.856489    0.846447    -1.000    0.809866      0.0183     0.0073     0.6401     169    360    314    4.85    6.90    6.49    145     169      93      93   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-clash-pose-20261126/TL1A/inference/seed78/tl_prospective_fixed_2/model
+# A    B     15   15   max   0.797256    0.859928    0.852341    -1.000    0.809866      0.0183     0.0073     0.6472     168    360    323    4.83    6.90    6.57    169     169      93      98   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-clash-pose-20261126/TL1A/inference/seed78/tl_prospective_fixed_2/model
+alias color_B_A, color gray80, all; color marine, chain  B and resi 16-36+42-89+91+104-116+119-180; color magenta, chain  A and resi 12-180
+
+# A    C     15   15   asym  0.790996    0.856954    0.847116    -1.000    0.806302      0.0183     0.0073     0.6504     168    360    315    4.83    6.90    6.50    146     169      92      90   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-clash-pose-20261126/TL1A/inference/seed78/tl_prospective_fixed_2/model
+alias color_A_C, color gray80, all; color magenta, chain  A and resi 16-36+42-91+104-116+119-180; color lime, chain  C and resi 12-180
+
+# C    A     15   15   asym  0.792261    0.856546    0.847514    -1.000    0.809692      0.0183     0.0073     0.6437     169    360    318    4.85    6.90    6.53    149     169      86      98   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-clash-pose-20261126/TL1A/inference/seed78/tl_prospective_fixed_2/model
+# A    C     15   15   max   0.792261    0.856954    0.847514    -1.000    0.809692      0.0183     0.0073     0.6470     169    360    318    4.85    6.90    6.53    169     169      98      90   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-clash-pose-20261126/TL1A/inference/seed78/tl_prospective_fixed_2/model
+alias color_C_A, color gray80, all; color lime, chain  C and resi 14-34+41-87+91+100-134+136-180; color magenta, chain  A and resi 12-180
+
+# A    D     15   15   asym  0.589094    0.812999    0.787917    -1.000    0.812999      0.0183     0.0073     0.6056      80    260    216    3.19    5.96    5.46    136      80      53      39   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-clash-pose-20261126/TL1A/inference/seed78/tl_prospective_fixed_2/model
+alias color_A_D, color gray80, all; color magenta, chain  A and resi 20-37+42-88+105-116+119-131+135-180; color orange, chain  D and resi 1-80
+
+# D    A     15   15   asym  0.643290    0.716907    0.707890    -1.000    0.672828      0.0183     0.0073     0.5441     168    260    245    4.83    5.96    5.80     77     168      39      53   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-clash-pose-20261126/TL1A/inference/seed78/tl_prospective_fixed_2/model
+# A    D     15   15   max   0.643290    0.812999    0.787917    -1.000    0.812999      0.0183     0.0073     0.5749     168    260    216    4.83    5.96    5.46    168      80      53      39   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-clash-pose-20261126/TL1A/inference/seed78/tl_prospective_fixed_2/model
+alias color_D_A, color gray80, all; color orange, chain  D and resi 3-79; color magenta, chain  A and resi 13-180
+
+# B    C     15   15   asym  0.795337    0.859297    0.850891    -1.000    0.808396      0.0183     0.0073     0.6459     168    360    320    4.83    6.90    6.55    152     168      90      97   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-clash-pose-20261126/TL1A/inference/seed78/tl_prospective_fixed_2/model
+alias color_B_C, color gray80, all; color marine, chain  B and resi 14-34+41-87+91-94+100-134+136-180; color lime, chain  C and resi 13-180
+
+# C    B     15   15   asym  0.787977    0.852640    0.842859    -1.000    0.806067      0.0183     0.0073     0.6413     169    360    315    4.85    6.90    6.50    146     169      92      91   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-clash-pose-20261126/TL1A/inference/seed78/tl_prospective_fixed_2/model
+# B    C     15   15   max   0.795337    0.859297    0.850891    -1.000    0.808396      0.0183     0.0073     0.6436     168    360    320    4.83    6.90    6.55    169     168      91      97   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-clash-pose-20261126/TL1A/inference/seed78/tl_prospective_fixed_2/model
+alias color_C_B, color gray80, all; color lime, chain  C and resi 16-36+42-91+104-116+119-180; color marine, chain  B and resi 12-180
+
+# B    D     15   15   asym  0.414819    0.693049    0.643197    -1.000    0.693049      0.0000     0.0000     0.4942      80    260    201    3.19    5.96    5.28    121      80       0       0   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-clash-pose-20261126/TL1A/inference/seed78/tl_prospective_fixed_2/model
+alias color_B_D, color gray80, all; color marine, chain  B and resi 23-33+43-86+105-114+120-130+136-180; color orange, chain  D and resi 1-80
+
+# D    B     15   15   asym  0.443593    0.542245    0.528670    -1.000    0.508060      0.0000     0.0000     0.3803     167    260    244    4.82    5.96    5.79     76     168       0       0   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-clash-pose-20261126/TL1A/inference/seed78/tl_prospective_fixed_2/model
+# B    D     15   15   max   0.443593    0.693049    0.643197    -1.000    0.693049      0.0000     0.0000     0.4372     167    260    201    4.82    5.96    5.28    168      80       0       0   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-clash-pose-20261126/TL1A/inference/seed78/tl_prospective_fixed_2/model
+alias color_D_B, color gray80, all; color orange, chain  D and resi 3-78; color marine, chain  B and resi 13-180
+
+# C    D     15   15   asym  0.489582    0.748001    0.710207    -1.000    0.748001      0.0183     0.0073     0.5557      80    260    208    3.19    5.96    5.37    128      80      36      25   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-clash-pose-20261126/TL1A/inference/seed78/tl_prospective_fixed_2/model
+alias color_C_D, color gray80, all; color lime, chain  C and resi 22-33+42-85+105-131+136-180; color orange, chain  D and resi 1-80
+
+# D    C     15   15   asym  0.550151    0.638436    0.627265    -1.000    0.600556      0.0183     0.0073     0.4859     168    260    245    4.83    5.96    5.80     77     168      25      37   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-clash-pose-20261126/TL1A/inference/seed78/tl_prospective_fixed_2/model
+# C    D     15   15   max   0.550151    0.748001    0.710207    -1.000    0.748001      0.0183     0.0073     0.5208     168    260    208    4.83    5.96    5.37    168      80      37      25   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-clash-pose-20261126/TL1A/inference/seed78/tl_prospective_fixed_2/model
+alias color_D_C, color gray80, all; color orange, chain  D and resi 3-79; color lime, chain  C and resi 13-180
+

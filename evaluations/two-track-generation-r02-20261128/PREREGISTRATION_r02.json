@@ -1,0 +1,86 @@
+{
+  "batch_id": "two-track-generation-r02-20261128",
+  "written_at": "2026-11-28T04:20Z",
+  "written_before_any_run": true,
+  "track": "TL1A",
+  "rationale": "Clearance analysis shows the TL1A trimer offers at most 23 A of room from the neighbour protomers at the single viable epitope A32-A40. A 70-mer binder has Rg ~11.1 A and needs ~14 A, leaving almost no margin; historical 72-90 aa designs therefore had to spread laterally into the neighbours, which is exactly the repeated cross-chain hard clash. This batch shrinks the binder to 45-60 aa (Rg 9.2-10.4 A), locks the epitope to the only patch with clearance, and enforces a neighbour-clash filter at G0.",
+  "evidence_files": [
+    "evaluations/two-track-generation-r02-20261128/TL1A_CLEARANCE.tsv",
+    "evaluations/two-track-generation-r02-20261128/TL1A_EPITOPE_ANALYSIS.tsv"
+  ],
+  "frozen_inputs": {
+    "target_pdb": {
+      "path": "targets/TL1A/prepared/2026-11-03/human/design_input/2RE9_assembly_ABC.pdb",
+      "sha256": "56f7d2d7b095ffa246a5b4f68cf513a8e318ba965a252a2f763c06d09ea49817",
+      "content": "3 chains A/B/C, 164 res each, 17-180, no HET"
+    }
+  },
+  "construct_note": "Design input is crystal 17-180. The official scoring construct is O95150 72-251 (180 aa). These are different segments; every candidate produced here must declare 'designed on 17-180' and be re-scored on the 72-251 trimer before any draft inclusion.",
+  "generation": {
+    "engine": "RFdiffusion 1.1.0 Complex_base_ckpt",
+    "weights_sha256": "76e4e260aefee3b582bd76b77ab95d2592e64f00c51bf344968ab9239f3250bc",
+    "contigs": "[A17-180/0 B17-180/0 C17-180/0 45-60]",
+    "why_all_three_chains": "the two neighbour protomers must be present as fixed context so the model sees the steric wall",
+    "hotspots": {
+      "arm_1": [
+        "A35",
+        "A36",
+        "A37",
+        "A38",
+        "A39",
+        "A40"
+      ]
+    },
+    "hotspot_justification": "A32-A40 is the only patch with >=14 A clearance; A35-A40 are the six most exposed and most distant residues",
+    "binder_length": [
+      45,
+      60
+    ],
+    "designs_planned": 24,
+    "timesteps": 50
+  },
+  "gates": {
+    "G0_backbone_geometry_backbone_only": {
+      "min_backbone_distance_binder_target_A": 3.2,
+      "min_backbone_distance_binder_neighbour_protomers_A": 3.5,
+      "min_binder_interface_residues_CA_8A": 8,
+      "binder_length": [
+        45,
+        60
+      ],
+      "anchor": "the neighbour threshold is raised from 3.2 to 3.5 A because a clash with a symmetry mate is the specific historical failure; it is the gate this track exists to pass"
+    },
+    "G1_of3_single_seed": {
+      "receptor": "TL1A trimer, official 72-251 construct, three target chains + one binder chain",
+      "iptm_floor": 0.3,
+      "pae_min_ceiling_A": 12.0,
+      "anchor": "newly proposed for TL1A; OF3 round-4 ipTM of the IL-7Ra controls spanned 0.345-0.844, so 0.30 is a permissive screen that still rejects the r01 IL-7Ra designs (0.133). Must be recalibrated once TL1A positives exist."
+    },
+    "G2_multiseed": {
+      "seeds": [
+        101,
+        102,
+        103
+      ],
+      "median_iptm_floor": 0.3,
+      "worst_seed_iptm_floor": 0.22
+    },
+    "G3_holdout": {
+      "seeds": [
+        201,
+        202,
+        203
+      ],
+      "holdout_iptm_floor": 0.3
+    }
+  },
+  "what_would_falsify": [
+    "0 designs pass G0 neighbour clash -> the 45-60 aa estimate is still too long",
+    "G0 pass rate high but G1 0 -> the interface is too small to be specific, try 55-70 aa with a different topology"
+  ],
+  "not_permitted": [
+    "changing thresholds after the run starts",
+    "counting conditional candidates toward the 20",
+    "uploading or submitting"
+  ]
+}

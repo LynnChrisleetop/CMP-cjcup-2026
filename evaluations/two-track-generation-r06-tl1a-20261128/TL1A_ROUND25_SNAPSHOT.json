@@ -1,0 +1,53 @@
+{
+  "round": 25,
+  "headline": "lane 0 had been failing every submission for a third of the run; two compounding defects found and fixed",
+  "defect_a": {
+    "symptom": "lane 0 (worker-1) returned HTTP 422 on every complex submission and moved on, so it walked its entire 33-design partition without scoring anything",
+    "root_cause": "worker-1's /api/v1/health still reports code_commit 9aea23341f3a, but the running process has moved to the newer code that REQUIRES the MSA inline as msa_a3m and rejects msa_file with 'Extra inputs are not permitted'. The health field is stale and cannot be trusted.",
+    "probe_evidence": {
+      "worker-1 msa_file": "HTTP 422 extra_forbidden",
+      "worker-1 msa_a3m": "HTTP 201 accepted",
+      "worker-2 msa_a3m": "HTTP 201 accepted",
+      "worker-3 msa_a3m": "HTTP 201 accepted"
+    },
+    "consequence": "the earlier rule 'worker-1 uses msa_file, workers 2 and 3 use msa_a3m' is obsolete. All three workers now take the inline schema."
+  },
+  "defect_b": {
+    "symptom": "even a successful submission on worker-1 could not be read back",
+    "root_cause": "the lane script only defined OUT_BASE for ports 8010 and 8020; for worker-1 it was None, so the scoring step returned nothing",
+    "fix": "port 8000 now maps to the shared service's own outputs tree (read-only use)"
+  },
+  "fix_and_verification": {
+    "actions": [
+      "cleared the 6 stale submit_error entries so the designs are retried",
+      "restarted lane 0 with the inline schema",
+      "patched OUT_BASE for port 8000 in both the r05 and r06 lane scripts"
+    ],
+    "verification": "lane 0 immediately produced results on the previously failed designs: pt10_d_3 binder ipTM 0.1425, pt10_d_30 0.0630 (both below the gate, which is expected - the point is that the pipeline now works)",
+    "no_data_lost": "the 422s never produced results, so nothing was mis-scored; the designs were simply retried"
+  },
+  "lesson": {
+    "health_fields_that_lie": [
+      "status (documented as unreliable in cold/warm states)",
+      "models_loaded (reported false while serving normally)",
+      "job_statistics.completed (NOT monotonic; 323 -> 322 in one window)",
+      "code_commit (stale after a restart; caused this defect)"
+    ],
+    "rule": "before trusting any /health field, verify it against observed behaviour. For schema, probe with a real submission. For rate, count jobs from /api/v1/jobs."
+  },
+  "state": {
+    "IL7RA": 22,
+    "TL1A": 9,
+    "registry": 331,
+    "r05_union_scored": "47/98",
+    "g1_passes": [
+      "pt10_d_10",
+      "pt10_d_12",
+      "pt10_d_15",
+      "pt6_d_12",
+      "pt6_d_38"
+    ],
+    "r06_generated": "90/240",
+    "stopper_target": 120
+  }
+}

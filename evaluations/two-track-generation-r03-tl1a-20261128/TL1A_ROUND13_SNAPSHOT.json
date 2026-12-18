@@ -1,0 +1,60 @@
+{
+  "round": 13,
+  "IL7RA": {
+    "draft": "submissions/IL7RA/20261128_v17",
+    "rows": 22,
+    "target": 20,
+    "status": "target met"
+  },
+  "TL1A": {
+    "draft": "submissions/TL1A/20261128_v14",
+    "rows": 4,
+    "target": 20,
+    "remaining": 16
+  },
+  "TL1A_routeB": {
+    "backbone_pool": 91,
+    "pool_scaling": "4 more partial_T arms x 40 designs launched (8/12/16/20)",
+    "one_chain_screen": {
+      "designs_in_state": 12,
+      "mpnn_done": 12,
+      "submitted": 9,
+      "scored": 3,
+      "pass": 0,
+      "note": "the first three screened designs did not pass; the route-B yield on TL1A is low, which is why the pool was scaled rather than the gates relaxed"
+    },
+    "first_candidate_under_verification": {
+      "candidate": "tl1a_r03B_pt10_d_12",
+      "parent": "alt80_design_3_0",
+      "sequence": "EIAQLREQALQLLETLRQKALEGGYDELAAKIEEAIALFKAGDLEAALALLKSLRLGGEQGQQLLQQAIQLIEQVIKLES",
+      "three_chain_scores_so_far": {
+        "G1_repeat": {
+          "101": {
+            "binder_iptm": 0.487938,
+            "pae_min": 8.82
+          }
+        },
+        "G2": {
+          "102": {
+            "binder_iptm": 0.546082,
+            "pae_min": 7.87
+          },
+          "103": {
+            "binder_iptm": 0.492005,
+            "pae_min": 9.19
+          }
+        }
+      },
+      "selection_median": 0.492,
+      "selection_worst": 0.4879,
+      "holdout_scored": 0,
+      "holdout_median": null,
+      "status": "G1 and G2 pass; G3 holdout still running on the three-chain contract"
+    }
+  },
+  "contract_notes": [
+    "all TL1A promotion decisions use the three-chain official 72-251 contract",
+    "the one-chain screen is a triage step only and cannot promote anything by itself",
+    "binder chain-pair ipTM is the metric; global ipTM is never used on a four-chain complex"
+  ]
+}

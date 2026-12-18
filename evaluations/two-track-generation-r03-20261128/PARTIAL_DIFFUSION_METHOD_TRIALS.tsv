@@ -1,0 +1,6 @@
+trial	contig	input_pdb	partial_T	result	detail	usable
+all_motif_complex_partial	[A1-219/0 B1-85]	OF3 complex A219+B85	10	ERROR	Invalid shape in axis 0: 0 - diffused region empty when every residue is a motif	no
+motif_scaffold_rebuild_flanks	[A1-219/0 14-14 D15-53 32-32]	design complex A219+D85	-	RUNS_BUT_UNUSABLE	emits B(14)/D(39)/C(32) as separate chains; measured join gaps 28.41 A and 8.59 A (design 0), 70.08 A and 81.07 A (design 1) - fragments cannot be ligated into one binder	no
+chain_labeled_monomer	[A1-85]	binder85.pdb	3, 8	ERROR	same empty-region error as the all-motif case	no
+bare_length_monomer	[85-85]	binder85.pdb	3	OK	3 designs in 0.13 min; backbone RMSD 0.43-0.56 A (too little variation)	yes_calibration
+bare_length_sweep	[85-85]	binder85.pdb	10 / 15 / 20	OK	RMSD 0.76-0.97 (mean 0.87) / 0.91-1.55 (1.25) / 1.13-2.26 (1.73); per design 0.43-0.84 min	yes_chosen

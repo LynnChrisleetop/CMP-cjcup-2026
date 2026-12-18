@@ -1,0 +1,75 @@
+{
+  "round": 86,
+  "headline": "TL1A promoted to 37/20, and the r08 block that would have silently skipped 180 designs is fixed",
+  "promotions_added": 6,
+  "new_rows": [
+    "tl1a_r06_pt10_d_12_T12_d_8",
+    "tl1a_r06_pt10_d_12_T16_d_25",
+    "tl1a_r06_pt10_d_12_T16_d_36",
+    "tl1a_r06_pt10_d_12_T16_d_37",
+    "tl1a_r06_pt10_d_12_T16_d_8",
+    "tl1a_r06_pt10_d_12_T16_d_9"
+  ],
+  "r08_unblocked": {
+    "defect": "the scoring lane recognises designs by the seed name they start with, and its list held only pt10_d_15 and pt10_d_12. r08's designs are named pt10_d12t8_d23_*, which matches neither, so all 180 would have been skipped without a message.",
+    "also_needed": [
+      "seed_pt10_d12t8_d23.pdb - the 80-residue binder backbone",
+      "frame_pt10_d12t8_d23.pdb - a complex carrying A, B, C and D. The version I made earlier had only A and D, which is not enough: the clearance floor and the bound-chain choice both need all three target chains"
+    ],
+    "how_done": "the frame was rebuilt from the original OpenFold3 complex for this candidate (A, B, C at 180 residues, D at 80), and the lane was told the new seed name",
+    "verified_by": "the lane prints one line per reference when it starts; it now shows 'ref pt10_d12t8_d23: own clearance 6.33 -> floor 5.83'",
+    "then": "two lanes started on the r08 designs, and the promotion script was given their state files - otherwise every r08 passer would have been invisible"
+  },
+  "why_this_mattered": {
+    "silent_failure": "a skipped design is indistinguishable from a design that scored badly. The row count would simply have stopped rising with no error anywhere.",
+    "found_by": "noticing that r08's filenames did not begin with any seeded prefix, before starting the lanes rather than after"
+  },
+  "integrity": {
+    "files": 10,
+    "checksum_mismatches": 0,
+    "rows": 37,
+    "unique": 37,
+    "registry_agrees": true
+  },
+  "state": {
+    "IL7RA_rows": 22,
+    "TL1A_rows": 37,
+    "registry": 359,
+    "scored": 480,
+    "g1_passers": 64,
+    "awaiting_verification": [
+      "pt10_d_15_T10_d_12",
+      "pt10_d_15_T10_d_25",
+      "pt10_d_15_T10_d_26",
+      "pt10_d_15_T14_d_12",
+      "pt10_d_15_T14_d_16",
+      "pt10_d_15_T14_d_3",
+      "pt10_d_15_T14_d_33",
+      "pt10_d_15_T14_d_37",
+      "pt10_d_15_T14_d_49",
+      "pt10_d_15_T14_d_52",
+      "pt10_d_15_T14_d_59",
+      "pt10_d_15_T6_d_17",
+      "pt10_d_15_T6_d_35",
+      "pt10_d_15_T6_d_53",
+      "pt10_d_15_T6_d_58"
+    ],
+    "remaining_unscreened": {
+      "20261128_r06": {
+        "designs": 240,
+        "scored": 221,
+        "remaining": 19
+      },
+      "20261128_r07": {
+        "designs": 180,
+        "scored": 161,
+        "remaining": 19
+      },
+      "20261128_r08": {
+        "designs": 180,
+        "scored": 0,
+        "remaining": 180
+      }
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "batch_id": "two-track-generation-r03-tl1a-20261128",
+  "written_at": "2026-11-28T08:2xZ",
+  "written_before_any_run": true,
+  "track": "TL1A",
+  "route": "B_local_diversification_around_proven_pose",
+  "why": "TL1A route A (de novo trimer-conditioned generation) produced binder chain-pair ipTM 0.05-0.07 at PAE 22-26 A. The same recipe failed on IL-7Ra. The one thing that worked there was partial diffusion around a proven pose, and TL1A now has one: the OF3 complex of alt80_design_3_0 with binder ipTM 0.724 and binder PAE floor 3.32 A.",
+  "seed_evidence": {
+    "candidate": "alt80_design_3_0",
+    "binder_iptm": 0.724117,
+    "binder_pae_min_A": 3.32,
+    "ranking_note": "the project designates tl_prospective_fixed_2 as the TL1A priority candidate, but on the official 180 aa three-chain contract it scores binder ipTM 0.2726 and PAE 13.67 A, the weakest of the four. alt80_design_3_0 is 2.7x better on this metric. Roles are NOT changed here; the inversion is recorded for a same-contract re-grade.",
+    "table": "evaluations/two-track-generation-r03-20261128/TL1A_SEED_POSE.tsv"
+  },
+  "frozen_inputs": {
+    "seed_binder": {
+      "path": "runs/TL1A/20261128_r03/routeB/seed_binder80.pdb",
+      "sha256": "d0d7cc5ae56acf8da2de764f112d3f8a8bfcfab2713ff8ffe1879817d522a1c4"
+    },
+    "seed_complex": {
+      "path": "runs/TL1A/20261128_r03/routeB/seed_complex.pdb",
+      "sha256": "912ae1c19919eb0f5703f39a5524ed03a57413bee14b68977053bbaf8b099ef8"
+    }
+  },
+  "generation": {
+    "engine": "RFdiffusion 1.1.0 Complex_base_ckpt",
+    "weights_sha256": "76e4e260aefee3b582bd76b77ab95d2592e64f00c51bf344968ab9239f3250bc",
+    "contigs": "[80-80]",
+    "partial_T_values": [
+      10,
+      15,
+      20
+    ],
+    "designs_per_T": 20,
+    "sequence_design": {
+      "engine": "ProteinMPNN v_48_020",
+      "num_seq_per_backbone": 24,
+      "sampling_temp": 0.1,
+      "bias": "bias_AA_TL1A.json (E/K -0.45, D/R -0.30, A -0.55)",
+      "note": "the IL-7Ra bias drives TL1A to poly-L/poly-Q; track-specific bias is mandatory"
+    }
+  },
+  "gates": {
+    "G0": {
+      "backbone_rmsd_to_seed_A": [
+        0.8,
+        4.0
+      ],
+      "min_binder_interface_residues_CA_8A": 10,
+      "min_clearance_to_neighbour_protomers_A": 6.0,
+      "why_6A": "the TL1A trimer leaves at most 23 A of room at its only viable epitope (A32-A40) and a 45-90 aa binder needs 12-15 A. A 3.5 A clash floor is far too permissive; 6.0 A is the smallest value that cannot be met while buried in a symmetry mate, and is a deliberate tightening of the r02 value, recorded here before the run."
+    },
+    "G1": {
+      "binder_chain_pair_iptm_min": 0.3,
+      "binder_pae_min_max_A": 12.0,
+      "why": "global ipTM on a four-chain complex is dominated by the receptor trimer. arm1_d_1 returned global 0.4155 with binder chain-pair 0.0517. Only the binder chain-pair ipTM and the binder-specific PAE are admissible."
+    },
+    "G2": {
+      "seeds": [
+        101,
+        102,
+        103
+      ],
+      "median_binder_iptm_min": 0.4,
+      "worst_binder_iptm_min": 0.3
+    },
+    "G3": {
+      "seeds": [
+        201,
+        202,
+        203
+      ],
+      "holdout_median_binder_iptm_min": 0.4
+    }
+  },
+  "what_would_falsify": [
+    "0 backbones pass G0 -> the 80 aa seed cannot tolerate partial diffusion under the neighbour constraint",
+    "G0 passes but G1 0/10 -> the alt80 pose does not survive resequencing"
+  ],
+  "not_permitted": [
+    "threshold changes after the run starts",
+    "using global ipTM as a binder metric",
+    "promoting without G2 and G3",
+    "uploading or submitting"
+  ]
+}

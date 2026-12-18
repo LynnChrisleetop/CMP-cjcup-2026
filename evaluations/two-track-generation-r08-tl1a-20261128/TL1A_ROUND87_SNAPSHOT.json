@@ -1,0 +1,35 @@
+{
+  "round": 87,
+  "headline": "no promotion this round, and the reason was not that the candidates failed",
+  "r08_complete": {
+    "designs": 180,
+    "scored": 61,
+    "note": "the r08 lanes finished their whole batch; the absence of new rows was not a screening shortfall"
+  },
+  "the_defect": {
+    "what": "the verifier's list of lane files named R07/lane0, lane1 and lane2 - directories that do not exist, because the r07 lanes write under R06 as r07_lane0 and r07_lane1. The r08 lanes were in the same place and were not listed at all.",
+    "effect": "every passer from those four lanes was invisible to verification. Thirty-three of them had accrued. The promotion script saw nothing to promote because nothing had been verified, not because nothing passed.",
+    "fix": "the verifier now lists R06/r07_lane0, r07_lane1, r08_lane0 and r08_lane1",
+    "verified": "all three partitions restarted and immediately reported 82 passers with 33 unverified between them (5, 14, 14)",
+    "occurrence": "the fourth time a reader has pointed at a path list that no longer matched the writers: lane paths once, the promotion script's verification sources once, the promotion script's lane sources once, and now the verifier's lane sources"
+  },
+  "the_rule_that_keeps_being_learned": {
+    "statement": "when a process starts writing state somewhere new, every reader must be updated in the same change. A reader that silently finds no files is indistinguishable from a writer that produced nothing.",
+    "why_it_repeats": "the writers are added one at a time, each with its own launch command, and the readers hold explicit lists. Nothing forces the two to agree.",
+    "practical_guard": "after adding a writer, count the readers that name state paths and check each one against the directory listing."
+  },
+  "integrity": {
+    "il7ra_files": 10,
+    "tl1a_files": 10,
+    "tl1a_rows": 37
+  },
+  "state": {
+    "IL7RA_rows": 22,
+    "TL1A_rows": 37,
+    "scored": 541,
+    "g1_passers": 82,
+    "verified": 49,
+    "awaiting": 33,
+    "registry": 359
+  }
+}

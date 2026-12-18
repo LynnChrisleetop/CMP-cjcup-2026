@@ -1,0 +1,57 @@
+{
+  "round": 26,
+  "IL7RA": {
+    "rows": 22,
+    "target": 20,
+    "status": "met"
+  },
+  "TL1A": {
+    "rows": 8,
+    "target": 20,
+    "remaining": 12,
+    "promoted_this_round": [
+      "tl1a_r05_pt10_d_12",
+      "tl1a_r05_pt10_d_15"
+    ],
+    "draft": "submissions/TL1A/20261128_v28"
+  },
+  "promotion_evidence": {
+    "tl1a_r05_pt10_d_12": {
+      "G1": 0.6867,
+      "selection_median": 0.631,
+      "selection_worst": 0.538,
+      "holdout_median": 0.6493,
+      "charged_frac": 0.388
+    },
+    "tl1a_r05_pt10_d_15": {
+      "G1": 0.7221,
+      "selection_median": 0.7014,
+      "selection_worst": 0.602,
+      "holdout_median": 0.7007,
+      "charged_frac": 0.175,
+      "annotation": "charged fraction below the reference range; flagged not excluded"
+    },
+    "rejected": {
+      "pt10_d_10": "selection median 0.342, holdout median 0.356"
+    }
+  },
+  "lanes": {
+    "scored": 28,
+    "of": 98,
+    "lane_1_passes": [
+      "pt10_d_10",
+      "pt10_d_12",
+      "pt10_d_15"
+    ],
+    "lane_2_passes": [
+      "pt6_d_38"
+    ]
+  },
+  "version_drift": {
+    "what_happened": "the other writer advanced TL1A from v24 to v26 within about half an hour, adding the three arm1 rows this project measured as invalid plus ten r04 rows of unestablished origin",
+    "what_this_project_did": "based the new draft on its own validated v23 rather than on the numerically latest directory, and recorded the excluded rows with reasons in FINAL_PREFLIGHT.json",
+    "why": "inheriting those rows would have inflated the count to 22 with only 8 having complete internal acceptance evidence",
+    "self_inflicted_issue": "a first attempt at this promotion script had basing logic that selected the numerically latest directory, and it aborted after writing only a sequences.csv, leaving 20261128_v27 as a one-file directory. It was not deleted; a SUPERSEDED.md was added explaining what it is and pointing at v28, so the history stays intact and nothing misleading is left behind."
+  },
+  "registry_rows": 330
+}

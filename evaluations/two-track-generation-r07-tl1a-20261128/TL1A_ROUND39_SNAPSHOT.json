@@ -1,0 +1,33 @@
+{
+  "round": 39,
+  "headline": "generation confirmed healthy (my stall reading was an artefact of short interval), and the r07 batch is now scoring-ready",
+  "not_stalled": {
+    "symptom": "d_12 and r07 design counts were unchanged from the previous round, which looked like a stall",
+    "actual": "the round interval was only minutes and the generator runs at about 85 designs per hour when sharing the device. The log shows active diffusion timesteps and the count did move within the round.",
+    "also_checked": "disk has 8.8 TB free, so a silent out-of-space stop was ruled out",
+    "lesson": "counts that fail to move between two closely spaced observations are not evidence of a stall; read the process log or measure over a longer window"
+  },
+  "r07_ready_to_score": {
+    "why_this_matters": "without it, generation would finish and the batch would sit unscored until someone noticed",
+    "what_was_done": [
+      "batch_lane.py generalises the r06 lane script to take its design directory from LANE_RUNDIR, defaulting to r06 so the running lanes are unaffected",
+      "the r07 receptor frame was placed alongside its seed",
+      "the hash partition was rehearsed on the designs that exist"
+    ],
+    "geometry_identity": {
+      "seed_identical_to_r06": true,
+      "frame_identical_to_r06": true,
+      "why_it_matters": "r07 uses the same seed binder as r06's d_15 arms, so byte-identical reference files mean the two batches sit on one coordinate system and their scores are directly comparable. Had they differed by even a fraction of an Angstrom, comparisons across the batches would carry a silent bias."
+    },
+    "launch_command": "LANE_RUNDIR=<r07 path> $P -u /tmp/batch_lane.py http://192.168.1.39:800<i> <i> 3 lane<i> inline"
+  },
+  "state": {
+    "IL7RA": 22,
+    "TL1A": 10,
+    "registry": 332,
+    "r05_scored": "81/98",
+    "r06_scored": 35,
+    "r06_d12": "72/120",
+    "r07": "13/180"
+  }
+}

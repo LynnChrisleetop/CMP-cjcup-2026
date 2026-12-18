@@ -1,0 +1,54 @@
+{
+  "batch_id": "two-track-generation-r06-tl1a-20261128",
+  "written_at": "2026-11-28T14:0xZ",
+  "written_before_any_run": true,
+  "track": "TL1A",
+  "route": "B3_third_generation_two_sublineages",
+  "why": "measured G1 yield fell from 3/11 to 4/30. At 13 percent, the 68 designs still queued give about 6 more promoted candidates, taking TL1A to roughly 14 of 20. More backbones are required to reach the target.",
+  "seeds": {
+    "pt10_d_15": {
+      "seed": "runs/TL1A/20261128_r06/seed_pt10_d_15.pdb",
+      "frame": "runs/TL1A/20261128_r06/frame_pt10_d_15.pdb",
+      "seed_sha256": "c96b13218e918a3e3a1d8b436bed97d985fc0038c470a895b3e1a37adf6d0de0",
+      "frame_sha256": "75c985baa6ff6b8c71f6ed8f786087650f56f342478615cde7aa0f2154a8c274",
+      "binder_atoms": 608,
+      "source": "runs/TL1A/20261128_r05/pipeline/results/d609660aa517/TL1A_r05_pt10_d_15/seed_101/TL1A_r05_pt10_d_15_seed_101_sample_1_model.cif"
+    },
+    "pt10_d_12": {
+      "seed": "runs/TL1A/20261128_r06/seed_pt10_d_12.pdb",
+      "frame": "runs/TL1A/20261128_r06/frame_pt10_d_12.pdb",
+      "seed_sha256": "e93c3df3a5e8ff6c4ffcbc55bafedffa9ba73b9424bc1f8be39da58f35ea5108",
+      "frame_sha256": "2c07695b1afcafcfa167658d2edf8e48c9c3ec137c250a0f97cf6fef78584ff3",
+      "binder_atoms": 628,
+      "source": "runs/TL1A/20261128_r05/pipeline/results/94371a6415b0/TL1A_r05_pt10_d_12/seed_101/TL1A_r05_pt10_d_12_seed_101_sample_1_model.cif"
+    }
+  },
+  "generation": {
+    "contigs": "[80-80]",
+    "arms": {
+      "pt10_d_15": [
+        8,
+        12,
+        16
+      ],
+      "pt10_d_12": [
+        8,
+        12,
+        16
+      ]
+    },
+    "designs_per_arm": 40,
+    "engine": "RFdiffusion 1.1.0 Complex_base_ckpt"
+  },
+  "scoring": "same three-chain official contract and the same gates as r05; nothing is relaxed",
+  "cost_note": "generation shares the A100 with scoring. Three arms x 40 designs at roughly 25 s each is about 50 minutes of GPU, which costs roughly 19 scoring samples. It unlocks 240 new backbones, so the trade is strongly favourable.",
+  "what_would_falsify": [
+    "yield no better than r05 -> the lineage is exhausted and a different scaffold family is needed",
+    "yield clearly better -> iterate again from the new best"
+  ],
+  "not_permitted": [
+    "global ipTM as a binder metric",
+    "promotion without G2 and G3",
+    "uploading or submitting"
+  ]
+}

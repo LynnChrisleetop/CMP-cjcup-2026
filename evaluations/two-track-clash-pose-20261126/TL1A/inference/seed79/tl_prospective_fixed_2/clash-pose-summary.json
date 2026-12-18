@@ -1,0 +1,83 @@
+{
+  "id": "tl_prospective_fixed_2",
+  "seed": 79,
+  "profile": "history",
+  "scores": {
+    "A_to_D": 0.37631636472443303,
+    "D_to_A": 0.4772903992157401,
+    "AD_min": 0.37631636472443303,
+    "B_to_D": 0.47563909092805134,
+    "D_to_B": 0.6093496186648512,
+    "BD_min": 0.47563909092805134,
+    "C_to_D": 0.3286644401971139,
+    "D_to_C": 0.37687651230950026,
+    "CD_min": 0.3286644401971139,
+    "best_pair_min": 0.47563909092805134,
+    "worst_pair_min": 0.3286644401971139,
+    "merged_min": 0.47563909092805134
+  },
+  "contact_PAE": {
+    "A_to_D": {
+      "contact_pairs": 3,
+      "below10_on_contacts": 3,
+      "below10_all_pairs": 8683,
+      "all_pairs": 14400,
+      "contact_PAE_median_A": 7.615487098693848,
+      "contact_PAE_P90_A": 7.6824541091918945
+    },
+    "D_to_A": {
+      "contact_pairs": 3,
+      "below10_on_contacts": 3,
+      "below10_all_pairs": 9767,
+      "all_pairs": 14400,
+      "contact_PAE_median_A": 6.190691947937012,
+      "contact_PAE_P90_A": 6.393711090087891
+    },
+    "B_to_D": {
+      "contact_pairs": 54,
+      "below10_on_contacts": 54,
+      "below10_all_pairs": 8930,
+      "all_pairs": 14400,
+      "contact_PAE_median_A": 1.776350498199463,
+      "contact_PAE_P90_A": 2.352008581161499
+    },
+    "D_to_B": {
+      "contact_pairs": 54,
+      "below10_on_contacts": 54,
+      "below10_all_pairs": 10488,
+      "all_pairs": 14400,
+      "contact_PAE_median_A": 2.392810106277466,
+      "contact_PAE_P90_A": 3.181384325027466
+    },
+    "C_to_D": {
+      "contact_pairs": 0,
+      "below10_on_contacts": 0,
+      "below10_all_pairs": 8153,
+      "all_pairs": 14400,
+      "contact_PAE_median_A": null,
+      "contact_PAE_P90_A": null
+    },
+    "D_to_C": {
+      "contact_pairs": 0,
+      "below10_on_contacts": 0,
+      "below10_all_pairs": 8082,
+      "all_pairs": 14400,
+      "contact_PAE_median_A": null,
+      "contact_PAE_P90_A": null
+    }
+  },
+  "hydrophobic_SASA_pct": 21.239954189562475,
+  "hard_overlaps": 0,
+  "source": "two-track-clash-pose-20261126/TL1A/inference/seed79/tl_prospective_fixed_2",
+  "raw_confidence_sha256": "e300d3ea725fc1f8db59d6381c0059430954bfcd472e45b84649989642b9b2e8",
+  "model_sha256": "41e3c880817bd826d48be2f02ed11beed5a6d86fea1b01a32cbb0e748ac39115",
+  "candidate_id": "tl_prospective_fixed_2",
+  "config_path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-clash-pose-20261126/TL1A/preregister.json",
+  "config_sha256": "3911f9c7a3a0cf6735fddf7d1485750ebfaa160f83b5da6e5f020ea37dabd44b",
+  "version": "42fc6babbfe499aeb42beaba232376d4e811bd71",
+  "summary_path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-clash-pose-20261126/TL1A/model-records.json",
+  "exit_status": 0,
+  "evaluation_role": "matched_control",
+  "pose_to_archived_75": null,
+  "deltas_vs_matched_reference": null
+}

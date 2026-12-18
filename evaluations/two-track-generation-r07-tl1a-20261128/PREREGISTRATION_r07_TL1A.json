@@ -1,0 +1,14 @@
+{
+  "batch_id": "two-track-generation-r07-tl1a-20261128",
+  "track": "TL1A",
+  "route": "B4_fourth_generation_interval_cover",
+  "written_before_any_run": true,
+  "seed": "pt10_d_15, the strongest of this campaign (G1 0.7221, holdout median 0.7007)",
+  "generation": {"contigs": "[80-80]", "arms": [6, 10, 14], "designs_per_arm": 60,
+                 "total_designs": 180, "engine": "RFdiffusion 1.1.0 Complex_base_ckpt"},
+  "why": "6 promoted of 103 scored gives a Wilson interval of [0.027, 0.121]. The 199 designs still to score reach the target at the point estimate but fall 4.6 candidates short at the low end. 180 designs covers that case.",
+  "scoring": "identical three-chain contract and gates as r05 and r06; nothing relaxed",
+  "falsification": ["yield no better than the low end -> the lineage is exhausted, move to a different scaffold",
+                    "yield near the high end -> stop generating, the queue already suffices"],
+  "not_permitted": ["global ipTM as a binder metric", "promotion without G2 and G3", "uploading or submitting"]
+}

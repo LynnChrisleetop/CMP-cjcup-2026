@@ -1,0 +1,47 @@
+{
+  "id": "INFRA-2",
+  "written_at": "2026-11-28T13:4xZ",
+  "question_answered": "can the OF3 service use more of the OpenFold3 dev machine's A100?",
+  "facts": {
+    "host": "di-20260810135306-hjzbh",
+    "gpus": 1,
+    "gpu_model": "NVIDIA A100-SXM4-80GB",
+    "who_uses_it": "the OF3 inference service already runs on this A100; it has always been the machine the project scores on. There is no second card on this host.",
+    "memory_behaviour": "GPU memory is taken and released per job; it was observed at 49.7 GB used mid-run and at 3.4 GB used between jobs, so memory is not the constraint"
+  },
+  "concurrency_experiment": {
+    "method": "fire one identical 1-seed 4-chain job at each worker at the same instant, and compare aggregate throughput against earlier single- and dual-worker timings",
+    "results": [
+      {
+        "workers": 1,
+        "per_job_s": 134,
+        "aggregate_jobs_per_hour": 26.9
+      },
+      {
+        "workers": 2,
+        "per_job_s": 140,
+        "aggregate_jobs_per_hour": 51.4
+      },
+      {
+        "workers": 3,
+        "per_job_s": 200,
+        "aggregate_jobs_per_hour": 53.9
+      }
+    ],
+    "reading": "the second worker nearly doubles throughput because one job does not fill the card. The third does not: per-job time rises 43 percent and cancels almost all of the extra concurrency, netting about 5 percent.",
+    "verdict": "two workers is the knee of the curve on this A100. A third is worth keeping only because it removes head-of-line blocking, not for raw throughput.",
+    "earlier_wrong_belief_corrected": "the per-job cost was previously recorded as 5-7 minutes. The measured median is about 150 s for one sample, which is 2.5x faster. Completion estimates were revised from 8-11 hours to about 4."
+  },
+  "worker_3_role": {
+    "port": 8020,
+    "location": "runs/of3-worker-3",
+    "job": "dedicated verification. lane-1 and lane-2 scan the G1 queue on workers 1 and 2; this process watches both lanes and runs G2/G3 on any new G1 passer",
+    "why": "previously the verifier shared worker-1 with lane-1, so scanning and verification queued behind each other",
+    "state": "runs/TL1A/20261128_r05/verify_w3/state.json, merged with verify/state.json by the promotion script",
+    "log": "runs/TL1A/20261128_r05/verify_w3/run.log"
+  },
+  "do_not": [
+    "do not add a fourth worker; the card is saturated",
+    "do not run RFdiffusion generation while the scoring queue is full - it shares this GPU"
+  ]
+}

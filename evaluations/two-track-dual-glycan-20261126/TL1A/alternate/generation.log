@@ -1,0 +1,44 @@
+Predicting: |          | 0/? [00:00<?, ?it/s][Step 1/2] design - Predicting: |          | 0/? [00:00<?, ?it/s][Step 1/2] design - Predicting: |          | 0/? [00:00<?, ?it/s]Predicting DataLoader 0:   0%|          | 0/2 [00:00<?, ?it/s]   [Step 1/2] design - Predicting DataLoader 0: :   0%|          | 0/2 [00:00<?, ?it/s]Switched step_scale to 2.0
+Switched noise_scale to 0.88
+[Step 1/2] design - Predicting DataLoader 0: :  50%|█████     | 1/2 [00:43<00:43,  0.02it/s][Step 1/2] design - Predicting DataLoader 0: : 100%|██████████| 2/2 [01:25<00:00,  0.02it/s]Number of failed examples: 0
+[Step 1/2] design - Predicting DataLoader 0: : 100%|██████████| 2/2 [01:25<00:00,  0.02it/s]
+Initializing FromGeneratedDataModule datasets for outputs/intermediate_designs
+[Info] Number of files to process (including already processed ones): 2
+Found 1 targets and 2 remaining designs that still need to be processed in this step.
+Predicting: |          | 0/? [00:00<?, ?it/s][Step 2/2] inverse_folding - Predicting: |          | 0/? [00:00<?, ?it/s][Step 2/2] inverse_folding - Predicting: |          | 0/? [00:00<?, ?it/s]Predicting DataLoader 0:   0%|          | 0/4 [00:00<?, ?it/s]            [Step 2/2] inverse_folding - Predicting DataLoader 0: :   0%|          | 0/4 [00:00<?, ?it/s][Step 2/2] inverse_folding - Predicting DataLoader 0: :  25%|██▌       | 1/4 [00:01<00:05,  0.55it/s][Step 2/2] inverse_folding - Predicting DataLoader 0: :  50%|█████     | 2/4 [00:02<00:02,  0.73it/s][Step 2/2] inverse_folding - Predicting DataLoader 0: :  75%|███████▌  | 3/4 [00:03<00:01,  0.81it/s][Step 2/2] inverse_folding - Predicting DataLoader 0: : 100%|██████████| 4/4 [00:04<00:00,  0.82it/s]Number of failed examples: 0
+[Step 2/2] inverse_folding - Predicting DataLoader 0: : 100%|██████████| 4/4 [00:04<00:00,  0.82it/s]
+
+=== Configuring pipeline ===
+Using dataset artifact: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/cache/boltzgen-v6/models/datasets--boltzgen--inference-data/snapshots/c3d36fd276e9caf098c75d4113c6d5eb320b1a4c/mols.zip
+Creating output directory: outputs
+************** Checking design spec: design.yaml **************
+Total designed residues: 80
+Design specification visualization is written to outputs/design.cif
+***************************************************************
+Using kernels: False [device capability: (8, 0)]
+Config overrides for protocol protein-anything: {}
+Using 1 devices
+Raw designs will be saved to: outputs/intermediate_designs
+Using diffusion batch size: 1
+Number of diffusion batches: 2
+Using model artifact: ../../../tl1a-new-epitope-20261123/new_epitope/checkpoints/boltzgen1_diverse.ckpt
+Inverse fold will avoid the following residues: ['CYS']
+Inverse-folded designs will be saved to: outputs/intermediate_designs_inverse_folded
+Using model artifact: ../../../tl1a-new-epitope-20261123/new_epitope/checkpoints/boltzgen1_ifold.ckpt
+Using model artifact: ../../../tl1a-new-epitope-20261123/new_epitope/checkpoints/boltz2_conf_final.ckpt
+Using model artifact: ../../../tl1a-new-epitope-20261123/new_epitope/checkpoints/boltz2_conf_final.ckpt
+Final ranked designs will be saved to: outputs/final_ranked_designs
+[1] design                   
+[2] inverse_folding          
+Configuration complete. Configs written to outputs/config
+Steps manifest written to outputs/steps.yaml
+
+=== Executing pipeline ===
+**************************************************
+Pipeline step 1 of 2: design
+Running command: /root/.local/share/uv/python/cpython-3.12.11-linux-x86_64-gnu/bin/python3.12 /pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/boltzgen/resources/main.py outputs/config/design.yaml
+✓ Step design completed successfully in 130.3s
+**************************************************
+Pipeline step 2 of 2: inverse_folding
+Running command: /root/.local/share/uv/python/cpython-3.12.11-linux-x86_64-gnu/bin/python3.12 /pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/boltzgen/resources/main.py outputs/config/inverse_folding.yaml
+✓ Step inverse_folding completed successfully in 14.3s

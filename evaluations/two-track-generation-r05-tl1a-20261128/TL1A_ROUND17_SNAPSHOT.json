@@ -1,0 +1,44 @@
+{
+  "round": 17,
+  "IL7RA": {
+    "rows": 22,
+    "target": 20,
+    "status": "met"
+  },
+  "TL1A": {
+    "rows": 6,
+    "target": 20,
+    "remaining": 14
+  },
+  "amendment_2": {
+    "what": "the r05 G0 clearance gate was changed from an absolute 6.0 A floor to 4.77 A (seed 5.27 A minus 0.5 A)",
+    "why": "the r05 seed d12 has neighbour clearance 5.27 A and is itself a validated candidate (three-chain G1 0.529, G2 median 0.559, G3 holdout 0.568). The absolute floor rejected 89 of 93 variants on clearance alone, including ones that preserve the seed pose.",
+    "class": "measurement-definition correction, same class as AMENDMENT-1 (backbone vs all-atom gates) and as the falsified one-chain screen: a threshold specified before the reference value was measured.",
+    "what_is_not_relaxed": "G1 binder ipTM, binder PAE, G2 and G3 are all untouched. The amendment cannot promote anything; it only lets variants reach the contract the seed already clears.",
+    "file": "evaluations/two-track-generation-r05-tl1a-20261128/AMENDMENT-2_r05_clearance_relative.md"
+  },
+  "r05_status": {
+    "backbones": 109,
+    "g0_pass": 98,
+    "g0_total": 102,
+    "entering_three_chain_G1": 98,
+    "expected_wall_clock": "98 jobs at 5-7 min each on the single worker is roughly 10 hours",
+    "purpose": "test whether iterating a high-scoring seed raises yield above the 1-in-7 measured on r03"
+  },
+  "registry": {
+    "rows": 328,
+    "IL7RA": 155,
+    "TL1A": 173
+  },
+  "self_corrections_this_session": [
+    "AMENDMENT-1: all-atom G0 gates were unmeasurable on backbone-only output",
+    "design-backbone seed hypothesis: falsified (0.33 A rmsd, no provenance difference)",
+    "one-chain screen: falsified (PPV 1/5, correlation -0.20)",
+    "AMENDMENT-2: absolute clearance floor rejected the seed it was meant to iterate"
+  ],
+  "open": [
+    "ipSAE contract metric not recomputed",
+    "official novelty review not done",
+    "registry ownership unagreed"
+  ]
+}

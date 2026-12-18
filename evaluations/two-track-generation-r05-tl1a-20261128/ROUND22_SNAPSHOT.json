@@ -1,0 +1,31 @@
+{
+  "round": 22,
+  "throughput": {
+    "workers": 2,
+    "gpu_state": "A100 at 100% utilisation, 17.5 GB free",
+    "finding": "the GPU, not the worker count, is now the ceiling. Adding a third worker would contend rather than help, so none was added",
+    "consequence_for_generation": "RFdiffusion shares this GPU, so launching a third-generation batch now would slow scoring. Deferred on purpose; it is not free while the GPU is saturated",
+    "comparability": "the two workers were verified equivalent on the anchor candidate il7ra_stable_archive1_partial5_0_1 (0.8440 vs 0.8438, delta 0.0002), so their results are pooled safely"
+  },
+  "r05_progress": {
+    "g0_passers": 98,
+    "scored": 12,
+    "g1_pass_union": [
+      "pt10_d_10",
+      "pt10_d_12",
+      "pt10_d_15"
+    ],
+    "lane_1": [
+      "pt10_d_10",
+      "pt10_d_12",
+      "pt10_d_15"
+    ],
+    "lane_2": []
+  },
+  "candidate_counts": {
+    "IL7RA": 22,
+    "TL1A": 6,
+    "registry_rows": 328
+  },
+  "time_estimate": "86 designs still to scan plus verification; at 2 workers on a saturated A100, roughly 8-11 hours to finish the queue"
+}

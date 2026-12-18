@@ -1,0 +1,64 @@
+{
+  "round": 69,
+  "headline": "TL1A promoted to 16/20, with three more likely candidates already queued",
+  "promotion": {
+    "candidate": "tl1a_r06_pt10_d_12_T8_d_4",
+    "draft": "20261128_v38",
+    "G1": 0.4493,
+    "G2": [
+      0.457,
+      0.457
+    ],
+    "G3": [
+      0.466,
+      0.466,
+      0.466
+    ],
+    "selection_median": 0.457,
+    "holdout_median": 0.466,
+    "note": "modest but consistent - both gates clear, and the holdout exceeds the selection set"
+  },
+  "pipeline_ahead": {
+    "pending_high": {
+      "pt10_d_12_T8_d_27": {
+        "G1": 0.647,
+        "G2": [
+          0.582,
+          0.582
+        ],
+        "G3": "running"
+      },
+      "pt10_d_12_T8_d_3": {
+        "G1": 0.6012
+      },
+      "pt10_d_12_T8_d_5": {
+        "G1": 0.5496
+      }
+    },
+    "reading": "three further candidates are already past G1 and the first is past G2. At 16 of 20 with four more in verification, the target is close.",
+    "still_generating": "r07 has produced 106 of 180 designs, none of which has been screened yet - that is the reserve if the current queue falls short"
+  },
+  "integrity": {
+    "files": 10,
+    "checksum_mismatches": 0,
+    "rows": 16,
+    "unique": 16,
+    "registry_agrees": true
+  },
+  "state": {
+    "IL7RA": 22,
+    "TL1A": 16,
+    "registry": 338,
+    "rate": 0.0658,
+    "r05_scored": "92/98",
+    "r06_scored": 60,
+    "g1_passers": 19,
+    "awaiting_verification": [
+      "pt14_d_19",
+      "pt10_d_12_T8_d_27",
+      "pt10_d_12_T8_d_3",
+      "pt10_d_12_T8_d_5"
+    ],
+    "r07": "106/180"
+  }
+}

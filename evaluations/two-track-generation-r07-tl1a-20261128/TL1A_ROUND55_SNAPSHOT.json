@@ -1,0 +1,63 @@
+{
+  "round": 55,
+  "headline": "TL1A promoted to 13/20 with the strongest d_12 candidate yet; verification parallelised across three partitions",
+  "promotion": {
+    "candidate": "tl1a_r06_pt10_d_12_T8_d_15",
+    "draft": "20261128_v35",
+    "G1": 0.7154,
+    "G2": [
+      0.759,
+      0.759
+    ],
+    "G3_holdout": [
+      0.707,
+      0.707,
+      0.707
+    ],
+    "selection_median": 0.7593,
+    "holdout_median": 0.7075,
+    "note": "the d_12 lineage, which exists only because a Wilson interval said the queue was too thin, has produced three of the last four promotions"
+  },
+  "verification_parallelised": {
+    "problem": "the verifier was serial: one candidate at a time, a two-seed G2 then a three-seed G3. Under scoring load that is about nine minutes per candidate, which is close to the rate passers arrive, so the backlog sat at equilibrium and never drained.",
+    "fix": [
+      "candidates are partitioned by sha1 of the name across VERIFY_PCOUNT processes",
+      "each process writes its own state_p<i>.json so they cannot clobber each other",
+      "every process reads all state files, so it knows what the others finished",
+      "with VERIFY_PCOUNT unset the behaviour is unchanged"
+    ],
+    "result": "three processes now run, owning 2, 0 and 1 pending candidates respectively"
+  },
+  "urgent_side_effect_caught": {
+    "risk": "the partitioned verifiers write state_p*.json, but the promotion script read only verify/state.json and verify_w3/state.json. Every candidate verified by a partition would have been invisible and never promoted - silently.",
+    "action": "the promotion script now reads the partition files too, and reports how many verification state files it loaded",
+    "pattern": "this is the third time a watcher has been left pointing at a path that moved. The rule now recorded: when adding a process that writes state, update every reader in the same change."
+  },
+  "integrity": {
+    "files": 10,
+    "checksum_mismatches": 0,
+    "rows": 13,
+    "unique": 13,
+    "registry_agrees": true
+  },
+  "state": {
+    "IL7RA": 22,
+    "TL1A": 13,
+    "registry": 335,
+    "rate": 0.0507,
+    "r05_scored": "89/98",
+    "r06_scored": 49,
+    "g1_passers": 14,
+    "awaiting_verification": [
+      "pt14_d_19",
+      "pt10_d_12_T8_d_20",
+      "pt10_d_12_T8_d_23"
+    ],
+    "r06_d12_arms": {
+      "T8": 40,
+      "T12": 40,
+      "T16": 39
+    },
+    "r07": "13/180"
+  }
+}

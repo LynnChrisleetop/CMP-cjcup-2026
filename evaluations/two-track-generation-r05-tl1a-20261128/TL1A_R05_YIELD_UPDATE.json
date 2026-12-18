@@ -1,0 +1,48 @@
+{
+  "round": 20,
+  "headline": "the second-generation seed works: r05 is running at roughly 3 in 8, versus 1 in 7 on r03",
+  "g1_scored": 9,
+  "g1_pass": 3,
+  "yield": "3/9",
+  "top_scores": [
+    {
+      "design": "pt10_d_15",
+      "binder_iptm": 0.7221,
+      "pae_min": 2.13
+    },
+    {
+      "design": "pt10_d_12",
+      "binder_iptm": 0.6867,
+      "pae_min": 3.87
+    },
+    {
+      "design": "pt10_d_10",
+      "binder_iptm": 0.3084,
+      "pae_min": 10.56
+    }
+  ],
+  "context": {
+    "r03_alt80_seed_yield": "about 1 in 7",
+    "r05_d12_seed_yield": "3 in 9",
+    "best_single_score_any_TL1A_binder": 0.7221,
+    "best_previous": "alt80_design_3_0 at 0.724 on the same contract",
+    "interpretation": "iterating a validated high-scoring seed raises both yield and score. The 0.722 r05 variant matches the strongest binder the project has ever measured on this contract, so TL1A 20/20 is now throughput-bound rather than method-bound."
+  },
+  "g2_g3_in_flight": {
+    "pt10_d_10": {
+      "G2": {
+        "102": {
+          "binder_iptm": 0.392298,
+          "pae_min": 8.98
+        },
+        "103": {
+          "binder_iptm": 0.341806,
+          "pae_min": 9.64
+        }
+      },
+      "G3": null
+    }
+  },
+  "queued": 98,
+  "expected_remaining_wall_clock": "roughly 9 hours for the 90 designs still queued at 5-7 min each on the single OF3 worker"
+}

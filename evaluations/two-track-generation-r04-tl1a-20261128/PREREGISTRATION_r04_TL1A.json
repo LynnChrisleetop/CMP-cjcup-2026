@@ -1,0 +1,85 @@
+{
+  "batch_id": "two-track-generation-r04-tl1a-20261128",
+  "written_at": "2026-11-28T09:3xZ",
+  "written_before_any_run": true,
+  "track": "TL1A",
+  "route": "B_local_diversification_around_designed_backbone",
+  "why_this_is_a_new_batch": "r03-TL1A used an OF3-predicted (relaxed) conformation as the partial-diffusion seed and produced 1 G1 passer in 7 scored. IL-7Ra route B used the project's own designed backbone and produced 14 in 18. The designed backbone for alt80_design_3_0 exists in the repository, so the seed provenance can be corrected rather than the recipe changed.",
+  "seed_evidence": {
+    "design_backbone": "evaluations/tl1a-independent-20261122/binder-structures/alt80_design_3_0.pdb",
+    "design_to_predicted_rmsd_A": 0.33,
+    "predicted_pose_scores": {
+      "binder_iptm": 0.724117,
+      "binder_pae_min_A": 3.32
+    }
+  },
+  "frozen_inputs": {
+    "seed": {
+      "path": "runs/TL1A/20261128_r04/seed_design80.pdb",
+      "sha256": "ad4a1f02f1bbf4c117d568726517d5451ea9fdae80ba85042b9d940d7fc4d7de"
+    },
+    "receptor_frame_complex": {
+      "path": "runs/TL1A/20261128_r03/routeB/seed_complex.pdb",
+      "sha256": "912ae1c19919eb0f5703f39a5524ed03a57413bee14b68977053bbaf8b099ef8"
+    }
+  },
+  "generation": {
+    "contigs": "[80-80]",
+    "partial_T_values": [
+      8,
+      12,
+      16
+    ],
+    "designs_per_T": 24,
+    "engine": "RFdiffusion 1.1.0 Complex_base_ckpt"
+  },
+  "scoring_optimisation": {
+    "two_tier": true,
+    "tier_1": "single target chain B (180 aa) + binder. The binder binds one protomer only (chain B, 13 interface residues, 23.49 A from chain A), so a one-chain screen is sound and roughly 3x cheaper per job.",
+    "tier_2": "the full three-chain contract is reserved for tier-1 survivors, so nothing enters the draft without having been scored against both neighbours."
+  },
+  "gates": {
+    "G0_in_frame": {
+      "backbone_rmsd_to_seed_A": [
+        0.8,
+        4.0
+      ],
+      "min_binder_interface_residues_CA_8A": 10,
+      "min_clearance_to_neighbour_protomers_A": 6.0,
+      "frame_note": "variant -> design backbone -> predicted binder position, two-step composite"
+    },
+    "G1_tier1_single_chain": {
+      "binder_chain_pair_iptm_min": 0.3,
+      "binder_pae_min_max_A": 12.0
+    },
+    "G1_tier2_three_chain": {
+      "binder_chain_pair_iptm_min": 0.3,
+      "binder_pae_min_max_A": 12.0
+    },
+    "G2": {
+      "seeds": [
+        102,
+        103
+      ],
+      "median_min": 0.4,
+      "worst_min": 0.3
+    },
+    "G3": {
+      "seeds": [
+        201,
+        202,
+        203
+      ],
+      "holdout_median_min": 0.4
+    }
+  },
+  "what_would_falsify": [
+    "yield stays near 1/7 -> provenance was not the difference; the TL1A epitope itself is the limit",
+    "yield jumps to IL-7Ra-like levels -> confirms seed provenance as the controlling variable"
+  ],
+  "not_permitted": [
+    "using global ipTM as a binder metric",
+    "promotion without G2 and G3",
+    "uploading or submitting"
+  ]
+}

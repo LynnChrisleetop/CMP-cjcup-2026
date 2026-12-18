@@ -1,0 +1,42 @@
+{
+  "round": 35,
+  "headline": "a fourth generation batch was launched because the low end of the yield interval falls 4.6 candidates short of the target",
+  "why_a_point_estimate_was_not_enough": {
+    "promoted": 6,
+    "scored": 105,
+    "point_rate": 0.0571,
+    "wilson_95": [
+      0.0264,
+      0.1191
+    ],
+    "designs_still_to_score": 193,
+    "at_point_estimate": 21.03,
+    "at_low_end": 15.1,
+    "shortfall_at_low_end": 4.9,
+    "reading": "the point estimate reaches about 21.6, which looks fine, but with only 105 designs of evidence the interval spans a factor of four. The low end lands near 15.4. Deciding on the point estimate alone would be deciding on the flattering half of a very wide interval."
+  },
+  "r07_launched": {
+    "batch_id": "two-track-generation-r07-tl1a-20261128",
+    "preregistration_sha256": "07cee8ad3bd7676c5d1ec30a23036e0434838b9dc6f0e7d6c445e94330bf113a",
+    "seed": "pt10_d_15, the strongest of the campaign (G1 0.7221, holdout median 0.7007)",
+    "seed_sha256": "c96b13218e918a3e3a1d8b436bed97d985fc0038c470a895b3e1a37adf6d0de0",
+    "arms": "partial_T 6, 10, 14, sixty designs each",
+    "total_designs": 180,
+    "sizing": "180 designs is what covering the low end needs, given 199 already queued",
+    "why_different_partial_T": "r06 used 8, 12, 16; 6, 10, 14 explores a different divergence",
+    "cost": "about 80 minutes of shared GPU",
+    "falsification": [
+      "yield no better than the low end -> the lineage is exhausted; change scaffold rather than generate more of the same",
+      "yield near the high end -> stop generating, the queue already suffices"
+    ]
+  },
+  "state": {
+    "IL7RA": 22,
+    "TL1A": 10,
+    "registry": 332,
+    "r05_scored": "76/98",
+    "r06_scored": 29,
+    "r06_d12_generated": "40/120",
+    "r07_generated": "0/180"
+  }
+}
