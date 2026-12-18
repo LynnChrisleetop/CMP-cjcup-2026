@@ -1,0 +1,19 @@
+[{'id': 'il7_long_design_3_1', 'track': 'IL7RA', 'seed': 46, 'ipSAE10': 0.702193, 'binder_MSA': 'query only'}, {'id': 'il7_long_design_3_1', 'track': 'IL7RA', 'seed': 47, 'ipSAE10': 0.673696, 'binder_MSA': 'query only'}, {'id': 'il7_long_design_7_1', 'track': 'IL7RA', 'seed': 48, 'ipSAE10': 0.748473, 'binder_MSA': 'query only'}, {'id': 'il7_long_design_7_1', 'track': 'IL7RA', 'seed': 49, 'ipSAE10': 0.790532, 'binder_MSA': 'query only'}, {'id': 'alt80_mpnn61122_08', 'track': 'TL1A', 'seed': 46, 'ipSAE10': 0.299517, 'binder_MSA': 'query only'}, {'id': 'alt80_mpnn61122_01', 'track': 'TL1A', 'seed': 46, 'ipSAE10': 0.328709, 'binder_MSA': 'query only'}, {'id': 'alt80_mpnn61122_01', 'track': 'TL1A', 'seed': 47, 'ipSAE10': 0.347895, 'binder_MSA': 'query only'}]
+[{'seed': 46, 'design_pose_A': 4.894371226768322, 'N182_ND2_min_A': 17.42031657438203}, {'seed': 47, 'design_pose_A': 4.39944049358812, 'N182_ND2_min_A': 17.77677707846739}]
+[{'seed': 48, 'design_pose_A': 0.9428748395441895, 'N182_ND2_min_A': 19.79023757887028}, {'seed': 49, 'design_pose_A': 1.0325976159087868, 'N182_ND2_min_A': 19.88987857406849}]
+# ESMFold2 入围优先小批复评
+
+沿用全长测试构建、标准靶点 MSA、默认遮蔽、无模板和每种子一份预测。入围官方门槛未知。TL1A 从 alt80_R60K_L78N 的高分构象出发，固定骨架、靶点链及 60/78，SolubleMPNN 局部设计 32 个样本，得到 10 条不同提案。其中 01 取 MPNN 首选，08 取最低不稳定指数代理。IL-7Rα 复评长骨架 3_1，以及已有高分 7_1 的两个未参与选择的默认种子。
+
+| 赛道 | 候选 | 种子 | ipSAE10 |
+|---|---|---:|---:|
+| IL7RA | il7_long_design_3_1 | 46 | 0.702 |
+| IL7RA | il7_long_design_3_1 | 47 | 0.674 |
+| IL7RA | il7_long_design_7_1 | 48 | 0.748 |
+| IL7RA | il7_long_design_7_1 | 49 | 0.791 |
+| TL1A | alt80_mpnn61122_08 | 46 | 0.300 |
+| TL1A | alt80_mpnn61122_01 | 46 | 0.329 |
+| TL1A | alt80_mpnn61122_01 | 47 | 0.348 |
+
+同种子 TL1A 双突变对照与姿态：[{'id': 'alt80_mpnn61122_01', 'seed': 46, 'ipSAE10': 0.328709, 'parent': 0.557734, 'pose_A': 1.1332968266203507, 'jaccard': 0.7575757575757576, 'contact_PAE_median_A': 4.969052314758301, 'nearest_glycosite_ND2_A': 8.327985763549805}, {'id': 'alt80_mpnn61122_01', 'seed': 47, 'ipSAE10': 0.347895, 'parent': 0.593919, 'pose_A': 0.9577193362977288, 'jaccard': 0.7301587301587301, 'contact_PAE_median_A': 4.86376953125, 'nearest_glycosite_ND2_A': 9.488638877868652}, {'id': 'alt80_mpnn61122_08', 'seed': 46, 'ipSAE10': 0.299517, 'parent': 0.557734, 'pose_A': 0.6796744075463985, 'jaccard': 0.8253968253968254, 'contact_PAE_median_A': 5.531943321228027, 'nearest_glycosite_ND2_A': 6.92941427230835}]。IL-7Rα 结构姿态和 N182 邻近度见各候选 pose JSON。两个草稿保留，未上传或提交。
+
