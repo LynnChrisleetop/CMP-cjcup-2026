@@ -1,0 +1,378 @@
+[
+  {
+    "file": "outputs/intermediate_designs/design_0.cif",
+    "stage": "intermediate_designs",
+    "binder_chain": "A",
+    "binder_length": 98,
+    "binder_sequence": "VQLTQSPASLSKQVGGSATLTCSFSGVDPANLTVSWLSSSGNLPQSSRFTVSKDSAKNTATLTISSLKAEDSGVYYCQALDNSTSKQYVGAGTKLTVS",
+    "target_chains": [
+      "B",
+      "C",
+      "D"
+    ],
+    "target_sequences_exact": true,
+    "target_trimer_CA_RMSD_A": 0.10147282997529011,
+    "output_target_to_input_chain": {
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "min_interface_CA_A": 3.8960609602754106,
+    "interface_CA_pairs_under10A": 157,
+    "min_interface_heavy_atom_A": 1.498044689696745,
+    "heavy_atom_metrics_scope": "nonzero-coordinate atoms only; IFold sidechains may be unmodeled",
+    "binder_zero_coordinate_atoms": 0,
+    "interface_heavy_pairs_under1_5A": 1,
+    "hotspots": [
+      {
+        "output_chain": "B",
+        "index": 71,
+        "residue": "MET",
+        "min_binder_CA_distance_A": 3.8960609602754106
+      },
+      {
+        "output_chain": "B",
+        "index": 122,
+        "residue": "PHE",
+        "min_binder_CA_distance_A": 9.73986370818678
+      },
+      {
+        "output_chain": "B",
+        "index": 148,
+        "residue": "LEU",
+        "min_binder_CA_distance_A": 5.452221821309085
+      }
+    ],
+    "qualified": false,
+    "note": "Generated geometry only; requires independent sequence/complex validation."
+  },
+  {
+    "file": "outputs/intermediate_designs/design_1.cif",
+    "stage": "intermediate_designs",
+    "binder_chain": "A",
+    "binder_length": 91,
+    "binder_sequence": "PQVSQSPASVSVNVGQSVTLSCSFSGSDSVKSYSWYKDTSAPSLIASSSSSSTVTLSSLKPSDSGDYYCKATTSSGIEVEGAVTKLTVSSS",
+    "target_chains": [
+      "B",
+      "C",
+      "D"
+    ],
+    "target_sequences_exact": true,
+    "target_trimer_CA_RMSD_A": 0.07661971302420083,
+    "output_target_to_input_chain": {
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "min_interface_CA_A": 4.188301859550274,
+    "interface_CA_pairs_under10A": 111,
+    "min_interface_heavy_atom_A": 2.154217392508274,
+    "heavy_atom_metrics_scope": "nonzero-coordinate atoms only; IFold sidechains may be unmodeled",
+    "binder_zero_coordinate_atoms": 0,
+    "interface_heavy_pairs_under1_5A": 0,
+    "hotspots": [
+      {
+        "output_chain": "B",
+        "index": 71,
+        "residue": "MET",
+        "min_binder_CA_distance_A": 7.684208932570371
+      },
+      {
+        "output_chain": "B",
+        "index": 122,
+        "residue": "PHE",
+        "min_binder_CA_distance_A": 10.851003195060338
+      },
+      {
+        "output_chain": "B",
+        "index": 148,
+        "residue": "LEU",
+        "min_binder_CA_distance_A": 9.91572942164275
+      }
+    ],
+    "qualified": false,
+    "note": "Generated geometry only; requires independent sequence/complex validation."
+  },
+  {
+    "file": "outputs/intermediate_designs/design_2.cif",
+    "stage": "intermediate_designs",
+    "binder_chain": "A",
+    "binder_length": 89,
+    "binder_sequence": "AGAGAGAAAGGGGGAAGAAAAGAGAGAAAGGGAAAGGAGAGGGGAAGAGAGAGAGAGAGAAAAGAAAGAAAGAAGAGGAAAGAGGAGAG",
+    "target_chains": [
+      "B",
+      "C",
+      "D"
+    ],
+    "target_sequences_exact": true,
+    "target_trimer_CA_RMSD_A": 0.37694661652421063,
+    "output_target_to_input_chain": {
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "min_interface_CA_A": 2.526013850891042,
+    "interface_CA_pairs_under10A": 528,
+    "min_interface_heavy_atom_A": 0.6473523736228506,
+    "heavy_atom_metrics_scope": "nonzero-coordinate atoms only; IFold sidechains may be unmodeled",
+    "binder_zero_coordinate_atoms": 0,
+    "interface_heavy_pairs_under1_5A": 8,
+    "hotspots": [
+      {
+        "output_chain": "B",
+        "index": 71,
+        "residue": "MET",
+        "min_binder_CA_distance_A": 3.813288835435909
+      },
+      {
+        "output_chain": "B",
+        "index": 122,
+        "residue": "PHE",
+        "min_binder_CA_distance_A": 6.532089112002305
+      },
+      {
+        "output_chain": "B",
+        "index": 148,
+        "residue": "LEU",
+        "min_binder_CA_distance_A": 5.752584460525907
+      }
+    ],
+    "qualified": false,
+    "note": "Generated geometry only; requires independent sequence/complex validation."
+  },
+  {
+    "file": "outputs/intermediate_designs/design_3.cif",
+    "stage": "intermediate_designs",
+    "binder_chain": "A",
+    "binder_length": 86,
+    "binder_sequence": "AAAAGAAAAAGGAAAAAAAAAAAAAAAAAAAAAGGGGGAGGAAAAAAAGGAAAAAAAAAAGAAAAAAGAAAAGAAGAAAAAAAAAG",
+    "target_chains": [
+      "B",
+      "C",
+      "D"
+    ],
+    "target_sequences_exact": true,
+    "target_trimer_CA_RMSD_A": 0.40369571551232186,
+    "output_target_to_input_chain": {
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "min_interface_CA_A": 1.3167021388819469,
+    "interface_CA_pairs_under10A": 1095,
+    "min_interface_heavy_atom_A": 0.5050930409766938,
+    "heavy_atom_metrics_scope": "nonzero-coordinate atoms only; IFold sidechains may be unmodeled",
+    "binder_zero_coordinate_atoms": 0,
+    "interface_heavy_pairs_under1_5A": 111,
+    "hotspots": [
+      {
+        "output_chain": "B",
+        "index": 71,
+        "residue": "MET",
+        "min_binder_CA_distance_A": 4.6307064819851735
+      },
+      {
+        "output_chain": "B",
+        "index": 122,
+        "residue": "PHE",
+        "min_binder_CA_distance_A": 2.8105834227554345
+      },
+      {
+        "output_chain": "B",
+        "index": 148,
+        "residue": "LEU",
+        "min_binder_CA_distance_A": 4.34482694032973
+      }
+    ],
+    "qualified": false,
+    "note": "Generated geometry only; requires independent sequence/complex validation."
+  },
+  {
+    "file": "outputs/intermediate_designs_inverse_folded/design_0.cif",
+    "stage": "intermediate_designs_inverse_folded",
+    "binder_chain": "A",
+    "binder_length": 98,
+    "binder_sequence": "MQLTQSPASLTVSVGGSATLTCSFSGADPSNLIIDWLRQDGSRLTSDRFSISRDDSKNQSTLTISDLRPEDSGTYYCVAYDLSTSKVYIGQGTKLTVV",
+    "target_chains": [
+      "B",
+      "C",
+      "D"
+    ],
+    "target_sequences_exact": true,
+    "target_trimer_CA_RMSD_A": 0.10147286772378336,
+    "output_target_to_input_chain": {
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "min_interface_CA_A": 3.896060396555829,
+    "interface_CA_pairs_under10A": 157,
+    "min_interface_heavy_atom_A": 1.4980449414861903,
+    "heavy_atom_metrics_scope": "nonzero-coordinate atoms only; IFold sidechains may be unmodeled",
+    "binder_zero_coordinate_atoms": 346,
+    "interface_heavy_pairs_under1_5A": 1,
+    "hotspots": [
+      {
+        "output_chain": "B",
+        "index": 71,
+        "residue": "MET",
+        "min_binder_CA_distance_A": 3.896060396555829
+      },
+      {
+        "output_chain": "B",
+        "index": 122,
+        "residue": "PHE",
+        "min_binder_CA_distance_A": 9.739863802620249
+      },
+      {
+        "output_chain": "B",
+        "index": 148,
+        "residue": "LEU",
+        "min_binder_CA_distance_A": 5.452221598906627
+      }
+    ],
+    "qualified": false,
+    "note": "Generated geometry only; requires independent sequence/complex validation."
+  },
+  {
+    "file": "outputs/intermediate_designs_inverse_folded/design_1.cif",
+    "stage": "intermediate_designs_inverse_folded",
+    "binder_chain": "A",
+    "binder_length": 91,
+    "binder_sequence": "PSVTQSPSSVTVKVGESVTLTCTHTGSLKVKSYSWYRDTAAPKLIGSSTTSGTLTLSNLQLSDSGDYYCKATTEDGIEVWSESTRLTVVPP",
+    "target_chains": [
+      "B",
+      "C",
+      "D"
+    ],
+    "target_sequences_exact": true,
+    "target_trimer_CA_RMSD_A": 0.07661972788036495,
+    "output_target_to_input_chain": {
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "min_interface_CA_A": 4.188301881124068,
+    "interface_CA_pairs_under10A": 111,
+    "min_interface_heavy_atom_A": 2.1542175232293816,
+    "heavy_atom_metrics_scope": "nonzero-coordinate atoms only; IFold sidechains may be unmodeled",
+    "binder_zero_coordinate_atoms": 313,
+    "interface_heavy_pairs_under1_5A": 0,
+    "hotspots": [
+      {
+        "output_chain": "B",
+        "index": 71,
+        "residue": "MET",
+        "min_binder_CA_distance_A": 7.684209268668236
+      },
+      {
+        "output_chain": "B",
+        "index": 122,
+        "residue": "PHE",
+        "min_binder_CA_distance_A": 10.851003401137389
+      },
+      {
+        "output_chain": "B",
+        "index": 148,
+        "residue": "LEU",
+        "min_binder_CA_distance_A": 9.915729336500782
+      }
+    ],
+    "qualified": false,
+    "note": "Generated geometry only; requires independent sequence/complex validation."
+  },
+  {
+    "file": "outputs/intermediate_designs_inverse_folded/design_2.cif",
+    "stage": "intermediate_designs_inverse_folded",
+    "binder_chain": "A",
+    "binder_length": 89,
+    "binder_sequence": "VGVGAGAAVAGGGGGAGAAAAGATAGGAAGGGAPAGGAAAGGGGGIGAGAGVAVGPDAAGAAAGAAEGAAAGAEGAGAEALAAAGAAAA",
+    "target_chains": [
+      "B",
+      "C",
+      "D"
+    ],
+    "target_sequences_exact": true,
+    "target_trimer_CA_RMSD_A": 0.3769466101794379,
+    "output_target_to_input_chain": {
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "min_interface_CA_A": 2.526013729979291,
+    "interface_CA_pairs_under10A": 528,
+    "min_interface_heavy_atom_A": 0.6473523809514949,
+    "heavy_atom_metrics_scope": "nonzero-coordinate atoms only; IFold sidechains may be unmodeled",
+    "binder_zero_coordinate_atoms": 93,
+    "interface_heavy_pairs_under1_5A": 8,
+    "hotspots": [
+      {
+        "output_chain": "B",
+        "index": 71,
+        "residue": "MET",
+        "min_binder_CA_distance_A": 3.813287785416091
+      },
+      {
+        "output_chain": "B",
+        "index": 122,
+        "residue": "PHE",
+        "min_binder_CA_distance_A": 6.5320885738377585
+      },
+      {
+        "output_chain": "B",
+        "index": 148,
+        "residue": "LEU",
+        "min_binder_CA_distance_A": 5.752584227337978
+      }
+    ],
+    "qualified": false,
+    "note": "Generated geometry only; requires independent sequence/complex validation."
+  },
+  {
+    "file": "outputs/intermediate_designs_inverse_folded/design_3.cif",
+    "stage": "intermediate_designs_inverse_folded",
+    "binder_chain": "A",
+    "binder_length": 86,
+    "binder_sequence": "AAAGAAAAAAGGAEAAGAAAGGIEEGEVAAALGTPVGGAAGAAAAAAAGGEAGAAAGGLIEEGLDVLGDGAEGAVLAGAAAGAGLA",
+    "target_chains": [
+      "B",
+      "C",
+      "D"
+    ],
+    "target_sequences_exact": true,
+    "target_trimer_CA_RMSD_A": 0.4036957463172905,
+    "output_target_to_input_chain": {
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "min_interface_CA_A": 1.3167016413296728,
+    "interface_CA_pairs_under10A": 1095,
+    "min_interface_heavy_atom_A": 0.5050931728734613,
+    "heavy_atom_metrics_scope": "nonzero-coordinate atoms only; IFold sidechains may be unmodeled",
+    "binder_zero_coordinate_atoms": 137,
+    "interface_heavy_pairs_under1_5A": 87,
+    "hotspots": [
+      {
+        "output_chain": "B",
+        "index": 71,
+        "residue": "MET",
+        "min_binder_CA_distance_A": 4.630706709435817
+      },
+      {
+        "output_chain": "B",
+        "index": 122,
+        "residue": "PHE",
+        "min_binder_CA_distance_A": 2.810583416618042
+      },
+      {
+        "output_chain": "B",
+        "index": 148,
+        "residue": "LEU",
+        "min_binder_CA_distance_A": 4.344826939258527
+      }
+    ],
+    "qualified": false,
+    "note": "Generated geometry only; requires independent sequence/complex validation."
+  }
+]

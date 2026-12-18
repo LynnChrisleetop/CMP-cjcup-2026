@@ -1,0 +1,37 @@
+{
+  "AF2_structures": 4,
+  "OF3_structures": 8,
+  "AF2_states": {
+    "v15_rescue_01": {
+      "stage": "complete",
+      "time": "2026-11-19T03:09:59.451707+00:00",
+      "models": 2,
+      "qualified_candidates": null,
+      "qualification_status": "not_assessed"
+    },
+    "v15_rescue_04": {
+      "stage": "complete",
+      "time": "2026-11-19T03:15:39.459557+00:00",
+      "models": 2,
+      "qualified_candidates": null,
+      "qualification_status": "not_assessed"
+    }
+  },
+  "OF3_state": {
+    "stage": "complete",
+    "time": "2026-11-19T03:26:51.905255+00:00",
+    "jobs": [
+      {
+        "id": "v15_rescue_01",
+        "job_id": "a6a06502e69d",
+        "manifest_file": "v15_rescue_01.manifest.json"
+      },
+      {
+        "id": "v15_rescue_04",
+        "job_id": "5375f2bbb9d0",
+        "manifest_file": "v15_rescue_04.manifest.json"
+      }
+    ],
+    "files": 52
+  }
+}

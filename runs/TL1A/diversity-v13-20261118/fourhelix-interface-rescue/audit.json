@@ -1,0 +1,47 @@
+{
+  "sources": [
+    {
+      "name": "generated",
+      "file": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96_loops/review-pdb/intermediate_designs_inverse_folded/fhl96_design_1_0.pdb",
+      "target_lengths": [
+        164,
+        164,
+        164
+      ]
+    },
+    {
+      "name": "AF2_model1",
+      "file": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix-interface-rescue/AF2_model1.pdb",
+      "target_lengths": [
+        180,
+        180,
+        180
+      ]
+    }
+  ],
+  "mutable_positions": [
+    15,
+    18,
+    26,
+    27,
+    29,
+    30,
+    31,
+    33,
+    34,
+    35,
+    37,
+    38,
+    40,
+    41,
+    44
+  ],
+  "criterion": "Helical positions with CA within8 A of target heavy atoms in BOTH generated and AF2 model1 poses; only single substitution with positive logit delta on both backbones. OF3 and AF2 model3 are independent checks, not used in proposal.",
+  "seeds": [
+    218914,
+    218915,
+    218916
+  ],
+  "score_is_not_affinity": true,
+  "locked_V12_family_unchanged": true
+}

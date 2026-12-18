@@ -1,0 +1,68 @@
+{
+  "sources": [
+    {
+      "name": "AF2_model_3",
+      "file": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/alt3-interface-consensus/AF2_model_3.pdb"
+    },
+    {
+      "name": "OF3_seed42",
+      "file": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/alt3-interface-consensus/OF3_seed42.pdb"
+    },
+    {
+      "name": "OF3_seed43",
+      "file": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/alt3-interface-consensus/OF3_seed43.pdb"
+    }
+  ],
+  "mutable_positions": [
+    16,
+    19,
+    20,
+    22,
+    53,
+    59,
+    60,
+    61
+  ],
+  "contacts_by_source": [
+    [
+      16,
+      19,
+      20,
+      22,
+      59,
+      60,
+      61
+    ],
+    [
+      16,
+      19,
+      20,
+      22,
+      31,
+      53,
+      59,
+      60,
+      61
+    ],
+    [
+      16,
+      19,
+      20,
+      22,
+      52,
+      53,
+      59,
+      60,
+      61
+    ]
+  ],
+  "criterion": "Actual helical interface positions within5 A in at least two of three independent poses; positive mean conditional logit delta on EACH backbone; at most two changed positions; all non-interface and turn residues fixed.",
+  "important_limitation": "Sources have partially overlapping footprints but imperfect rigid-pose agreement. This is an ensemble proposal; confidence improvement and epitope identity must be tested independently.",
+  "seeds": [
+    218915,
+    218916,
+    218917
+  ],
+  "score_is_not_affinity": true,
+  "locked_V12_family_unchanged": true
+}

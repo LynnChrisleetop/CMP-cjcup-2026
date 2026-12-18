@@ -1,0 +1,63 @@
+{
+  "created_utc": "2026-11-19T02:46:27.749776+00:00",
+  "main": "d20_v12_02",
+  "backup": "d20_v12_07",
+  "third_control": "alt80_design_3_0",
+  "candidate_source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/tool-expansion-v14-20261118/next-validation/manifest.json",
+  "new_candidates": [
+    {
+      "context": "monomer",
+      "temperature": 0.1,
+      "score": 0.8318,
+      "sequence": "DTIYLDGVPVPFGAAVPASLVGPVTIQDASGAVVGEGVLEAVDAPEAAVRRTTGPDGGEAAEVTLPNAVLRMPAAVFERL",
+      "GRAVY": 0.41,
+      "pI": 4.055143928527832,
+      "source_header": ">T=0.1, sample=11, score=0.8318, global_score=0.8318, seq_recovery=0.4625",
+      "id": "v15_rescue_01",
+      "backbone": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/tool-expansion-v14-20261118/rfd3-solmpnn/rfd3-inputs_tl1a_altpatch80_0_model_0/input.pdb",
+      "minimum_monomer_pLDDT": 89.928515625,
+      "maximum_monomer_RMSD_A": 0.94295979985077
+    },
+    {
+      "context": "monomer",
+      "temperature": 0.2,
+      "score": 0.9438,
+      "sequence": "DTIYLDGVPVKLGEKVPDSLVGEVTIENASGEVVGKGVLEKKDAKEFSEFETTGPDGSEAFAIVLPNAVLRVPKSVYDKL",
+      "GRAVY": -0.09874999999999998,
+      "pI": 4.489166450500488,
+      "source_header": ">T=0.2, sample=12, score=0.9438, global_score=0.9438, seq_recovery=0.3500",
+      "id": "v15_rescue_04",
+      "backbone": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/tool-expansion-v14-20261118/rfd3-solmpnn/rfd3-inputs_tl1a_altpatch80_0_model_0/input.pdb",
+      "minimum_monomer_pLDDT": 89.88125,
+      "maximum_monomer_RMSD_A": 0.9614214301986802
+    }
+  ],
+  "sequences": {
+    "v15_rescue_01": "DTIYLDGVPVPFGAAVPASLVGPVTIQDASGAVVGEGVLEAVDAPEAAVRRTTGPDGGEAAEVTLPNAVLRMPAAVFERL",
+    "v15_rescue_04": "DTIYLDGVPVKLGEKVPDSLVGEVTIENASGEVVGKGVLEKKDAKEFSEFETTGPDGSEAFAIVLPNAVLRVPKSVYDKL"
+  },
+  "target_MSA_sha256": "5430628b200b8395cfc37cd31f90aa6c0890f4dc4a6fc2f8881f5e8ad9450ab0",
+  "AF2": {
+    "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/af2-beta-rescue-v15-20261119",
+    "models": [
+      1,
+      3
+    ],
+    "seed": 42,
+    "recycles": 6,
+    "templates": false,
+    "target_copies": 3
+  },
+  "OF3": {
+    "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/of3-beta-rescue-v15-20261119",
+    "seeds": [
+      42,
+      43,
+      44,
+      45
+    ],
+    "samples": 1,
+    "templates": false
+  },
+  "decision_policy": "Assess binder-pair ipSAE, backbone recovery, independent epitope retention, trimer/glycan compatibility, sequence liabilities. Preserve controls; do not optimize score alone or simply extend runtime."
+}

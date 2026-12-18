@@ -1,0 +1,6 @@
+{
+  "P59E": "Position59 is at the beginning of the final DSSP helix in the generated structure; changing this Pro can affect helix capping and nearby turn geometry. Evaluate it as a separate cap-changing arm, not guaranteed loop-preserving.",
+  "R60E": "Retains P59; conservative cap-retaining comparison.",
+  "combination": "P59E+R60E; test independently, do not assume additivity.",
+  "priorities": "All three are exploratory, keep native alt80_design_3_0 and locked V12 controls."
+}

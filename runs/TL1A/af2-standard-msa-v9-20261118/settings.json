@@ -1,0 +1,29 @@
+{
+  "colabfold": "1.5.5",
+  "alphafold-colabfold": "2.3.6",
+  "jax": "0.4.35",
+  "models": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "weights": "multimer_v3",
+  "seed": 42,
+  "recycles": 6,
+  "max_seq": 508,
+  "max_extra_seq": 2048,
+  "target_MSA_rows": 1024,
+  "template": false,
+  "dropout": false,
+  "cluster_profile": true,
+  "early_stop_tolerance": 0.0,
+  "stop_score": 100.0,
+  "input_template": "none",
+  "initial_guess": "none",
+  "wheel_sha256": {
+    "alphafold_colabfold-2.3.6-py3-none-any.whl": "7d4a6cfae3057280c65e21788d659ea6508171f6cb5d0b89076449443513f2e6",
+    "colabfold-1.5.5-py3-none-any.whl": "17fda47baab888c1953f24e0a6458aec23ae0580802f4c649528f837859ce419"
+  }
+}

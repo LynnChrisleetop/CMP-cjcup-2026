@@ -1,0 +1,151 @@
+Initializing FromGeneratedDataModule datasets for /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/design2_0-interface-opt-v8-20261118/boltz2_top2/inputs
+[Info] Number of files to process (including already processed ones): 2
+Found 1 targets and 2 remaining designs that still need to be processed in this step.
+Predicting: |          | 0/? [00:00<?, ?it/s]
+
+Failed parsing mmcif: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/design2_0-interface-opt-v8-20261118/boltz2_top2/inputs/d20_v8_03.cif 
+
+
+
+Failed to parse /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/design2_0-interface-opt-v8-20261118/boltz2_top2/inputs/d20_v8_03.cif with error _entity_poly_seq.entity_id not found in block. Skipping.
+
+
+Failed parsing mmcif: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/design2_0-interface-opt-v8-20261118/boltz2_top2/inputs/d20_v8_04.cif 
+
+
+
+Failed to parse /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/design2_0-interface-opt-v8-20261118/boltz2_top2/inputs/d20_v8_04.cif with error _entity_poly_seq.entity_id not found in block. Skipping.
+
+
+Failed parsing mmcif: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/design2_0-interface-opt-v8-20261118/boltz2_top2/inputs/d20_v8_04.cif 
+
+
+
+Failed to parse /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/design2_0-interface-opt-v8-20261118/boltz2_top2/inputs/d20_v8_04.cif with error _entity_poly_seq.entity_id not found in block. Skipping.
+
+
+Failed parsing mmcif: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/design2_0-interface-opt-v8-20261118/boltz2_top2/inputs/d20_v8_04.cif 
+
+
+
+Failed to parse /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/design2_0-interface-opt-v8-20261118/boltz2_top2/inputs/d20_v8_04.cif with error _entity_poly_seq.entity_id not found in block. Skipping.
+Traceback (most recent call last):
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/boltzgen/resources/main.py", line 53, in <module>
+    main(config, args)
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/boltzgen/resources/main.py", line 47, in main
+    task.run(config)
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/boltzgen/task/predict/predict.py", line 191, in run
+    self.lightning_trainer.predict(
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/pytorch_lightning/trainer/trainer.py", line 941, in predict
+    return call._call_and_handle_interrupt(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/pytorch_lightning/trainer/call.py", line 49, in _call_and_handle_interrupt
+    return trainer_fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/pytorch_lightning/trainer/trainer.py", line 990, in _predict_impl
+    results = self._run(model, ckpt_path=ckpt_path, weights_only=weights_only)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/pytorch_lightning/trainer/trainer.py", line 1079, in _run
+    results = self._run_stage()
+              ^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/pytorch_lightning/trainer/trainer.py", line 1118, in _run_stage
+    return self.predict_loop.run()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/pytorch_lightning/loops/utilities.py", line 179, in _decorator
+    return loop_run(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/pytorch_lightning/loops/prediction_loop.py", line 122, in run
+    batch, batch_idx, dataloader_idx = next(data_fetcher)
+                                       ^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/pytorch_lightning/loops/fetchers.py", line 134, in __next__
+    batch = super().__next__()
+            ^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/pytorch_lightning/loops/fetchers.py", line 61, in __next__
+    batch = next(self.iterator)
+            ^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/pytorch_lightning/utilities/combined_loader.py", line 341, in __next__
+    out = next(self._iterator)
+          ^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/pytorch_lightning/utilities/combined_loader.py", line 142, in __next__
+    out = next(self.iterators[0])
+          ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/torch/utils/data/dataloader.py", line 733, in __next__
+    data = self._next_data()
+           ^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/torch/utils/data/dataloader.py", line 1515, in _next_data
+    return self._process_data(data, worker_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/torch/utils/data/dataloader.py", line 1550, in _process_data
+    data.reraise()
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/torch/_utils.py", line 750, in reraise
+    raise exception
+boltzgen.task.predict.data_from_generated.DataFetchException: Caught DataFetchException in DataLoader worker process 0.
+Original Traceback (most recent call last):
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/boltzgen/task/predict/data_from_generated.py", line 375, in get_feat
+    structure = mmcif.parse_mmcif(
+                ^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/boltzgen/data/parse/mmcif.py", line 942, in parse_mmcif
+    raise e
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/boltzgen/data/parse/mmcif.py", line 933, in parse_mmcif
+    parsed = mmcif_from_block(
+             ^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/boltzgen/data/parse/mmcif.py", line 980, in mmcif_from_block
+    entity_poly_seq_block_idx = block.get_index("_entity_poly_seq.entity_id")
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: _entity_poly_seq.entity_id not found in block
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/boltzgen/task/predict/data_from_generated.py", line 267, in __getitem__
+    feat = self.getitem_from_paths(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/boltzgen/task/predict/data_from_generated.py", line 344, in getitem_from_paths
+    feat = self.get_feat(generated_path, design_mask, ss_type, binding_type, aa_constraint_mask)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/boltzgen/task/predict/data_from_generated.py", line 386, in get_feat
+    raise DataFetchException() from e
+boltzgen.task.predict.data_from_generated.DataFetchException
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/boltzgen/task/predict/data_from_generated.py", line 375, in get_feat
+    structure = mmcif.parse_mmcif(
+                ^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/boltzgen/data/parse/mmcif.py", line 942, in parse_mmcif
+    raise e
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/boltzgen/data/parse/mmcif.py", line 933, in parse_mmcif
+    parsed = mmcif_from_block(
+             ^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/boltzgen/data/parse/mmcif.py", line 980, in mmcif_from_block
+    entity_poly_seq_block_idx = block.get_index("_entity_poly_seq.entity_id")
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: _entity_poly_seq.entity_id not found in block
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/torch/utils/data/_utils/worker.py", line 349, in _worker_loop
+    data = fetcher.fetch(index)  # type: ignore[possibly-undefined]
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/torch/utils/data/_utils/fetch.py", line 52, in fetch
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+            ~~~~~~~~~~~~^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/boltzgen/task/predict/data_from_generated.py", line 277, in __getitem__
+    feat = self.getitem_from_paths(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/boltzgen/task/predict/data_from_generated.py", line 344, in getitem_from_paths
+    feat = self.get_feat(generated_path, design_mask, ss_type, binding_type, aa_constraint_mask)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/boltzgen/task/predict/data_from_generated.py", line 386, in get_feat
+    raise DataFetchException() from e
+boltzgen.task.predict.data_from_generated.DataFetchException
+
+Predicting: |          | 0/? [00:02<?, ?it/s]
+Traceback (most recent call last):
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/design2_0-interface-opt-v8-20261118/boltz2_top2/run.py", line 16, in <module>
+    subprocess.run([str(base/'opt/boltzgen-v6-env/bin/python'),str(package/'resources/main.py'),str(r/'fold.yaml')],check=True,cwd=r)
+  File "/usr/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/bin/python', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/boltzgen/resources/main.py', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/design2_0-interface-opt-v8-20261118/boltz2_top2/fold.yaml']' returned non-zero exit status 1.

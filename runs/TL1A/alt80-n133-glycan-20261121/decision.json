@@ -1,0 +1,68 @@
+{
+  "official_reagent_glycosylation": "not disclosed in public sources checked",
+  "seeds": [
+    {
+      "seed": 42,
+      "interface_chain": "A",
+      "samples": 520,
+      "target_compatible": 122,
+      "without_binder_severe_overlap": 120,
+      "binder_collision_among_target_compatible": 2,
+      "complex_type_without_collision": 74,
+      "all_sites_example_closest_binder_A": 10.11281976926375,
+      "template_counts": {
+        "4BYH": 29,
+        "3SGK": 77,
+        "5FJI": 14
+      }
+    },
+    {
+      "seed": 43,
+      "interface_chain": "C",
+      "samples": 520,
+      "target_compatible": 54,
+      "without_binder_severe_overlap": 42,
+      "binder_collision_among_target_compatible": 12,
+      "complex_type_without_collision": 27,
+      "all_sites_example_closest_binder_A": 6.691238965223502,
+      "template_counts": {
+        "5FJI": 4,
+        "4BYH": 4,
+        "3SGK": 34
+      }
+    },
+    {
+      "seed": 44,
+      "interface_chain": "C",
+      "samples": 520,
+      "target_compatible": 61,
+      "without_binder_severe_overlap": 55,
+      "binder_collision_among_target_compatible": 6,
+      "complex_type_without_collision": 31,
+      "all_sites_example_closest_binder_A": 6.609373019212851,
+      "template_counts": {
+        "5FJI": 6,
+        "4BYH": 4,
+        "3SGK": 45
+      }
+    },
+    {
+      "seed": 45,
+      "interface_chain": "C",
+      "samples": 520,
+      "target_compatible": 78,
+      "without_binder_severe_overlap": 64,
+      "binder_collision_among_target_compatible": 14,
+      "complex_type_without_collision": 48,
+      "all_sites_example_closest_binder_A": 6.20803826858462,
+      "template_counts": {
+        "5FJI": 6,
+        "4BYH": 17,
+        "3SGK": 41
+      }
+    }
+  ],
+  "decision": "add as exploratory draft candidate",
+  "inclusion_gate": "construct unknown: require at least one compatible extended complex-type glycan on the interface-proximal N133 in each seed; compatible representative all three sites",
+  "thresh_vdw_overlap_A": 0.6
+}

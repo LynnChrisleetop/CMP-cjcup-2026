@@ -1,0 +1,91 @@
+{
+  "time": "2026-11-18T03:49:08.047913+00:00",
+  "environment": {
+    "stage": "complete",
+    "time": "2026-11-18T03:38:27.125086+00:00",
+    "environment": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env"
+  },
+  "torch": "2.7.1+cu126",
+  "cuda_smoke": {
+    "available": true,
+    "ones8_times2_sum": 16.0
+  },
+  "input": {
+    "passed": true,
+    "target_CA_counts": {
+      "A": 164,
+      "B": 164,
+      "C": 164
+    },
+    "hotspots": [
+      {
+        "chain": "A",
+        "index": 71,
+        "resname": "MET",
+        "bfactor": 80.0
+      },
+      {
+        "chain": "A",
+        "index": 122,
+        "resname": "PHE",
+        "bfactor": 80.0
+      },
+      {
+        "chain": "A",
+        "index": 148,
+        "resname": "LEU",
+        "bfactor": 80.0
+      }
+    ]
+  },
+  "missing_atoms": [
+    {
+      "chain": "B",
+      "observed_index": 23,
+      "residue": "PHE",
+      "atom": "CG"
+    },
+    {
+      "chain": "B",
+      "observed_index": 23,
+      "residue": "PHE",
+      "atom": "CD1"
+    },
+    {
+      "chain": "B",
+      "observed_index": 23,
+      "residue": "PHE",
+      "atom": "CD2"
+    },
+    {
+      "chain": "B",
+      "observed_index": 23,
+      "residue": "PHE",
+      "atom": "CE1"
+    },
+    {
+      "chain": "B",
+      "observed_index": 23,
+      "residue": "PHE",
+      "atom": "CE2"
+    },
+    {
+      "chain": "B",
+      "observed_index": 23,
+      "residue": "PHE",
+      "atom": "CZ"
+    }
+  ],
+  "missing_B_PHE39_CA_distances_to_hotspots_A": {
+    "A87": 30.88,
+    "A138": 25.33,
+    "A164": 32.14
+  },
+  "repairs": [
+    "Resolved Torch/cublas dependency conflict in isolated environment",
+    "Replaced slow streamed wheel downloads with segmented curl downloads, all SHA256 verified against PyPI metadata",
+    "Restored existing proxy for Hugging Face metadata access",
+    "Matched installed release behavior and removed unsupported full_sequences input field"
+  ],
+  "status": "Checkpoint preparation; no generated candidates yet"
+}

@@ -1,0 +1,126 @@
+{
+  "time": "2026-11-18T05:39:39.576814+00:00",
+  "generation_complete": true,
+  "backbones": 4,
+  "IFold_sequences": 8,
+  "OF3_samples": 16,
+  "OF3_priority_leads": [
+    "bg7_design_2_0",
+    "bg7_design_3_1"
+  ],
+  "AF2_priority_leads_evaluated": 2,
+  "AF2_passes": 0,
+  "qualified_candidates": 0,
+  "runtime_errors_this_round": false,
+  "candidate_table": [
+    {
+      "candidate": "bg7_design_0_0",
+      "length": 80,
+      "OF3_binder_pLDDT_min": 71.76997518750001,
+      "OF3_binder_pLDDT_max": 74.5219046875,
+      "OF3_best_chain_pair_iPTM_seed42": 0.04306,
+      "OF3_best_chain_pair_iPTM_seed43": 0.047293,
+      "AF2_binder_pLDDT": null,
+      "AF2_interface_iPTM": null,
+      "status": "Low OF3 interface confidence; not advanced",
+      "qualified": false
+    },
+    {
+      "candidate": "bg7_design_0_1",
+      "length": 80,
+      "OF3_binder_pLDDT_min": 70.28121502500001,
+      "OF3_binder_pLDDT_max": 70.35221287499999,
+      "OF3_best_chain_pair_iPTM_seed42": 0.092393,
+      "OF3_best_chain_pair_iPTM_seed43": 0.046965,
+      "AF2_binder_pLDDT": null,
+      "AF2_interface_iPTM": null,
+      "status": "Low OF3 interface confidence; not advanced",
+      "qualified": false
+    },
+    {
+      "candidate": "bg7_design_1_0",
+      "length": 80,
+      "OF3_binder_pLDDT_min": 68.886143325,
+      "OF3_binder_pLDDT_max": 71.71368205,
+      "OF3_best_chain_pair_iPTM_seed42": 0.065978,
+      "OF3_best_chain_pair_iPTM_seed43": 0.04632,
+      "AF2_binder_pLDDT": null,
+      "AF2_interface_iPTM": null,
+      "status": "Low OF3 interface confidence; not advanced",
+      "qualified": false
+    },
+    {
+      "candidate": "bg7_design_1_1",
+      "length": 80,
+      "OF3_binder_pLDDT_min": 72.347444975,
+      "OF3_binder_pLDDT_max": 72.68351245,
+      "OF3_best_chain_pair_iPTM_seed42": 0.096402,
+      "OF3_best_chain_pair_iPTM_seed43": 0.044773,
+      "AF2_binder_pLDDT": null,
+      "AF2_interface_iPTM": null,
+      "status": "Low OF3 interface confidence; not advanced",
+      "qualified": false
+    },
+    {
+      "candidate": "bg7_design_2_0",
+      "length": 80,
+      "OF3_binder_pLDDT_min": 85.73564678749999,
+      "OF3_binder_pLDDT_max": 86.2463281,
+      "OF3_best_chain_pair_iPTM_seed42": 0.604225,
+      "OF3_best_chain_pair_iPTM_seed43": 0.585981,
+      "AF2_binder_pLDDT": 0.8859137743711472,
+      "AF2_interface_iPTM": 0.1617576777935028,
+      "status": "OF3-supported lead; AF2 interface filters failed",
+      "qualified": false
+    },
+    {
+      "candidate": "bg7_design_2_1",
+      "length": 80,
+      "OF3_binder_pLDDT_min": 74.013301,
+      "OF3_binder_pLDDT_max": 74.2245632125,
+      "OF3_best_chain_pair_iPTM_seed42": 0.068289,
+      "OF3_best_chain_pair_iPTM_seed43": 0.04824,
+      "AF2_binder_pLDDT": null,
+      "AF2_interface_iPTM": null,
+      "status": "Low OF3 interface confidence; not advanced",
+      "qualified": false
+    },
+    {
+      "candidate": "bg7_design_3_0",
+      "length": 80,
+      "OF3_binder_pLDDT_min": 73.70421552500001,
+      "OF3_binder_pLDDT_max": 73.9309554625,
+      "OF3_best_chain_pair_iPTM_seed42": 0.058798,
+      "OF3_best_chain_pair_iPTM_seed43": 0.051584,
+      "AF2_binder_pLDDT": null,
+      "AF2_interface_iPTM": null,
+      "status": "Low OF3 interface confidence; not advanced",
+      "qualified": false
+    },
+    {
+      "candidate": "bg7_design_3_1",
+      "length": 80,
+      "OF3_binder_pLDDT_min": 86.60013582500001,
+      "OF3_binder_pLDDT_max": 87.4455772375,
+      "OF3_best_chain_pair_iPTM_seed42": 0.590549,
+      "OF3_best_chain_pair_iPTM_seed43": 0.618531,
+      "AF2_binder_pLDDT": 0.774035781621933,
+      "AF2_interface_iPTM": 0.1970127671957016,
+      "status": "OF3-supported lead; AF2 interface filters failed",
+      "qualified": false
+    }
+  ],
+  "integrity": [
+    {
+      "manifest": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v7-helical80-20261118/outputs-SHA256SUMS",
+      "files_verified": 30,
+      "mismatches": []
+    },
+    {
+      "manifest": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/of3-boltzgen-v7-validation-20261118/results-SHA256SUMS",
+      "files_verified": 128,
+      "mismatches": []
+    }
+  ],
+  "priority": "bg7_design_2_0 first: OF3 two-seed pose stability approximately 1.02 A; bg7_design_3_1 second: approximately 4.86 A under best target alignment. Neither accepted."
+}

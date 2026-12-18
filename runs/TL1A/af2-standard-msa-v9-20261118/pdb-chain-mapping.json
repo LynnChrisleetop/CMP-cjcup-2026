@@ -1,0 +1,21 @@
+{
+  "raw_AF2_PDB_labels": {
+    "B": "target1",
+    "C": "target2",
+    "D": "target3",
+    "E": "binder"
+  },
+  "feature_asym_ids": {
+    "1": "target1",
+    "2": "target2",
+    "3": "target3",
+    "4": "binder"
+  },
+  "canonical_exports": {
+    "B": "A",
+    "C": "B",
+    "D": "C",
+    "E": "D"
+  },
+  "note": "Native protein.from_prediction exports one-based feature chain ids as B-E. Analysis maps by verified chain lengths/order, not a hard-coded D binder. Canonical export only relabels chains."
+}

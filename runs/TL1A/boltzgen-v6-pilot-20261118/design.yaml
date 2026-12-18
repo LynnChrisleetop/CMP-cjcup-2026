@@ -1,0 +1,41 @@
+{
+  "entities": [
+    {
+      "protein": {
+        "id": "D",
+        "sequence": "80..100"
+      }
+    },
+    {
+      "file": {
+        "path": "target_ABC.pdb",
+        "include": [
+          {
+            "chain": {
+              "id": "A"
+            }
+          },
+          {
+            "chain": {
+              "id": "B"
+            }
+          },
+          {
+            "chain": {
+              "id": "C"
+            }
+          }
+        ],
+        "binding_types": [
+          {
+            "chain": {
+              "id": "A",
+              "binding": "71,122,148"
+            }
+          }
+        ],
+        "structure_groups": "all"
+      }
+    }
+  ]
+}

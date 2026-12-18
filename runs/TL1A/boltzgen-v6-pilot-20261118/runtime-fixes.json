@@ -1,0 +1,13 @@
+[
+  {
+    "error": "AF_UNIX path too long",
+    "cause": "long run-directory TMPDIR exceeded Unix-domain socket path limit",
+    "fix": "short shared TMPDIR /pyg-vepfs/public/qlw/tmp/boltzgen-v6-20261118",
+    "changes_to_scientific_parameters": false
+  },
+  {
+    "error": "cuEquivariance Triton import failure: missing Torch FX tracing symbols",
+    "fix": "official CLI --use_kernels false uses native PyTorch implementation",
+    "changes_to_target_or_design_objective": false
+  }
+]

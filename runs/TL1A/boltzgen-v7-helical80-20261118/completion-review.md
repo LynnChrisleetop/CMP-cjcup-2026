@@ -1,0 +1,9 @@
+# V7 helical80 completed review
+Four generated backbones, eight IFold sequences, and sixteen OF3 predictions are complete. No runtime error occurred in this round. All generation/result checksum entries were verified. Secondary-structure conditioning was specified; complete secondary-structure compliance is not independently established by these checks.
+Two OF3-supported leads:
+- bg7_design_2_0: binder CA pLDDT 85.74–86.25; best target-chain pair iPTM 0.604225 / 0.585981; two-seed binder pose RMSD after target alignment 1.02 A. Priority lead.
+- bg7_design_3_1: binder CA pLDDT 86.60–87.45; best target-chain pair iPTM 0.5907 approximately / 0.619 approximately (exact values in CSV/OF3 review); two-seed pose RMSD 4.86 A under best target-chain permutation. Secondary lead.
+Both have interchain heavy-atom contacts; no atom pairs below 1.5 A in the four OF3 structures. This simple distance check is not a complete steric or energetic validation; the closest pair for design_2_0 seed43 is 1.502 A and merits refinement.
+AF2 cross-validation with unchanged full-target templates and original thresholds did not confirm either interface: design_2_0 iPTM 0.161758, binder pLDDT 0.885914; design_3_1 iPTM 0.197013, binder pLDDT 0.774036. Both fail interface filters.
+Conclusion: 0 qualified candidates; 2 OF3-supported computational leads, clearly improved over V6 but with unresolved cross-model disagreement. Preserve them for focused validation rather than treating them as experimentally validated binders or accepted competition submissions. Remaining six sequences have low OF3 interface confidence.
+Next decision should resolve cross-model disagreement and verify pose/epitope/sidechain quality, particularly for design_2_0, before large-scale sequence expansion. Global complex iPTM includes target-target interfaces and was not used as binder evidence.

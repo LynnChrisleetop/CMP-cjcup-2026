@@ -1,0 +1,106 @@
+{
+  "representatives": {
+    "A": {
+      "seed": 45,
+      "chain": "A",
+      "template": "5FJI",
+      "source_ASN": [
+        "ASN",
+        "A",
+        443,
+        " "
+      ],
+      "sugars": [
+        "NAG",
+        "NAG",
+        "BMA",
+        "MAN"
+      ],
+      "amide_axis_twist_deg": -20,
+      "ASN_chi1_shift_deg": 0,
+      "ASN_chi2_shift_deg": 0,
+      "ASN_sidechain_environment_clashes": 0,
+      "C1_ND2_bond_A": 1.4673779758971592,
+      "target_clashes": 0,
+      "binder_clashes": 0,
+      "first_sugar_binder_clashes": 0,
+      "nearest_binder_A": 37.8482856121669,
+      "nearest_pair": [
+        "NAG",
+        "O6",
+        57,
+        "CB"
+      ]
+    },
+    "B": {
+      "seed": 45,
+      "chain": "B",
+      "template": "5FJI",
+      "source_ASN": [
+        "ASN",
+        "A",
+        443,
+        " "
+      ],
+      "sugars": [
+        "NAG",
+        "NAG",
+        "BMA",
+        "MAN"
+      ],
+      "amide_axis_twist_deg": -20,
+      "ASN_chi1_shift_deg": 0,
+      "ASN_chi2_shift_deg": 0,
+      "ASN_sidechain_environment_clashes": 0,
+      "C1_ND2_bond_A": 1.4673779758971615,
+      "target_clashes": 0,
+      "binder_clashes": 0,
+      "first_sugar_binder_clashes": 0,
+      "nearest_binder_A": 21.57003402676921,
+      "nearest_pair": [
+        "NAG",
+        "C1",
+        57,
+        "OH"
+      ]
+    },
+    "C": {
+      "seed": 45,
+      "chain": "C",
+      "template": "5FJI",
+      "source_ASN": [
+        "ASN",
+        "B",
+        443,
+        " "
+      ],
+      "sugars": [
+        "NAG",
+        "NAG",
+        "BMA",
+        "MAN",
+        "MAN"
+      ],
+      "amide_axis_twist_deg": -20,
+      "ASN_chi1_shift_deg": 0,
+      "ASN_chi2_shift_deg": 0,
+      "ASN_sidechain_environment_clashes": 0,
+      "C1_ND2_bond_A": 1.4833637412683542,
+      "target_clashes": 0,
+      "binder_clashes": 0,
+      "first_sugar_binder_clashes": 0,
+      "nearest_binder_A": 3.7304864704010305,
+      "nearest_pair": [
+        "NAG",
+        "O7",
+        60,
+        "NH2"
+      ]
+    }
+  },
+  "glycan_glycan_min_distance_A": {
+    "AB": 33.21337355433741,
+    "AC": 32.12323878301543,
+    "BC": 32.23733125943296
+  }
+}

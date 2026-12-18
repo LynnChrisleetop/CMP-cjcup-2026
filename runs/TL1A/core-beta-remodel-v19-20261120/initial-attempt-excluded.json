@@ -1,0 +1,5 @@
+{
+  "excluded_structures": 12,
+  "reason": "Hotspots mistakenly used full-target indices (offset71) on canonical164-aa core input (offset87); shifted16 residues. All initial outputs are retained but not eligible for candidate selection.",
+  "fix": "Map explicit UniProt positions to core index by subtracting87; verify expected residue identities and physical contact to parent; use expanded contiguous surface segments."
+}

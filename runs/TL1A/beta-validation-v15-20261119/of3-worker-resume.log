@@ -1,0 +1,18 @@
+d20_v12_02 26141f5242c5 ['chain D: explicit single-sequence MSA']
+Transient status connection failure; preserving job 26141f5242c5
+Transient status connection failure; preserving job 26141f5242c5
+Transient status connection failure; preserving job 26141f5242c5
+Traceback (most recent call last):
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/of3-beta-v15-20261119/run_of3.py", line 37, in <module>
+    result=wait_existing(c,jid)
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/of3-beta-v15-20261119/run_of3.py", line 11, in wait_existing
+    try:return c.wait(jid,timeout=max(1,int(deadline-time.monotonic())),poll_secs=10)
+  File "/pyg-vepfs/public/qlw/openfold3/of3_cli/complex.py", line 44, in wait
+    result = self.status(job_id)
+  File "/pyg-vepfs/public/qlw/openfold3/of3_cli/complex.py", line 37, in status
+    return api._get_json(self.url, f"/api/v1/jobs/{job_id}", headers=self.headers)
+  File "/pyg-vepfs/public/qlw/openfold3/of3_cli/api.py", line 179, in _get_json
+    _raise_for_status(response)
+  File "/pyg-vepfs/public/qlw/openfold3/of3_cli/api.py", line 155, in _raise_for_status
+    raise requests.HTTPError(_response_error(response), response=response)
+requests.exceptions.HTTPError: HTTP 404: Job 26141f5242c5 not found

@@ -1,0 +1,440 @@
+COMMAND ['/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/bin/boltzgen', 'check', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/design.yaml', '--output', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/checked', '--cache', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/cache/boltzgen-v6/models']
+'[Errno 101] Network is unreachable' thrown while requesting HEAD https://huggingface.co/datasets/boltzgen/inference-data/resolve/main/mols.zip
+Retrying in 1s [Retry 1/5].
+
+Restoring configured network proxy for Hugging Face; direct access unavailable. HF download uses standard HTTP.
+COMMAND ['/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/bin/boltzgen', 'check', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/design.yaml', '--output', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/checked', '--cache', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/cache/boltzgen-v6/models']
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Using dataset artifact: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/cache/boltzgen-v6/models/datasets--boltzgen--inference-data/snapshots/c3d36fd276e9caf098c75d4113c6d5eb320b1a4c/mols.zip
+Creating output directory: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/checked
+************** Checking design spec: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/design.yaml **************
+Total designed residues: 87
+There are 0 unresolved residues and 6 unresolved atoms in the target.
+Design specification visualization is written to /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/checked/design.cif
+***************************************************************************************************************************************************************************************************
+COMMAND ['/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/bin/python', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/verify_input.py']
+INPUT_MAPPING_PASS {'A': 164, 'B': 164, 'C': 164} [{'chain': 'A', 'index': 71, 'resname': 'MET', 'bfactor': 80.0}, {'chain': 'A', 'index': 122, 'resname': 'PHE', 'bfactor': 80.0}, {'chain': 'A', 'index': 148, 'resname': 'LEU', 'bfactor': 80.0}]
+COMMAND ['/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/bin/boltzgen', 'run', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/design.yaml', '--output', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/outputs', '--protocol', 'protein-anything', '--num_designs', '4', '--diffusion_batch_size', '1', '--devices', '1', '--num_workers', '1', '--cache', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/cache/boltzgen-v6/models', '--steps', 'design', 'inverse_folding']
+
+=== Configuring pipeline ===
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Using dataset artifact: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/cache/boltzgen-v6/models/datasets--boltzgen--inference-data/snapshots/c3d36fd276e9caf098c75d4113c6d5eb320b1a4c/mols.zip
+Creating output directory: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/outputs
+************** Checking design spec: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/design.yaml **************
+Total designed residues: 85
+There are 0 unresolved residues and 6 unresolved atoms in the target.
+Design specification visualization is written to /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/outputs/design.cif
+***************************************************************************************************************************************************************************************************
+Using kernels: True [device capability: (8, 9)]
+Config overrides for protocol protein-anything: {}
+Using 1 devices
+Raw designs will be saved to: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/outputs/intermediate_designs
+Using diffusion batch size: 1
+Number of diffusion batches: 4
+
+Using verified local checkpoint files.
+COMMAND ['/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/bin/boltzgen', 'check', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/design.yaml', '--output', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/checked', '--cache', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/cache/boltzgen-v6/models']
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Using dataset artifact: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/cache/boltzgen-v6/models/datasets--boltzgen--inference-data/snapshots/c3d36fd276e9caf098c75d4113c6d5eb320b1a4c/mols.zip
+************** Checking design spec: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/design.yaml **************
+Total designed residues: 99
+There are 0 unresolved residues and 6 unresolved atoms in the target.
+Design specification visualization is written to /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/checked/design.cif
+***************************************************************************************************************************************************************************************************
+COMMAND ['/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/bin/python', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/verify_input.py']
+INPUT_MAPPING_PASS {'A': 164, 'B': 164, 'C': 164} [{'chain': 'A', 'index': 71, 'resname': 'MET', 'bfactor': 80.0}, {'chain': 'A', 'index': 122, 'resname': 'PHE', 'bfactor': 80.0}, {'chain': 'A', 'index': 148, 'resname': 'LEU', 'bfactor': 80.0}]
+COMMAND ['/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/bin/boltzgen', 'run', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/design.yaml', '--output', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/outputs', '--protocol', 'protein-anything', '--num_designs', '4', '--diffusion_batch_size', '1', '--devices', '1', '--num_workers', '1', '--cache', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/cache/boltzgen-v6/models', '--design_checkpoints', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/checkpoints/boltzgen1_diverse.ckpt', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/checkpoints/boltzgen1_adherence.ckpt', '--inverse_fold_checkpoint', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/checkpoints/boltzgen1_ifold.ckpt', '--folding_checkpoint', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/checkpoints/boltz2_conf_final.ckpt', '--steps', 'design', 'inverse_folding']
+
+=== Configuring pipeline ===
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Using dataset artifact: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/cache/boltzgen-v6/models/datasets--boltzgen--inference-data/snapshots/c3d36fd276e9caf098c75d4113c6d5eb320b1a4c/mols.zip
+************** Checking design spec: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/design.yaml **************
+Total designed residues: 92
+There are 0 unresolved residues and 6 unresolved atoms in the target.
+Design specification visualization is written to /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/outputs/design.cif
+***************************************************************************************************************************************************************************************************
+Using kernels: True [device capability: (8, 9)]
+Config overrides for protocol protein-anything: {}
+Using 1 devices
+Raw designs will be saved to: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/outputs/intermediate_designs
+Using diffusion batch size: 1
+Number of diffusion batches: 4
+Using model artifact: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/checkpoints/boltzgen1_diverse.ckpt
+Using model artifact: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/checkpoints/boltzgen1_adherence.ckpt
+Inverse-folded designs will be saved to: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/outputs/intermediate_designs_inverse_folded
+Using model artifact: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/checkpoints/boltzgen1_ifold.ckpt
+Using model artifact: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/checkpoints/boltz2_conf_final.ckpt
+Using model artifact: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/checkpoints/boltz2_conf_final.ckpt
+Final ranked designs will be saved to: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/outputs/final_ranked_designs
+[1] design                   
+[2] inverse_folding          
+Configuration complete. Configs written to /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/outputs/config
+Steps manifest written to /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/outputs/steps.yaml
+
+=== Executing pipeline ===
+**************************************************
+Pipeline step 1 of 2: design
+Running command: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/bin/python /pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/boltzgen/resources/main.py /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/outputs/config/design.yaml
+Predicting: |          | 0/? [00:00<?, ?it/s][Step 1/2] design - Predicting: |          | 0/? [00:00<?, ?it/s]Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 264, in _feed
+    obj = _ForkingPickler.dumps(obj)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/reduction.py", line 51, in dumps
+    cls(buf, protocol).dump(obj)
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/torch/multiprocessing/reductions.py", line 619, in reduce_storage
+    df = multiprocessing.reduction.DupFd(fd)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/reduction.py", line 198, in DupFd
+    return resource_sharer.DupFd(fd)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/resource_sharer.py", line 53, in __init__
+    self._id = _resource_sharer.register(send, close)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/resource_sharer.py", line 76, in register
+    self._start()
+  File "/usr/lib/python3.12/multiprocessing/resource_sharer.py", line 126, in _start
+    self._listener = Listener(authkey=process.current_process().authkey, backlog=128)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/connection.py", line 464, in __init__
+    self._listener = SocketListener(address, family, backlog)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/connection.py", line 608, in __init__
+    self._socket.bind(address)
+OSError: AF_UNIX path too long
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 264, in _feed
+    obj = _ForkingPickler.dumps(obj)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/reduction.py", line 51, in dumps
+    cls(buf, protocol).dump(obj)
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/torch/multiprocessing/reductions.py", line 619, in reduce_storage
+    df = multiprocessing.reduction.DupFd(fd)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/reduction.py", line 198, in DupFd
+    return resource_sharer.DupFd(fd)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/resource_sharer.py", line 53, in __init__
+    self._id = _resource_sharer.register(send, close)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/resource_sharer.py", line 76, in register
+    self._start()
+  File "/usr/lib/python3.12/multiprocessing/resource_sharer.py", line 126, in _start
+    self._listener = Listener(authkey=process.current_process().authkey, backlog=128)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/connection.py", line 464, in __init__
+    self._listener = SocketListener(address, family, backlog)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/connection.py", line 608, in __init__
+    self._socket.bind(address)
+OSError: AF_UNIX path too long
+
+FIX: AF_UNIX socket path too long. Use short shared TMPDIR; all result paths unchanged.
+COMMAND ['/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/bin/boltzgen', 'check', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/design.yaml', '--output', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/checked', '--cache', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/cache/boltzgen-v6/models']
+Traceback (most recent call last):
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/torch/utils/data/dataloader.py", line 1284, in _try_get_data
+    data = self._data_queue.get(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/queue.py", line 180, in get
+    self.not_empty.wait(remaining)
+  File "/usr/lib/python3.12/threading.py", line 359, in wait
+    gotit = waiter.acquire(True, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/torch/utils/data/_utils/signal_handling.py", line 73, in handler
+    _error_if_any_worker_fails()
+RuntimeError: DataLoader worker (pid 1462573) is killed by signal: Terminated. 
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/boltzgen/resources/main.py", line 53, in <module>
+    main(config, args)
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/boltzgen/resources/main.py", line 47, in main
+    task.run(config)
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/boltzgen/task/predict/predict.py", line 191, in run
+    self.lightning_trainer.predict(
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/pytorch_lightning/trainer/trainer.py", line 941, in predict
+    return call._call_and_handle_interrupt(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/pytorch_lightning/trainer/call.py", line 49, in _call_and_handle_interrupt
+    return trainer_fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/pytorch_lightning/trainer/trainer.py", line 990, in _predict_impl
+    results = self._run(model, ckpt_path=ckpt_path, weights_only=weights_only)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/pytorch_lightning/trainer/trainer.py", line 1079, in _run
+    results = self._run_stage()
+              ^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/pytorch_lightning/trainer/trainer.py", line 1118, in _run_stage
+    return self.predict_loop.run()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/pytorch_lightning/loops/utilities.py", line 179, in _decorator
+    return loop_run(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/pytorch_lightning/loops/prediction_loop.py", line 122, in run
+    batch, batch_idx, dataloader_idx = next(data_fetcher)
+                                       ^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/pytorch_lightning/loops/fetchers.py", line 134, in __next__
+    batch = super().__next__()
+            ^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/pytorch_lightning/loops/fetchers.py", line 61, in __next__
+    batch = next(self.iterator)
+            ^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/pytorch_lightning/utilities/combined_loader.py", line 341, in __next__
+    out = next(self._iterator)
+          ^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/pytorch_lightning/utilities/combined_loader.py", line 142, in __next__
+    out = next(self.iterators[0])
+          ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/torch/utils/data/dataloader.py", line 733, in __next__
+    data = self._next_data()
+           ^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/torch/utils/data/dataloader.py", line 1491, in _next_data
+    idx, data = self._get_data()
+                ^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/torch/utils/data/dataloader.py", line 1443, in _get_data
+    success, data = self._try_get_data()
+                    ^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/torch/utils/data/dataloader.py", line 1297, in _try_get_data
+    raise RuntimeError(
+RuntimeError: DataLoader worker (pid(s) 1462573) exited unexpectedly
+[Step 1/2] design - Predicting: |          | 0/? [00:28<?, ?it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Using dataset artifact: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/cache/boltzgen-v6/models/datasets--boltzgen--inference-data/snapshots/c3d36fd276e9caf098c75d4113c6d5eb320b1a4c/mols.zip
+************** Checking design spec: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/design.yaml **************
+Total designed residues: 85
+There are 0 unresolved residues and 6 unresolved atoms in the target.
+Design specification visualization is written to /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/checked/design.cif
+***************************************************************************************************************************************************************************************************
+COMMAND ['/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/bin/python', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/verify_input.py']
+INPUT_MAPPING_PASS {'A': 164, 'B': 164, 'C': 164} [{'chain': 'A', 'index': 71, 'resname': 'MET', 'bfactor': 80.0}, {'chain': 'A', 'index': 122, 'resname': 'PHE', 'bfactor': 80.0}, {'chain': 'A', 'index': 148, 'resname': 'LEU', 'bfactor': 80.0}]
+COMMAND ['/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/bin/boltzgen', 'run', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/design.yaml', '--output', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/outputs', '--protocol', 'protein-anything', '--num_designs', '4', '--diffusion_batch_size', '1', '--devices', '1', '--num_workers', '1', '--cache', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/cache/boltzgen-v6/models', '--design_checkpoints', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/checkpoints/boltzgen1_diverse.ckpt', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/checkpoints/boltzgen1_adherence.ckpt', '--inverse_fold_checkpoint', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/checkpoints/boltzgen1_ifold.ckpt', '--folding_checkpoint', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/checkpoints/boltz2_conf_final.ckpt', '--steps', 'design', 'inverse_folding']
+
+=== Configuring pipeline ===
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Using dataset artifact: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/cache/boltzgen-v6/models/datasets--boltzgen--inference-data/snapshots/c3d36fd276e9caf098c75d4113c6d5eb320b1a4c/mols.zip
+************** Checking design spec: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/design.yaml **************
+Total designed residues: 90
+There are 0 unresolved residues and 6 unresolved atoms in the target.
+Design specification visualization is written to /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/outputs/design.cif
+***************************************************************************************************************************************************************************************************
+Using kernels: True [device capability: (8, 9)]
+Config overrides for protocol protein-anything: {}
+Using 1 devices
+Raw designs will be saved to: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/outputs/intermediate_designs
+Using diffusion batch size: 1
+Number of diffusion batches: 4
+Using model artifact: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/checkpoints/boltzgen1_diverse.ckpt
+Using model artifact: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/checkpoints/boltzgen1_adherence.ckpt
+Inverse-folded designs will be saved to: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/outputs/intermediate_designs_inverse_folded
+Using model artifact: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/checkpoints/boltzgen1_ifold.ckpt
+Using model artifact: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/checkpoints/boltz2_conf_final.ckpt
+Using model artifact: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/checkpoints/boltz2_conf_final.ckpt
+Final ranked designs will be saved to: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/outputs/final_ranked_designs
+[1] design                   
+[2] inverse_folding          
+Renaming existing config directory to /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/outputs/previous-config-1
+Configuration complete. Configs written to /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/outputs/config
+Steps manifest written to /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/outputs/steps.yaml
+
+=== Executing pipeline ===
+**************************************************
+Pipeline step 1 of 2: design
+Running command: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/bin/python /pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/boltzgen/resources/main.py /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/outputs/config/design.yaml
+Predicting: |          | 0/? [00:00<?, ?it/s][Step 1/2] design - Predicting: |          | 0/? [00:00<?, ?it/s][Step 1/2] design - Predicting: |          | 0/? [00:00<?, ?it/s]Predicting DataLoader 0:   0%|          | 0/4 [00:00<?, ?it/s]   [Step 1/2] design - Predicting DataLoader 0: :   0%|          | 0/4 [00:00<?, ?it/s]Traceback (most recent call last):
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/boltzgen/resources/main.py", line 53, in <module>
+    main(config, args)
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/boltzgen/resources/main.py", line 47, in main
+    task.run(config)
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/boltzgen/task/predict/predict.py", line 191, in run
+    self.lightning_trainer.predict(
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/pytorch_lightning/trainer/trainer.py", line 941, in predict
+    return call._call_and_handle_interrupt(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/pytorch_lightning/trainer/call.py", line 49, in _call_and_handle_interrupt
+    return trainer_fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/pytorch_lightning/trainer/trainer.py", line 990, in _predict_impl
+    results = self._run(model, ckpt_path=ckpt_path, weights_only=weights_only)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/pytorch_lightning/trainer/trainer.py", line 1079, in _run
+    results = self._run_stage()
+              ^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/pytorch_lightning/trainer/trainer.py", line 1118, in _run_stage
+    return self.predict_loop.run()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/pytorch_lightning/loops/utilities.py", line 179, in _decorator
+    return loop_run(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/pytorch_lightning/loops/prediction_loop.py", line 125, in run
+    self._predict_step(batch, batch_idx, dataloader_idx, dataloader_iter)
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/pytorch_lightning/loops/prediction_loop.py", line 255, in _predict_step
+    predictions = call._call_strategy_hook(trainer, "predict_step", *step_args)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/pytorch_lightning/trainer/call.py", line 329, in _call_strategy_hook
+    output = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/pytorch_lightning/strategies/strategy.py", line 438, in predict_step
+    return self.lightning_module.predict_step(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/boltzgen/model/models/boltz.py", line 1281, in predict_step
+    out = self(
+          ^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/boltzgen/model/models/boltz.py", line 586, in forward
+    z = z + self.template_module(
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/boltzgen/model/modules/trunk.py", line 396, in forward
+    v = v + self.pairformer(v, pair_mask, use_kernels=use_kernels)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/boltzgen/model/layers/pairformer.py", line 246, in forward
+    z = layer(
+        ^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/boltzgen/model/layers/pairformer.py", line 294, in forward
+    z = z + dropout * self.tri_mul_out(
+                      ^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/boltzgen/model/layers/triangular.py", line 187, in forward
+    return _kernel_triangular_mult(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py", line 838, in _fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/boltzgen/model/layers/triangular.py", line 32, in _kernel_triangular_mult
+    return _triangle_multiplicative_update(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/cuequivariance_torch/primitives/triangle.py", line 320, in triangle_multiplicative_update
+    return f(
+           ^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/cuequivariance_ops_torch/__init__.py", line 97, in triangle_multiplicative_update
+    _raise_triton_import_error("triangle_multiplicative_update")
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/cuequivariance_ops_torch/__init__.py", line 91, in _raise_triton_import_error
+    raise Exception(
+Exception: Failed to import Triton-based component: triangle_multiplicative_update:
+Traceback (most recent call last):
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/cuequivariance_ops_torch/attention_pair_bias.py", line 27, in <module>
+    from torch.fx._symbolic_trace import is_fx_symbolic_tracing
+ImportError: cannot import name 'is_fx_symbolic_tracing' from 'torch.fx._symbolic_trace' (/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/torch/fx/_symbolic_trace.py)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/cuequivariance_ops_torch/__init__.py", line 64, in <module>
+    from cuequivariance_ops_torch.attention_pair_bias import (
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/cuequivariance_ops_torch/attention_pair_bias.py", line 29, in <module>
+    from torch.fx._symbolic_trace import (
+ImportError: cannot import name 'is_fx_tracing_symbolic_tracing' from 'torch.fx._symbolic_trace' (/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/torch/fx/_symbolic_trace.py)
+
+Please make sure to install triton==3.3.0. Other versions may not work!
+[Step 1/2] design - Predicting DataLoader 0: :   0%|          | 0/4 [00:04<?, ?it/s]
+Traceback (most recent call last):
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/bin/boltzgen", line 10, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/boltzgen/cli/boltzgen.py", line 1737, in main
+    run_command(args)
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/boltzgen/cli/boltzgen.py", line 576, in run_command
+    execute_command(args)
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/boltzgen/cli/boltzgen.py", line 817, in execute_command
+    subprocess.check_call(command)
+  File "/usr/lib/python3.12/subprocess.py", line 413, in check_call
+    raise CalledProcessError(retcode, cmd)
+subprocess.CalledProcessError: Command '['/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/bin/python', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/boltzgen/resources/main.py', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/outputs/config/design.yaml']' returned non-zero exit status 1.
+Traceback (most recent call last):
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/run_pilot.py", line 27, in <module>
+    run([str(prefix/'bin/boltzgen'),'run',str(r/'design.yaml'),'--output',str(r/'outputs'),'--protocol','protein-anything','--num_designs','4','--diffusion_batch_size','1','--devices','1','--num_workers','1','--cache',str(base/'cache/boltzgen-v6/models'),'--design_checkpoints',str(r/'checkpoints/boltzgen1_diverse.ckpt'),str(r/'checkpoints/boltzgen1_adherence.ckpt'),'--inverse_fold_checkpoint',str(r/'checkpoints/boltzgen1_ifold.ckpt'),'--folding_checkpoint',str(r/'checkpoints/boltz2_conf_final.ckpt'),'--steps','design','inverse_folding'])
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/run_pilot.py", line 13, in run
+    subprocess.run(args,cwd=r,env=env,check=True)
+  File "/usr/lib/python3.10/subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/bin/boltzgen', 'run', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/design.yaml', '--output', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/outputs', '--protocol', 'protein-anything', '--num_designs', '4', '--diffusion_batch_size', '1', '--devices', '1', '--num_workers', '1', '--cache', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/cache/boltzgen-v6/models', '--design_checkpoints', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/checkpoints/boltzgen1_diverse.ckpt', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/checkpoints/boltzgen1_adherence.ckpt', '--inverse_fold_checkpoint', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/checkpoints/boltzgen1_ifold.ckpt', '--folding_checkpoint', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/checkpoints/boltz2_conf_final.ckpt', '--steps', 'design', 'inverse_folding']' returned non-zero exit status 1.
+
+FIX: optional cuEquivariance/Triton kernels import incompatible Torch FX symbols. Use supported native PyTorch path (--use_kernels false).
+COMMAND ['/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/bin/boltzgen', 'check', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/design.yaml', '--output', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/checked', '--cache', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/cache/boltzgen-v6/models']
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Using dataset artifact: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/cache/boltzgen-v6/models/datasets--boltzgen--inference-data/snapshots/c3d36fd276e9caf098c75d4113c6d5eb320b1a4c/mols.zip
+************** Checking design spec: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/design.yaml **************
+Total designed residues: 99
+There are 0 unresolved residues and 6 unresolved atoms in the target.
+Design specification visualization is written to /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/checked/design.cif
+***************************************************************************************************************************************************************************************************
+COMMAND ['/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/bin/python', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/verify_input.py']
+INPUT_MAPPING_PASS {'A': 164, 'B': 164, 'C': 164} [{'chain': 'A', 'index': 71, 'resname': 'MET', 'bfactor': 80.0}, {'chain': 'A', 'index': 122, 'resname': 'PHE', 'bfactor': 80.0}, {'chain': 'A', 'index': 148, 'resname': 'LEU', 'bfactor': 80.0}]
+COMMAND ['/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/bin/boltzgen', 'run', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/design.yaml', '--output', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/outputs', '--protocol', 'protein-anything', '--num_designs', '4', '--diffusion_batch_size', '1', '--devices', '1', '--use_kernels', 'false', '--num_workers', '1', '--cache', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/cache/boltzgen-v6/models', '--design_checkpoints', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/checkpoints/boltzgen1_diverse.ckpt', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/checkpoints/boltzgen1_adherence.ckpt', '--inverse_fold_checkpoint', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/checkpoints/boltzgen1_ifold.ckpt', '--folding_checkpoint', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/checkpoints/boltz2_conf_final.ckpt', '--steps', 'design', 'inverse_folding']
+
+=== Configuring pipeline ===
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Using dataset artifact: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/cache/boltzgen-v6/models/datasets--boltzgen--inference-data/snapshots/c3d36fd276e9caf098c75d4113c6d5eb320b1a4c/mols.zip
+************** Checking design spec: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/design.yaml **************
+Total designed residues: 83
+There are 0 unresolved residues and 6 unresolved atoms in the target.
+Design specification visualization is written to /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/outputs/design.cif
+***************************************************************************************************************************************************************************************************
+Using kernels: False [device capability: (8, 9)]
+Config overrides for protocol protein-anything: {}
+Using 1 devices
+Raw designs will be saved to: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/outputs/intermediate_designs
+Using diffusion batch size: 1
+Number of diffusion batches: 4
+Using model artifact: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/checkpoints/boltzgen1_diverse.ckpt
+Using model artifact: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/checkpoints/boltzgen1_adherence.ckpt
+Inverse-folded designs will be saved to: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/outputs/intermediate_designs_inverse_folded
+Using model artifact: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/checkpoints/boltzgen1_ifold.ckpt
+Using model artifact: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/checkpoints/boltz2_conf_final.ckpt
+Using model artifact: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/checkpoints/boltz2_conf_final.ckpt
+Final ranked designs will be saved to: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/outputs/final_ranked_designs
+[1] design                   
+[2] inverse_folding          
+Renaming existing config directory to /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/outputs/previous-config-2
+Configuration complete. Configs written to /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/outputs/config
+Steps manifest written to /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/outputs/steps.yaml
+
+=== Executing pipeline ===
+**************************************************
+Pipeline step 1 of 2: design
+Running command: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/bin/python /pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/boltzgen/resources/main.py /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/outputs/config/design.yaml
+Predicting: |          | 0/? [00:00<?, ?it/s][Step 1/2] design - Predicting: |          | 0/? [00:00<?, ?it/s][Step 1/2] design - Predicting: |          | 0/? [00:00<?, ?it/s]Predicting DataLoader 0:   0%|          | 0/4 [00:00<?, ?it/s]   [Step 1/2] design - Predicting DataLoader 0: :   0%|          | 0/4 [00:00<?, ?it/s][Step 1/2] design - Predicting DataLoader 0: :  25%|██▌       | 1/4 [01:57<05:53,  0.01it/s]Switched step_scale to 2.0
+Switched noise_scale to 0.88
+[Step 1/2] design - Predicting DataLoader 0: :  50%|█████     | 2/4 [03:51<03:51,  0.01it/s]Loaded weights from /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/checkpoints/boltzgen1_adherence.ckpt
+Switched checkpoint.
+[Step 1/2] design - Predicting DataLoader 0: :  75%|███████▌  | 3/4 [05:46<01:55,  0.01it/s]Switched step_scale to 1.8
+Switched noise_scale to 0.95
+[Step 1/2] design - Predicting DataLoader 0: : 100%|██████████| 4/4 [07:39<00:00,  0.01it/s]Number of failed examples: 0
+[Step 1/2] design - Predicting DataLoader 0: : 100%|██████████| 4/4 [07:39<00:00,  0.01it/s]
+✓ Step design completed successfully in 506.7s
+**************************************************
+Pipeline step 2 of 2: inverse_folding
+Running command: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/bin/python /pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages/boltzgen/resources/main.py /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/outputs/config/inverse_folding.yaml
+Initializing FromGeneratedDataModule datasets for /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/outputs/intermediate_designs
+[Info] Number of files to process (including already processed ones): 4
+Found 1 targets and 4 remaining designs that still need to be processed in this step.
+Predicting: |          | 0/? [00:00<?, ?it/s][Step 2/2] inverse_folding - Predicting: |          | 0/? [00:00<?, ?it/s][Step 2/2] inverse_folding - Predicting: |          | 0/? [00:00<?, ?it/s]Predicting DataLoader 0:   0%|          | 0/4 [00:00<?, ?it/s]            [Step 2/2] inverse_folding - Predicting DataLoader 0: :   0%|          | 0/4 [00:00<?, ?it/s][Step 2/2] inverse_folding - Predicting DataLoader 0: :  25%|██▌       | 1/4 [00:01<00:05,  0.56it/s][Step 2/2] inverse_folding - Predicting DataLoader 0: :  50%|█████     | 2/4 [00:02<00:02,  0.80it/s][Step 2/2] inverse_folding - Predicting DataLoader 0: :  75%|███████▌  | 3/4 [00:03<00:01,  0.93it/s][Step 2/2] inverse_folding - Predicting DataLoader 0: : 100%|██████████| 4/4 [00:03<00:00,  1.02it/s]Number of failed examples: 0
+[Step 2/2] inverse_folding - Predicting DataLoader 0: : 100%|██████████| 4/4 [00:03<00:00,  1.02it/s]
+✓ Step inverse_folding completed successfully in 23.0s

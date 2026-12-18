@@ -1,0 +1,13 @@
+{
+  "observed_at": "2026-11-19T02:59:00.049933+00:00",
+  "client_error": "HTTP 503 upstream connection refused",
+  "related_chat": "of3\u6253\u955c\u50cf",
+  "related_chat_id": "01a1a46b-14c0-75b0-ab9c-e523f9d6e8db",
+  "related_chat_latest_update": "10:58 deployment pulling image; rollback config retained",
+  "existing_job": "26141f5242c5",
+  "downloaded_jobs": [
+    "1eb77f077212",
+    "e405129bdcbf"
+  ],
+  "policy": "preserve outputs, query existing job, record backend version before continuation; only replace missing jobs after confirmed not-found; do not redeploy service from this task"
+}

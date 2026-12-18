@@ -1,0 +1,2079 @@
+[
+  {
+    "id": "fh96_design_0",
+    "arm": "fourhelix96",
+    "stage": "intermediate_designs",
+    "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96/outputs/intermediate_designs/design_0.cif",
+    "binder_sequence": "ALEKKIEELEKKIEELRSKITELESKIQSLRSEIKELRSELKLAKEKGDQEKIEELEKKIEELEKEIEELEKEIDELADEIQELKKEIRELKKEIK",
+    "binder_length": 96,
+    "target_sequences_exact": true,
+    "target_trimer_CA_RMSD_A": 0.10955194865589703,
+    "output_target_to_input_chain": {
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "min_interface_CA_A": 5.108283988203487,
+    "interface_CA_pairs_under10A": 132,
+    "interface_backbone_pairs_under1_5A": 0,
+    "interface_heavy_pairs_under1_5A": 0,
+    "sidechain_scope": "nonzero atoms only; IFold missing sidechains not evaluated",
+    "epitope_scope": "generated full-atom model; independent full-atom prediction still required",
+    "binder_zero_coordinate_atoms": 0,
+    "positive_hotspots": [
+      {
+        "chain": "B",
+        "resnum": 71,
+        "min_binder_CA_A": 12.46388122300551
+      },
+      {
+        "chain": "B",
+        "resnum": 122,
+        "min_binder_CA_A": 12.645003354740483
+      },
+      {
+        "chain": "B",
+        "resnum": 148,
+        "min_binder_CA_A": 13.629353940019287
+      }
+    ],
+    "negative_annotation_count": 0,
+    "epitope_core_positions": [
+      13,
+      14,
+      15,
+      16,
+      24,
+      25,
+      26,
+      27,
+      33,
+      35,
+      36,
+      37,
+      69,
+      73,
+      74,
+      75,
+      77,
+      79,
+      80,
+      82,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      101,
+      103,
+      106,
+      109,
+      120,
+      122,
+      144,
+      145,
+      148,
+      151,
+      152,
+      153,
+      154,
+      156
+    ],
+    "old_epitope_position_jaccard": 0.5,
+    "geometry_triage_pass": true,
+    "complex_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96/review-pdb/intermediate_designs/fh96_design_0.pdb",
+    "binder_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96/review-pdb/intermediate_designs/fh96_design_0.binder.pdb",
+    "qualified": null
+  },
+  {
+    "id": "fh96_design_1",
+    "arm": "fourhelix96",
+    "stage": "intermediate_designs",
+    "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96/outputs/intermediate_designs/design_1.cif",
+    "binder_sequence": "EELKKKIEELKKKIEELKKEIEELEKKIDELEKEIDELRKELKQAEKEGDVEKAKELKKKINELEKEKDELEKKIDELKTEIYELEKEIKKLEKEL",
+    "binder_length": 96,
+    "target_sequences_exact": true,
+    "target_trimer_CA_RMSD_A": 0.0952977700251923,
+    "output_target_to_input_chain": {
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "min_interface_CA_A": 5.328857821599929,
+    "interface_CA_pairs_under10A": 102,
+    "interface_backbone_pairs_under1_5A": 0,
+    "interface_heavy_pairs_under1_5A": 0,
+    "sidechain_scope": "nonzero atoms only; IFold missing sidechains not evaluated",
+    "epitope_scope": "generated full-atom model; independent full-atom prediction still required",
+    "binder_zero_coordinate_atoms": 0,
+    "positive_hotspots": [
+      {
+        "chain": "B",
+        "resnum": 71,
+        "min_binder_CA_A": 7.0039728721677195
+      },
+      {
+        "chain": "B",
+        "resnum": 122,
+        "min_binder_CA_A": 11.10780438882166
+      },
+      {
+        "chain": "B",
+        "resnum": 148,
+        "min_binder_CA_A": 12.7512555387377
+      }
+    ],
+    "negative_annotation_count": 0,
+    "epitope_core_positions": [
+      16,
+      33,
+      35,
+      36,
+      37,
+      69,
+      71,
+      72,
+      73,
+      74,
+      77,
+      79,
+      82,
+      83,
+      84,
+      86,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      119,
+      120,
+      151,
+      152,
+      153,
+      154
+    ],
+    "old_epitope_position_jaccard": 0.5,
+    "geometry_triage_pass": true,
+    "complex_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96/review-pdb/intermediate_designs/fh96_design_1.pdb",
+    "binder_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96/review-pdb/intermediate_designs/fh96_design_1.binder.pdb",
+    "qualified": null
+  },
+  {
+    "id": "fh96_design_2",
+    "arm": "fourhelix96",
+    "stage": "intermediate_designs",
+    "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96/outputs/intermediate_designs/design_2.cif",
+    "binder_sequence": "EIEELEKEIKELEEKIKELEEEIKELEEEIDELQEEILELKKKLQETENEEEKGELRKKIKELEEKIDELQEKILELKQEIKELKEKIEELKKKIK",
+    "binder_length": 96,
+    "target_sequences_exact": true,
+    "target_trimer_CA_RMSD_A": 0.12121834067661817,
+    "output_target_to_input_chain": {
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "min_interface_CA_A": 4.6941209108127335,
+    "interface_CA_pairs_under10A": 117,
+    "interface_backbone_pairs_under1_5A": 0,
+    "interface_heavy_pairs_under1_5A": 0,
+    "sidechain_scope": "nonzero atoms only; IFold missing sidechains not evaluated",
+    "epitope_scope": "generated full-atom model; independent full-atom prediction still required",
+    "binder_zero_coordinate_atoms": 0,
+    "positive_hotspots": [
+      {
+        "chain": "B",
+        "resnum": 71,
+        "min_binder_CA_A": 6.396874600985065
+      },
+      {
+        "chain": "B",
+        "resnum": 122,
+        "min_binder_CA_A": 11.027672480044771
+      },
+      {
+        "chain": "B",
+        "resnum": 148,
+        "min_binder_CA_A": 11.800291776583784
+      }
+    ],
+    "negative_annotation_count": 0,
+    "epitope_core_positions": [
+      16,
+      33,
+      35,
+      36,
+      37,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      77,
+      82,
+      83,
+      84,
+      86,
+      100,
+      101,
+      102,
+      103,
+      105,
+      106,
+      119,
+      120,
+      150,
+      151,
+      152,
+      153,
+      154,
+      156
+    ],
+    "old_epitope_position_jaccard": 0.5641025641025641,
+    "geometry_triage_pass": true,
+    "complex_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96/review-pdb/intermediate_designs/fh96_design_2.pdb",
+    "binder_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96/review-pdb/intermediate_designs/fh96_design_2.binder.pdb",
+    "qualified": null
+  },
+  {
+    "id": "fh96_design_3",
+    "arm": "fourhelix96",
+    "stage": "intermediate_designs",
+    "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96/outputs/intermediate_designs/design_3.cif",
+    "binder_sequence": "EIDELEKKIKELEKEIKELKAEIKSLEQEIKELKEEIKELEKQLKDNPNNQELEQKLEELKAEIKSLEEKIKELKQKIKELEKEIKELKKKIDELK",
+    "binder_length": 96,
+    "target_sequences_exact": true,
+    "target_trimer_CA_RMSD_A": 0.12701574888708733,
+    "output_target_to_input_chain": {
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "min_interface_CA_A": 6.060366559178587,
+    "interface_CA_pairs_under10A": 44,
+    "interface_backbone_pairs_under1_5A": 0,
+    "interface_heavy_pairs_under1_5A": 0,
+    "sidechain_scope": "nonzero atoms only; IFold missing sidechains not evaluated",
+    "epitope_scope": "generated full-atom model; independent full-atom prediction still required",
+    "binder_zero_coordinate_atoms": 0,
+    "positive_hotspots": [
+      {
+        "chain": "B",
+        "resnum": 71,
+        "min_binder_CA_A": 6.060366559178587
+      },
+      {
+        "chain": "B",
+        "resnum": 122,
+        "min_binder_CA_A": 12.252951824099533
+      },
+      {
+        "chain": "B",
+        "resnum": 148,
+        "min_binder_CA_A": 9.620686825975008
+      }
+    ],
+    "negative_annotation_count": 0,
+    "epitope_core_positions": [
+      16,
+      21,
+      22,
+      25,
+      26,
+      69,
+      71,
+      86,
+      103,
+      119,
+      120,
+      147,
+      151,
+      152,
+      153
+    ],
+    "old_epitope_position_jaccard": 0.24324324324324326,
+    "geometry_triage_pass": true,
+    "complex_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96/review-pdb/intermediate_designs/fh96_design_3.pdb",
+    "binder_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96/review-pdb/intermediate_designs/fh96_design_3.binder.pdb",
+    "qualified": null
+  },
+  {
+    "id": "fh96_design_0_0",
+    "arm": "fourhelix96",
+    "stage": "intermediate_designs_inverse_folded",
+    "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96/outputs/intermediate_designs_inverse_folded/design_0_0.cif",
+    "binder_sequence": "ELKEEIEKLEKEIKELEKKIAELKAKIQELEKERRELEKKLREAREAGDEEKVAEIEAKIEEIQEEIEKLEKEIEELAEKIHELREKIKKLKEEIK",
+    "binder_length": 96,
+    "target_sequences_exact": true,
+    "target_trimer_CA_RMSD_A": 0.10955203979799787,
+    "output_target_to_input_chain": {
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "min_interface_CA_A": 5.108283894564669,
+    "interface_CA_pairs_under10A": 132,
+    "interface_backbone_pairs_under1_5A": 0,
+    "interface_heavy_pairs_under1_5A": 0,
+    "sidechain_scope": "nonzero atoms only; IFold missing sidechains not evaluated",
+    "epitope_scope": "partial atoms only; do not infer orthogonality from inverse-folded coordinates",
+    "binder_zero_coordinate_atoms": 432,
+    "positive_hotspots": [
+      {
+        "chain": "B",
+        "resnum": 71,
+        "min_binder_CA_A": 12.463881436336429
+      },
+      {
+        "chain": "B",
+        "resnum": 122,
+        "min_binder_CA_A": 12.645004435570987
+      },
+      {
+        "chain": "B",
+        "resnum": 148,
+        "min_binder_CA_A": 13.629354103695226
+      }
+    ],
+    "negative_annotation_count": 0,
+    "epitope_core_positions": [
+      16,
+      24,
+      25,
+      27,
+      36,
+      74,
+      79,
+      88,
+      106,
+      152
+    ],
+    "old_epitope_position_jaccard": 0.24242424242424243,
+    "geometry_triage_pass": true,
+    "complex_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96/review-pdb/intermediate_designs_inverse_folded/fh96_design_0_0.pdb",
+    "binder_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96/review-pdb/intermediate_designs_inverse_folded/fh96_design_0_0.binder.pdb",
+    "qualified": null
+  },
+  {
+    "id": "fh96_design_0_1",
+    "arm": "fourhelix96",
+    "stage": "intermediate_designs_inverse_folded",
+    "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96/outputs/intermediate_designs_inverse_folded/design_0_1.cif",
+    "binder_sequence": "ELEKKIKELEEKIKKLEAKIEELKAEIENLEKERRKLEKELREAKAKGDKEKVEELEKKIEEIEAKIDELEEEIEKLAEEIDKLREEIKKLREEIE",
+    "binder_length": 96,
+    "target_sequences_exact": true,
+    "target_trimer_CA_RMSD_A": 0.10955203979799787,
+    "output_target_to_input_chain": {
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "min_interface_CA_A": 5.108283894564669,
+    "interface_CA_pairs_under10A": 132,
+    "interface_backbone_pairs_under1_5A": 0,
+    "interface_heavy_pairs_under1_5A": 0,
+    "sidechain_scope": "nonzero atoms only; IFold missing sidechains not evaluated",
+    "epitope_scope": "partial atoms only; do not infer orthogonality from inverse-folded coordinates",
+    "binder_zero_coordinate_atoms": 432,
+    "positive_hotspots": [
+      {
+        "chain": "B",
+        "resnum": 71,
+        "min_binder_CA_A": 12.463881436336429
+      },
+      {
+        "chain": "B",
+        "resnum": 122,
+        "min_binder_CA_A": 12.645004435570987
+      },
+      {
+        "chain": "B",
+        "resnum": 148,
+        "min_binder_CA_A": 13.629354103695226
+      }
+    ],
+    "negative_annotation_count": 0,
+    "epitope_core_positions": [
+      16,
+      24,
+      25,
+      27,
+      36,
+      74,
+      79,
+      88,
+      106,
+      152
+    ],
+    "old_epitope_position_jaccard": 0.24242424242424243,
+    "geometry_triage_pass": true,
+    "complex_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96/review-pdb/intermediate_designs_inverse_folded/fh96_design_0_1.pdb",
+    "binder_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96/review-pdb/intermediate_designs_inverse_folded/fh96_design_0_1.binder.pdb",
+    "qualified": null
+  },
+  {
+    "id": "fh96_design_1_0",
+    "arm": "fourhelix96",
+    "stage": "intermediate_designs_inverse_folded",
+    "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96/outputs/intermediate_designs_inverse_folded/design_1_0.cif",
+    "binder_sequence": "EEIEKEIKEIKEKIEELKEKIKKLKEEIEKLEEEIRELEKKLKEALKEGKEEEAIKLAKEIKKLEKKIEKIEKEIEELEIEIHDLERKIKELEEEL",
+    "binder_length": 96,
+    "target_sequences_exact": true,
+    "target_trimer_CA_RMSD_A": 0.09529771452761301,
+    "output_target_to_input_chain": {
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "min_interface_CA_A": 5.328858086639423,
+    "interface_CA_pairs_under10A": 102,
+    "interface_backbone_pairs_under1_5A": 0,
+    "interface_heavy_pairs_under1_5A": 0,
+    "sidechain_scope": "nonzero atoms only; IFold missing sidechains not evaluated",
+    "epitope_scope": "partial atoms only; do not infer orthogonality from inverse-folded coordinates",
+    "binder_zero_coordinate_atoms": 440,
+    "positive_hotspots": [
+      {
+        "chain": "B",
+        "resnum": 71,
+        "min_binder_CA_A": 7.003971945697801
+      },
+      {
+        "chain": "B",
+        "resnum": 122,
+        "min_binder_CA_A": 11.107804915969202
+      },
+      {
+        "chain": "B",
+        "resnum": 148,
+        "min_binder_CA_A": 12.751255499324266
+      }
+    ],
+    "negative_annotation_count": 0,
+    "epitope_core_positions": [
+      16,
+      36,
+      71,
+      83,
+      101,
+      102,
+      120
+    ],
+    "old_epitope_position_jaccard": 0.15151515151515152,
+    "geometry_triage_pass": true,
+    "complex_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96/review-pdb/intermediate_designs_inverse_folded/fh96_design_1_0.pdb",
+    "binder_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96/review-pdb/intermediate_designs_inverse_folded/fh96_design_1_0.binder.pdb",
+    "qualified": null
+  },
+  {
+    "id": "fh96_design_1_1",
+    "arm": "fourhelix96",
+    "stage": "intermediate_designs_inverse_folded",
+    "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96/outputs/intermediate_designs_inverse_folded/design_1_1.cif",
+    "binder_sequence": "EEIEERIKELKKKIEELKKKIKEIEKKIEELEEKIRELEKKLKKAEKEGKEEEAVEIAREIAKLEKEKEKLEEEKEKLEEEIHNLKREIKRLEEEL",
+    "binder_length": 96,
+    "target_sequences_exact": true,
+    "target_trimer_CA_RMSD_A": 0.09529771452761301,
+    "output_target_to_input_chain": {
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "min_interface_CA_A": 5.328858086639423,
+    "interface_CA_pairs_under10A": 102,
+    "interface_backbone_pairs_under1_5A": 0,
+    "interface_heavy_pairs_under1_5A": 0,
+    "sidechain_scope": "nonzero atoms only; IFold missing sidechains not evaluated",
+    "epitope_scope": "partial atoms only; do not infer orthogonality from inverse-folded coordinates",
+    "binder_zero_coordinate_atoms": 445,
+    "positive_hotspots": [
+      {
+        "chain": "B",
+        "resnum": 71,
+        "min_binder_CA_A": 7.003971945697801
+      },
+      {
+        "chain": "B",
+        "resnum": 122,
+        "min_binder_CA_A": 11.107804915969202
+      },
+      {
+        "chain": "B",
+        "resnum": 148,
+        "min_binder_CA_A": 12.751255499324266
+      }
+    ],
+    "negative_annotation_count": 0,
+    "epitope_core_positions": [
+      16,
+      36,
+      71,
+      83,
+      101,
+      102,
+      120
+    ],
+    "old_epitope_position_jaccard": 0.15151515151515152,
+    "geometry_triage_pass": true,
+    "complex_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96/review-pdb/intermediate_designs_inverse_folded/fh96_design_1_1.pdb",
+    "binder_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96/review-pdb/intermediate_designs_inverse_folded/fh96_design_1_1.binder.pdb",
+    "qualified": null
+  },
+  {
+    "id": "fh96_design_2_0",
+    "arm": "fourhelix96",
+    "stage": "intermediate_designs_inverse_folded",
+    "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96/outputs/intermediate_designs_inverse_folded/design_2_0.cif",
+    "binder_sequence": "KVEEIKEEIKKLEEEIEKLKKEIEELEKKIDELQEKIEKLKKELKKTTDPEKKGELRKEIKKLQEEIEKLEEKILELEEKIRQLEREIEKLKEEIE",
+    "binder_length": 96,
+    "target_sequences_exact": true,
+    "target_trimer_CA_RMSD_A": 0.12121832869221143,
+    "output_target_to_input_chain": {
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "min_interface_CA_A": 4.694120884684681,
+    "interface_CA_pairs_under10A": 117,
+    "interface_backbone_pairs_under1_5A": 0,
+    "interface_heavy_pairs_under1_5A": 0,
+    "sidechain_scope": "nonzero atoms only; IFold missing sidechains not evaluated",
+    "epitope_scope": "partial atoms only; do not infer orthogonality from inverse-folded coordinates",
+    "binder_zero_coordinate_atoms": 446,
+    "positive_hotspots": [
+      {
+        "chain": "B",
+        "resnum": 71,
+        "min_binder_CA_A": 6.396874711576043
+      },
+      {
+        "chain": "B",
+        "resnum": 122,
+        "min_binder_CA_A": 11.02767299669647
+      },
+      {
+        "chain": "B",
+        "resnum": 148,
+        "min_binder_CA_A": 11.800291896920642
+      }
+    ],
+    "negative_annotation_count": 0,
+    "epitope_core_positions": [
+      16,
+      36,
+      71,
+      100,
+      101,
+      102,
+      103,
+      152
+    ],
+    "old_epitope_position_jaccard": 0.21875,
+    "geometry_triage_pass": true,
+    "complex_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96/review-pdb/intermediate_designs_inverse_folded/fh96_design_2_0.pdb",
+    "binder_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96/review-pdb/intermediate_designs_inverse_folded/fh96_design_2_0.binder.pdb",
+    "qualified": null
+  },
+  {
+    "id": "fh96_design_2_1",
+    "arm": "fourhelix96",
+    "stage": "intermediate_designs_inverse_folded",
+    "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96/outputs/intermediate_designs_inverse_folded/design_2_1.cif",
+    "binder_sequence": "KVEELKKKIEELKEKIKKIEAEIEKLKAEIEKLQKEIEELKKKLKETKDPKEKGELRRKIKELEEKIEKLEEEILELEEEIRQLKKEIEELEKEIA",
+    "binder_length": 96,
+    "target_sequences_exact": true,
+    "target_trimer_CA_RMSD_A": 0.12121832869221143,
+    "output_target_to_input_chain": {
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "min_interface_CA_A": 4.694120884684681,
+    "interface_CA_pairs_under10A": 117,
+    "interface_backbone_pairs_under1_5A": 0,
+    "interface_heavy_pairs_under1_5A": 0,
+    "sidechain_scope": "nonzero atoms only; IFold missing sidechains not evaluated",
+    "epitope_scope": "partial atoms only; do not infer orthogonality from inverse-folded coordinates",
+    "binder_zero_coordinate_atoms": 437,
+    "positive_hotspots": [
+      {
+        "chain": "B",
+        "resnum": 71,
+        "min_binder_CA_A": 6.396874711576043
+      },
+      {
+        "chain": "B",
+        "resnum": 122,
+        "min_binder_CA_A": 11.02767299669647
+      },
+      {
+        "chain": "B",
+        "resnum": 148,
+        "min_binder_CA_A": 11.800291896920642
+      }
+    ],
+    "negative_annotation_count": 0,
+    "epitope_core_positions": [
+      16,
+      36,
+      71,
+      100,
+      101,
+      102,
+      103,
+      152
+    ],
+    "old_epitope_position_jaccard": 0.21875,
+    "geometry_triage_pass": true,
+    "complex_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96/review-pdb/intermediate_designs_inverse_folded/fh96_design_2_1.pdb",
+    "binder_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96/review-pdb/intermediate_designs_inverse_folded/fh96_design_2_1.binder.pdb",
+    "qualified": null
+  },
+  {
+    "id": "fh96_design_3_0",
+    "arm": "fourhelix96",
+    "stage": "intermediate_designs_inverse_folded",
+    "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96/outputs/intermediate_designs_inverse_folded/design_3_0.cif",
+    "binder_sequence": "KIEEIEKRIEELKKRVEELEKRIKELEERIKELKEKIEEIKKELEKNPDNKSLKKELEELEEEVKYLEEEIKRLKAEIEELKKEIEKLEKEIEELK",
+    "binder_length": 96,
+    "target_sequences_exact": true,
+    "target_trimer_CA_RMSD_A": 0.12701576377686158,
+    "output_target_to_input_chain": {
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "min_interface_CA_A": 6.060366501423102,
+    "interface_CA_pairs_under10A": 44,
+    "interface_backbone_pairs_under1_5A": 0,
+    "interface_heavy_pairs_under1_5A": 0,
+    "sidechain_scope": "nonzero atoms only; IFold missing sidechains not evaluated",
+    "epitope_scope": "partial atoms only; do not infer orthogonality from inverse-folded coordinates",
+    "binder_zero_coordinate_atoms": 453,
+    "positive_hotspots": [
+      {
+        "chain": "B",
+        "resnum": 71,
+        "min_binder_CA_A": 6.060366501423102
+      },
+      {
+        "chain": "B",
+        "resnum": 122,
+        "min_binder_CA_A": 12.252951665553397
+      },
+      {
+        "chain": "B",
+        "resnum": 148,
+        "min_binder_CA_A": 9.62068684418162
+      }
+    ],
+    "negative_annotation_count": 0,
+    "epitope_core_positions": [
+      16,
+      71,
+      151
+    ],
+    "old_epitope_position_jaccard": 0.0967741935483871,
+    "geometry_triage_pass": true,
+    "complex_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96/review-pdb/intermediate_designs_inverse_folded/fh96_design_3_0.pdb",
+    "binder_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96/review-pdb/intermediate_designs_inverse_folded/fh96_design_3_0.binder.pdb",
+    "qualified": null
+  },
+  {
+    "id": "fh96_design_3_1",
+    "arm": "fourhelix96",
+    "stage": "intermediate_designs_inverse_folded",
+    "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96/outputs/intermediate_designs_inverse_folded/design_3_1.cif",
+    "binder_sequence": "KIKELEEKIKELEEEIKKLEKEIEEKEKEIKELKEEIEKLKKELKENPDNKDLKKELKELEERIKYLEEEIEKLKKKIEELKKEIEKLKEEIKKLK",
+    "binder_length": 96,
+    "target_sequences_exact": true,
+    "target_trimer_CA_RMSD_A": 0.12701576377686158,
+    "output_target_to_input_chain": {
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "min_interface_CA_A": 6.060366501423102,
+    "interface_CA_pairs_under10A": 44,
+    "interface_backbone_pairs_under1_5A": 0,
+    "interface_heavy_pairs_under1_5A": 0,
+    "sidechain_scope": "nonzero atoms only; IFold missing sidechains not evaluated",
+    "epitope_scope": "partial atoms only; do not infer orthogonality from inverse-folded coordinates",
+    "binder_zero_coordinate_atoms": 454,
+    "positive_hotspots": [
+      {
+        "chain": "B",
+        "resnum": 71,
+        "min_binder_CA_A": 6.060366501423102
+      },
+      {
+        "chain": "B",
+        "resnum": 122,
+        "min_binder_CA_A": 12.252951665553397
+      },
+      {
+        "chain": "B",
+        "resnum": 148,
+        "min_binder_CA_A": 9.62068684418162
+      }
+    ],
+    "negative_annotation_count": 0,
+    "epitope_core_positions": [
+      16,
+      71,
+      151
+    ],
+    "old_epitope_position_jaccard": 0.0967741935483871,
+    "geometry_triage_pass": true,
+    "complex_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96/review-pdb/intermediate_designs_inverse_folded/fh96_design_3_1.pdb",
+    "binder_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96/review-pdb/intermediate_designs_inverse_folded/fh96_design_3_1.binder.pdb",
+    "qualified": null
+  },
+  {
+    "id": "alt80_design_0",
+    "arm": "alternate80",
+    "stage": "intermediate_designs",
+    "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/alternate80/outputs/intermediate_designs/design_0.cif",
+    "binder_sequence": "TLKNKINELKTKIKELEEEIKTLENELKELKEILNKLNPLASPSTLSKLKSKIKELENKIKDLKEEIATLKEEISKLEKE",
+    "binder_length": 80,
+    "target_sequences_exact": true,
+    "target_trimer_CA_RMSD_A": 0.13888527583036844,
+    "output_target_to_input_chain": {
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "min_interface_CA_A": 4.307636193299685,
+    "interface_CA_pairs_under10A": 176,
+    "interface_backbone_pairs_under1_5A": 0,
+    "interface_heavy_pairs_under1_5A": 1,
+    "sidechain_scope": "nonzero atoms only; IFold missing sidechains not evaluated",
+    "epitope_scope": "generated full-atom model; independent full-atom prediction still required",
+    "binder_zero_coordinate_atoms": 0,
+    "positive_hotspots": [
+      {
+        "chain": "B",
+        "resnum": 80,
+        "min_binder_CA_A": 7.699074999389339
+      },
+      {
+        "chain": "B",
+        "resnum": 81,
+        "min_binder_CA_A": 10.136671204276302
+      }
+    ],
+    "negative_annotation_count": 129,
+    "epitope_core_positions": [
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      84,
+      117
+    ],
+    "old_epitope_position_jaccard": 0.0,
+    "geometry_triage_pass": true,
+    "complex_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/alternate80/review-pdb/intermediate_designs/alt80_design_0.pdb",
+    "binder_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/alternate80/review-pdb/intermediate_designs/alt80_design_0.binder.pdb",
+    "qualified": null
+  },
+  {
+    "id": "alt80_design_1",
+    "arm": "alternate80",
+    "stage": "intermediate_designs",
+    "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/alternate80/outputs/intermediate_designs/design_1.cif",
+    "binder_sequence": "GLLEKAEQALKNAKAAIEKAKKLLKEGDFEGALKAAKEALAAAVKAIELAKKVGNKELLEKAEEALKEAKEAIEEAKKKL",
+    "binder_length": 80,
+    "target_sequences_exact": true,
+    "target_trimer_CA_RMSD_A": 0.12298017364589411,
+    "output_target_to_input_chain": {
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "min_interface_CA_A": 4.681147742728696,
+    "interface_CA_pairs_under10A": 91,
+    "interface_backbone_pairs_under1_5A": 0,
+    "interface_heavy_pairs_under1_5A": 0,
+    "sidechain_scope": "nonzero atoms only; IFold missing sidechains not evaluated",
+    "epitope_scope": "generated full-atom model; independent full-atom prediction still required",
+    "binder_zero_coordinate_atoms": 0,
+    "positive_hotspots": [
+      {
+        "chain": "B",
+        "resnum": 80,
+        "min_binder_CA_A": 5.080529732608421
+      },
+      {
+        "chain": "B",
+        "resnum": 81,
+        "min_binder_CA_A": 5.012983888011531
+      }
+    ],
+    "negative_annotation_count": 129,
+    "epitope_core_positions": [
+      74,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83
+    ],
+    "old_epitope_position_jaccard": 0.02564102564102564,
+    "geometry_triage_pass": true,
+    "complex_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/alternate80/review-pdb/intermediate_designs/alt80_design_1.pdb",
+    "binder_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/alternate80/review-pdb/intermediate_designs/alt80_design_1.binder.pdb",
+    "qualified": null
+  },
+  {
+    "id": "alt80_design_2",
+    "arm": "alternate80",
+    "stage": "intermediate_designs",
+    "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/alternate80/outputs/intermediate_designs/design_2.cif",
+    "binder_sequence": "KEEAIKLLQEALKALKEAKKELKKVTDEDLKKKAEKLLNEAEGLLKKAKEALKKGKVEEAIKLAKEALKAAKEALKVAKK",
+    "binder_length": 80,
+    "target_sequences_exact": true,
+    "target_trimer_CA_RMSD_A": 0.10629215921045106,
+    "output_target_to_input_chain": {
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "min_interface_CA_A": 4.446325594277386,
+    "interface_CA_pairs_under10A": 84,
+    "interface_backbone_pairs_under1_5A": 0,
+    "interface_heavy_pairs_under1_5A": 0,
+    "sidechain_scope": "nonzero atoms only; IFold missing sidechains not evaluated",
+    "epitope_scope": "generated full-atom model; independent full-atom prediction still required",
+    "binder_zero_coordinate_atoms": 0,
+    "positive_hotspots": [
+      {
+        "chain": "B",
+        "resnum": 80,
+        "min_binder_CA_A": 4.446325594277386
+      },
+      {
+        "chain": "B",
+        "resnum": 81,
+        "min_binder_CA_A": 4.738217147469676
+      }
+    ],
+    "negative_annotation_count": 129,
+    "epitope_core_positions": [
+      74,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83
+    ],
+    "old_epitope_position_jaccard": 0.02631578947368421,
+    "geometry_triage_pass": true,
+    "complex_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/alternate80/review-pdb/intermediate_designs/alt80_design_2.pdb",
+    "binder_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/alternate80/review-pdb/intermediate_designs/alt80_design_2.binder.pdb",
+    "qualified": null
+  },
+  {
+    "id": "alt80_design_3",
+    "arm": "alternate80",
+    "stage": "intermediate_designs",
+    "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/alternate80/outputs/intermediate_designs/design_3.cif",
+    "binder_sequence": "EVAQAIKEAIEILKDLITKAEEEGAPALAKKLKEAVDLVKAGNFDEAIAILETIKLSNPVAKSQVLKAIALLKKAKELIK",
+    "binder_length": 80,
+    "target_sequences_exact": true,
+    "target_trimer_CA_RMSD_A": 0.09891061892659048,
+    "output_target_to_input_chain": {
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "min_interface_CA_A": 4.657312346837379,
+    "interface_CA_pairs_under10A": 212,
+    "interface_backbone_pairs_under1_5A": 0,
+    "interface_heavy_pairs_under1_5A": 1,
+    "sidechain_scope": "nonzero atoms only; IFold missing sidechains not evaluated",
+    "epitope_scope": "generated full-atom model; independent full-atom prediction still required",
+    "binder_zero_coordinate_atoms": 0,
+    "positive_hotspots": [
+      {
+        "chain": "B",
+        "resnum": 80,
+        "min_binder_CA_A": 6.4289026591748515
+      },
+      {
+        "chain": "B",
+        "resnum": 81,
+        "min_binder_CA_A": 8.065307619833408
+      }
+    ],
+    "negative_annotation_count": 129,
+    "epitope_core_positions": [
+      74,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      117
+    ],
+    "old_epitope_position_jaccard": 0.024390243902439025,
+    "geometry_triage_pass": true,
+    "complex_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/alternate80/review-pdb/intermediate_designs/alt80_design_3.pdb",
+    "binder_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/alternate80/review-pdb/intermediate_designs/alt80_design_3.binder.pdb",
+    "qualified": null
+  },
+  {
+    "id": "alt80_design_0_0",
+    "arm": "alternate80",
+    "stage": "intermediate_designs_inverse_folded",
+    "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/alternate80/outputs/intermediate_designs_inverse_folded/design_0_0.cif",
+    "binder_sequence": "EVEKEIEKLKKKIEEIKEEIEELKKKLEELKEILSKLSPRASPATVRKLKEEIEKIEKKIKELEKEIKEIEEKIKELKKK",
+    "binder_length": 80,
+    "target_sequences_exact": true,
+    "target_trimer_CA_RMSD_A": 0.13888538234433365,
+    "output_target_to_input_chain": {
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "min_interface_CA_A": 4.3076364594893475,
+    "interface_CA_pairs_under10A": 176,
+    "interface_backbone_pairs_under1_5A": 0,
+    "interface_heavy_pairs_under1_5A": 0,
+    "sidechain_scope": "nonzero atoms only; IFold missing sidechains not evaluated",
+    "epitope_scope": "partial atoms only; do not infer orthogonality from inverse-folded coordinates",
+    "binder_zero_coordinate_atoms": 357,
+    "positive_hotspots": [
+      {
+        "chain": "B",
+        "resnum": 80,
+        "min_binder_CA_A": 7.699074541654178
+      },
+      {
+        "chain": "B",
+        "resnum": 81,
+        "min_binder_CA_A": 10.13667084592442
+      }
+    ],
+    "negative_annotation_count": 129,
+    "epitope_core_positions": [
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      117
+    ],
+    "old_epitope_position_jaccard": 0.0,
+    "geometry_triage_pass": true,
+    "complex_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/alternate80/review-pdb/intermediate_designs_inverse_folded/alt80_design_0_0.pdb",
+    "binder_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/alternate80/review-pdb/intermediate_designs_inverse_folded/alt80_design_0_0.binder.pdb",
+    "qualified": null
+  },
+  {
+    "id": "alt80_design_0_1",
+    "arm": "alternate80",
+    "stage": "intermediate_designs_inverse_folded",
+    "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/alternate80/outputs/intermediate_designs_inverse_folded/design_0_1.cif",
+    "binder_sequence": "KKEEEIEEIEKRIEELKEEIKELKEKLKKLKEILSKLSPRASPATINKLEKEIKEIEKKIEELEKEIEELKKKIEELKKE",
+    "binder_length": 80,
+    "target_sequences_exact": true,
+    "target_trimer_CA_RMSD_A": 0.13888538234433365,
+    "output_target_to_input_chain": {
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "min_interface_CA_A": 4.3076364594893475,
+    "interface_CA_pairs_under10A": 176,
+    "interface_backbone_pairs_under1_5A": 0,
+    "interface_heavy_pairs_under1_5A": 0,
+    "sidechain_scope": "nonzero atoms only; IFold missing sidechains not evaluated",
+    "epitope_scope": "partial atoms only; do not infer orthogonality from inverse-folded coordinates",
+    "binder_zero_coordinate_atoms": 359,
+    "positive_hotspots": [
+      {
+        "chain": "B",
+        "resnum": 80,
+        "min_binder_CA_A": 7.699074541654178
+      },
+      {
+        "chain": "B",
+        "resnum": 81,
+        "min_binder_CA_A": 10.13667084592442
+      }
+    ],
+    "negative_annotation_count": 129,
+    "epitope_core_positions": [
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      117
+    ],
+    "old_epitope_position_jaccard": 0.0,
+    "geometry_triage_pass": true,
+    "complex_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/alternate80/review-pdb/intermediate_designs_inverse_folded/alt80_design_0_1.pdb",
+    "binder_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/alternate80/review-pdb/intermediate_designs_inverse_folded/alt80_design_0_1.binder.pdb",
+    "qualified": null
+  },
+  {
+    "id": "alt80_design_1_0",
+    "arm": "alternate80",
+    "stage": "intermediate_designs_inverse_folded",
+    "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/alternate80/outputs/intermediate_designs_inverse_folded/design_1_0.cif",
+    "binder_sequence": "EKLEKARKLLEAARAAIARARELLEAGDYEAALRAARAALAAARKAIELAKEVGDEELLAEAEAVLAEAEALIAKAEEAL",
+    "binder_length": 80,
+    "target_sequences_exact": true,
+    "target_trimer_CA_RMSD_A": 0.12298026265088333,
+    "output_target_to_input_chain": {
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "min_interface_CA_A": 4.681147670593113,
+    "interface_CA_pairs_under10A": 91,
+    "interface_backbone_pairs_under1_5A": 0,
+    "interface_heavy_pairs_under1_5A": 0,
+    "sidechain_scope": "nonzero atoms only; IFold missing sidechains not evaluated",
+    "epitope_scope": "partial atoms only; do not infer orthogonality from inverse-folded coordinates",
+    "binder_zero_coordinate_atoms": 273,
+    "positive_hotspots": [
+      {
+        "chain": "B",
+        "resnum": 80,
+        "min_binder_CA_A": 5.0805296622314415
+      },
+      {
+        "chain": "B",
+        "resnum": 81,
+        "min_binder_CA_A": 5.012983494831291
+      }
+    ],
+    "negative_annotation_count": 129,
+    "epitope_core_positions": [
+      78,
+      80,
+      81,
+      82
+    ],
+    "old_epitope_position_jaccard": 0.0,
+    "geometry_triage_pass": true,
+    "complex_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/alternate80/review-pdb/intermediate_designs_inverse_folded/alt80_design_1_0.pdb",
+    "binder_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/alternate80/review-pdb/intermediate_designs_inverse_folded/alt80_design_1_0.binder.pdb",
+    "qualified": null
+  },
+  {
+    "id": "alt80_design_1_1",
+    "arm": "alternate80",
+    "stage": "intermediate_designs_inverse_folded",
+    "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/alternate80/outputs/intermediate_designs_inverse_folded/design_1_1.cif",
+    "binder_sequence": "EKLERARRLLEAARAAIKRAEQLLKEGDYEAALRAAKEALAAAEKAIELAEEVGDEELLEEAKKVLEEAKKLIEEAEKKL",
+    "binder_length": 80,
+    "target_sequences_exact": true,
+    "target_trimer_CA_RMSD_A": 0.12298026265088333,
+    "output_target_to_input_chain": {
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "min_interface_CA_A": 4.681147670593113,
+    "interface_CA_pairs_under10A": 91,
+    "interface_backbone_pairs_under1_5A": 0,
+    "interface_heavy_pairs_under1_5A": 0,
+    "sidechain_scope": "nonzero atoms only; IFold missing sidechains not evaluated",
+    "epitope_scope": "partial atoms only; do not infer orthogonality from inverse-folded coordinates",
+    "binder_zero_coordinate_atoms": 307,
+    "positive_hotspots": [
+      {
+        "chain": "B",
+        "resnum": 80,
+        "min_binder_CA_A": 5.0805296622314415
+      },
+      {
+        "chain": "B",
+        "resnum": 81,
+        "min_binder_CA_A": 5.012983494831291
+      }
+    ],
+    "negative_annotation_count": 129,
+    "epitope_core_positions": [
+      78,
+      80,
+      81,
+      82
+    ],
+    "old_epitope_position_jaccard": 0.0,
+    "geometry_triage_pass": true,
+    "complex_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/alternate80/review-pdb/intermediate_designs_inverse_folded/alt80_design_1_1.pdb",
+    "binder_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/alternate80/review-pdb/intermediate_designs_inverse_folded/alt80_design_1_1.binder.pdb",
+    "qualified": null
+  },
+  {
+    "id": "alt80_design_2_0",
+    "arm": "alternate80",
+    "stage": "intermediate_designs_inverse_folded",
+    "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/alternate80/outputs/intermediate_designs_inverse_folded/design_2_0.cif",
+    "binder_sequence": "KEEALKLLAEAREVLREAEELLKKQEDPELRAEAEALLAEARALLREAQKALKEGRYEEALELAKKALETAKKALEIAKA",
+    "binder_length": 80,
+    "target_sequences_exact": true,
+    "target_trimer_CA_RMSD_A": 0.10629205132482734,
+    "output_target_to_input_chain": {
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "min_interface_CA_A": 4.446325623353838,
+    "interface_CA_pairs_under10A": 84,
+    "interface_backbone_pairs_under1_5A": 0,
+    "interface_heavy_pairs_under1_5A": 0,
+    "sidechain_scope": "nonzero atoms only; IFold missing sidechains not evaluated",
+    "epitope_scope": "partial atoms only; do not infer orthogonality from inverse-folded coordinates",
+    "binder_zero_coordinate_atoms": 310,
+    "positive_hotspots": [
+      {
+        "chain": "B",
+        "resnum": 80,
+        "min_binder_CA_A": 4.446325623353838
+      },
+      {
+        "chain": "B",
+        "resnum": 81,
+        "min_binder_CA_A": 4.738217198157878
+      }
+    ],
+    "negative_annotation_count": 129,
+    "epitope_core_positions": [
+      78,
+      80,
+      81,
+      82
+    ],
+    "old_epitope_position_jaccard": 0.0,
+    "geometry_triage_pass": true,
+    "complex_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/alternate80/review-pdb/intermediate_designs_inverse_folded/alt80_design_2_0.pdb",
+    "binder_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/alternate80/review-pdb/intermediate_designs_inverse_folded/alt80_design_2_0.binder.pdb",
+    "qualified": null
+  },
+  {
+    "id": "alt80_design_2_1",
+    "arm": "alternate80",
+    "stage": "intermediate_designs_inverse_folded",
+    "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/alternate80/outputs/intermediate_designs_inverse_folded/design_2_1.cif",
+    "binder_sequence": "KEKAEELLAKATEVIKEAEKLLKKQKDEELKKKAEELIAEAKALLREAEKLLRQGDYEGAIEAAEKALKVAEEALKIAKE",
+    "binder_length": 80,
+    "target_sequences_exact": true,
+    "target_trimer_CA_RMSD_A": 0.10629205132482734,
+    "output_target_to_input_chain": {
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "min_interface_CA_A": 4.446325623353838,
+    "interface_CA_pairs_under10A": 84,
+    "interface_backbone_pairs_under1_5A": 0,
+    "interface_heavy_pairs_under1_5A": 0,
+    "sidechain_scope": "nonzero atoms only; IFold missing sidechains not evaluated",
+    "epitope_scope": "partial atoms only; do not infer orthogonality from inverse-folded coordinates",
+    "binder_zero_coordinate_atoms": 309,
+    "positive_hotspots": [
+      {
+        "chain": "B",
+        "resnum": 80,
+        "min_binder_CA_A": 4.446325623353838
+      },
+      {
+        "chain": "B",
+        "resnum": 81,
+        "min_binder_CA_A": 4.738217198157878
+      }
+    ],
+    "negative_annotation_count": 129,
+    "epitope_core_positions": [
+      78,
+      80,
+      81,
+      82
+    ],
+    "old_epitope_position_jaccard": 0.0,
+    "geometry_triage_pass": true,
+    "complex_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/alternate80/review-pdb/intermediate_designs_inverse_folded/alt80_design_2_1.pdb",
+    "binder_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/alternate80/review-pdb/intermediate_designs_inverse_folded/alt80_design_2_1.binder.pdb",
+    "qualified": null
+  },
+  {
+    "id": "alt80_design_3_0",
+    "arm": "alternate80",
+    "stage": "intermediate_designs_inverse_folded",
+    "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/alternate80/outputs/intermediate_designs_inverse_folded/design_3_0.cif",
+    "binder_sequence": "EVEELKEEAIRILEQLRERAREAGQPETAAKIEEALKLVKEGRYDEAIEILKKLKFYGPRANAAIRRAIELLEKAKELEE",
+    "binder_length": 80,
+    "target_sequences_exact": true,
+    "target_trimer_CA_RMSD_A": 0.09891065615215808,
+    "output_target_to_input_chain": {
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "min_interface_CA_A": 4.657310519132548,
+    "interface_CA_pairs_under10A": 212,
+    "interface_backbone_pairs_under1_5A": 0,
+    "interface_heavy_pairs_under1_5A": 1,
+    "sidechain_scope": "nonzero atoms only; IFold missing sidechains not evaluated",
+    "epitope_scope": "partial atoms only; do not infer orthogonality from inverse-folded coordinates",
+    "binder_zero_coordinate_atoms": 332,
+    "positive_hotspots": [
+      {
+        "chain": "B",
+        "resnum": 80,
+        "min_binder_CA_A": 6.428903050937804
+      },
+      {
+        "chain": "B",
+        "resnum": 81,
+        "min_binder_CA_A": 8.065307607315816
+      }
+    ],
+    "negative_annotation_count": 129,
+    "epitope_core_positions": [
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      84,
+      117
+    ],
+    "old_epitope_position_jaccard": 0.0,
+    "geometry_triage_pass": true,
+    "complex_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/alternate80/review-pdb/intermediate_designs_inverse_folded/alt80_design_3_0.pdb",
+    "binder_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/alternate80/review-pdb/intermediate_designs_inverse_folded/alt80_design_3_0.binder.pdb",
+    "qualified": null
+  },
+  {
+    "id": "alt80_design_3_1",
+    "arm": "alternate80",
+    "stage": "intermediate_designs_inverse_folded",
+    "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/alternate80/outputs/intermediate_designs_inverse_folded/design_3_1.cif",
+    "binder_sequence": "EVEELKKKAKEILEQLIAEARAAGQPETAAALEKALELLDAGKYEEAIALLKKLKLYGPRANNRIREAIKLLEKAKELEE",
+    "binder_length": 80,
+    "target_sequences_exact": true,
+    "target_trimer_CA_RMSD_A": 0.09891065615215808,
+    "output_target_to_input_chain": {
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "min_interface_CA_A": 4.657310519132548,
+    "interface_CA_pairs_under10A": 212,
+    "interface_backbone_pairs_under1_5A": 0,
+    "interface_heavy_pairs_under1_5A": 1,
+    "sidechain_scope": "nonzero atoms only; IFold missing sidechains not evaluated",
+    "epitope_scope": "partial atoms only; do not infer orthogonality from inverse-folded coordinates",
+    "binder_zero_coordinate_atoms": 309,
+    "positive_hotspots": [
+      {
+        "chain": "B",
+        "resnum": 80,
+        "min_binder_CA_A": 6.428903050937804
+      },
+      {
+        "chain": "B",
+        "resnum": 81,
+        "min_binder_CA_A": 8.065307607315816
+      }
+    ],
+    "negative_annotation_count": 129,
+    "epitope_core_positions": [
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      84,
+      117
+    ],
+    "old_epitope_position_jaccard": 0.0,
+    "geometry_triage_pass": true,
+    "complex_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/alternate80/review-pdb/intermediate_designs_inverse_folded/alt80_design_3_1.pdb",
+    "binder_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/alternate80/review-pdb/intermediate_designs_inverse_folded/alt80_design_3_1.binder.pdb",
+    "qualified": null
+  },
+  {
+    "id": "fhl96_design_0",
+    "arm": "fourhelix96_loops",
+    "stage": "intermediate_designs",
+    "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96_loops/outputs/intermediate_designs/design_0.cif",
+    "binder_sequence": "GPLINALKNAILALEQALQLLSDASDDALSNLNNAITSLKTALSLAQEGKIDEAITALKDAITSLKTALTSLGTASPQAISALNNAITSLKTALSL",
+    "binder_length": 96,
+    "target_sequences_exact": true,
+    "target_trimer_CA_RMSD_A": 0.10817431092324004,
+    "output_target_to_input_chain": {
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "min_interface_CA_A": 4.32937848120099,
+    "interface_CA_pairs_under10A": 80,
+    "interface_backbone_pairs_under1_5A": 0,
+    "interface_heavy_pairs_under1_5A": 0,
+    "sidechain_scope": "nonzero atoms only; IFold missing sidechains not evaluated",
+    "epitope_scope": "generated full-atom model; independent full-atom prediction still required",
+    "binder_zero_coordinate_atoms": 0,
+    "positive_hotspots": [
+      {
+        "chain": "B",
+        "resnum": 71,
+        "min_binder_CA_A": 7.869151366395368
+      },
+      {
+        "chain": "B",
+        "resnum": 122,
+        "min_binder_CA_A": 8.742488798812815
+      },
+      {
+        "chain": "B",
+        "resnum": 148,
+        "min_binder_CA_A": 7.003381638434485
+      }
+    ],
+    "negative_annotation_count": 0,
+    "epitope_core_positions": [
+      16,
+      69,
+      70,
+      71,
+      86,
+      109,
+      119,
+      120,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      156
+    ],
+    "old_epitope_position_jaccard": 0.23076923076923078,
+    "geometry_triage_pass": true,
+    "complex_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96_loops/review-pdb/intermediate_designs/fhl96_design_0.pdb",
+    "binder_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96_loops/review-pdb/intermediate_designs/fhl96_design_0.binder.pdb",
+    "qualified": null
+  },
+  {
+    "id": "fhl96_design_1",
+    "arm": "fourhelix96_loops",
+    "stage": "intermediate_designs",
+    "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96_loops/outputs/intermediate_designs/design_1.cif",
+    "binder_sequence": "AELKKALEEAIANLEKALKLTPDTQPIIKQNLQEAIANLKKALVLIDKGEAELAKKNLEQAIANLEKALKLVPDSQPELKKALEEAIANLKKALKL",
+    "binder_length": 96,
+    "target_sequences_exact": true,
+    "target_trimer_CA_RMSD_A": 0.0800294960129441,
+    "output_target_to_input_chain": {
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "min_interface_CA_A": 5.1149644140795205,
+    "interface_CA_pairs_under10A": 124,
+    "interface_backbone_pairs_under1_5A": 0,
+    "interface_heavy_pairs_under1_5A": 0,
+    "sidechain_scope": "nonzero atoms only; IFold missing sidechains not evaluated",
+    "epitope_scope": "generated full-atom model; independent full-atom prediction still required",
+    "binder_zero_coordinate_atoms": 0,
+    "positive_hotspots": [
+      {
+        "chain": "B",
+        "resnum": 71,
+        "min_binder_CA_A": 10.190767487699961
+      },
+      {
+        "chain": "B",
+        "resnum": 122,
+        "min_binder_CA_A": 9.391362547095252
+      },
+      {
+        "chain": "B",
+        "resnum": 148,
+        "min_binder_CA_A": 12.515462534906101
+      }
+    ],
+    "negative_annotation_count": 0,
+    "epitope_core_positions": [
+      13,
+      14,
+      15,
+      16,
+      24,
+      25,
+      26,
+      27,
+      33,
+      36,
+      37,
+      38,
+      69,
+      86,
+      87,
+      88,
+      89,
+      91,
+      100,
+      101,
+      102,
+      103,
+      105,
+      106,
+      109,
+      111,
+      120,
+      122,
+      150,
+      151,
+      152,
+      153,
+      154,
+      156
+    ],
+    "old_epitope_position_jaccard": 0.625,
+    "geometry_triage_pass": true,
+    "complex_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96_loops/review-pdb/intermediate_designs/fhl96_design_1.pdb",
+    "binder_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96_loops/review-pdb/intermediate_designs/fhl96_design_1.binder.pdb",
+    "qualified": null
+  },
+  {
+    "id": "fhl96_design_2",
+    "arm": "fourhelix96_loops",
+    "stage": "intermediate_designs",
+    "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96_loops/outputs/intermediate_designs/design_2.cif",
+    "binder_sequence": "SKALLELKDAVIDAIDKLLKEGKITEEAALELKEAVNKAVEKLLKDKTKSLEEKLLELKDAVIDAIKKLLKEGKITAEAAGELIDAVNKAVEKLLK",
+    "binder_length": 96,
+    "target_sequences_exact": true,
+    "target_trimer_CA_RMSD_A": 0.12812953166385607,
+    "output_target_to_input_chain": {
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "min_interface_CA_A": 5.467949572225885,
+    "interface_CA_pairs_under10A": 101,
+    "interface_backbone_pairs_under1_5A": 0,
+    "interface_heavy_pairs_under1_5A": 0,
+    "sidechain_scope": "nonzero atoms only; IFold missing sidechains not evaluated",
+    "epitope_scope": "generated full-atom model; independent full-atom prediction still required",
+    "binder_zero_coordinate_atoms": 0,
+    "positive_hotspots": [
+      {
+        "chain": "B",
+        "resnum": 71,
+        "min_binder_CA_A": 6.633124228559781
+      },
+      {
+        "chain": "B",
+        "resnum": 122,
+        "min_binder_CA_A": 6.7523437699709445
+      },
+      {
+        "chain": "B",
+        "resnum": 148,
+        "min_binder_CA_A": 6.962102542654718
+      }
+    ],
+    "negative_annotation_count": 0,
+    "epitope_core_positions": [
+      16,
+      69,
+      70,
+      71,
+      79,
+      83,
+      86,
+      119,
+      120,
+      121,
+      122,
+      147,
+      150,
+      151,
+      152,
+      153,
+      156
+    ],
+    "old_epitope_position_jaccard": 0.2631578947368421,
+    "geometry_triage_pass": true,
+    "complex_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96_loops/review-pdb/intermediate_designs/fhl96_design_2.pdb",
+    "binder_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96_loops/review-pdb/intermediate_designs/fhl96_design_2.binder.pdb",
+    "qualified": null
+  },
+  {
+    "id": "fhl96_design_3",
+    "arm": "fourhelix96_loops",
+    "stage": "intermediate_designs",
+    "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96_loops/outputs/intermediate_designs/design_3.cif",
+    "binder_sequence": "EENAVAILNAIEDALQSLIKQGLITSEQANAILDAAEAAIKDAIKEGQTDAEKLAEAALKAIEDALKELIKDGKITEEQANAILDAVKAAIKTALK",
+    "binder_length": 96,
+    "target_sequences_exact": true,
+    "target_trimer_CA_RMSD_A": 0.12057109813210055,
+    "output_target_to_input_chain": {
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "min_interface_CA_A": 5.129024234446972,
+    "interface_CA_pairs_under10A": 117,
+    "interface_backbone_pairs_under1_5A": 0,
+    "interface_heavy_pairs_under1_5A": 1,
+    "sidechain_scope": "nonzero atoms only; IFold missing sidechains not evaluated",
+    "epitope_scope": "generated full-atom model; independent full-atom prediction still required",
+    "binder_zero_coordinate_atoms": 0,
+    "positive_hotspots": [
+      {
+        "chain": "B",
+        "resnum": 71,
+        "min_binder_CA_A": 6.556636568570171
+      },
+      {
+        "chain": "B",
+        "resnum": 122,
+        "min_binder_CA_A": 9.457074180025314
+      },
+      {
+        "chain": "B",
+        "resnum": 148,
+        "min_binder_CA_A": 9.885704053519442
+      }
+    ],
+    "negative_annotation_count": 0,
+    "epitope_core_positions": [
+      16,
+      24,
+      25,
+      27,
+      69,
+      70,
+      71,
+      72,
+      73,
+      77,
+      79,
+      82,
+      83,
+      84,
+      86,
+      93,
+      106,
+      109,
+      119,
+      120,
+      121,
+      122,
+      147,
+      149,
+      150,
+      151,
+      152,
+      153,
+      155,
+      156
+    ],
+    "old_epitope_position_jaccard": 0.35555555555555557,
+    "geometry_triage_pass": true,
+    "complex_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96_loops/review-pdb/intermediate_designs/fhl96_design_3.pdb",
+    "binder_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96_loops/review-pdb/intermediate_designs/fhl96_design_3.binder.pdb",
+    "qualified": null
+  },
+  {
+    "id": "fhl96_design_0_0",
+    "arm": "fourhelix96_loops",
+    "stage": "intermediate_designs_inverse_folded",
+    "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96_loops/outputs/intermediate_designs_inverse_folded/design_0_0.cif",
+    "binder_sequence": "EEILKLLREALENIRKALELLEDAPAEAVAALEKAQAAVEKALELAEAGDYEAAEKHLKEAIEHLKKAMELLTNAPEGAKAALEKALENLEKALEL",
+    "binder_length": 96,
+    "target_sequences_exact": true,
+    "target_trimer_CA_RMSD_A": 0.10817432647683686,
+    "output_target_to_input_chain": {
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "min_interface_CA_A": 4.32937877411241,
+    "interface_CA_pairs_under10A": 80,
+    "interface_backbone_pairs_under1_5A": 0,
+    "interface_heavy_pairs_under1_5A": 0,
+    "sidechain_scope": "nonzero atoms only; IFold missing sidechains not evaluated",
+    "epitope_scope": "partial atoms only; do not infer orthogonality from inverse-folded coordinates",
+    "binder_zero_coordinate_atoms": 349,
+    "positive_hotspots": [
+      {
+        "chain": "B",
+        "resnum": 71,
+        "min_binder_CA_A": 7.869151303129576
+      },
+      {
+        "chain": "B",
+        "resnum": 122,
+        "min_binder_CA_A": 8.74248832531164
+      },
+      {
+        "chain": "B",
+        "resnum": 148,
+        "min_binder_CA_A": 7.003381730440254
+      }
+    ],
+    "negative_annotation_count": 0,
+    "epitope_core_positions": [
+      16,
+      69,
+      71,
+      86,
+      120,
+      147,
+      149,
+      151,
+      152,
+      156
+    ],
+    "old_epitope_position_jaccard": 0.20588235294117646,
+    "geometry_triage_pass": true,
+    "complex_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96_loops/review-pdb/intermediate_designs_inverse_folded/fhl96_design_0_0.pdb",
+    "binder_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96_loops/review-pdb/intermediate_designs_inverse_folded/fhl96_design_0_0.binder.pdb",
+    "qualified": null
+  },
+  {
+    "id": "fhl96_design_0_1",
+    "arm": "fourhelix96_loops",
+    "stage": "intermediate_designs_inverse_folded",
+    "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96_loops/outputs/intermediate_designs_inverse_folded/design_0_1.cif",
+    "binder_sequence": "EEILAALKEAEEAIEKALELLEDAPEEALALLKEALENVRKALKLAEEGKYEEAKEEIKKAIENLKKALELLKNAPPEAKAELEKALEALEKALEL",
+    "binder_length": 96,
+    "target_sequences_exact": true,
+    "target_trimer_CA_RMSD_A": 0.10817432647683686,
+    "output_target_to_input_chain": {
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "min_interface_CA_A": 4.32937877411241,
+    "interface_CA_pairs_under10A": 80,
+    "interface_backbone_pairs_under1_5A": 0,
+    "interface_heavy_pairs_under1_5A": 0,
+    "sidechain_scope": "nonzero atoms only; IFold missing sidechains not evaluated",
+    "epitope_scope": "partial atoms only; do not infer orthogonality from inverse-folded coordinates",
+    "binder_zero_coordinate_atoms": 364,
+    "positive_hotspots": [
+      {
+        "chain": "B",
+        "resnum": 71,
+        "min_binder_CA_A": 7.869151303129576
+      },
+      {
+        "chain": "B",
+        "resnum": 122,
+        "min_binder_CA_A": 8.74248832531164
+      },
+      {
+        "chain": "B",
+        "resnum": 148,
+        "min_binder_CA_A": 7.003381730440254
+      }
+    ],
+    "negative_annotation_count": 0,
+    "epitope_core_positions": [
+      16,
+      69,
+      71,
+      86,
+      120,
+      147,
+      149,
+      151,
+      152,
+      156
+    ],
+    "old_epitope_position_jaccard": 0.20588235294117646,
+    "geometry_triage_pass": true,
+    "complex_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96_loops/review-pdb/intermediate_designs_inverse_folded/fhl96_design_0_1.pdb",
+    "binder_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96_loops/review-pdb/intermediate_designs_inverse_folded/fhl96_design_0_1.binder.pdb",
+    "qualified": null
+  },
+  {
+    "id": "fhl96_design_1_0",
+    "arm": "fourhelix96_loops",
+    "stage": "intermediate_designs_inverse_folded",
+    "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96_loops/outputs/intermediate_designs_inverse_folded/design_1_0.cif",
+    "binder_sequence": "SKLLEAINKAIEELKKALELVPESLPEVRLLLLQAIHDLRRAIELIKQGRYEEARRLLENARDAVERALGMVPDDHPELKALLEKALELIDEALEL",
+    "binder_length": 96,
+    "target_sequences_exact": true,
+    "target_trimer_CA_RMSD_A": 0.08002949983129908,
+    "output_target_to_input_chain": {
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "min_interface_CA_A": 5.114963977344517,
+    "interface_CA_pairs_under10A": 124,
+    "interface_backbone_pairs_under1_5A": 0,
+    "interface_heavy_pairs_under1_5A": 0,
+    "sidechain_scope": "nonzero atoms only; IFold missing sidechains not evaluated",
+    "epitope_scope": "partial atoms only; do not infer orthogonality from inverse-folded coordinates",
+    "binder_zero_coordinate_atoms": 385,
+    "positive_hotspots": [
+      {
+        "chain": "B",
+        "resnum": 71,
+        "min_binder_CA_A": 10.190767436246736
+      },
+      {
+        "chain": "B",
+        "resnum": 122,
+        "min_binder_CA_A": 9.391362418362835
+      },
+      {
+        "chain": "B",
+        "resnum": 148,
+        "min_binder_CA_A": 12.515461993655446
+      }
+    ],
+    "negative_annotation_count": 0,
+    "epitope_core_positions": [
+      16,
+      36,
+      69,
+      86,
+      87,
+      88,
+      89,
+      101,
+      103,
+      152,
+      153
+    ],
+    "old_epitope_position_jaccard": 0.2,
+    "geometry_triage_pass": true,
+    "complex_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96_loops/review-pdb/intermediate_designs_inverse_folded/fhl96_design_1_0.pdb",
+    "binder_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96_loops/review-pdb/intermediate_designs_inverse_folded/fhl96_design_1_0.binder.pdb",
+    "qualified": null
+  },
+  {
+    "id": "fhl96_design_1_1",
+    "arm": "fourhelix96_loops",
+    "stage": "intermediate_designs_inverse_folded",
+    "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96_loops/outputs/intermediate_designs_inverse_folded/design_1_1.cif",
+    "binder_sequence": "EELLELINEAIEKLKKALELVPDSLPEVKQLLLDAIQLLRRAIELIKKGRYEEAERLLEQALDNLREALGMVPEDLPELKALIEEAIKLIEEALKK",
+    "binder_length": 96,
+    "target_sequences_exact": true,
+    "target_trimer_CA_RMSD_A": 0.08002949983129908,
+    "output_target_to_input_chain": {
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "min_interface_CA_A": 5.114963977344517,
+    "interface_CA_pairs_under10A": 124,
+    "interface_backbone_pairs_under1_5A": 0,
+    "interface_heavy_pairs_under1_5A": 0,
+    "sidechain_scope": "nonzero atoms only; IFold missing sidechains not evaluated",
+    "epitope_scope": "partial atoms only; do not infer orthogonality from inverse-folded coordinates",
+    "binder_zero_coordinate_atoms": 388,
+    "positive_hotspots": [
+      {
+        "chain": "B",
+        "resnum": 71,
+        "min_binder_CA_A": 10.190767436246736
+      },
+      {
+        "chain": "B",
+        "resnum": 122,
+        "min_binder_CA_A": 9.391362418362835
+      },
+      {
+        "chain": "B",
+        "resnum": 148,
+        "min_binder_CA_A": 12.515461993655446
+      }
+    ],
+    "negative_annotation_count": 0,
+    "epitope_core_positions": [
+      16,
+      36,
+      69,
+      86,
+      87,
+      88,
+      89,
+      101,
+      103,
+      152,
+      153
+    ],
+    "old_epitope_position_jaccard": 0.2,
+    "geometry_triage_pass": true,
+    "complex_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96_loops/review-pdb/intermediate_designs_inverse_folded/fhl96_design_1_1.pdb",
+    "binder_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96_loops/review-pdb/intermediate_designs_inverse_folded/fhl96_design_1_1.binder.pdb",
+    "qualified": null
+  },
+  {
+    "id": "fhl96_design_2_0",
+    "arm": "fourhelix96_loops",
+    "stage": "intermediate_designs_inverse_folded",
+    "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96_loops/outputs/intermediate_designs_inverse_folded/design_2_0.cif",
+    "binder_sequence": "AAALQALRDRVIEEVRKLLKEGKISAEAAARLEAAVAAAVEALLADTSLSLEEKLDRLVAAVEAAVRALLMEGLITAEAADELVEAVREARAALRA",
+    "binder_length": 96,
+    "target_sequences_exact": true,
+    "target_trimer_CA_RMSD_A": 0.1281294386543961,
+    "output_target_to_input_chain": {
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "min_interface_CA_A": 5.4679499496188875,
+    "interface_CA_pairs_under10A": 101,
+    "interface_backbone_pairs_under1_5A": 0,
+    "interface_heavy_pairs_under1_5A": 0,
+    "sidechain_scope": "nonzero atoms only; IFold missing sidechains not evaluated",
+    "epitope_scope": "partial atoms only; do not infer orthogonality from inverse-folded coordinates",
+    "binder_zero_coordinate_atoms": 321,
+    "positive_hotspots": [
+      {
+        "chain": "B",
+        "resnum": 71,
+        "min_binder_CA_A": 6.633124358447078
+      },
+      {
+        "chain": "B",
+        "resnum": 122,
+        "min_binder_CA_A": 6.752343660413297
+      },
+      {
+        "chain": "B",
+        "resnum": 148,
+        "min_binder_CA_A": 6.962102077639984
+      }
+    ],
+    "negative_annotation_count": 0,
+    "epitope_core_positions": [
+      16,
+      69,
+      71,
+      86,
+      119,
+      120,
+      121,
+      122,
+      147,
+      151,
+      152,
+      153
+    ],
+    "old_epitope_position_jaccard": 0.22857142857142856,
+    "geometry_triage_pass": true,
+    "complex_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96_loops/review-pdb/intermediate_designs_inverse_folded/fhl96_design_2_0.pdb",
+    "binder_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96_loops/review-pdb/intermediate_designs_inverse_folded/fhl96_design_2_0.binder.pdb",
+    "qualified": null
+  },
+  {
+    "id": "fhl96_design_2_1",
+    "arm": "fourhelix96_loops",
+    "stage": "intermediate_designs_inverse_folded",
+    "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96_loops/outputs/intermediate_designs_inverse_folded/design_2_1.cif",
+    "binder_sequence": "AEALDELAKKVKEKVKELLEKGLISEEAAERLIAAVEAARAELLADTSLSLEEKLARFKAAVVAAVRRLLMEGEITAEAAAELEEAVDEAVAELLA",
+    "binder_length": 96,
+    "target_sequences_exact": true,
+    "target_trimer_CA_RMSD_A": 0.1281294386543961,
+    "output_target_to_input_chain": {
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "min_interface_CA_A": 5.4679499496188875,
+    "interface_CA_pairs_under10A": 101,
+    "interface_backbone_pairs_under1_5A": 0,
+    "interface_heavy_pairs_under1_5A": 0,
+    "sidechain_scope": "nonzero atoms only; IFold missing sidechains not evaluated",
+    "epitope_scope": "partial atoms only; do not infer orthogonality from inverse-folded coordinates",
+    "binder_zero_coordinate_atoms": 334,
+    "positive_hotspots": [
+      {
+        "chain": "B",
+        "resnum": 71,
+        "min_binder_CA_A": 6.633124358447078
+      },
+      {
+        "chain": "B",
+        "resnum": 122,
+        "min_binder_CA_A": 6.752343660413297
+      },
+      {
+        "chain": "B",
+        "resnum": 148,
+        "min_binder_CA_A": 6.962102077639984
+      }
+    ],
+    "negative_annotation_count": 0,
+    "epitope_core_positions": [
+      16,
+      69,
+      71,
+      86,
+      119,
+      120,
+      121,
+      122,
+      147,
+      151,
+      152,
+      153
+    ],
+    "old_epitope_position_jaccard": 0.22857142857142856,
+    "geometry_triage_pass": true,
+    "complex_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96_loops/review-pdb/intermediate_designs_inverse_folded/fhl96_design_2_1.pdb",
+    "binder_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96_loops/review-pdb/intermediate_designs_inverse_folded/fhl96_design_2_1.binder.pdb",
+    "qualified": null
+  },
+  {
+    "id": "fhl96_design_3_0",
+    "arm": "fourhelix96_loops",
+    "stage": "intermediate_designs_inverse_folded",
+    "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96_loops/outputs/intermediate_designs_inverse_folded/design_3_0.cif",
+    "binder_sequence": "RAAAEAILKAIEDALRELIDEGIISEDQAREILDAAAHAIDVALRDGETDPAALAAAALAAIREQLEKLVEEGKITEEQAERVLAAVEAAIAAALA",
+    "binder_length": 96,
+    "target_sequences_exact": true,
+    "target_trimer_CA_RMSD_A": 0.12057118668246569,
+    "output_target_to_input_chain": {
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "min_interface_CA_A": 5.129024225019965,
+    "interface_CA_pairs_under10A": 117,
+    "interface_backbone_pairs_under1_5A": 0,
+    "interface_heavy_pairs_under1_5A": 0,
+    "sidechain_scope": "nonzero atoms only; IFold missing sidechains not evaluated",
+    "epitope_scope": "partial atoms only; do not infer orthogonality from inverse-folded coordinates",
+    "binder_zero_coordinate_atoms": 317,
+    "positive_hotspots": [
+      {
+        "chain": "B",
+        "resnum": 71,
+        "min_binder_CA_A": 6.556636891633886
+      },
+      {
+        "chain": "B",
+        "resnum": 122,
+        "min_binder_CA_A": 9.457074313174362
+      },
+      {
+        "chain": "B",
+        "resnum": 148,
+        "min_binder_CA_A": 9.885704712532329
+      }
+    ],
+    "negative_annotation_count": 0,
+    "epitope_core_positions": [
+      16,
+      25,
+      69,
+      71,
+      83,
+      86,
+      119,
+      120,
+      151,
+      152,
+      153
+    ],
+    "old_epitope_position_jaccard": 0.23529411764705882,
+    "geometry_triage_pass": true,
+    "complex_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96_loops/review-pdb/intermediate_designs_inverse_folded/fhl96_design_3_0.pdb",
+    "binder_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96_loops/review-pdb/intermediate_designs_inverse_folded/fhl96_design_3_0.binder.pdb",
+    "qualified": null
+  },
+  {
+    "id": "fhl96_design_3_1",
+    "arm": "fourhelix96_loops",
+    "stage": "intermediate_designs_inverse_folded",
+    "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96_loops/outputs/intermediate_designs_inverse_folded/design_3_1.cif",
+    "binder_sequence": "KKVAETIRKAIEDALRELIDEGIITEFQARAILDAAETAINDALRDGKTDPEEIAEAALAAIRAQLERLVAEGAITEEQARKVLEKVEEAIEKALK",
+    "binder_length": 96,
+    "target_sequences_exact": true,
+    "target_trimer_CA_RMSD_A": 0.12057118668246569,
+    "output_target_to_input_chain": {
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "min_interface_CA_A": 5.129024225019965,
+    "interface_CA_pairs_under10A": 117,
+    "interface_backbone_pairs_under1_5A": 0,
+    "interface_heavy_pairs_under1_5A": 0,
+    "sidechain_scope": "nonzero atoms only; IFold missing sidechains not evaluated",
+    "epitope_scope": "partial atoms only; do not infer orthogonality from inverse-folded coordinates",
+    "binder_zero_coordinate_atoms": 354,
+    "positive_hotspots": [
+      {
+        "chain": "B",
+        "resnum": 71,
+        "min_binder_CA_A": 6.556636891633886
+      },
+      {
+        "chain": "B",
+        "resnum": 122,
+        "min_binder_CA_A": 9.457074313174362
+      },
+      {
+        "chain": "B",
+        "resnum": 148,
+        "min_binder_CA_A": 9.885704712532329
+      }
+    ],
+    "negative_annotation_count": 0,
+    "epitope_core_positions": [
+      16,
+      25,
+      69,
+      71,
+      83,
+      86,
+      119,
+      120,
+      151,
+      152,
+      153
+    ],
+    "old_epitope_position_jaccard": 0.23529411764705882,
+    "geometry_triage_pass": true,
+    "complex_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96_loops/review-pdb/intermediate_designs_inverse_folded/fhl96_design_3_1.pdb",
+    "binder_pdb": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/diversity-v13-20261118/fourhelix96_loops/review-pdb/intermediate_designs_inverse_folded/fhl96_design_3_1.binder.pdb",
+    "qualified": null
+  }
+]

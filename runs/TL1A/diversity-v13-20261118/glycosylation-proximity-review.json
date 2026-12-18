@@ -1,0 +1,2528 @@
+{
+  "scope": "N133/N229 are UniProt sequence-based annotations from prior archived source, not confirmed occupancy on competition reagent. These predictions contain proteins only and no glycans. ND2 distance is proximity screening, not a glycan clash calculation.",
+  "API_limitation": "Current local complex API documentation explicitly excludes protein-ligand covalent connections; no free NAG docking substituted for glycosylation.",
+  "local_API_document": "/pyg-vepfs/public/qlw/openfold3/docs/COMPLEX_API.md",
+  "local_API_document_sha256": "85ceb4e8eb98deefd33e254f22d9690203cb967e742a4f8f17a67ff9eded2102",
+  "records": [
+    {
+      "id": "alt80_design_3_0",
+      "engine": "AF2",
+      "replicate": "model_1",
+      "closest": {
+        "target_chain": "D",
+        "full180_position": 62,
+        "UniProt_position": 133,
+        "distance_ND2_to_binder_A": 8.515466690063477,
+        "closest_binder_position": 22,
+        "closest_binder_atom": "OE1"
+      },
+      "all_sites": [
+        {
+          "target_chain": "B",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 42.71931457519531,
+          "closest_binder_position": 11,
+          "closest_binder_atom": "NH1"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 40.05176544189453,
+          "closest_binder_position": 60,
+          "closest_binder_atom": "NH2"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 16.897016525268555,
+          "closest_binder_position": 4,
+          "closest_binder_atom": "OE1"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 16.185686111450195,
+          "closest_binder_position": 67,
+          "closest_binder_atom": "NH1"
+        },
+        {
+          "target_chain": "D",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 8.515466690063477,
+          "closest_binder_position": 22,
+          "closest_binder_atom": "OE1"
+        },
+        {
+          "target_chain": "D",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 17.33485221862793,
+          "closest_binder_position": 60,
+          "closest_binder_atom": "NH2"
+        }
+      ]
+    },
+    {
+      "id": "alt80_design_3_0",
+      "engine": "AF2",
+      "replicate": "model_3",
+      "closest": {
+        "target_chain": "B",
+        "full180_position": 62,
+        "UniProt_position": 133,
+        "distance_ND2_to_binder_A": 4.659312725067139,
+        "closest_binder_position": 60,
+        "closest_binder_atom": "NH2"
+      },
+      "all_sites": [
+        {
+          "target_chain": "B",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 4.659312725067139,
+          "closest_binder_position": 60,
+          "closest_binder_atom": "NH2"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 18.391597747802734,
+          "closest_binder_position": 22,
+          "closest_binder_atom": "O"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 20.47946548461914,
+          "closest_binder_position": 57,
+          "closest_binder_atom": "OH"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 16.777658462524414,
+          "closest_binder_position": 57,
+          "closest_binder_atom": "OH"
+        },
+        {
+          "target_chain": "D",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 40.407325744628906,
+          "closest_binder_position": 57,
+          "closest_binder_atom": "CD1"
+        },
+        {
+          "target_chain": "D",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 38.98907470703125,
+          "closest_binder_position": 57,
+          "closest_binder_atom": "OH"
+        }
+      ]
+    },
+    {
+      "id": "alt80_mpnn_3_0_t0_s1",
+      "engine": "AF2",
+      "replicate": "model_1",
+      "closest": {
+        "target_chain": "C",
+        "full180_position": 158,
+        "UniProt_position": 229,
+        "distance_ND2_to_binder_A": 12.650188446044922,
+        "closest_binder_position": 55,
+        "closest_binder_atom": "NZ"
+      },
+      "all_sites": [
+        {
+          "target_chain": "B",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 40.78207778930664,
+          "closest_binder_position": 59,
+          "closest_binder_atom": "CG"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 38.19495391845703,
+          "closest_binder_position": 59,
+          "closest_binder_atom": "CG"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 22.80660057067871,
+          "closest_binder_position": 63,
+          "closest_binder_atom": "OD1"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 12.650188446044922,
+          "closest_binder_position": 55,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "D",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 12.705013275146484,
+          "closest_binder_position": 19,
+          "closest_binder_atom": "NH2"
+        },
+        {
+          "target_chain": "D",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 18.661157608032227,
+          "closest_binder_position": 22,
+          "closest_binder_atom": "NZ"
+        }
+      ]
+    },
+    {
+      "id": "alt80_mpnn_3_0_t0_s1",
+      "engine": "AF2",
+      "replicate": "model_3",
+      "closest": {
+        "target_chain": "B",
+        "full180_position": 158,
+        "UniProt_position": 229,
+        "distance_ND2_to_binder_A": 24.53533935546875,
+        "closest_binder_position": 57,
+        "closest_binder_atom": "CE1"
+      },
+      "all_sites": [
+        {
+          "target_chain": "B",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 42.16091537475586,
+          "closest_binder_position": 57,
+          "closest_binder_atom": "CD1"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 24.53533935546875,
+          "closest_binder_position": 57,
+          "closest_binder_atom": "CE1"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 42.842124938964844,
+          "closest_binder_position": 59,
+          "closest_binder_atom": "CG"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 27.67403793334961,
+          "closest_binder_position": 60,
+          "closest_binder_atom": "CB"
+        },
+        {
+          "target_chain": "D",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 41.848304748535156,
+          "closest_binder_position": 59,
+          "closest_binder_atom": "CG"
+        },
+        {
+          "target_chain": "D",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 26.718158721923828,
+          "closest_binder_position": 59,
+          "closest_binder_atom": "CG"
+        }
+      ]
+    },
+    {
+      "id": "alt80_consensus_01",
+      "engine": "AF2",
+      "replicate": "model_1",
+      "closest": {
+        "target_chain": "B",
+        "full180_position": 62,
+        "UniProt_position": 133,
+        "distance_ND2_to_binder_A": 11.513797760009766,
+        "closest_binder_position": 70,
+        "closest_binder_atom": "OE1"
+      },
+      "all_sites": [
+        {
+          "target_chain": "B",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 11.513797760009766,
+          "closest_binder_position": 70,
+          "closest_binder_atom": "OE1"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 18.758560180664062,
+          "closest_binder_position": 67,
+          "closest_binder_atom": "NH2"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 38.85681915283203,
+          "closest_binder_position": 60,
+          "closest_binder_atom": "NH2"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 36.568695068359375,
+          "closest_binder_position": 60,
+          "closest_binder_atom": "NH2"
+        },
+        {
+          "target_chain": "D",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 23.042341232299805,
+          "closest_binder_position": 57,
+          "closest_binder_atom": "CB"
+        },
+        {
+          "target_chain": "D",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 13.978938102722168,
+          "closest_binder_position": 22,
+          "closest_binder_atom": "OE2"
+        }
+      ]
+    },
+    {
+      "id": "alt80_consensus_01",
+      "engine": "AF2",
+      "replicate": "model_3",
+      "closest": {
+        "target_chain": "B",
+        "full180_position": 158,
+        "UniProt_position": 229,
+        "distance_ND2_to_binder_A": 24.578596115112305,
+        "closest_binder_position": 60,
+        "closest_binder_atom": "NH2"
+      },
+      "all_sites": [
+        {
+          "target_chain": "B",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 39.822784423828125,
+          "closest_binder_position": 60,
+          "closest_binder_atom": "NH2"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 24.578596115112305,
+          "closest_binder_position": 60,
+          "closest_binder_atom": "NH2"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 42.59538650512695,
+          "closest_binder_position": 59,
+          "closest_binder_atom": "CG"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 26.65616798400879,
+          "closest_binder_position": 59,
+          "closest_binder_atom": "CG"
+        },
+        {
+          "target_chain": "D",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 42.12423324584961,
+          "closest_binder_position": 60,
+          "closest_binder_atom": "NH1"
+        },
+        {
+          "target_chain": "D",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 27.459312438964844,
+          "closest_binder_position": 57,
+          "closest_binder_atom": "CD1"
+        }
+      ]
+    },
+    {
+      "id": "alt80_consensus_02",
+      "engine": "AF2",
+      "replicate": "model_1",
+      "closest": {
+        "target_chain": "B",
+        "full180_position": 62,
+        "UniProt_position": 133,
+        "distance_ND2_to_binder_A": 10.969067573547363,
+        "closest_binder_position": 66,
+        "closest_binder_atom": "NH1"
+      },
+      "all_sites": [
+        {
+          "target_chain": "B",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 10.969067573547363,
+          "closest_binder_position": 66,
+          "closest_binder_atom": "NH1"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 19.09073829650879,
+          "closest_binder_position": 59,
+          "closest_binder_atom": "CG"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 44.492855072021484,
+          "closest_binder_position": 57,
+          "closest_binder_atom": "CE1"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 40.74864196777344,
+          "closest_binder_position": 59,
+          "closest_binder_atom": "CG"
+        },
+        {
+          "target_chain": "D",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 21.694290161132812,
+          "closest_binder_position": 55,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "D",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 16.001129150390625,
+          "closest_binder_position": 57,
+          "closest_binder_atom": "CD2"
+        }
+      ]
+    },
+    {
+      "id": "alt80_consensus_02",
+      "engine": "AF2",
+      "replicate": "model_3",
+      "closest": {
+        "target_chain": "D",
+        "full180_position": 158,
+        "UniProt_position": 229,
+        "distance_ND2_to_binder_A": 23.631017684936523,
+        "closest_binder_position": 57,
+        "closest_binder_atom": "CE1"
+      },
+      "all_sites": [
+        {
+          "target_chain": "B",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 40.84154510498047,
+          "closest_binder_position": 60,
+          "closest_binder_atom": "OE1"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 24.75965118408203,
+          "closest_binder_position": 60,
+          "closest_binder_atom": "OE1"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 41.21650695800781,
+          "closest_binder_position": 59,
+          "closest_binder_atom": "CG"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 25.9971981048584,
+          "closest_binder_position": 59,
+          "closest_binder_atom": "CB"
+        },
+        {
+          "target_chain": "D",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 41.2231330871582,
+          "closest_binder_position": 57,
+          "closest_binder_atom": "CD1"
+        },
+        {
+          "target_chain": "D",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 23.631017684936523,
+          "closest_binder_position": 57,
+          "closest_binder_atom": "CE1"
+        }
+      ]
+    },
+    {
+      "id": "alt80_consensus_03",
+      "engine": "AF2",
+      "replicate": "model_1",
+      "closest": {
+        "target_chain": "D",
+        "full180_position": 62,
+        "UniProt_position": 133,
+        "distance_ND2_to_binder_A": 13.006463050842285,
+        "closest_binder_position": 52,
+        "closest_binder_atom": "NZ"
+      },
+      "all_sites": [
+        {
+          "target_chain": "B",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 44.03903579711914,
+          "closest_binder_position": 53,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 39.41790771484375,
+          "closest_binder_position": 55,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 23.280376434326172,
+          "closest_binder_position": 53,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 13.296151161193848,
+          "closest_binder_position": 55,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "D",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 13.006463050842285,
+          "closest_binder_position": 52,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "D",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 17.74324607849121,
+          "closest_binder_position": 59,
+          "closest_binder_atom": "OE1"
+        }
+      ]
+    },
+    {
+      "id": "alt80_consensus_03",
+      "engine": "AF2",
+      "replicate": "model_3",
+      "closest": {
+        "target_chain": "D",
+        "full180_position": 158,
+        "UniProt_position": 229,
+        "distance_ND2_to_binder_A": 24.947071075439453,
+        "closest_binder_position": 57,
+        "closest_binder_atom": "CE1"
+      },
+      "all_sites": [
+        {
+          "target_chain": "B",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 43.00663375854492,
+          "closest_binder_position": 60,
+          "closest_binder_atom": "OE2"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 26.43157386779785,
+          "closest_binder_position": 60,
+          "closest_binder_atom": "OE2"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 43.6955451965332,
+          "closest_binder_position": 59,
+          "closest_binder_atom": "CB"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 27.313617706298828,
+          "closest_binder_position": 59,
+          "closest_binder_atom": "CG"
+        },
+        {
+          "target_chain": "D",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 42.52256393432617,
+          "closest_binder_position": 57,
+          "closest_binder_atom": "CE1"
+        },
+        {
+          "target_chain": "D",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 24.947071075439453,
+          "closest_binder_position": 57,
+          "closest_binder_atom": "CE1"
+        }
+      ]
+    },
+    {
+      "id": "alt80_contact_01",
+      "engine": "AF2",
+      "replicate": "model_1",
+      "closest": {
+        "target_chain": "D",
+        "full180_position": 62,
+        "UniProt_position": 133,
+        "distance_ND2_to_binder_A": 11.558642387390137,
+        "closest_binder_position": 22,
+        "closest_binder_atom": "OE1"
+      },
+      "all_sites": [
+        {
+          "target_chain": "B",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 45.38599395751953,
+          "closest_binder_position": 60,
+          "closest_binder_atom": "CB"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 40.9129753112793,
+          "closest_binder_position": 59,
+          "closest_binder_atom": "CG"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 20.4005184173584,
+          "closest_binder_position": 74,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 15.579994201660156,
+          "closest_binder_position": 70,
+          "closest_binder_atom": "OE1"
+        },
+        {
+          "target_chain": "D",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 11.558642387390137,
+          "closest_binder_position": 22,
+          "closest_binder_atom": "OE1"
+        },
+        {
+          "target_chain": "D",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 18.94038200378418,
+          "closest_binder_position": 59,
+          "closest_binder_atom": "CG"
+        }
+      ]
+    },
+    {
+      "id": "alt80_contact_01",
+      "engine": "AF2",
+      "replicate": "model_3",
+      "closest": {
+        "target_chain": "C",
+        "full180_position": 158,
+        "UniProt_position": 229,
+        "distance_ND2_to_binder_A": 25.55592155456543,
+        "closest_binder_position": 59,
+        "closest_binder_atom": "CG"
+      },
+      "all_sites": [
+        {
+          "target_chain": "B",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 42.17799377441406,
+          "closest_binder_position": 59,
+          "closest_binder_atom": "CG"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 28.102375030517578,
+          "closest_binder_position": 63,
+          "closest_binder_atom": "CB"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 42.533016204833984,
+          "closest_binder_position": 59,
+          "closest_binder_atom": "CG"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 25.55592155456543,
+          "closest_binder_position": 59,
+          "closest_binder_atom": "CG"
+        },
+        {
+          "target_chain": "D",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 43.57689666748047,
+          "closest_binder_position": 19,
+          "closest_binder_atom": "NH2"
+        },
+        {
+          "target_chain": "D",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 27.276487350463867,
+          "closest_binder_position": 19,
+          "closest_binder_atom": "NH2"
+        }
+      ]
+    },
+    {
+      "id": "alt80_mpnn_3_0_t0_s1",
+      "engine": "OF3",
+      "replicate": "seed44",
+      "closest": {
+        "target_chain": "C",
+        "full180_position": 62,
+        "UniProt_position": 133,
+        "distance_ND2_to_binder_A": 10.711909294128418,
+        "closest_binder_position": 19,
+        "closest_binder_atom": "NH2"
+      },
+      "all_sites": [
+        {
+          "target_chain": "A",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 19.34670639038086,
+          "closest_binder_position": 55,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "A",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 15.205686569213867,
+          "closest_binder_position": 57,
+          "closest_binder_atom": "OH"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 40.02631759643555,
+          "closest_binder_position": 57,
+          "closest_binder_atom": "CD1"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 38.27606201171875,
+          "closest_binder_position": 57,
+          "closest_binder_atom": "CE1"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 10.711909294128418,
+          "closest_binder_position": 19,
+          "closest_binder_atom": "NH2"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 18.852102279663086,
+          "closest_binder_position": 22,
+          "closest_binder_atom": "O"
+        }
+      ]
+    },
+    {
+      "id": "alt80_mpnn_3_0_t0_s1",
+      "engine": "OF3",
+      "replicate": "seed45",
+      "closest": {
+        "target_chain": "C",
+        "full180_position": 62,
+        "UniProt_position": 133,
+        "distance_ND2_to_binder_A": 10.815174102783203,
+        "closest_binder_position": 19,
+        "closest_binder_atom": "NH2"
+      },
+      "all_sites": [
+        {
+          "target_chain": "A",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 20.09798240661621,
+          "closest_binder_position": 55,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "A",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 15.263041496276855,
+          "closest_binder_position": 57,
+          "closest_binder_atom": "OH"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 39.75035095214844,
+          "closest_binder_position": 57,
+          "closest_binder_atom": "CD1"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 37.957618713378906,
+          "closest_binder_position": 57,
+          "closest_binder_atom": "CE1"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 10.815174102783203,
+          "closest_binder_position": 19,
+          "closest_binder_atom": "NH2"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 19.502193450927734,
+          "closest_binder_position": 22,
+          "closest_binder_atom": "O"
+        }
+      ]
+    },
+    {
+      "id": "alt80_consensus_01",
+      "engine": "OF3",
+      "replicate": "seed42",
+      "closest": {
+        "target_chain": "B",
+        "full180_position": 62,
+        "UniProt_position": 133,
+        "distance_ND2_to_binder_A": 6.457769870758057,
+        "closest_binder_position": 60,
+        "closest_binder_atom": "NH2"
+      },
+      "all_sites": [
+        {
+          "target_chain": "A",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 40.640350341796875,
+          "closest_binder_position": 57,
+          "closest_binder_atom": "CD1"
+        },
+        {
+          "target_chain": "A",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 38.945369720458984,
+          "closest_binder_position": 57,
+          "closest_binder_atom": "OH"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 6.457769870758057,
+          "closest_binder_position": 60,
+          "closest_binder_atom": "NH2"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 19.096275329589844,
+          "closest_binder_position": 22,
+          "closest_binder_atom": "O"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 20.275798797607422,
+          "closest_binder_position": 57,
+          "closest_binder_atom": "OH"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 15.045145034790039,
+          "closest_binder_position": 27,
+          "closest_binder_atom": "OE1"
+        }
+      ]
+    },
+    {
+      "id": "alt80_consensus_01",
+      "engine": "OF3",
+      "replicate": "seed43",
+      "closest": {
+        "target_chain": "B",
+        "full180_position": 62,
+        "UniProt_position": 133,
+        "distance_ND2_to_binder_A": 6.21397066116333,
+        "closest_binder_position": 60,
+        "closest_binder_atom": "NH2"
+      },
+      "all_sites": [
+        {
+          "target_chain": "A",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 39.52935028076172,
+          "closest_binder_position": 59,
+          "closest_binder_atom": "OE1"
+        },
+        {
+          "target_chain": "A",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 38.42478942871094,
+          "closest_binder_position": 57,
+          "closest_binder_atom": "CE1"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 6.21397066116333,
+          "closest_binder_position": 60,
+          "closest_binder_atom": "NH2"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 19.122142791748047,
+          "closest_binder_position": 22,
+          "closest_binder_atom": "O"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 20.257287979125977,
+          "closest_binder_position": 55,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 15.479947090148926,
+          "closest_binder_position": 57,
+          "closest_binder_atom": "OH"
+        }
+      ]
+    },
+    {
+      "id": "alt80_consensus_02",
+      "engine": "OF3",
+      "replicate": "seed42",
+      "closest": {
+        "target_chain": "A",
+        "full180_position": 62,
+        "UniProt_position": 133,
+        "distance_ND2_to_binder_A": 12.172218322753906,
+        "closest_binder_position": 52,
+        "closest_binder_atom": "NZ"
+      },
+      "all_sites": [
+        {
+          "target_chain": "A",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 12.172218322753906,
+          "closest_binder_position": 52,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "A",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 18.505922317504883,
+          "closest_binder_position": 70,
+          "closest_binder_atom": "OE1"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 21.953031539916992,
+          "closest_binder_position": 57,
+          "closest_binder_atom": "CE1"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 14.0507173538208,
+          "closest_binder_position": 59,
+          "closest_binder_atom": "CD"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 43.7410888671875,
+          "closest_binder_position": 55,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 40.12831115722656,
+          "closest_binder_position": 59,
+          "closest_binder_atom": "CG"
+        }
+      ]
+    },
+    {
+      "id": "alt80_consensus_02",
+      "engine": "OF3",
+      "replicate": "seed43",
+      "closest": {
+        "target_chain": "A",
+        "full180_position": 62,
+        "UniProt_position": 133,
+        "distance_ND2_to_binder_A": 12.337133407592773,
+        "closest_binder_position": 52,
+        "closest_binder_atom": "NZ"
+      },
+      "all_sites": [
+        {
+          "target_chain": "A",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 12.337133407592773,
+          "closest_binder_position": 52,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "A",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 19.445281982421875,
+          "closest_binder_position": 66,
+          "closest_binder_atom": "NH1"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 21.201831817626953,
+          "closest_binder_position": 57,
+          "closest_binder_atom": "CE1"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 13.177938461303711,
+          "closest_binder_position": 59,
+          "closest_binder_atom": "CD"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 42.50482177734375,
+          "closest_binder_position": 55,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 39.42832565307617,
+          "closest_binder_position": 59,
+          "closest_binder_atom": "CG"
+        }
+      ]
+    },
+    {
+      "id": "alt80_consensus_03",
+      "engine": "OF3",
+      "replicate": "seed42",
+      "closest": {
+        "target_chain": "C",
+        "full180_position": 62,
+        "UniProt_position": 133,
+        "distance_ND2_to_binder_A": 11.847307205200195,
+        "closest_binder_position": 66,
+        "closest_binder_atom": "NH1"
+      },
+      "all_sites": [
+        {
+          "target_chain": "A",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 23.19685173034668,
+          "closest_binder_position": 53,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "A",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 13.376126289367676,
+          "closest_binder_position": 27,
+          "closest_binder_atom": "OE1"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 43.2753791809082,
+          "closest_binder_position": 55,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 39.396549224853516,
+          "closest_binder_position": 55,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 11.847307205200195,
+          "closest_binder_position": 66,
+          "closest_binder_atom": "NH1"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 16.477495193481445,
+          "closest_binder_position": 59,
+          "closest_binder_atom": "OE1"
+        }
+      ]
+    },
+    {
+      "id": "alt80_consensus_03",
+      "engine": "OF3",
+      "replicate": "seed43",
+      "closest": {
+        "target_chain": "C",
+        "full180_position": 62,
+        "UniProt_position": 133,
+        "distance_ND2_to_binder_A": 8.612963676452637,
+        "closest_binder_position": 60,
+        "closest_binder_atom": "OE1"
+      },
+      "all_sites": [
+        {
+          "target_chain": "A",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 20.808347702026367,
+          "closest_binder_position": 55,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "A",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 16.059240341186523,
+          "closest_binder_position": 27,
+          "closest_binder_atom": "OE2"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 41.01578903198242,
+          "closest_binder_position": 57,
+          "closest_binder_atom": "CD1"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 39.597145080566406,
+          "closest_binder_position": 57,
+          "closest_binder_atom": "OH"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 8.612963676452637,
+          "closest_binder_position": 60,
+          "closest_binder_atom": "OE1"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 18.157102584838867,
+          "closest_binder_position": 22,
+          "closest_binder_atom": "O"
+        }
+      ]
+    },
+    {
+      "id": "alt80_design_3_0",
+      "engine": "OF3",
+      "replicate": "seed42",
+      "closest": {
+        "target_chain": "B",
+        "full180_position": 62,
+        "UniProt_position": 133,
+        "distance_ND2_to_binder_A": 6.894299030303955,
+        "closest_binder_position": 60,
+        "closest_binder_atom": "NH2"
+      },
+      "all_sites": [
+        {
+          "target_chain": "A",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 39.23493957519531,
+          "closest_binder_position": 57,
+          "closest_binder_atom": "CE1"
+        },
+        {
+          "target_chain": "A",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 37.42533874511719,
+          "closest_binder_position": 57,
+          "closest_binder_atom": "CE1"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 6.894299030303955,
+          "closest_binder_position": 60,
+          "closest_binder_atom": "NH2"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 19.388696670532227,
+          "closest_binder_position": 22,
+          "closest_binder_atom": "O"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 19.834863662719727,
+          "closest_binder_position": 57,
+          "closest_binder_atom": "OH"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 15.436908721923828,
+          "closest_binder_position": 27,
+          "closest_binder_atom": "OE2"
+        }
+      ]
+    },
+    {
+      "id": "alt80_design_3_0",
+      "engine": "OF3",
+      "replicate": "seed43",
+      "closest": {
+        "target_chain": "B",
+        "full180_position": 62,
+        "UniProt_position": 133,
+        "distance_ND2_to_binder_A": 6.306575298309326,
+        "closest_binder_position": 60,
+        "closest_binder_atom": "NH2"
+      },
+      "all_sites": [
+        {
+          "target_chain": "A",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 40.034584045410156,
+          "closest_binder_position": 57,
+          "closest_binder_atom": "CD1"
+        },
+        {
+          "target_chain": "A",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 38.1728401184082,
+          "closest_binder_position": 57,
+          "closest_binder_atom": "CE1"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 6.306575298309326,
+          "closest_binder_position": 60,
+          "closest_binder_atom": "NH2"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 19.147945404052734,
+          "closest_binder_position": 22,
+          "closest_binder_atom": "O"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 19.480695724487305,
+          "closest_binder_position": 55,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 15.036308288574219,
+          "closest_binder_position": 57,
+          "closest_binder_atom": "OH"
+        }
+      ]
+    },
+    {
+      "id": "alt80_contact_01",
+      "engine": "OF3",
+      "replicate": "seed42",
+      "closest": {
+        "target_chain": "A",
+        "full180_position": 62,
+        "UniProt_position": 133,
+        "distance_ND2_to_binder_A": 11.690417289733887,
+        "closest_binder_position": 52,
+        "closest_binder_atom": "NZ"
+      },
+      "all_sites": [
+        {
+          "target_chain": "A",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 11.690417289733887,
+          "closest_binder_position": 52,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "A",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 19.74755096435547,
+          "closest_binder_position": 70,
+          "closest_binder_atom": "OE1"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 22.2762393951416,
+          "closest_binder_position": 56,
+          "closest_binder_atom": "CE1"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 15.284570693969727,
+          "closest_binder_position": 59,
+          "closest_binder_atom": "CG"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 43.31614685058594,
+          "closest_binder_position": 55,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 41.59628677368164,
+          "closest_binder_position": 59,
+          "closest_binder_atom": "CG"
+        }
+      ]
+    },
+    {
+      "id": "alt80_contact_01",
+      "engine": "OF3",
+      "replicate": "seed43",
+      "closest": {
+        "target_chain": "B",
+        "full180_position": 158,
+        "UniProt_position": 229,
+        "distance_ND2_to_binder_A": 23.663171768188477,
+        "closest_binder_position": 59,
+        "closest_binder_atom": "CG"
+      },
+      "all_sites": [
+        {
+          "target_chain": "A",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 42.072059631347656,
+          "closest_binder_position": 59,
+          "closest_binder_atom": "CB"
+        },
+        {
+          "target_chain": "A",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 26.061918258666992,
+          "closest_binder_position": 67,
+          "closest_binder_atom": "NH2"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 40.8699836730957,
+          "closest_binder_position": 59,
+          "closest_binder_atom": "CG"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 23.663171768188477,
+          "closest_binder_position": 59,
+          "closest_binder_atom": "CG"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 40.91830062866211,
+          "closest_binder_position": 19,
+          "closest_binder_atom": "NH2"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 24.04782485961914,
+          "closest_binder_position": 19,
+          "closest_binder_atom": "NH2"
+        }
+      ]
+    },
+    {
+      "id": "alt80_mpnn_3_0_t0_s1",
+      "engine": "OF3",
+      "replicate": "seed42",
+      "closest": {
+        "target_chain": "C",
+        "full180_position": 62,
+        "UniProt_position": 133,
+        "distance_ND2_to_binder_A": 11.680801391601562,
+        "closest_binder_position": 60,
+        "closest_binder_atom": "CB"
+      },
+      "all_sites": [
+        {
+          "target_chain": "A",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 19.765098571777344,
+          "closest_binder_position": 55,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "A",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 15.290005683898926,
+          "closest_binder_position": 57,
+          "closest_binder_atom": "OH"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 39.93233108520508,
+          "closest_binder_position": 57,
+          "closest_binder_atom": "CD1"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 38.02430725097656,
+          "closest_binder_position": 57,
+          "closest_binder_atom": "CE1"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 11.680801391601562,
+          "closest_binder_position": 60,
+          "closest_binder_atom": "CB"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 19.238447189331055,
+          "closest_binder_position": 23,
+          "closest_binder_atom": "O"
+        }
+      ]
+    },
+    {
+      "id": "alt80_mpnn_3_0_t0_s1",
+      "engine": "OF3",
+      "replicate": "seed43",
+      "closest": {
+        "target_chain": "C",
+        "full180_position": 62,
+        "UniProt_position": 133,
+        "distance_ND2_to_binder_A": 11.360445976257324,
+        "closest_binder_position": 19,
+        "closest_binder_atom": "NH2"
+      },
+      "all_sites": [
+        {
+          "target_chain": "A",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 19.639286041259766,
+          "closest_binder_position": 55,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "A",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 15.055764198303223,
+          "closest_binder_position": 57,
+          "closest_binder_atom": "OH"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 40.15605545043945,
+          "closest_binder_position": 57,
+          "closest_binder_atom": "CD1"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 38.40811538696289,
+          "closest_binder_position": 57,
+          "closest_binder_atom": "CE1"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 11.360445976257324,
+          "closest_binder_position": 19,
+          "closest_binder_atom": "NH2"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 19.062660217285156,
+          "closest_binder_position": 22,
+          "closest_binder_atom": "O"
+        }
+      ]
+    },
+    {
+      "id": "alt80_design_3_0",
+      "engine": "OF3",
+      "replicate": "seed44",
+      "closest": {
+        "target_chain": "B",
+        "full180_position": 62,
+        "UniProt_position": 133,
+        "distance_ND2_to_binder_A": 6.037765979766846,
+        "closest_binder_position": 60,
+        "closest_binder_atom": "NH2"
+      },
+      "all_sites": [
+        {
+          "target_chain": "A",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 39.8367805480957,
+          "closest_binder_position": 57,
+          "closest_binder_atom": "CD1"
+        },
+        {
+          "target_chain": "A",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 38.024906158447266,
+          "closest_binder_position": 57,
+          "closest_binder_atom": "CE1"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 6.037765979766846,
+          "closest_binder_position": 60,
+          "closest_binder_atom": "NH2"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 18.751230239868164,
+          "closest_binder_position": 22,
+          "closest_binder_atom": "O"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 19.52399444580078,
+          "closest_binder_position": 55,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 15.171430587768555,
+          "closest_binder_position": 57,
+          "closest_binder_atom": "OH"
+        }
+      ]
+    },
+    {
+      "id": "alt80_design_3_0",
+      "engine": "OF3",
+      "replicate": "seed45",
+      "closest": {
+        "target_chain": "B",
+        "full180_position": 62,
+        "UniProt_position": 133,
+        "distance_ND2_to_binder_A": 5.226578712463379,
+        "closest_binder_position": 60,
+        "closest_binder_atom": "NH2"
+      },
+      "all_sites": [
+        {
+          "target_chain": "A",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 39.95431137084961,
+          "closest_binder_position": 57,
+          "closest_binder_atom": "CD1"
+        },
+        {
+          "target_chain": "A",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 38.27280807495117,
+          "closest_binder_position": 57,
+          "closest_binder_atom": "CE1"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 5.226578712463379,
+          "closest_binder_position": 60,
+          "closest_binder_atom": "NH2"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 19.12099838256836,
+          "closest_binder_position": 22,
+          "closest_binder_atom": "O"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 20.00364112854004,
+          "closest_binder_position": 55,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 15.42767333984375,
+          "closest_binder_position": 57,
+          "closest_binder_atom": "OH"
+        }
+      ]
+    },
+    {
+      "id": "d20_v12_02",
+      "engine": "AF2",
+      "replicate": "model_1",
+      "closest": {
+        "target_chain": "B",
+        "full180_position": 62,
+        "UniProt_position": 133,
+        "distance_ND2_to_binder_A": 11.741726875305176,
+        "closest_binder_position": 6,
+        "closest_binder_atom": "NZ"
+      },
+      "all_sites": [
+        {
+          "target_chain": "B",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 11.741726875305176,
+          "closest_binder_position": 6,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 19.583993911743164,
+          "closest_binder_position": 13,
+          "closest_binder_atom": "OE2"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 44.68094253540039,
+          "closest_binder_position": 10,
+          "closest_binder_atom": "NH2"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 38.70427322387695,
+          "closest_binder_position": 31,
+          "closest_binder_atom": "OE1"
+        },
+        {
+          "target_chain": "D",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 25.237037658691406,
+          "closest_binder_position": 41,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "D",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 12.873178482055664,
+          "closest_binder_position": 34,
+          "closest_binder_atom": "OE1"
+        }
+      ]
+    },
+    {
+      "id": "d20_v12_02",
+      "engine": "AF2",
+      "replicate": "model_3",
+      "closest": {
+        "target_chain": "C",
+        "full180_position": 158,
+        "UniProt_position": 229,
+        "distance_ND2_to_binder_A": 11.658656120300293,
+        "closest_binder_position": 34,
+        "closest_binder_atom": "OE1"
+      },
+      "all_sites": [
+        {
+          "target_chain": "B",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 11.808313369750977,
+          "closest_binder_position": 6,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 19.544832229614258,
+          "closest_binder_position": 13,
+          "closest_binder_atom": "OE2"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 25.98531150817871,
+          "closest_binder_position": 45,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 11.658656120300293,
+          "closest_binder_position": 34,
+          "closest_binder_atom": "OE1"
+        },
+        {
+          "target_chain": "D",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 45.01694107055664,
+          "closest_binder_position": 10,
+          "closest_binder_atom": "NH2"
+        },
+        {
+          "target_chain": "D",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 39.080665588378906,
+          "closest_binder_position": 31,
+          "closest_binder_atom": "OE1"
+        }
+      ]
+    },
+    {
+      "id": "d20_v12_07",
+      "engine": "AF2",
+      "replicate": "model_1",
+      "closest": {
+        "target_chain": "B",
+        "full180_position": 62,
+        "UniProt_position": 133,
+        "distance_ND2_to_binder_A": 11.747398376464844,
+        "closest_binder_position": 6,
+        "closest_binder_atom": "NZ"
+      },
+      "all_sites": [
+        {
+          "target_chain": "B",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 11.747398376464844,
+          "closest_binder_position": 6,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 19.593942642211914,
+          "closest_binder_position": 13,
+          "closest_binder_atom": "OE2"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 44.68814468383789,
+          "closest_binder_position": 10,
+          "closest_binder_atom": "NH2"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 38.724857330322266,
+          "closest_binder_position": 31,
+          "closest_binder_atom": "OE1"
+        },
+        {
+          "target_chain": "D",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 25.26067543029785,
+          "closest_binder_position": 41,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "D",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 12.949487686157227,
+          "closest_binder_position": 34,
+          "closest_binder_atom": "OE1"
+        }
+      ]
+    },
+    {
+      "id": "d20_v12_07",
+      "engine": "AF2",
+      "replicate": "model_3",
+      "closest": {
+        "target_chain": "C",
+        "full180_position": 158,
+        "UniProt_position": 229,
+        "distance_ND2_to_binder_A": 11.752001762390137,
+        "closest_binder_position": 34,
+        "closest_binder_atom": "OE1"
+      },
+      "all_sites": [
+        {
+          "target_chain": "B",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 11.885478973388672,
+          "closest_binder_position": 6,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 19.56028938293457,
+          "closest_binder_position": 13,
+          "closest_binder_atom": "OE2"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 25.975139617919922,
+          "closest_binder_position": 45,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 11.752001762390137,
+          "closest_binder_position": 34,
+          "closest_binder_atom": "OE1"
+        },
+        {
+          "target_chain": "D",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 45.04132080078125,
+          "closest_binder_position": 10,
+          "closest_binder_atom": "NH2"
+        },
+        {
+          "target_chain": "D",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 39.151954650878906,
+          "closest_binder_position": 31,
+          "closest_binder_atom": "OE1"
+        }
+      ]
+    },
+    {
+      "id": "d20_v12_02",
+      "engine": "OF3",
+      "replicate": "seed42",
+      "closest": {
+        "target_chain": "B",
+        "full180_position": 158,
+        "UniProt_position": 229,
+        "distance_ND2_to_binder_A": 11.494087219238281,
+        "closest_binder_position": 41,
+        "closest_binder_atom": "NZ"
+      },
+      "all_sites": [
+        {
+          "target_chain": "A",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 12.363961219787598,
+          "closest_binder_position": 6,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "A",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 19.555252075195312,
+          "closest_binder_position": 10,
+          "closest_binder_atom": "NH2"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 25.305957794189453,
+          "closest_binder_position": 45,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 11.494087219238281,
+          "closest_binder_position": 41,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 45.313392639160156,
+          "closest_binder_position": 10,
+          "closest_binder_atom": "NH2"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 39.19414138793945,
+          "closest_binder_position": 31,
+          "closest_binder_atom": "OE1"
+        }
+      ]
+    },
+    {
+      "id": "d20_v12_02",
+      "engine": "OF3",
+      "replicate": "seed43",
+      "closest": {
+        "target_chain": "B",
+        "full180_position": 158,
+        "UniProt_position": 229,
+        "distance_ND2_to_binder_A": 10.811200141906738,
+        "closest_binder_position": 41,
+        "closest_binder_atom": "NZ"
+      },
+      "all_sites": [
+        {
+          "target_chain": "A",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 12.382817268371582,
+          "closest_binder_position": 6,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "A",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 19.709152221679688,
+          "closest_binder_position": 10,
+          "closest_binder_atom": "NH2"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 24.4056339263916,
+          "closest_binder_position": 45,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 10.811200141906738,
+          "closest_binder_position": 41,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 45.022315979003906,
+          "closest_binder_position": 10,
+          "closest_binder_atom": "NH2"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 38.82048034667969,
+          "closest_binder_position": 34,
+          "closest_binder_atom": "OE2"
+        }
+      ]
+    },
+    {
+      "id": "d20_v12_07",
+      "engine": "OF3",
+      "replicate": "seed42",
+      "closest": {
+        "target_chain": "B",
+        "full180_position": 158,
+        "UniProt_position": 229,
+        "distance_ND2_to_binder_A": 11.473668098449707,
+        "closest_binder_position": 41,
+        "closest_binder_atom": "NZ"
+      },
+      "all_sites": [
+        {
+          "target_chain": "A",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 12.375080108642578,
+          "closest_binder_position": 6,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "A",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 19.562881469726562,
+          "closest_binder_position": 10,
+          "closest_binder_atom": "NH2"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 24.64922332763672,
+          "closest_binder_position": 41,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 11.473668098449707,
+          "closest_binder_position": 41,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 45.277374267578125,
+          "closest_binder_position": 10,
+          "closest_binder_atom": "NH2"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 39.22359848022461,
+          "closest_binder_position": 31,
+          "closest_binder_atom": "OE1"
+        }
+      ]
+    },
+    {
+      "id": "d20_v12_07",
+      "engine": "OF3",
+      "replicate": "seed43",
+      "closest": {
+        "target_chain": "B",
+        "full180_position": 158,
+        "UniProt_position": 229,
+        "distance_ND2_to_binder_A": 10.964369773864746,
+        "closest_binder_position": 41,
+        "closest_binder_atom": "NZ"
+      },
+      "all_sites": [
+        {
+          "target_chain": "A",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 12.356834411621094,
+          "closest_binder_position": 6,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "A",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 19.74802017211914,
+          "closest_binder_position": 10,
+          "closest_binder_atom": "NH2"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 24.49521255493164,
+          "closest_binder_position": 45,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 10.964369773864746,
+          "closest_binder_position": 41,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 44.99623489379883,
+          "closest_binder_position": 10,
+          "closest_binder_atom": "NH2"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 38.8847770690918,
+          "closest_binder_position": 31,
+          "closest_binder_atom": "OE1"
+        }
+      ]
+    },
+    {
+      "id": "d20_v12_07",
+      "engine": "OF3",
+      "replicate": "seed44",
+      "closest": {
+        "target_chain": "B",
+        "full180_position": 158,
+        "UniProt_position": 229,
+        "distance_ND2_to_binder_A": 10.920797348022461,
+        "closest_binder_position": 41,
+        "closest_binder_atom": "NZ"
+      },
+      "all_sites": [
+        {
+          "target_chain": "A",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 12.359244346618652,
+          "closest_binder_position": 6,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "A",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 19.708444595336914,
+          "closest_binder_position": 10,
+          "closest_binder_atom": "NH2"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 24.783920288085938,
+          "closest_binder_position": 45,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 10.920797348022461,
+          "closest_binder_position": 41,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 44.70551681518555,
+          "closest_binder_position": 10,
+          "closest_binder_atom": "NH2"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 38.5821647644043,
+          "closest_binder_position": 34,
+          "closest_binder_atom": "OE2"
+        }
+      ]
+    },
+    {
+      "id": "d20_v12_07",
+      "engine": "OF3",
+      "replicate": "seed45",
+      "closest": {
+        "target_chain": "B",
+        "full180_position": 158,
+        "UniProt_position": 229,
+        "distance_ND2_to_binder_A": 10.490437507629395,
+        "closest_binder_position": 41,
+        "closest_binder_atom": "NZ"
+      },
+      "all_sites": [
+        {
+          "target_chain": "A",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 12.49094009399414,
+          "closest_binder_position": 6,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "A",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 19.650264739990234,
+          "closest_binder_position": 10,
+          "closest_binder_atom": "NH2"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 24.69287872314453,
+          "closest_binder_position": 45,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 10.490437507629395,
+          "closest_binder_position": 41,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 44.95603942871094,
+          "closest_binder_position": 10,
+          "closest_binder_atom": "NH2"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 38.231536865234375,
+          "closest_binder_position": 34,
+          "closest_binder_atom": "OE2"
+        }
+      ]
+    },
+    {
+      "id": "d20_v12_02",
+      "engine": "OF3",
+      "replicate": "seed44",
+      "closest": {
+        "target_chain": "B",
+        "full180_position": 158,
+        "UniProt_position": 229,
+        "distance_ND2_to_binder_A": 10.821253776550293,
+        "closest_binder_position": 41,
+        "closest_binder_atom": "NZ"
+      },
+      "all_sites": [
+        {
+          "target_chain": "A",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 12.366168022155762,
+          "closest_binder_position": 6,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "A",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 19.599184036254883,
+          "closest_binder_position": 10,
+          "closest_binder_atom": "NH2"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 24.647348403930664,
+          "closest_binder_position": 45,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 10.821253776550293,
+          "closest_binder_position": 41,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 44.72038269042969,
+          "closest_binder_position": 10,
+          "closest_binder_atom": "NH2"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 38.5440788269043,
+          "closest_binder_position": 34,
+          "closest_binder_atom": "OE2"
+        }
+      ]
+    },
+    {
+      "id": "d20_v12_02",
+      "engine": "OF3",
+      "replicate": "seed45",
+      "closest": {
+        "target_chain": "B",
+        "full180_position": 158,
+        "UniProt_position": 229,
+        "distance_ND2_to_binder_A": 10.41370964050293,
+        "closest_binder_position": 41,
+        "closest_binder_atom": "NZ"
+      },
+      "all_sites": [
+        {
+          "target_chain": "A",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 12.51724624633789,
+          "closest_binder_position": 6,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "A",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 19.653764724731445,
+          "closest_binder_position": 10,
+          "closest_binder_atom": "NH2"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 24.667688369750977,
+          "closest_binder_position": 45,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "B",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 10.41370964050293,
+          "closest_binder_position": 41,
+          "closest_binder_atom": "NZ"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 62,
+          "UniProt_position": 133,
+          "distance_ND2_to_binder_A": 45.005096435546875,
+          "closest_binder_position": 10,
+          "closest_binder_atom": "NH2"
+        },
+        {
+          "target_chain": "C",
+          "full180_position": 158,
+          "UniProt_position": 229,
+          "distance_ND2_to_binder_A": 38.205780029296875,
+          "closest_binder_position": 34,
+          "closest_binder_atom": "OE2"
+        }
+      ]
+    }
+  ]
+}
