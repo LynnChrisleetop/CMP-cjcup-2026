@@ -1,0 +1,52 @@
+['/root/.local/bin/uv', 'pip', 'install', '--python', '/root/.local/share/uv/python/cpython-3.12.11-linux-x86_64-gnu/bin/python3.12', '--target', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-pxdesign-20261123/overlay-fast', '--no-deps', 'modelcif==0.7', 'ihm', 'optree', 'ml_collections', 'absl-py', 'icecream', 'colorama', 'executing', 'asttokens', 'natsort', 'dm-tree', 'yacs', 'protobuf']
+Using CPython 3.12.11 interpreter at: /root/.local/share/uv/python/cpython-3.12.11-linux-x86_64-gnu/bin/python3.12
+Resolved 13 packages in 3.52s
+   Building modelcif==0.7
+   Building ihm==2.13
+      Built modelcif==0.7
+      Built ihm==2.13
+Prepared 13 packages in 7.65s
+Installed 13 packages in 11ms
+ + absl-py==2.5.1
+ + asttokens==3.0.2
+ + colorama==0.4.6
+ + dm-tree==0.1.10
+ + executing==2.3.0
+ + icecream==2.2.0
+ + ihm==2.13
+ + ml-collections==1.1.0
+ + modelcif==0.7
+ + natsort==8.4.0
+ + optree==0.20.0
+ + protobuf==7.36.2
+ + yacs==0.1.8
+['/root/.local/share/uv/python/cpython-3.12.11-linux-x86_64-gnu/bin/python3.12', '-c', 'import torch;from pxdesign.runner import inference; print(torch.__version__,torch.cuda.get_device_name())']
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-pxdesign-20261123/source/pxdesign/runner/inference.py", line 30, in <module>
+    from pxdesign.data.infer_data_pipeline import InferenceDataset, get_inference_dataloader
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-pxdesign-20261123/source/pxdesign/data/infer_data_pipeline.py", line 27, in <module>
+    from protenix.data.parser import MMCIFParser
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-pxdesign-20261123/overlay-fast/protenix/data/parser.py", line 34, in <module>
+    from protenix.data import ccd
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-pxdesign-20261123/overlay-fast/protenix/data/ccd.py", line 29, in <module>
+    from configs.configs_data import data_configs
+ModuleNotFoundError: No module named 'configs'
+Traceback (most recent call last):
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-pxdesign-20261123/install-overlay-fast.py", line 18, in <module>
+    run([py,'-c',"import torch;from pxdesign.runner import inference; print(torch.__version__,torch.cuda.get_device_name())"])
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-pxdesign-20261123/install-overlay-fast.py", line 16, in run
+    print(args,flush=True);subprocess.run(args,cwd=w/'source',env=env,check=True)
+  File "/usr/lib/python3.10/subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/root/.local/share/uv/python/cpython-3.12.11-linux-x86_64-gnu/bin/python3.12', '-c', 'import torch;from pxdesign.runner import inference; print(torch.__version__,torch.cuda.get_device_name())']' returned non-zero exit status 1.
+Using CPython 3.12.11 interpreter at: /root/.local/share/uv/python/cpython-3.12.11-linux-x86_64-gnu/bin/python3.12
+Resolved 2 packages in 7.31s
+Downloading numpy (17.1MiB)
+Downloading biotite (35.1MiB)
+ Downloaded numpy
+ Downloaded biotite
+Prepared 2 packages in 46.56s
+Installed 2 packages in 78ms
+ + biotite==1.0.1
+ + numpy==1.26.3

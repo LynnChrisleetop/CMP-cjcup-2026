@@ -1,0 +1,43 @@
+# Chn1 Chn2  PAE Dist  Type   ipSAE    ipSAE_d0chn ipSAE_d0dom  ipTM_af  ipTM_d0chn     pDockQ     pDockQ2    LIS      n0res  n0chn  n0dom   d0res   d0chn   d0dom  nres1   nres2   dist1   dist2  Model
+# A    B     10   15   asym  0.812155    0.881839    0.867833    -1.000    0.810724      0.0183     0.0073     0.6435     162    360    297    4.74    6.90    6.33    134     163      86      79   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-scoring-calibration-20261123/seed46/tl_alt28_surface_79T/model
+alias color_A_B, color gray80, all; color magenta, chain  A and resi 17+19+21-34+43-87+105-115+119-180; color marine, chain  B and resi 15-95+99-180
+
+# B    A     10   15   asym  0.817877    0.886768    0.872078    -1.000    0.812336      0.0183     0.0073     0.6376     161    360    293    4.73    6.90    6.29    131     162      72      94   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-scoring-calibration-20261123/seed46/tl_alt28_surface_79T/model
+# A    B     10   15   max   0.817877    0.886768    0.872078    -1.000    0.812336      0.0183     0.0073     0.6405     161    360    293    4.73    6.90    6.29    162     163      94      79   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-scoring-calibration-20261123/seed46/tl_alt28_surface_79T/model
+alias color_B_A, color gray80, all; color marine, chain  B and resi 22-33+43-86+103-116+118-133+136-180; color magenta, chain  A and resi 15-95+100-180
+
+# A    C     10   15   asym  0.819456    0.887246    0.872519    -1.000    0.810915      0.0183     0.0073     0.6465     161    360    292    4.73    6.90    6.28    131     161      71      94   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-scoring-calibration-20261123/seed46/tl_alt28_surface_79T/model
+alias color_A_C, color gray80, all; color magenta, chain  A and resi 22-33+43-86+103-116+118-133+136-180; color lime, chain  C and resi 15-94+100-180
+
+# C    A     10   15   asym  0.812659    0.882661    0.868368    -1.000    0.810942      0.0183     0.0073     0.6364     162    360    296    4.74    6.90    6.32    134     162      86      78   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-scoring-calibration-20261123/seed46/tl_alt28_surface_79T/model
+# A    C     10   15   max   0.819456    0.887246    0.872519    -1.000    0.810942      0.0183     0.0073     0.6415     161    360    292    4.73    6.90    6.28    162     161      78      94   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-scoring-calibration-20261123/seed46/tl_alt28_surface_79T/model
+alias color_C_A, color gray80, all; color lime, chain  C and resi 17+19+21-34+43-87+105-115+119-180; color magenta, chain  A and resi 15-95+100-180
+
+# A    D     10   15   asym  0.485097    0.736436    0.694639    -1.000    0.736436      0.0183     0.0073     0.5426      80    260    203    3.19    5.96    5.30    123      80      49      39   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-scoring-calibration-20261123/seed46/tl_alt28_surface_79T/model
+alias color_A_D, color gray80, all; color magenta, chain  A and resi 23-36+43-86+105-114+120-130+137-180; color orange, chain  D and resi 1-80
+
+# D    A     10   15   asym  0.602428    0.697712    0.675325    -1.000    0.628064      0.0183     0.0073     0.4807     158    260    229    4.68    5.96    5.62     70     159      39      50   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-scoring-calibration-20261123/seed46/tl_alt28_surface_79T/model
+# A    D     10   15   max   0.602428    0.736436    0.694639    -1.000    0.736436      0.0183     0.0073     0.5117     158    260    203    4.68    5.96    5.30    159      80      50      39   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-scoring-calibration-20261123/seed46/tl_alt28_surface_79T/model
+alias color_D_A, color gray80, all; color orange, chain  D and resi 3-34+41-78; color magenta, chain  A and resi 16-94+101-180
+
+# B    C     10   15   asym  0.815520    0.885846    0.871432    -1.000    0.810094      0.0183     0.0073     0.6396     161    360    295    4.73    6.90    6.31    133     162      86      78   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-scoring-calibration-20261123/seed46/tl_alt28_surface_79T/model
+alias color_B_C, color gray80, all; color marine, chain  B and resi 17+19+21-34+43-87+105-115+120-180; color lime, chain  C and resi 15-95+100-180
+
+# C    B     10   15   asym  0.816493    0.885297    0.871358    -1.000    0.810081      0.0183     0.0073     0.6365     161    360    296    4.73    6.90    6.32    134     162      75      94   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-scoring-calibration-20261123/seed46/tl_alt28_surface_79T/model
+# B    C     10   15   max   0.816493    0.885846    0.871432    -1.000    0.810094      0.0183     0.0073     0.6380     161    360    295    4.73    6.90    6.31    162     162      94      78   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-scoring-calibration-20261123/seed46/tl_alt28_surface_79T/model
+alias color_C_B, color gray80, all; color lime, chain  C and resi 17+22-33+43-86+102-133+136-180; color marine, chain  B and resi 15-95+100-180
+
+# B    D     10   15   asym  0.361014    0.630899    0.581525    -1.000    0.630899      0.0183     0.0073     0.4792      80    260    203    3.19    5.96    5.30    123      80      34      22   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-scoring-calibration-20261123/seed46/tl_alt28_surface_79T/model
+alias color_B_D, color gray80, all; color marine, chain  B and resi 23-32+43-85+105-130+137-180; color orange, chain  D and resi 1-80
+
+# D    B     10   15   asym  0.487643    0.597991    0.570406    -1.000    0.541914      0.0183     0.0073     0.4063     158    260    228    4.68    5.96    5.61     69     159      24      36   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-scoring-calibration-20261123/seed46/tl_alt28_surface_79T/model
+# B    D     10   15   max   0.487643    0.630899    0.581525    -1.000    0.630899      0.0183     0.0073     0.4428     158    260    203    4.68    5.96    5.30    159      80      36      24   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-scoring-calibration-20261123/seed46/tl_alt28_surface_79T/model
+alias color_D_B, color gray80, all; color orange, chain  D and resi 4-34+41-78; color marine, chain  B and resi 16-94+101-180
+
+# C    D     10   15   asym  0.326243    0.605810    0.541351    -1.000    0.605810      0.0000     0.0000     0.4372      80    260    192    3.19    5.96    5.16    112      80       0       0   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-scoring-calibration-20261123/seed46/tl_alt28_surface_79T/model
+alias color_C_D, color gray80, all; color lime, chain  C and resi 23-32+44-63+66-85+105-113+121-129+137-180; color orange, chain  D and resi 1-80
+
+# D    C     10   15   asym  0.377889    0.496989    0.460245    -1.000    0.447463      0.0000     0.0000     0.3060     155    260    221    4.64    5.96    5.52     65     156       0       0   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-scoring-calibration-20261123/seed46/tl_alt28_surface_79T/model
+# C    D     10   15   max   0.377889    0.605810    0.541351    -1.000    0.605810      0.0000     0.0000     0.3716     155    260    192    4.64    5.96    5.16    156      80       0       0   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-scoring-calibration-20261123/seed46/tl_alt28_surface_79T/model
+alias color_D_C, color gray80, all; color orange, chain  D and resi 5-33+42-77; color lime, chain  C and resi 16-39+41-92+101-180
+

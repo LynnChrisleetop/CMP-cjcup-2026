@@ -1,0 +1,16 @@
+Environment variable CCD_MIRROR_PATH not set. Will not be able to use function requiring this variable. To set it you may:
+  (1) add the line 'export VAR_NAME=path/to/variable' to your .bashrc or .zshrc file
+  (2) set it in your current shell with 'export VAR_NAME=path/to/variable'
+  (3) write it to a .env file in the root of the atomworks.io repository
+Environment variable PDB_MIRROR_PATH not set. Will not be able to use function requiring this variable. To set it you may:
+  (1) add the line 'export VAR_NAME=path/to/variable' to your .bashrc or .zshrc file
+  (2) set it in your current shell with 'export VAR_NAME=path/to/variable'
+  (3) write it to a .env file in the root of the atomworks.io repository
+[2026-11-25 08:46:17,372][atomworks.ml][WARNING] - Expandable segment sentinel insertion copied annotation values without explicit re-derivation for source atom_idx=2635: ['is_aromatic', 'is_backbone_atom', 'label_alt_id', 'stereo', 'transformation_id']
+[2026-11-25 08:46:17,372][atomworks.ml][WARNING] - Expandable segment sentinel insertion copied annotation values without explicit re-derivation for source atom_idx=2635: ['is_aromatic', 'is_backbone_atom', 'label_alt_id', 'stereo', 'transformation_id']
+[2026-11-25 08:46:17,372][atomworks.ml][WARNING] - Expandable segment sentinel insertion copied annotation values without explicit re-derivation for source atom_idx=2635: ['is_aromatic', 'is_backbone_atom', 'label_alt_id', 'stereo', 'transformation_id']
+[2026-11-25 08:46:17,451][atomworks.ml][WARNING] - Expandable segment sentinel insertion copied annotation values without explicit re-derivation for source atom_idx=2635: ['is_aromatic', 'is_backbone_atom', 'label_alt_id', 'stereo', 'transformation_id']
+/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-rfd4-comparison-20261125/rfd4-reuse/lib/python3.12/site-packages/torch/_dynamo/utils.py:3895: UserWarning: Mismatch dtype between input and weight: input dtype = c10::BFloat16, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return node.target(*args, **kwargs)  # type: ignore[operator]
+crunching... 🔢 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4/4 0:05:08 • 0:00:00 0.00it/s 
+[2026-11-25 08:51:27,339][rfproteina.generate][INFO] - [rank: 0] ✓ Generation complete! Results saved to /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-rfd4-comparison-20261125/rfd4-design

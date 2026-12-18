@@ -1,0 +1,19 @@
+{
+  "generation_gpu": "A100-SXM4-80GB",
+  "generation_budget_s_per_arm": 1200,
+  "max_full_complex_per_arm": 2,
+  "screen_seed": 46,
+  "holdout_seed": 54,
+  "target": "Three-protomer TL1A, observed coordinates for generation; complete 180 aa chains for ESMFold2",
+  "standard_msa": true,
+  "rfd4_sequence": "native",
+  "submit": false,
+  "target_patches": {
+    "altpatch": {
+      "uniprot": [
+        167,
+        168
+      ]
+    }
+  }
+}

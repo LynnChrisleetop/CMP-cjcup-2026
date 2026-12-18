@@ -1,0 +1,99 @@
+{
+  "candidate": "tl_rfd4_confirmed_face_altpatch_rfd4_0_0",
+  "seed": 46,
+  "design_CA_pair_counts": {
+    "A": 5,
+    "B": 27,
+    "C": 0
+  },
+  "prediction_CA_pair_counts": {
+    "A": 14,
+    "B": 5,
+    "C": 0
+  },
+  "pose": {
+    "passed": false,
+    "map": "BAC",
+    "target_core_rmsd_A": 0.9848633957408979,
+    "trimmed_target_rmsd_A": 0.27102995774570376,
+    "binder_pose_rmsd_A": 12.221526888636461,
+    "contact_jaccard": 0.02,
+    "all_maps": [
+      {
+        "map": "ABC",
+        "target_core_rmsd_A": 22.59842941648439,
+        "trimmed_target_rmsd_A": 15.328644307440973,
+        "binder_pose_rmsd_A": 51.20270870716511,
+        "contact_jaccard": 0.0
+      },
+      {
+        "map": "ACB",
+        "target_core_rmsd_A": 0.9598672197991351,
+        "trimmed_target_rmsd_A": 0.25738189405625406,
+        "binder_pose_rmsd_A": 61.415293945608305,
+        "contact_jaccard": 0.0
+      },
+      {
+        "map": "BAC",
+        "target_core_rmsd_A": 0.9848633957408979,
+        "trimmed_target_rmsd_A": 0.27102995774570376,
+        "binder_pose_rmsd_A": 12.221526888636461,
+        "contact_jaccard": 0.02
+      },
+      {
+        "map": "BCA",
+        "target_core_rmsd_A": 22.686308287591636,
+        "trimmed_target_rmsd_A": 16.042618059504733,
+        "binder_pose_rmsd_A": 12.472845119740398,
+        "contact_jaccard": 0.0
+      },
+      {
+        "map": "CAB",
+        "target_core_rmsd_A": 22.597924260104758,
+        "trimmed_target_rmsd_A": 15.356654405490291,
+        "binder_pose_rmsd_A": 51.51648924113734,
+        "contact_jaccard": 0.02
+      },
+      {
+        "map": "CBA",
+        "target_core_rmsd_A": 0.9604507326245783,
+        "trimmed_target_rmsd_A": 0.2411289641823782,
+        "binder_pose_rmsd_A": 61.48216740620747,
+        "contact_jaccard": 0.0
+      }
+    ]
+  },
+  "chains": [
+    {
+      "chain": "A",
+      "forward_min_pae_A": 26.24913787841797,
+      "reverse_min_pae_A": 26.397642135620117,
+      "forward_residue_pairs_pae_lt_10A": 0,
+      "reverse_residue_pairs_pae_lt_10A": 0,
+      "contact_pairs_CA_lt_8A": 14,
+      "forward_contact_median_pae_A": 27.249263763427734,
+      "reverse_contact_median_pae_A": 27.65048599243164
+    },
+    {
+      "chain": "B",
+      "forward_min_pae_A": 26.397905349731445,
+      "reverse_min_pae_A": 26.621292114257812,
+      "forward_residue_pairs_pae_lt_10A": 0,
+      "reverse_residue_pairs_pae_lt_10A": 0,
+      "contact_pairs_CA_lt_8A": 5,
+      "forward_contact_median_pae_A": 27.826459884643555,
+      "reverse_contact_median_pae_A": 28.504680633544922
+    },
+    {
+      "chain": "C",
+      "forward_min_pae_A": 26.398344039916992,
+      "reverse_min_pae_A": 28.25169563293457,
+      "forward_residue_pairs_pae_lt_10A": 0,
+      "reverse_residue_pairs_pae_lt_10A": 0,
+      "contact_pairs_CA_lt_8A": 0,
+      "forward_contact_median_pae_A": null,
+      "reverse_contact_median_pae_A": null
+    }
+  ],
+  "classification": "fold retained in isolation; intended complex interface not recovered"
+}

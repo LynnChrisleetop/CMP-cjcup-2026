@@ -1,0 +1,838 @@
+2.11.0+cu128
+Using Python 3.12.11 environment at: rfd4-reuse
+Resolved 162 packages in 32.62s
+   Building rfd4-proteina @ file:///pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-rfd4-comparison-20261125/RFD4-Proteina
+Downloading pandas (11.8MiB)
+Downloading hf-xet (4.1MiB)
+Downloading tmol (16.3MiB)
+Downloading gemmi (2.8MiB)
+Downloading openbabel-wheel (15.3MiB)
+Downloading cuequivariance-ops-cu12 (39.3MiB)
+Downloading tmol-ops-cu12 (39.7MiB)
+Downloading numba (3.7MiB)
+Downloading cuequivariance-ops-torch-cu12 (1.1MiB)
+Downloading llvmlite (56.9MiB)
+Downloading anarcii (16.7MiB)
+Downloading pydantic-core (2.2MiB)
+Downloading transformers (12.9MiB)
+Downloading zstandard (5.3MiB)
+Downloading pillow (6.8MiB)
+Downloading cython (3.3MiB)
+Downloading tokenizers (3.2MiB)
+Downloading pyarrow (52.5MiB)
+Downloading aiohttp (1.8MiB)
+Downloading beartype (1.5MiB)
+Downloading cytoolz (3.0MiB)
+Downloading wandb (19.9MiB)
+   Building antlr4-python3-runtime==4.9.3
+      Built antlr4-python3-runtime==4.9.3
+      Built rfd4-proteina @ file:///pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-rfd4-comparison-20261125/RFD4-Proteina
+ Downloaded cuequivariance-ops-torch-cu12
+ Downloaded beartype
+ Downloaded aiohttp
+ Downloaded pydantic-core
+ Downloaded gemmi
+ Downloaded cytoolz
+ Downloaded cython
+ Downloaded tokenizers
+ Downloaded numba
+ Downloaded hf-xet
+ Downloaded zstandard
+ Downloaded pillow
+ Downloaded pandas
+ Downloaded transformers
+ Downloaded openbabel-wheel
+ Downloaded tmol
+ Downloaded anarcii
+ Downloaded wandb
+ Downloaded cuequivariance-ops-cu12
+ Downloaded tmol-ops-cu12
+ Downloaded pyarrow
+ Downloaded llvmlite
+Prepared 92 packages in 33m 39s
+Uninstalled 8 packages in 1.80s
+Installed 92 packages in 718ms
+ + aiohappyeyeballs==2.7.1
+ + aiohttp==3.14.5
+ + aiosignal==1.4.0
+ + anarcii==2.0.8
+ + annotated-doc==0.0.7
+ + annotated-types==0.8.0
+ + antlr4-python3-runtime==4.9.3
+ + assertpy==2.36.1
+ + astor==0.8.1
+ + atomworks==3.0.4
+ + attrs-strict==1.0.1
+ + beartype==0.23.1
+ + cattrs==26.2.1
+ + click==8.5.1
+ + cuequivariance==0.13.0
+ + cuequivariance-ops-cu12==0.13.0
+ + cuequivariance-ops-torch-cu12==0.13.0
+ + cuequivariance-torch==0.13.0
+ + cwevals==0.0.1b3
+ + cython==3.3.2
+ + cytoolz==1.2.0
+ + distro==1.9.0
+ + environs==11.2.1
+ + fire==0.7.1
+ + flexcache==0.3
+ + flexparser==0.4
+ + frozendict==2.5.1
+ + frozenlist==1.8.0
+ + gemmi==0.7.5
+ - hf-xet==1.5.1
+ + hf-xet==1.8.0
+ - huggingface-hub==0.36.2
+ + huggingface-hub==1.33.0
+ + hydra-core==1.3.8
+ + jaxtyping==0.3.11
+ + lightning==2.6.6
+ + lightning-utilities==0.15.3
+ + llvmlite==0.50.0
+ + loguru==0.8.0
+ + markdown-it-py==4.3.0
+ + marshmallow==4.4.0
+ + mdurl==0.1.2
+ + multidict==7.2.1
+ + mypy-extensions==1.2.0
+ + numba==0.68.1
+ + nvidia-ml-py==13.615.71
+ + omegaconf==2.3.1
+ + openbabel-wheel==3.1.1.23
+ + opentelemetry-api==1.45.2
+ + opentelemetry-exporter-otlp-proto-common==1.45.2
+ + opentelemetry-proto==1.45.2
+ + opentelemetry-sdk==1.45.2
+ + opentelemetry-semantic-conventions==0.66b2
+ + opt-einsum==3.4.0
+ - pandas==3.0.3
+ + pandas==2.3.3
+ + peft==0.21.3
+ - pillow==12.2.0
+ + pillow==13.0.0
+ + pint==0.26.2
+ + platformdirs==4.14.8
+ + posebusters==0.6.5
+ + propcache==0.5.4
+ + protobuf==7.36.2
+ + pyarrow==26.0.1
+ + pydantic==2.14.4
+ + pydantic-core==2.50.5
+ + pymol-remote==1.1.0
+ + python-dotenv==1.2.4
+ + pytorch-lightning==2.6.6
+ + pytz==2026.6
+ + rfd4-proteina==0.0.3 (from file:///pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-rfd4-comparison-20261125/RFD4-Proteina)
+ + rich==15.0.0
+ + rootutils==1.0.7
+ + shellingham==1.5.4
+ + sniffio==1.3.1
+ + sortedcontainers==2.4.0
+ + sparse==0.19.3
+ + termcolor==3.3.0
+ + tmol==0.2.0
+ + tmol-ops-cu12==0.2.0
+ - tokenizers==0.22.2
+ + tokenizers==0.23.3
+ + toolz==1.2.0
+ + torchmetrics==1.9.0
+ - transformers==4.57.6
+ + transformers==5.24.1
+ + typer==0.29.2
+ - typing-extensions==4.15.0
+ + typing-extensions==4.16.0
+ + typing-inspect==0.9.0
+ + typing-inspection==0.4.5
+ + tzdata==2026.6
+ - urllib3==2.7.0
+ + urllib3==2.8.0
+ + wadler-lindig==0.1.8
+ + wandb==0.31.2
+ + xxhash==4.1.0
+ + yarl==1.25.1
+ + zstandard==0.25.0
+Environment variable CCD_MIRROR_PATH not set. Will not be able to use function requiring this variable. To set it you may:
+  (1) add the line 'export VAR_NAME=path/to/variable' to your .bashrc or .zshrc file
+  (2) set it in your current shell with 'export VAR_NAME=path/to/variable'
+  (3) write it to a .env file in the root of the atomworks.io repository
+Environment variable PDB_MIRROR_PATH not set. Will not be able to use function requiring this variable. To set it you may:
+  (1) add the line 'export VAR_NAME=path/to/variable' to your .bashrc or .zshrc file
+  (2) set it in your current shell with 'export VAR_NAME=path/to/variable'
+  (3) write it to a .env file in the root of the atomworks.io repository
+generate is powered by Hydra.
+
+== Configuration groups ==
+Compose your configuration from those groups (group=option)
+
+callbacks: all_tasks, autoencoder, default
+dataloaders: default
+datasets: ae_pdb_datasets, ae_streaming, none
+datasets/sampling: af3_pdb_interfaces, af3_pdb_pn_units, interface_clusters
+datasets/sources: afdb_monomer, antibody_interfaces_distill, antibody_interfaces_pdb, backend_blob, cpsea_afdb, cpsea_pdb, mgnify_af2_2026, na_complex, ncaa_scaffolds, omol, pdb_common, pdb_dna_interface, pdb_glycan, pdb_interface_common, pdb_interfaces, pdb_pn_units, pdb_ptm, plinder, reglyco_fulltree, rna_monomer, synthetic_ncaa, tcr_interfaces_distill, tcr_interfaces_pdb, ted_dimers, test_dataset
+datasets/train: backend_pandas, pipeline_defaults, test_dataset
+datasets/train/ae: afdb_monomer, antibody_interfaces_distill, mgnify_af2_2026, na_complex, ncaa_scaffolds, pdb_glycan_strict, pdb_interfaces, pdb_pn_units, pdb_ptm_strict, plinder, reglyco_fulltree_context, rna_monomer, synthetic_ncaa_strict, ted_dimers
+datasets/train/debug: mock_atomworks
+datasets/train/flow: afdb_monomer, antibody_interfaces_distill, antibody_interfaces_pdb, cpsea_afdb, cpsea_pdb, mgnify_af2_2026, na_complex, omol, pdb_dna_interface, pdb_interfaces, pdb_pn_units, plinder, rna_monomer, tcr_interfaces_distill, tcr_interfaces_pdb, ted_dimers
+datasets/val: sequence_bias, sequence_probability_adherence, unconditional, unconditional_smoke
+datasets/val/adherence: cath, centroid_adherence, interchain_interaction_conditioning, rasa_IAI, ss_conditioned
+datasets/val/ae: pdb_temporal_holdout
+datasets/val/antibody: nanobody_design, nanobody_design_subset
+datasets/val/dna_binder: dna_binder_sequence_context, dna_binder_structure_context
+datasets/val/mcsa: mcsa_full, mcsa_full_fixed_ligand, mcsa_subset, mcsa_subset_fixed_ligand, mcsa_subset_no_ligand
+datasets/val/motif_scaffolding: indexed_motif_scaffold_full, indexed_motif_scaffold_internal_coords, indexed_motif_scaffold_subset, unindexed_motif_scaffold_full, unindexed_motif_scaffold_subset
+datasets/val/ppi: ppi_all_atom, ppi_all_atom_subset_12, ppi_bb_only, ppi_bb_only_subset_12
+datasets/val/rna: pseudoknot
+datasets/val/small_molecule_binder: disco_figure_2c, disco_subset
+debug: cpu, gpu
+design_tasks: global_design_task_kwargs
+design_tasks/presets: ae_uncond_folding, all, all_off, cyclic_peptide_binder, folding_only, ig_design, motif_pretraining, na_motif_scaffold_no_unindex, none, plinder_tasks, ppi_motif_scaffold, ppi_motif_scaffold_with_tip_atom, ppi_motif_scaffold_with_tip_atom_plinder_dose, protein_from_dna, rna_design, tip_atom_pocket_tasks, tip_atom_pocket_tasks_plinder_dose, tip_atom_tasks, unconditional, unconditional_heavy, unconditional_only, unconditional_plus_na_ss, unconditional_pretraining
+experiment: sota, sota_finetune
+experiment/tutorial: finetune_test_dataset
+experiment_ae: sota
+generation: inference_base, inverse_folding
+guidance: contract_ca
+inference_experiment: TEMPLATE, inference_beam_example, inference_beam_regression, inference_on_user_inputs, inference_on_val_set, ppi_novelty_of3_search, quickstart, sm_binder_hbond_search
+metrics: all_metrics
+metrics/inline_metrics: all_inline_metrics, all_inline_metrics_with_cdr_torsion, antibody_cdr_torsion_metrics, antibody_metrics, design_metrics, developability_metrics, ipa_metrics, structure_prediction_metrics, tmol_block_pair_metrics
+metrics/pass_criteria: all_pass_criteria
+metrics/pre_oracle_filters: all_pre_oracle_filters
+metrics/refolding_metrics: all_refolding_metrics
+metrics/refolding_oracles: af2, af3, of3
+nn: local_latents_score_nn_160M_atom37, local_latents_score_nn_400M_atom37
+nn_ae: nn_130m_unified
+recycle_strategy: thinking_high, thinking_low, thinking_medium
+recycle_strategy/high: flat, front_loaded, midpeak
+recycle_strategy/low: flat, front_loaded, midpeak
+recycle_strategy/medium: flat, front_loaded, midpeak
+releases/ae: 2026_10_15_unified_biomolecule
+releases/flow: 2026_10_19_hero_lora_c384, 2026_10_19_hero_pretrain
+sweeps: full_offline_val_af3, search_strategy_sweep, sweep_example
+
+
+== Config ==
+Override anything in the config (foo.bar=value)
+
+inference_backend: native
+bioir:
+  dtype: bfloat16
+  attention_backend: null
+  cuda_graph: true
+  cuda_graph_max_tokens: 511
+  max_graphs: null
+  match_reference_rng: false
+run_name_: inference
+verbose: false
+hf_ckpt_path: nvidia/RFD4-Proteina
+hf_ckpt_revision: a06e2509c7033b010fc43614e9fd840303588502
+out_dir: null
+ckpt_name: rfd4-proteina-flow-release-2026-10-19.ckpt
+ckpt_path: ${oc.env:DATA_PATH}/flow_checkpoints
+adapter_path: null
+delete_failing_pre_oracle: true
+autoencoder_ckpt_path: ${oc.env:DATA_PATH}/ae_checkpoints/rfd4-proteina-ae-release-2026-10-19.ckpt
+num_replicates: 1
+compile_lengths:
+- 128
+- 160
+- 192
+- 224
+- 256
+- 288
+- 320
+- 352
+- 384
+- 448
+- 512
+- 640
+- 768
+- 896
+- 1024
+nn:
+  torch_compile_mode: null
+  torch_compile_fullgraph: null
+  tri_mult_backend: null
+  attention_type: null
+precision: bf16-mixed
+batch_size: 1
+subset_to_examples: null
+prevalidate_inputs: false
+seed: null
+torch_deterministic: false
+skip_existing: true
+save_chain_of_interest: false
+compress_outputs: false
+metrics_tags: []
+search:
+  checkpoints: null
+  save_states: false
+  resume_from: null
+  resume_seed: null
+num_workers: 4
+hardware:
+  accelerator: gpu
+  ngpus_per_node_: 1
+  nnodes_: 1
+ncpus_: 24
+gen_njobs: 1
+eval_njobs: 1
+job_id: null
+generation:
+  n_recycle: 0
+  n_recycle_schedule:
+  - - 5
+    - 6
+  - - 10
+    - 5
+  - - 5
+    - 4
+  - - 10
+    - 3
+  - - 20
+    - 2
+  - - 10
+    - 1
+  condition_on_recycle_remaining: true
+  val_set_name_override: ${inputs}
+  args:
+    nsteps: 60
+    condition_decoder_on_sequence_prediction: true
+    guidance_w: 1.0
+    partial_trajectory_fraction_steps: null
+    partial_t_backbone: null
+    partial_t_latent: null
+    couple_partial_t: false
+    inverse_folding: false
+    inverse_folding_method: resampled_forward_marginal
+    save_trajectory_every: 0
+    bb_ca_only_trajectories: true
+    dump_noisy_trajectories: false
+  model:
+    bb_ca:
+      schedule:
+        mode: log
+        p: 2.0
+        tail_steps: 10
+        tail_step_multiplier: 2
+      gt:
+        mode: 1/t
+        p: 1.0
+        clamp_val: null
+      simulation_step_params:
+        sampling_mode: vf_tsr
+        sc_scale_noise: 1.0
+        t_lim_ode: 0.95
+        t_lim_ode_below: 0.02
+        center_every_step: false
+        tsr_k: 16.0
+        tsr_sigma: 3.0
+    local_latents:
+      schedule:
+        mode: power
+        p: 2.0
+        tail_steps: 10
+        tail_step_multiplier: 2
+      gt:
+        mode: tan
+        p: 1.0
+        clamp_val: null
+      simulation_step_params:
+        sampling_mode: vf_tsr
+        sc_scale_noise: 1.0
+        t_lim_ode: 0.95
+        t_lim_ode_below: 0.02
+        center_every_step: false
+        tsr_k: 4.0
+        tsr_sigma: 12.0
+  dataset:
+    num_replicates: ${num_replicates}
+    transform:
+      metrics_tags: ${metrics_tags}
+metrics:
+  inline_metrics:
+    amino_acid_composition:
+      _target_: rfproteina.metrics.amino_acid_composition.AminoAcidCompositionMetric
+      aggregation:
+      - mean
+    bond_length_metrics:
+      _target_: rfproteina.metrics.design_metrics.BondLengthMetric
+      verbose: true
+      required_tags_any:
+      - design
+      prohibited_tags:
+      - small_molecule_only
+      - structure_prediction
+    clash_metrics:
+      _target_: rfproteina.metrics.design_metrics.ClashMetric
+      threshold: 1.5
+      required_tags_any:
+      - design
+      - structure_prediction
+      prohibited_tags:
+      - small_molecule_only
+    hotspot_obedience:
+      _target_: rfproteina.metrics.hotspots.HotspotObedience
+      max_hotspot_distance: 4.5
+      required_tags_any:
+      - hotspot_conditioning
+    rasa_adherence:
+      _target_: rfproteina.metrics.rasa_metrics.RasaAdherenceMetric
+      required_tags_any:
+      - rasa_conditioning
+    centroid_conditioning_adherence:
+      _target_: rfproteina.metrics.centroid_metrics.CentroidConditioningAdherenceMetric
+      required_tags_any:
+      - centroid_conditioning
+    interchain_interactions:
+      _target_: rfproteina.metrics.interaction_metrics.InterchainInteractionMetric
+      required_tags_any:
+      - interchain_interactions
+      prohibited_tags:
+      - small_molecule_only
+      - structure_prediction
+    sequence_adherence:
+      _target_: rfproteina.metrics.sequence_adherence_metric.SequenceAdherenceMetric
+    sequence_probability_adherence:
+      _target_: rfproteina.metrics.sequence_adherence_metric.SequenceProbabilityAdherenceMetric
+    sse_distribution:
+      _target_: rfproteina.metrics.sse_metrics.SecondaryStructureDistribution
+      required_tags_any:
+      - design
+      prohibited_tags:
+      - small_molecule_only
+      - structure_prediction
+    sse_accuracy:
+      _target_: rfproteina.metrics.sse_metrics.SecondaryStructureAccuracy
+      required_tags_any:
+      - design
+      prohibited_tags:
+      - small_molecule_only
+      - structure_prediction
+    posebusters_metrics:
+      _target_: rfproteina.metrics.posebusters_metrics.PoseBustersMetric
+      atom_array_input_key: predicted_atom_array
+      required_tags_any:
+      - small_molecule_only
+    chiral_accuracy:
+      _target_: rfproteina.metrics.chiral_metric.ChiralAccuracy
+      subset_mask: is_ligand
+      required_tags_any:
+      - has_small_molecule
+    design_motif_allatom_rmsd:
+      _target_: rfproteina.metrics.gt_structure_comparison.StructureComparisonMetric
+      align_mask: sa_mask('SA_CRDSRC')
+      subset_mask: sa_mask('SA_CRDSRC')
+      subdivide_by_annotation: condition_CoordinateGroup_1_atom
+      gt_coord_annotation_name: annotation_coords-with-insertion_1_atom
+      metric_type: rmsd
+      aggregation:
+      - median
+      input_kwarg_names:
+        ground_truth_atom_array: predicted_atom_array
+        predicted_atom_array: predicted_atom_array
+      required_tags_any:
+      - 3d_coordinate_conditioning
+      - unindexed
+      - internal_coordinate_conditioning
+    design_unindexed_motif_allatom_rmsd:
+      _target_: rfproteina.metrics.gt_structure_comparison.StructureComparisonMetric
+      align_mask: sa_mask('SA_CRDSRC') & is_unindexed_insertion
+      subset_mask: sa_mask('SA_CRDSRC') & is_unindexed_insertion
+      subdivide_by_annotation: condition_CoordinateGroup_1_atom
+      gt_coord_annotation_name: annotation_coords-with-insertion_1_atom
+      metric_type: rmsd
+      aggregation:
+      - median
+      input_kwarg_names:
+        ground_truth_atom_array: predicted_atom_array
+        predicted_atom_array: predicted_atom_array
+      required_tags_all:
+      - unindexed
+    unindexed_insertion_mapping:
+      _target_: rfproteina.metrics.unindexed_insertion_metric.UnindexedInsertionMappingMetric
+      required_tags_all:
+      - unindexed
+    contact_molecular_surface:
+      _target_: rfproteina.metrics.physics.contact_ms.metric.ContactMolecularSurfaceMetric
+      required_tags_any:
+      - cms
+    sequence_similarity_to_input:
+      _target_: rfproteina.metrics.design_metrics.SequenceSimilarityToInput
+      required_tags_any:
+      - partial_diffusion
+    ca_rmsd_to_input:
+      _target_: rfproteina.metrics.gt_structure_comparison.StructureComparisonMetric
+      align_mask: is_protein & (atom_name == 'CA')
+      subset_mask: is_protein & (atom_name == 'CA')
+      metric_type: rmsd
+      aggregation:
+      - median
+      required_tags_any:
+      - partial_diffusion
+    cath_metric:
+      _target_: rfproteina.metrics.cath_metric.CathMetric
+      required_tags_any:
+      - cath
+      annotator: foldseek_with_fallback
+    structure_prediction_lddt:
+      _target_: rfproteina.metrics.lddt_metric.AllAtomLDDT
+      predicted_atom_array_key: predicted_atom_array
+      ground_truth_atom_array_key: ground_truth_atom_array
+      required_tags_any:
+      - structure_prediction
+    sequence_developability:
+      _target_: rfproteina.metrics.physics.developability_metrics.SequenceDevelopabilityMetric
+      required_tags_any:
+      - developability
+      prohibited_tags:
+      - small_molecule_only
+      - structure_prediction
+    rosetta_developability:
+      _target_: rfproteina.metrics.physics.developability_metrics.RosettaDevelopabilityMetric
+      required_tags_any:
+      - developability
+      prohibited_tags:
+      - small_molecule_only
+      - structure_prediction
+      sasa_cutoff: 20.0
+    antibody_contacts:
+      _target_: rfproteina.metrics.antibody_metrics.AntibodyContacts
+      required_tags_any:
+      - antibody
+      contact_threshold: 7.0
+  refolding_oracles:
+    oracle:
+      _target_: rfproteina.metrics.oracles.af3_oracle.AF3Oracle
+      oracle_name: af3
+      aggregation:
+      - median
+      frac_under_thresholds:
+        min_ipae_coi:
+        - 1
+        - 1.5
+        - 2
+      required_tags_any:
+      - af3_refolding
+      - unconditional_refolding
+      - motif_scaffold_refolding
+      - internal_coordinate_motif_scaffold_refolding
+      - sm_binder_refolding
+      - ame_refolding
+      - ame_no_ligand_refolding
+      - ame_original_benchmark_refolding
+      - disco_refolding
+    oracle_ppi:
+      _target_: rfproteina.metrics.oracles.af3_oracle.AF3Oracle
+      oracle_name: af3_ppi
+      template_query: (sa_mask('C_CRD') | sa_mask('C_INTCRD')) & is_protein
+      aggregation:
+      - median
+      frac_under_thresholds:
+        min_ipae_coi:
+        - 1
+        - 1.5
+        - 2
+      required_tags_any:
+      - ppi_refolding
+      - antibody
+    oracle_dna:
+      _target_: rfproteina.metrics.oracles.af3_oracle.AF3Oracle
+      oracle_name: af3_dna
+      template_query: sa_mask('C_CRD') & ~is_nucleic_acid
+      aggregation:
+      - median
+      frac_under_thresholds:
+        min_ipae_coi:
+        - 1
+        - 1.5
+        - 2
+      required_tags_any:
+      - dna_refolding
+    oracle_apo:
+      _target_: rfproteina.metrics.oracles.af3_oracle.AF3Oracle
+      oracle_name: af3_apo
+      aggregation:
+      - median
+      pre_oracle_transform:
+        _target_: rfproteina.metrics.oracles.pre_oracle_transform.ApoOnlyTransform
+      required_tags_any:
+      - apo_refolding
+  refolding_metrics:
+    refolded_backbone_rmsd:
+      _target_: rfproteina.metrics.gt_structure_comparison.StructureComparisonMetric
+      align_mask: is_protein_backbone
+      subset_mask: is_protein_backbone
+      metric_type: rmsd
+      aggregation:
+      - median
+      required_tags_any:
+      - unconditional_refolding
+      - ppi_refolding
+      - antibody
+      - dna_refolding
+      - motif_scaffold_refolding
+      - internal_coordinate_motif_scaffold_refolding
+      - sm_binder_refolding
+      - ame_refolding
+      - ame_no_ligand_refolding
+      - ame_original_benchmark_refolding
+      - disco_refolding
+      required_tags_all:
+      - is_refold:untransformed
+    refolded_target_aligned_binder_rmsd:
+      _target_: rfproteina.metrics.gt_structure_comparison.StructureComparisonMetric
+      align_mask: ~is_chain_of_interest & (sa_mask('C_CRD') | is_dna)
+      subset_mask: is_chain_of_interest & is_protein
+      metric_type: rmsd
+      aggregation:
+      - median
+      required_tags_any:
+      - ppi_refolding
+      - dna_refolding
+      - antibody
+      required_tags_all:
+      - is_refold:untransformed
+    refolded_target_backbone_aligned_binder_rmsd:
+      _target_: rfproteina.metrics.gt_structure_comparison.StructureComparisonMetric
+      align_mask: ~is_chain_of_interest & sa_mask('C_CRD') & is_protein_backbone
+      subset_mask: is_chain_of_interest & is_protein
+      metric_type: rmsd
+      aggregation:
+      - median
+      required_tags_any:
+      - ppi_refolding
+      required_tags_all:
+      - is_refold:untransformed
+    refolded_motif_allatom_rmsd:
+      _target_: rfproteina.metrics.gt_structure_comparison.StructureComparisonMetric
+      align_mask: sa_mask('SA_CRDSRC') & is_protein
+      subset_mask: sa_mask('SA_CRDSRC') & is_protein
+      subdivide_by_annotation: condition_CoordinateGroup_1_atom
+      gt_coord_annotation_name: annotation_coords-with-insertion_1_atom
+      metric_type: rmsd
+      aggregation:
+      - median
+      required_tags_any:
+      - motif_scaffold_refolding
+      - internal_coordinate_motif_scaffold_refolding
+      - ame_refolding
+      - ame_no_ligand_refolding
+      - ame_original_benchmark_refolding
+      required_tags_all:
+      - is_refold:untransformed
+    refolded_motif_ca_rmsd:
+      _target_: rfproteina.metrics.gt_structure_comparison.StructureComparisonMetric
+      align_mask: sa_mask('SA_CRDSRC') & is_protein & (atom_name == 'CA')
+      subset_mask: sa_mask('SA_CRDSRC') & is_protein & (atom_name == 'CA')
+      subdivide_by_annotation: condition_CoordinateGroup_1_atom
+      gt_coord_annotation_name: annotation_coords-with-insertion_1_atom
+      metric_type: rmsd
+      aggregation:
+      - median
+      required_tags_any:
+      - motif_scaffold_refolding
+      - internal_coordinate_motif_scaffold_refolding
+      required_tags_all:
+      - is_refold:untransformed
+    refolded_backbone_aligned_ligand_rmsd:
+      _target_: rfproteina.metrics.gt_structure_comparison.StructureComparisonMetric
+      align_mask: is_protein_backbone
+      subset_mask: is_ligand
+      metric_type: rmsd
+      aggregation:
+      - median
+      required_tags_any:
+      - sm_binder_refolding
+      required_tags_all:
+      - is_refold:untransformed
+    refolded_apo_holo_rmsd:
+      _target_: rfproteina.metrics.gt_structure_comparison.StructureComparisonMetric
+      align_mask: is_protein_backbone & ~sa_mask('C_CRD')
+      subset_mask: is_protein_backbone & ~sa_mask('C_CRD')
+      metric_type: rmsd
+      aggregation:
+      - median
+      input_kwarg_names:
+        ground_truth_atom_array: refold.apo
+        predicted_atom_array: refold.untransformed
+      required_tags_all:
+      - is_refold:apo
+      - exists_refold:untransformed
+    max_ligand_centroid_distance:
+      _target_: rfproteina.metrics.gt_structure_comparison.LigandCentroidDistanceMetric
+      align_mask: is_protein_backbone
+      aggregation: max
+      required_tags_any:
+      - disco_refolding
+      required_tags_all:
+      - is_refold:untransformed
+  pass_criteria:
+    unconditional:
+      _target_: rfproteina.metrics.oracles.pass_criterion_metric.PassCriterionMetric
+      metric_thresholds:
+        refolded_backbone_rmsd.rmsd:
+          max: 1.5
+      required_tags_any:
+      - unconditional_refolding
+    ppi:
+      _target_: rfproteina.metrics.oracles.pass_criterion_metric.PassCriterionMetric
+      metric_thresholds:
+        oracle_ppi.ptm_coi:
+          min: 80.0
+        oracle_ppi.min_ipae_coi:
+          max: 1.5
+        refolded_target_backbone_aligned_binder_rmsd.rmsd:
+          max: 2.5
+      required_tags_any:
+      - ppi_refolding
+    antibody:
+      _target_: rfproteina.metrics.oracles.pass_criterion_metric.PassCriterionMetric
+      metric_thresholds:
+        oracle_ppi.min_ipae_coi:
+          max: 2.0
+        refolded_target_aligned_binder_rmsd.rmsd:
+          max: 2.0
+      required_tags_any:
+      - antibody
+    dna:
+      _target_: rfproteina.metrics.oracles.pass_criterion_metric.PassCriterionMetric
+      metric_thresholds:
+        oracle_dna.min_ipae_coi:
+          max: 1.5
+        refolded_target_aligned_binder_rmsd.rmsd:
+          max: 8.0
+      required_tags_any:
+      - dna_refolding
+    motif_scaffold:
+      _target_: rfproteina.metrics.oracles.pass_criterion_metric.PassCriterionMetric
+      metric_thresholds:
+        refolded_backbone_rmsd.rmsd:
+          max: 2.0
+        refolded_motif_allatom_rmsd.rmsd:
+          max: 2.0
+        refolded_motif_ca_rmsd.rmsd:
+          max: 1.0
+      required_tags_any:
+      - motif_scaffold_refolding
+    internal_coords:
+      _target_: rfproteina.metrics.oracles.pass_criterion_metric.PassCriterionMetric
+      metric_thresholds: ${metrics.pass_criteria.motif_scaffold.metric_thresholds}
+      required_tags_any:
+      - internal_coordinate_motif_scaffold_refolding
+    sm_binder:
+      _target_: rfproteina.metrics.oracles.pass_criterion_metric.PassCriterionMetric
+      metric_thresholds:
+        oracle.min_ipae_coi:
+          max: 1.5
+        oracle.iptm_coi:
+          min: 80.0
+        refolded_backbone_rmsd.rmsd:
+          max: 1.5
+        refolded_backbone_aligned_ligand_rmsd.rmsd:
+          max: 5.0
+      required_tags_any:
+      - sm_binder_refolding
+    ame:
+      _target_: rfproteina.metrics.oracles.pass_criterion_metric.PassCriterionMetric
+      metric_thresholds:
+        oracle.min_ipae_coi:
+          max_exclusive: 1.5
+        refolded_backbone_rmsd.rmsd:
+          max: 2.0
+        refolded_motif_allatom_rmsd.rmsd:
+          max: 1.5
+        clash_metrics.frac_atoms_clashing_inter_residue_polymer_ligand_1p5A:
+          max: 0
+      required_tags_any:
+      - ame_refolding
+      prohibited_tags:
+      - no_ligand
+    ame_no_ligand:
+      _target_: rfproteina.metrics.oracles.pass_criterion_metric.PassCriterionMetric
+      metric_thresholds:
+        refolded_backbone_rmsd.rmsd:
+          max: 2.0
+        refolded_motif_allatom_rmsd.rmsd:
+          max: 1.5
+      required_tags_any:
+      - ame_refolding
+      required_tags_all:
+      - no_ligand
+    disco:
+      _target_: rfproteina.metrics.oracles.pass_criterion_metric.PassCriterionMetric
+      metric_thresholds:
+        refolded_backbone_rmsd.rmsd:
+          max: 2.0
+        max_ligand_centroid_distance.ligand_centroid_distance:
+          max: 2.0
+      required_tags_any:
+      - disco_refolding
+    developability:
+      _target_: rfproteina.metrics.oracles.pass_criterion_metric.PassCriterionMetric
+      metric_thresholds:
+        rosetta_developability.sap_score:
+          max: 50.0
+        rosetta_developability.hydrophobic_exposure_sasa:
+          max: 1500.0
+        sequence_developability.gravy:
+          max: 0.1
+        sequence_developability.instability_index:
+          max: 40.0
+      required_tags_any:
+      - developability
+  pre_oracle_filters:
+    unknown_residue_filter:
+      _target_: rfproteina.metrics.oracles.pass_criterion_metric.PassCriterionMetric
+      metric_thresholds:
+        amino_acid_composition.n_generated_unknown_residues:
+          max: 0
+    sequence_adherence_filter:
+      _target_: rfproteina.metrics.oracles.pass_criterion_metric.PassCriterionMetric
+      metric_thresholds:
+        sequence_adherence.n_violations:
+          max: 0
+        sequence_probability_adherence.n_zero_violations:
+          max: 0
+        sequence_probability_adherence.n_one_violations:
+          max: 0
+    unindexed_insertion_mapping_filter:
+      _target_: rfproteina.metrics.oracles.pass_criterion_metric.PassCriterionMetric
+      required_tags_all:
+      - unindexed
+      metric_thresholds:
+        unindexed_insertion_mapping.n_unmapped_tokens:
+          max: 0
+        unindexed_insertion_mapping.n_sequence_mismatches:
+          max: 0
+    insertion_rmsd_filter:
+      _target_: rfproteina.metrics.oracles.pass_criterion_metric.PassCriterionMetric
+      metric_thresholds:
+        unindexed_metrics.insertion_rmsd:
+          max: 1.0
+      required_tags_all:
+      - unindexed
+      - insertion_rmsd_filter
+    motif_rmsd_filter:
+      _target_: rfproteina.metrics.oracles.pass_criterion_metric.PassCriterionMetric
+      required_tags_all:
+      - motif_rmsd_filter
+      metric_thresholds:
+        motif_rmsd.rmsd:
+          max: 1.0
+    ligand_clash_filter:
+      _target_: rfproteina.metrics.oracles.pass_criterion_metric.PassCriterionMetric
+      metric_thresholds:
+        clash_metrics.frac_atoms_clashing_inter_residue_polymer_ligand_1p5A:
+          max: 0
+      required_tags_all:
+      - ligand_clash_filter
+      prohibited_tags:
+      - no_ligand
+inputs: ???
+global_prefix: null
+
+
+Powered by Hydra (https://hydra.cc)
+Use --hydra-help to view Hydra specific help
+
+

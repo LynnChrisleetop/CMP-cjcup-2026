@@ -1,0 +1,33 @@
+['/root/.local/bin/uv', 'venv', '--python', '/usr/bin/python3.10', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-pxdesign-20261123/venv']
+Using CPython 3.10.12 interpreter at: /usr/bin/python3.10
+Creating virtual environment at: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-pxdesign-20261123/venv
+Activate with: source /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-pxdesign-20261123/venv/bin/activate
+['/root/.local/bin/uv', 'pip', 'install', '--python', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-pxdesign-20261123/venv/bin/python', '--index-url', 'https://download.pytorch.org/whl/cu121', 'torch==2.3.1']
+Using Python 3.10.12 environment at: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-pxdesign-20261123/venv
+Resolved 22 packages in 6.83s
+Downloading torch (744.8MiB)
+Downloading triton (160.3MiB)
+Downloading sympy (6.0MiB)
+Downloading networkx (1.6MiB)
+Downloading nvidia-nccl-cu12 (168.1MiB)
+Downloading nvidia-cudnn-cu12 (697.8MiB)
+Downloading nvidia-cuda-nvrtc-cu12 (22.6MiB)
+Downloading nvidia-cufft-cu12 (116.0MiB)
+Downloading nvidia-nvjitlink-cu12 (37.9MiB)
+Downloading nvidia-curand-cu12 (53.9MiB)
+  × Failed to download `nvidia-cublas-cu12==12.1.3.1`
+  ├─▶ Request failed after 3 retries in 125.9s
+  ├─▶ Failed to fetch:
+  │   `https://pypi.nvidia.com/nvidia-cublas-cu12/nvidia_cublas_cu12-12.1.3.1-py3-none-manylinux1_x86_64.whl`
+  ├─▶ error sending request for url
+  │   (https://pypi.nvidia.com/nvidia-cublas-cu12/nvidia_cublas_cu12-12.1.3.1-py3-none-manylinux1_x86_64.whl)
+  ╰─▶ operation timed out
+
+hint: `nvidia-cublas-cu12` (v12.1.3.1) was included because `torch` (v2.3.1+cu121) depends on `nvidia-cublas-cu12`Traceback (most recent call last):
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-pxdesign-20261123/install-local.py", line 11, in <module>
+    run([uv,'pip','install','--python',py,'--index-url','https://download.pytorch.org/whl/cu121','torch==2.3.1'])
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-pxdesign-20261123/install-local.py", line 8, in run
+    print(args,flush=True);subprocess.run(args,cwd=s,env=env,check=True)
+  File "/usr/lib/python3.10/subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/root/.local/bin/uv', 'pip', 'install', '--python', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-pxdesign-20261123/venv/bin/python', '--index-url', 'https://download.pytorch.org/whl/cu121', 'torch==2.3.1']' returned non-zero exit status 1.

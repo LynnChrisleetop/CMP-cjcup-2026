@@ -1,0 +1,40 @@
+Using CPython 3.12.11
+Creating virtual environment at: rfd4-env
+Activate with: source rfd4-env/bin/activate
+Using Python 3.12.11 environment at: rfd4-env
+Resolved 29 packages in 7.79s
+Downloading triton (179.6MiB)
+Downloading torch (782.3MiB)
+Downloading sympy (6.0MiB)
+Downloading cuda-bindings (7.3MiB)
+Downloading networkx (2.0MiB)
+Downloading setuptools (1.2MiB)
+Downloading nvidia-nccl-cu12 (283.0MiB)
+Downloading nvidia-cuda-nvrtc-cu12 (84.0MiB)
+ Downloaded setuptools
+Downloading nvidia-cusparse-cu12 (274.9MiB)
+Downloading nvidia-cublas-cu12 (566.8MiB)
+Downloading nvidia-cufile-cu12 (1.1MiB)
+Downloading nvidia-cusparselt-cu12 (273.9MiB)
+Downloading nvidia-nvjitlink-cu12 (37.4MiB)
+Downloading nvidia-cudnn-cu12 (627.4MiB)
+Downloading nvidia-cufft-cu12 (184.2MiB)
+Downloading nvidia-nvshmem-cu12 (132.7MiB)
+Downloading nvidia-cuda-cupti-cu12 (9.8MiB)
+Downloading nvidia-cusolver-cu12 (255.1MiB)
+Downloading nvidia-curand-cu12 (60.7MiB)
+ Downloaded nvidia-cufile-cu12
+ Downloaded networkx
+ Downloaded sympy
+ Downloaded cuda-bindings
+ Downloaded nvidia-cuda-cupti-cu12
+  × Failed to download `nvidia-curand-cu12==10.3.9.90`
+  ├─▶ Request failed after 4 retries in 48.0s
+  ├─▶ Failed to fetch:
+  │   `https://pypi.nvidia.com/nvidia-curand-cu12/nvidia_curand_cu12-10.3.9.90-py3-none-manylinux_2_27_x86_64.whl`
+  ├─▶ error sending request for url
+  │   (https://pypi.nvidia.com/nvidia-curand-cu12/nvidia_curand_cu12-10.3.9.90-py3-none-manylinux_2_27_x86_64.whl)
+  ├─▶ client error (Connect)
+  ╰─▶ operation timed out
+
+hint: `nvidia-curand-cu12` (v10.3.9.90) was included because `torch` (v2.11.0+cu128) depends on `cuda-toolkit[curand]` (v12.8.1) which depends on `nvidia-curand-cu12`

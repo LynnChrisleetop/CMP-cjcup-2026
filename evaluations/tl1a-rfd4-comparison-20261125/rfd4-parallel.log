@@ -1,0 +1,39 @@
+curl: (92) HTTP/2 stream 1 was not closed cleanly before end of the underlying stream
+curl: (92) HTTP/2 stream 1 was not closed cleanly before end of the underlying stream
+cucrlu:r l(:9 2()9 2H)T THPT/T2P /s2t rsetarme a1m  w1a sw anso tn octl oclsoesde dc lcelaenalnyl yb ebfeofroer ee nedn do fo ft hteh eu nudnedrelryliynign gs tsrteraema
+m
+curl: (92) HTTP/2 stream 1 was not closed cleanly before end of the underlying stream
+ccucurcurlurl:rl: l: (: (9 (92(92)92) 2) H) HT HTTHTTPTTP/TP/2P/2 /2 s2 st strstretreareameam am 1m 1  1 w1 wa waswas as ns no notnot ot ct cl cloclosloseosedsed ed cd cl cleclealeaneanlanlynly ly by be befbefoeforforeore re ee en endend nd od of of of tf th thethe he ue un undundenderderlerlyrlyilyinnyiggin  ngssg tt srrsteetraaremmea
+
+amm
+
+cucrulr:l :( 9(29)2 )H THTTPT/P2/ 2s tsrteraema m1  1w awsa sn onto tc lcolsoesde dc lcelaenalnyl yb ebfeofroer ee nedn do fo ft hteh eu nudnedrelryliynign gs tsrteraema
+m
+curl: (28) Operation timed out after 541988 milliseconds with 89804015 out of 108916287 bytes received
+curl: (28) Operation timed out after 541973 milliseconds with 86314502 out of 108916287 bytes received
+curl: (28) Operation timed out after 541958 milliseconds with 86129079 out of 108916288 bytes received
+curl: (28) Operation timed out after 542190 milliseconds with 84892354 out of 108916287 bytes received
+curl: (28) Operation timed out after 542144 milliseconds with 88965733 out of 108916287 bytes received
+segment 2
+segment 13
+segment 1
+segment 11
+segment 8
+Traceback (most recent call last):
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-rfd4-comparison-20261125/parallel-weights.py", line 13, in <module>
+    with concurrent.futures.ThreadPoolExecutor(16) as ex:files=list(ex.map(get,range(16)))
+  File "/usr/lib/python3.10/concurrent/futures/_base.py", line 621, in result_iterator
+    yield _result_or_cancel(fs.pop())
+  File "/usr/lib/python3.10/concurrent/futures/_base.py", line 319, in _result_or_cancel
+    return fut.result(timeout)
+  File "/usr/lib/python3.10/concurrent/futures/_base.py", line 458, in result
+    return self.__get_result()
+  File "/usr/lib/python3.10/concurrent/futures/_base.py", line 403, in __get_result
+    raise self._exception
+  File "/usr/lib/python3.10/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-rfd4-comparison-20261125/parallel-weights.py", line 9, in get
+    subprocess.run(['curl','-fsSL','--retry','2','--max-time','600','--range',f'{lo}-{hi}',url+f'?segment={i}','-o',str(f)],check=True)
+  File "/usr/lib/python3.10/subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['curl', '-fsSL', '--retry', '2', '--max-time', '600', '--range', '0-108916286', 'https://huggingface.co/nvidia/RFD4-Proteina/resolve/5ec66c399bf0b48727ab24e6b298dcf33864fa07/model.safetensors?segment=0', '-o', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-rfd4-comparison-20261125/rfd4-weights/segments/0']' returned non-zero exit status 92.

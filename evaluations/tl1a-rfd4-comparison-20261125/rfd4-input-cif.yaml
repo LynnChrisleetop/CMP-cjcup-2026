@@ -1,0 +1,18 @@
+tl1a_altpatch80:
+  input: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-rfd4-comparison-20261125/target_core_ABC.rfd4.cif
+  contig: "80-80, /0, A17-180, /0, B17-180, /0, C17-180"
+  conditions:
+    C_CRDGRP:
+      1:
+        - {select: "sel('A/*/*/[N,CA,C,O]')"}
+        - {select: "sel('B/*/*/[N,CA,C,O]')"}
+        - {select: "sel('C/*/*/[N,CA,C,O]')"}
+    C_SEQ:
+      true:
+        - {select: "sel('A')"}
+        - {select: "sel('B')"}
+        - {select: "sel('C')"}
+    C_HOT:
+      true:
+        - {select: "sel('A/*/96/CB')"}
+        - {select: "sel('A/*/97/CB')"}
