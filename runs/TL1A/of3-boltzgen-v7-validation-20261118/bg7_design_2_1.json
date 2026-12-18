@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "name": "TL1A_bg7_design_2_1",
+  "chains": [
+    {
+      "chain_id": "A",
+      "role": "target",
+      "sequence": "LRADGDKPRAHLTVVRQTPTQHFKNQFPALHWEHELGLAFTKNRMNYTNKFLLIPESGDYFIYSQVTFRGMTSECSEIRQAGRPNKPDSITVVITKVTDSYPEPTQLLMGTKSVCEVGSNWFQPIYLGAMFSLQEGDKLMVNVSDISLVDYTKEDKTFFGAFLL",
+      "msa_mode": "precomputed",
+      "msa_file": "target.a3m"
+    },
+    {
+      "chain_id": "B",
+      "role": "target",
+      "sequence": "LRADGDKPRAHLTVVRQTPTQHFKNQFPALHWEHELGLAFTKNRMNYTNKFLLIPESGDYFIYSQVTFRGMTSECSEIRQAGRPNKPDSITVVITKVTDSYPEPTQLLMGTKSVCEVGSNWFQPIYLGAMFSLQEGDKLMVNVSDISLVDYTKEDKTFFGAFLL",
+      "msa_mode": "precomputed",
+      "msa_file": "target.a3m"
+    },
+    {
+      "chain_id": "C",
+      "role": "target",
+      "sequence": "LRADGDKPRAHLTVVRQTPTQHFKNQFPALHWEHELGLAFTKNRMNYTNKFLLIPESGDYFIYSQVTFRGMTSECSEIRQAGRPNKPDSITVVITKVTDSYPEPTQLLMGTKSVCEVGSNWFQPIYLGAMFSLQEGDKLMVNVSDISLVDYTKEDKTFFGAFLL",
+      "msa_mode": "precomputed",
+      "msa_file": "target.a3m"
+    },
+    {
+      "chain_id": "D",
+      "role": "binder",
+      "sequence": "EERVRREIERLEEQIEELEKLIEEGLISELEAIEELKDIRAQLEELRRRIEAGEADPEEAKERIERLEEKLEELEKKIKE",
+      "msa_mode": "single_sequence"
+    }
+  ],
+  "seeds": [
+    42,
+    43
+  ],
+  "num_samples": 1
+}
