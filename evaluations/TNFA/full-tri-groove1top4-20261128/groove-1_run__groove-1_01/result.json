@@ -1,0 +1,68 @@
+{
+  "id": "groove-1_run__groove-1_01",
+  "length": 130,
+  "sequence_sha256": "7a6b7d15e7a58a7f6754c1f98afeb21bc027fae9cd06d97a51cfb14757b02c13",
+  "target_copies": 3,
+  "target_chains": [
+    "A",
+    "B",
+    "C"
+  ],
+  "binder_chain": "D",
+  "seed": 42,
+  "samples": 1,
+  "loops": 20,
+  "sampling_steps": 200,
+  "templates": false,
+  "target_msa_rows": 202,
+  "msa_sha256": "91ba642352a8b89cd0638d10de0475d06773e9ddaf6aed3bd65b237d4a2737ff",
+  "binder_msa": "query only",
+  "ipSAE": {
+    "10": 0.0,
+    "15": 0.0
+  },
+  "ipSAE_pairs": {
+    "10": [
+      {
+        "chain1": "A",
+        "chain2": "D",
+        "ipSAE": 0.0
+      },
+      {
+        "chain1": "B",
+        "chain2": "D",
+        "ipSAE": 0.0
+      },
+      {
+        "chain1": "C",
+        "chain2": "D",
+        "ipSAE": 0.0
+      }
+    ],
+    "15": [
+      {
+        "chain1": "A",
+        "chain2": "D",
+        "ipSAE": 0.0
+      },
+      {
+        "chain1": "B",
+        "chain2": "D",
+        "ipSAE": 0.0
+      },
+      {
+        "chain1": "C",
+        "chain2": "D",
+        "ipSAE": 0.0
+      }
+    ]
+  },
+  "global_ipTM": 0.7102513313293457,
+  "global_pTM": 0.7708158493041992,
+  "peak_gpu_gib": 17.92897081375122,
+  "gpu": "NVIDIA L4",
+  "seconds": 620.9,
+  "status": "complete",
+  "score_kind": "computational_proxy",
+  "official_alignment": "documented protocol reproduced; weights/seed/ipSAE params unconfirmed"
+}

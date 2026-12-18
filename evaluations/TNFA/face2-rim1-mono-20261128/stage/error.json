@@ -1,0 +1,6 @@
+{
+  "id": "stage",
+  "status": "failed",
+  "error": "chain B sequence mismatch: 35 vs 35",
+  "traceback": "Traceback (most recent call last):\n  File \"/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/tools/tnfa/score_esmfold2.py\", line 190, in main\n    raise RuntimeError(f\"chain {cid} sequence mismatch: {len(got or '')} vs {len(want)}\")\nRuntimeError: chain B sequence mismatch: 35 vs 35\n"
+}
