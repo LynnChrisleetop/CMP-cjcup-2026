@@ -1,0 +1,75 @@
+{
+  "seeds": [
+    46,
+    47,
+    52
+  ],
+  "msarows": 1024,
+  "first_gate_ipSAE10": 0.5,
+  "pose_gate_A": 3,
+  "anchor_pose_gate_A": 5,
+  "contact_gate": 0.6,
+  "df": "PXDesign 80-residue independent backbone generation then up to two SolubleMPNN v_48_020 sequences per scaffold",
+  "default_mask": 0.1,
+  "controls": [
+    "tl_i79t_contact_53A",
+    "tl_alt28_surface_79T"
+  ],
+  "binder_residue_index_reset": true,
+  "binder_peptide_CN_max_A": 1.8,
+  "monomer_default_seed": 46,
+  "monomer_plddt_min": 70,
+  "monomer_backbone_CA_RMSD_max_A": 4,
+  "independent_CA_RMSD_min_A": 2.0,
+  "arm": "px_independent",
+  "holdout_seed": 52,
+  "reference": "V17 cross-model target geometry audit; no binder coordinates conditioned",
+  "nearby_surface_followup": "require >=1 requested hotspot and >=10 target residues in the designed structure; single or multiple protomers permitted",
+  "generator": "PXDesign f788441313c84c3074fe9596ac2433f96b15c763",
+  "seed_length": 80,
+  "target_patches": {
+    "edge221": {
+      "auth_A": [
+        150,
+        151
+      ],
+      "uniprot": [
+        221,
+        222
+      ],
+      "label_A": [
+        151,
+        152
+      ]
+    },
+    "distal166": {
+      "auth_A": [
+        95,
+        96
+      ],
+      "uniprot": [
+        166,
+        167
+      ],
+      "label_A": [
+        96,
+        97
+      ]
+    }
+  },
+  "generation_samples_per_patch": 2,
+  "pxdesign_condition_input": "experimental TL1A 2RE9 observed A/B/C atoms represented as PDB for PXDesign metadata conversion; ESMFold2 uses complete 180-aa target chains",
+  "pxdesign_seed": 637540,
+  "pxdesign_runtime": {
+    "gpu": "A100-SXM4-80GB",
+    "python": "3.12.11",
+    "torch": "2.7.1+cu126",
+    "numpy": "2.0.2",
+    "biotite": "1.0.1",
+    "precision": "bf16",
+    "Protenix": "v0.5.0+pxd",
+    "PXDesignBench": "v0.1.2",
+    "scope": "raw generation; vendor evaluation checkpoints skipped"
+  },
+  "pxdesign_to_esm_geometry": "All six target homotrimer chain permutations tested with trimmed CA alignment before mapping the generated binder to the full target reference. N-terminal gaps not used in target alignment."
+}

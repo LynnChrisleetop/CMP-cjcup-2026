@@ -1,0 +1,55 @@
+['/root/.local/share/uv/python/cpython-3.12.11-linux-x86_64-gnu/bin/python3.12', '-c', "import sys; saved=sys.path.copy();sys.path.remove('/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages');sys.path.insert(0,'/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/lib/python3.12/site-packages');import numpy;sys.path[:]=saved;from pxdesign.runner.cli import cli;cli()", 'infer', '-i', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-pxdesign-20261123/pilot.json', '-o', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-prospective-20261123/independent-designs', '--N_sample', '2', '--dtype', 'bf16', '--use_fast_ln', 'False', '--use_msa', 'False', '--num_workers', '2']
+2026-11-23 08:55:43,672 [/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-pxdesign-20261123/source/pxdesign/runner/inference.py:200] INFO pxdesign.runner.inference: Distributed environment: world size: 1, global rank: 0, local rank: 0
+2026-11-23 08:55:43,700 [/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-pxdesign-20261123/source/pxdesign/runner/inference.py:66] INFO root: LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+2026-11-23 08:55:43,758 [/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-pxdesign-20261123/source/pxdesign/runner/inference.py:79] INFO root: Finished init ENV.
+2026-11-23 08:56:08,703 [/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-pxdesign-20261123/source/pxdesign/runner/inference.py:200] INFO pxdesign.runner.inference: Loading from /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-pxdesign-20261123/source/release_data/checkpoint/pxdesign_v0.1.0.pt, strict: True
+2026-11-23 08:56:10,558 [/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-pxdesign-20261123/source/pxdesign/runner/inference.py:200] INFO pxdesign.runner.inference: Sampled key: module.diffusion_module.diffusion_conditioning.relpe.linear_no_bias.weight
+2026-11-23 08:56:10,581 [/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-pxdesign-20261123/source/pxdesign/runner/inference.py:200] INFO pxdesign.runner.inference: Finish loading checkpoint.
+2026-11-23 08:56:10,582 [/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-pxdesign-20261123/source/pxdesign/runner/inference.py:200] INFO pxdesign.runner.inference: Input JSON: /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-prospective-20261123/independent-designs/input_tasks.json
+2026-11-23 08:56:10,599 [/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-pxdesign-20261123/source/pxdesign/runner/inference.py:228] INFO pxdesign.runner.inference: Loading data from
+/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-prospective-20261123/independent-designs/input_tasks.json
+----------Infer with seed 526387----------
+2026-11-23 08:56:10,717 [/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-pxdesign-20261123/source/pxdesign/data/infer_data_pipeline.py:443] INFO pxdesign.data.infer_data_pipeline: Featurizing edge221...
+2026-11-23 08:56:10,717 [/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-pxdesign-20261123/source/pxdesign/data/infer_data_pipeline.py:444] INFO pxdesign.data.infer_data_pipeline: json dict with keys: ['name', 'condition', 'hotspot', 'generation']
+2026-11-23 08:56:10,722 [/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-pxdesign-20261123/source/pxdesign/data/infer_data_pipeline.py:443] INFO pxdesign.data.infer_data_pipeline: Featurizing distal166...
+2026-11-23 08:56:10,722 [/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-pxdesign-20261123/source/pxdesign/data/infer_data_pipeline.py:444] INFO pxdesign.data.infer_data_pipeline: json dict with keys: ['name', 'condition', 'hotspot', 'generation']
+2026-11-23 08:56:12,344 [/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-pxdesign-20261123/source/pxdesign/runner/inference.py:160] INFO pxdesign.runner.inference: [Rank 0 (1/2)] edge221: N_asym=4, N_token=572, N_atom=4272, N_msa=1
+/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-pxdesign-20261123/overlay-fast/protenix/model/modules/primitives.py:82: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=False):
+/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-pxdesign-20261123/overlay-fast/protenix/model/modules/primitives.py:270: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=False):
+2026-11-23 08:58:16,130 [/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-pxdesign-20261123/source/pxdesign/runner/inference.py:187] INFO pxdesign.runner.inference: [Rank 0] edge221 succeeded. Saved to /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-prospective-20261123/independent-designs/edge221/seed_526387
+2026-11-23 08:58:16,146 [/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-pxdesign-20261123/source/pxdesign/runner/inference.py:160] INFO pxdesign.runner.inference: [Rank 0 (2/2)] distal166: N_asym=4, N_token=572, N_atom=4272, N_msa=1
+2026-11-23 09:00:18,798 [/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-pxdesign-20261123/source/pxdesign/runner/inference.py:187] INFO pxdesign.runner.inference: [Rank 0] distal166 succeeded. Saved to /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-prospective-20261123/independent-designs/distal166/seed_526387
+Design inference with 400 N_step
+Protenix-Design sample diffusion: N_sample: 2
+N_step: 400
+eta_schedule:
+  max: 2.5
+  min: 2.5
+  type: const
+gamma0: 1.0
+gamma_min: 0.01
+noise_scale_lambda: 1.003
+
+sampling eta schedule:  max: 2.5
+min: 2.5
+type: const
+
+diffusion_chunk_size:  10
+Design inference with 400 N_step
+Protenix-Design sample diffusion: N_sample: 2
+N_step: 400
+eta_schedule:
+  max: 2.5
+  min: 2.5
+  type: const
+gamma0: 1.0
+gamma_min: 0.01
+noise_scale_lambda: 1.003
+
+sampling eta schedule:  max: 2.5
+min: 2.5
+type: const
+
+diffusion_chunk_size:  10

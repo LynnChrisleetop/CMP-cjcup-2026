@@ -1,0 +1,53 @@
+Loading CCD dictionary from /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/esmfold2-calibration-20261120/weights-xet/ccd.pkl
+model loaded
+fold alt80_design_3_0
+Traceback (most recent call last):
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-motif-scaffold-v2-20261122/apo-diagnostic/fold-only.py", line 29, in <module>
+    pred=builder.fold(model,spec,num_loops=20,num_sampling_steps=200,num_diffusion_samples=1,seed=46,msa_max_depth=1024,complex_id=sid)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/esmfold2-calibration-20261120/biohub-esm/esm/models/esmfold2/processor.py", line 428, in fold
+    output = model(
+             ^^^^^^
+  File "/pyg-vepfs/public/qlw/nf-pipelines/tools/esmfold2/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/nf-pipelines/tools/esmfold2/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/nf-pipelines/tools/esmfold2/.venv/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/esmfold2-calibration-20261120/biohub-esm/esm/models/esmfold2/model.py", line 2031, in forward
+    lm_z = self.language_model(lm_hidden_states.detach())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/nf-pipelines/tools/esmfold2/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/nf-pipelines/tools/esmfold2/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/esmfold2-calibration-20261120/biohub-esm/esm/models/esmfold2/layers.py", line 3207, in forward
+    lm_z = self.pair_from_tokens(self.token_state(hidden_states))
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/esmfold2-calibration-20261120/biohub-esm/esm/models/esmfold2/layers.py", line 3214, in token_state
+    lm_z = self.base_z_linear(hidden_states)  # [B, L, 81, d_z]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/nf-pipelines/tools/esmfold2/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/nf-pipelines/tools/esmfold2/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/nf-pipelines/tools/esmfold2/.venv/lib/python3.12/site-packages/torch/nn/modules/container.py", line 253, in forward
+    input = module(input)
+            ^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/nf-pipelines/tools/esmfold2/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/nf-pipelines/tools/esmfold2/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pyg-vepfs/public/qlw/nf-pipelines/tools/esmfold2/.venv/lib/python3.12/site-packages/torch/nn/modules/linear.py", line 134, in forward
+    return F.linear(input, self.weight, self.bias)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: expected m1 and m2 to have the same dtype, but got: c10::BFloat16 != float

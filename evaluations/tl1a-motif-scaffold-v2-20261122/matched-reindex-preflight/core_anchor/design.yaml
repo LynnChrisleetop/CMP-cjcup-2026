@@ -1,0 +1,89 @@
+{
+  "entities": [
+    {
+      "file": {
+        "path": "reference.pdb",
+        "include": [
+          {
+            "chain": {
+              "id": "A"
+            }
+          },
+          {
+            "chain": {
+              "id": "B"
+            }
+          },
+          {
+            "chain": {
+              "id": "C"
+            }
+          },
+          {
+            "chain": {
+              "id": "D",
+              "res_index": "22..25,54..61"
+            }
+          }
+        ],
+        "structure_groups": [
+          {
+            "group": {
+              "id": "A",
+              "visibility": 1
+            }
+          },
+          {
+            "group": {
+              "id": "B",
+              "visibility": 1
+            }
+          },
+          {
+            "group": {
+              "id": "C",
+              "visibility": 1
+            }
+          },
+          {
+            "group": {
+              "id": "D",
+              "visibility": 1,
+              "res_index": "22,23,24,25,54,55,56,57,58,59,60,61"
+            }
+          }
+        ],
+        "design_insertions": [
+          {
+            "insertion": {
+              "id": "D",
+              "res_index": 22,
+              "num_residues": "21"
+            }
+          },
+          {
+            "insertion": {
+              "id": "D",
+              "res_index": 26,
+              "num_residues": "28"
+            }
+          },
+          {
+            "insertion": {
+              "id": "D",
+              "res_index": 62,
+              "num_residues": "19"
+            }
+          }
+        ],
+        "reset_res_index": [
+          {
+            "chain": {
+              "id": "D"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

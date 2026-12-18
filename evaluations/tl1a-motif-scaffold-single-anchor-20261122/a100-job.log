@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-motif-scaffold-single-anchor-20261122/run-a100.py", line 21, in <module>
+    subprocess.run([*argv,str(script),*(['single_anchor'] if log=='screen.log' else [])],cwd=d,stdout=out,stderr=subprocess.STDOUT,check=True,env=env)
+  File "/usr/lib/python3.10/subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/pyg-vepfs/public/qlw/nf-pipelines/tools/esmfold2/.venv/bin/python', '-u', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-motif-scaffold-single-anchor-20261122/screen.py', 'single_anchor']' died with <Signals.SIGTERM: 15>.
+Traceback (most recent call last):
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-motif-scaffold-single-anchor-20261122/run-a100.py", line 24, in <module>
+    subprocess.run([*argv,str(script),*(['single_anchor'] if log=='screen.log' else [])],cwd=d,stdout=out,stderr=subprocess.STDOUT,check=True,env=env)
+  File "/usr/lib/python3.10/subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/pyg-vepfs/public/qlw/nf-pipelines/tools/esmfold2/.venv/bin/python', '-u', '/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-motif-scaffold-single-anchor-20261122/screen.py', 'single_anchor']' died with <Signals.SIGTERM: 15>.
