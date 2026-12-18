@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "name": "selfassoc_d20_v10_05",
+  "chains": [
+    {
+      "chain_id": "A",
+      "role": "target",
+      "sequence": "DEKVKKEIERLEEKIELLEELIEEGLISKQEALELLKDIKKELERIKKKIEEGPPEEEEAKKKIKELEEKIKKLEKKLEE",
+      "msa_mode": "single_sequence"
+    },
+    {
+      "chain_id": "B",
+      "role": "binder",
+      "sequence": "DEKVKKEIERLEEKIELLEELIEEGLISKQEALELLKDIKKELERIKKKIEEGPPEEEEAKKKIKELEEKIKKLEKKLEE",
+      "msa_mode": "single_sequence"
+    }
+  ],
+  "seeds": [
+    42,
+    43
+  ],
+  "num_samples": 1
+}

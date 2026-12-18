@@ -1,0 +1,58 @@
+{
+  "reviewed_utc": "2026-11-18T09:15:49.544530+00:00",
+  "source_urls": [
+    "https://aiprotein.sjtu.edu.cn/rules",
+    "https://aiprotein.sjtu.edu.cn/targets"
+  ],
+  "deadline": "2026-11-30T23:59:59+08:00",
+  "minibinder_length": [
+    40,
+    100
+  ],
+  "max_distinct_sequences_per_track": 20,
+  "updates_allowed_until_deadline": true,
+  "target": {
+    "uniprot": "O95150",
+    "range_1based": [
+      72,
+      251
+    ],
+    "length": 180,
+    "oligomer": "trimer",
+    "tag": "N-terminal His-tag; exact tag/linker and expression/glycosylation not resolved here"
+  },
+  "novelty": {
+    "known_same_target_minibinder_max_identity": 0.7,
+    "coverage_condition": 0.8,
+    "duplicate_identity": 1.0,
+    "duplicate_coverage_strictly_greater_than": 0.9,
+    "official_frozen_reference_database": "not obtained"
+  },
+  "official_computational_screen": {
+    "model": "ESMFold2 as named by rules",
+    "metric": "ipSAE",
+    "samples": 1,
+    "seeds": 1,
+    "templates": false,
+    "target_MSA_only": true,
+    "exact_model_weights_seed_and_scoring_cutoffs": "not obtained; AF2/OF3 results are independent proxies"
+  },
+  "experimental_developability": {
+    "three_of_five": [
+      "AC-SINS delta lambda max <=9.5 nm",
+      "BVP <=10",
+      "NanoDSF Tm >=60 C",
+      "Tonset >=55 C",
+      "Tagg >=60 C"
+    ],
+    "interpretation": "organizer experimental follow-up/bonus for selected candidates, not five assays that must be completed before sequence submission"
+  },
+  "unresolved": [
+    "registration and team category confirmation",
+    "official upload template and required fields",
+    "official frozen same-target novelty references",
+    "exact official computational pipeline details",
+    "experimental construct linker/glycosylation context"
+  ],
+  "local_raw_snapshot": "sources/rules-bundle-current.js"
+}

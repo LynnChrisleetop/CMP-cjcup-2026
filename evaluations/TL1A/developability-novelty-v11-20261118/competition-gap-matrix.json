@@ -1,0 +1,52 @@
+[
+  {
+    "requirement": "TL1A minibinder 40–100 aa、20种标准氨基酸、单链单模块、成熟结合区",
+    "status": "本地序列检查通过",
+    "evidence": "主备均80 aa，无标签/Fc/TM/非天然残基/二硫键依赖；三螺旋单模块为设计输入及预测结构证据"
+  },
+  {
+    "requirement": "从头设计来源，不以同靶点已验证阳性序列轻改",
+    "status": "本地来源链已补齐",
+    "evidence": "design-lineage.json：长度/二级结构条件生成design_2_0，后续有限位点优化；不是基础模型训练集审计"
+  },
+  {
+    "requirement": "同靶点已知minibinder ≥80%覆盖时一致性≤70%；重复性检查",
+    "status": "公开库未见警报，官方审核未完成",
+    "evidence": "PDB、Swiss-Prot和两件TL1A专利补充筛查；缺官方冻结同靶点阳性参考集及官方比对实现"
+  },
+  {
+    "requirement": "官方范围O95150 72–251，180 aa三聚体",
+    "status": "完整目标MSA及独立AF2/OF3复核",
+    "evidence": "full-target-msa、runs/TL1A/af2-standard-fulltarget-v11-20261118、of3-fulltarget-v11-20261118；旧164 aa结果保留"
+  },
+  {
+    "requirement": "官方统一结构评分",
+    "status": "尚未复现官方模型环境",
+    "evidence": "官方写ESMFold2/ipSAE，准确版本/权重/随机种子/阈值未知；本地AF2与OF3/ipSAE仅代理"
+  },
+  {
+    "requirement": "可开发性",
+    "status": "计算筛查已补充，实验性质未知",
+    "evidence": "序列/SASA、单体折叠、同序列二聚体风险；AC-SINS/BVP/NanoDSF不是现阶段必须补做的提交前实验，未伪报实测"
+  },
+  {
+    "requirement": "≤20条不同序列/赛道及多样性",
+    "status": "数量满足，组合多样性有限",
+    "evidence": "当前主备两条为同家族、79/80一致；无需凑满20，不能称为正交备选"
+  },
+  {
+    "requirement": "报名、队伍类别及官方上传模板",
+    "status": "待账号/报名资料核实",
+    "evidence": "没有把未知报名状态写成未报名或已报名；candidate-draft仅内部草案"
+  },
+  {
+    "requirement": "提交截止与更新",
+    "status": "公开规则已明确，尚未提交",
+    "evidence": "2026-11-30 23:59:59 北京时间；截止前允许更新，以最后有效完整确认提交为准"
+  },
+  {
+    "requirement": "靶点实验构建",
+    "status": "部分已明确",
+    "evidence": "官方N端His标签；准确标签/连接肽/表达与糖基化仍不明确，N133/N229只做几何接近性提示"
+  }
+]

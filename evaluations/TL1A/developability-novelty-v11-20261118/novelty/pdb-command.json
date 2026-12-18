@@ -1,0 +1,22 @@
+[
+  "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/TL1A/developability-novelty-v11-20261118/tools/mmseqs/bin/mmseqs",
+  "easy-search",
+  "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/TL1A/developability-novelty-v11-20261118/candidates-and-controls.fasta",
+  "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/TL1A/developability-novelty-v11-20261118/novelty/pdb-proteins.fasta",
+  "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/TL1A/developability-novelty-v11-20261118/novelty/pdb-hits.tsv",
+  "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/TL1A/developability-novelty-v11-20261118/novelty/mmseqs-tmp",
+  "--threads",
+  "8",
+  "-s",
+  "7.5",
+  "--max-seqs",
+  "5000",
+  "--mask",
+  "0",
+  "--comp-bias-corr",
+  "0",
+  "-e",
+  "100",
+  "--format-output",
+  "query,target,fident,alnlen,qstart,qend,qlen,tstart,tend,tlen,evalue,bits,qaln,taln"
+]

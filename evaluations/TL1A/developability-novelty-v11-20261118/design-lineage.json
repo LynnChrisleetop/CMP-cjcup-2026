@@ -1,0 +1,80 @@
+{
+  "lineage": [
+    {
+      "id": "design_2_0",
+      "parent": null,
+      "sequence": "DEKVKKEIERLEEEIELLEELIEEGLISKQEALEQLKDIKHRLERIKKKIEEGEANKEEAEAKIKELEEKIKKLEKKLEE",
+      "sequence_sha256": "450423f90db9d16a0c203beb89a16f3a88dbcbf79e9c8500baa025c57e4d6f55",
+      "source_file": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v7-helical80-20261118/outputs/intermediate_designs_inverse_folded/design_2_0.cif",
+      "source_sha256": "c3ad6c727198aac3caae50cf475e988a61a907cbd1ac15ea526dc73e28642393",
+      "changes_from_parent": []
+    },
+    {
+      "id": "d20_v8_03",
+      "parent": "design_2_0",
+      "sequence": "DEKVKKEIERLEEKIELLEELIEEGLISKQEALELLKDIKKELERIKKKIEEGEANKEEAEAKIKELEEKIKKLEKKLEE",
+      "sequence_sha256": "a38650b17550b8977a8cb61412e79d6ce7b58b3b927ae5d8c882edda7610e011",
+      "source_file": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/design2_0-interface-opt-v8-20261118/selection.json",
+      "source_sha256": "17040b1d8f40a33a8d0546d5b0fe2f97027a62fe8fea927f3ff4d1ae07c4895d",
+      "changes_from_parent": [
+        "E14K",
+        "Q35L",
+        "H41K",
+        "R42E"
+      ]
+    },
+    {
+      "id": "d20_v9_02",
+      "parent": "d20_v8_03",
+      "sequence": "DEKVKKEIERLEEKIELLEELIEEGLISKQEALELLKDIKKELERIKKKIEEGEAEEEEAKKKIKELEEKIKKLEKKLEE",
+      "sequence_sha256": "31065d01f9165425272965e122c49ff450e7a567e8d004dc501b437e673840b5",
+      "source_file": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/design2_0-stability-opt-v9-20261118/selection.json",
+      "source_sha256": "c76f4c44d31a8dc187b4fe1a1de09a392fac25dec4513cbc9fced3ae92463b34",
+      "changes_from_parent": [
+        "N56E",
+        "K57E",
+        "E61K",
+        "A62K"
+      ]
+    },
+    {
+      "id": "d20_v10_05",
+      "parent": "d20_v9_02",
+      "sequence": "DEKVKKEIERLEEKIELLEELIEEGLISKQEALELLKDIKKELERIKKKIEEGPPEEEEAKKKIKELEEKIKKLEKKLEE",
+      "sequence_sha256": "f859e438ec46e69aa680d860bacc12a6498a4bcec598335eb76f16ff4aa039fc",
+      "source_file": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/loop2-opt-v10-20261118/selection.json",
+      "source_sha256": "975812a6cf7656405b2259fffef5eaa1f064701fe88898941e5a8fc1dddf2897",
+      "changes_from_parent": [
+        "E54P",
+        "A55P"
+      ]
+    },
+    {
+      "id": "d20_v11_06",
+      "parent": "d20_v10_05",
+      "sequence": "DEKVKKEIERLEEKIELLEELIEEGLISKQEALELLKDIKKELERIKKKIEEGPPEQEEAKKKIKELEEKIKKLEKKLEE",
+      "sequence_sha256": "b29757c9caede0afab9353a3116b5a672f36d5574a976a233e83b59c263ee3f5",
+      "source_file": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/af2-standard-msa-v11-20261118/sequences.json",
+      "changes_from_parent": [
+        "E57Q"
+      ]
+    },
+    {
+      "id": "d20_v11_07",
+      "parent": "d20_v10_05",
+      "sequence": "DEKVKKEIERLEEKIELLEELIEEGLISKQEALELLKDIKKELERIKKKIEEGPPEREEAKKKIKELEEKIKKLEKKLEE",
+      "sequence_sha256": "43eb1551fd5042e61eac9e0c43aa82dcab0a7d7378aaf1d5c06efff4f62ec63f",
+      "source_file": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/af2-standard-msa-v11-20261118/sequences.json",
+      "changes_from_parent": [
+        "E57R"
+      ]
+    }
+  ],
+  "de_novo_evidence": {
+    "config": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v7-helical80-20261118/design.yaml",
+    "sha256": "b0f1afd3c3f0d5b39fe61ec3ce3be13286c9924623b721c19608663e56782554",
+    "binder_input": "length 80 and H22-U7-H22-U7-H22 secondary-structure conditioning; no binder sequence supplied",
+    "general_target_structure": "2RE9 trimer",
+    "scope": "Audited project inputs and local lineage support de novo origin; not a legal novelty clearance or audit of foundation-model training data."
+  }
+}

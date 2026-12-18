@@ -1,0 +1,43 @@
+{
+  "bindcraft-env": {
+    "biopython": "1.88",
+    "numpy": "1.26.4",
+    "colabfold": "not installed as named distribution",
+    "alphafold-colabfold": "not installed as named distribution",
+    "jax": "0.4.35",
+    "jaxlib": "0.4.34",
+    "pyrosetta": "2026.29+releasequarterly.80a0635615"
+  },
+  "boltzgen-v6-env": {
+    "boltzgen": "0.3.2",
+    "torch": "2.7.1+cu126"
+  },
+  "OF3_CLI_git_commit": "a52ad9f361d3ccfd4406bb0de4210885c7a8263a",
+  "OF3_model_server_version": "see stored server job artifacts; client commit is not a claim about model weights",
+  "MMseqs2": "6b89b5ca0e0135b6a41fce80add4d17c3f586fb7",
+  "ipSAE": {
+    "commit": "6174cf9e71cb1bd660cc805856a18c4871a6dec3",
+    "script_sha256": "10cf9b08c68c91e06cb28526cf2026f47a3980c9048fd3226d13e3304eaf1c27",
+    "cutoffs": [
+      [
+        10,
+        10
+      ],
+      [
+        15,
+        15
+      ]
+    ],
+    "scope": "unmodified scorer; PAE adapters are separate, audit available in score_ipsae.py"
+  },
+  "vendored_AF2_packages": {
+    "colabfold": {
+      "version": "1.5.5",
+      "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/af2-standard-msa-v9-20261118/vendor/colabfold-1.5.5.dist-info/METADATA"
+    },
+    "alphafold-colabfold": {
+      "version": "2.3.6",
+      "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/af2-standard-msa-v9-20261118/vendor/alphafold_colabfold-2.3.6.dist-info/METADATA"
+    }
+  }
+}
