@@ -1,0 +1,8 @@
+# Chn1 Chn2  PAE Dist  Type   ipSAE    ipSAE_d0chn ipSAE_d0dom  ipTM_af  ipTM_d0chn     pDockQ     pDockQ2    LIS      n0res  n0chn  n0dom   d0res   d0chn   d0dom  nres1   nres2   dist1   dist2  Model
+# A    D     15   15   asym  0.005539    0.183126    0.122719    -1.000    0.089162      0.0183     0.0073     0.0336       3    299    181    1.00    6.35    5.01    170      11      33      11   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/IL7RA/shared-face03-mask-regions-20261122/interface-review/shared_face_03/ESMFold2_blind-51/model
+alias color_A_D, color gray80, all; color magenta, chain  A and resi 19-41+48-68+70-91+94-120+124-150+158-172+174-208; color orange, chain  D and resi 15-16+18-20+22-23+36-37+40+43
+
+# D    A     15   15   asym  0.012912    0.204562    0.075562    -1.000    0.090439      0.0183     0.0073     0.0707      33    299     96    1.45    6.35    3.57     61      35      38      18   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/IL7RA/shared-face03-mask-regions-20261122/interface-review/shared_face_03/ESMFold2_blind-51/model
+# A    D     15   15   max   0.012912    0.204562    0.122719    -1.000    0.090439      0.0183     0.0073     0.0522      33    299    181    1.45    6.35    5.01    170      61      33      38   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/IL7RA/shared-face03-mask-regions-20261122/interface-review/shared_face_03/ESMFold2_blind-51/model
+alias color_D_A, color gray80, all; color orange, chain  D and resi 3-63; color magenta, chain  A and resi 22-26+33-37+51+53+55-57+63+65+72+74+76+79-83+85+87+101-107+139
+

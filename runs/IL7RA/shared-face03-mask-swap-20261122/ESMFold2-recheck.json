@@ -1,0 +1,903 @@
+[
+  {
+    "id": "shared_face_03",
+    "engine": "ESMFold2",
+    "replicate": "capture-44",
+    "ipSAE": {
+      "10": 0.667252,
+      "15": 0.654721
+    },
+    "contacts_uniprot": [
+      76,
+      77,
+      78,
+      79,
+      80,
+      100,
+      101,
+      102,
+      103,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      210,
+      211,
+      212,
+      213
+    ],
+    "glycosite_ND2_distances_A": [
+      [
+        49,
+        17.912288665771484
+      ],
+      [
+        65,
+        34.421199798583984
+      ],
+      [
+        151,
+        16.74592399597168
+      ],
+      [
+        182,
+        18.012727737426758
+      ],
+      [
+        232,
+        45.44072723388672
+      ],
+      [
+        233,
+        51.60960388183594
+      ]
+    ],
+    "heavy_clashes": 0,
+    "pose_RMSD_A": 3.0123874601651166,
+    "crystal_NAG2_fixed_graft": [
+      {
+        "site": 49,
+        "min_binder_A": 16.01531933128023,
+        "severe_overlap": 0,
+        "target_environment_overlap": 0
+      },
+      {
+        "site": 65,
+        "min_binder_A": 30.088069782248567,
+        "severe_overlap": 0,
+        "target_environment_overlap": 15
+      },
+      {
+        "site": 151,
+        "min_binder_A": 15.105565755749918,
+        "severe_overlap": 0,
+        "target_environment_overlap": 0
+      }
+    ],
+    "N182_probe": [
+      {
+        "template": 49,
+        "angle_deg": -30,
+        "target_overlap": 3,
+        "binder_overlap": 0,
+        "min_sep_A": 13.328468267310749
+      },
+      {
+        "template": 49,
+        "angle_deg": -15,
+        "target_overlap": 9,
+        "binder_overlap": 0,
+        "min_sep_A": 15.004034149811154
+      },
+      {
+        "template": 49,
+        "angle_deg": 0,
+        "target_overlap": 10,
+        "binder_overlap": 0,
+        "min_sep_A": 16.29168325788945
+      },
+      {
+        "template": 49,
+        "angle_deg": 15,
+        "target_overlap": 5,
+        "binder_overlap": 0,
+        "min_sep_A": 17.438164253664734
+      },
+      {
+        "template": 49,
+        "angle_deg": 30,
+        "target_overlap": 0,
+        "binder_overlap": 0,
+        "min_sep_A": 18.304019100497854
+      },
+      {
+        "template": 65,
+        "angle_deg": -30,
+        "target_overlap": 8,
+        "binder_overlap": 0,
+        "min_sep_A": 11.134084579394893
+      },
+      {
+        "template": 65,
+        "angle_deg": -15,
+        "target_overlap": 10,
+        "binder_overlap": 0,
+        "min_sep_A": 12.522792215640301
+      },
+      {
+        "template": 65,
+        "angle_deg": 0,
+        "target_overlap": 10,
+        "binder_overlap": 0,
+        "min_sep_A": 14.384250142594627
+      },
+      {
+        "template": 65,
+        "angle_deg": 15,
+        "target_overlap": 7,
+        "binder_overlap": 0,
+        "min_sep_A": 16.083806480543586
+      },
+      {
+        "template": 65,
+        "angle_deg": 30,
+        "target_overlap": 6,
+        "binder_overlap": 0,
+        "min_sep_A": 16.440017859208474
+      },
+      {
+        "template": 151,
+        "angle_deg": -30,
+        "target_overlap": 0,
+        "binder_overlap": 0,
+        "min_sep_A": 12.875511021509412
+      },
+      {
+        "template": 151,
+        "angle_deg": -15,
+        "target_overlap": 0,
+        "binder_overlap": 0,
+        "min_sep_A": 12.848589088089902
+      },
+      {
+        "template": 151,
+        "angle_deg": 0,
+        "target_overlap": 0,
+        "binder_overlap": 0,
+        "min_sep_A": 13.381139666348048
+      },
+      {
+        "template": 151,
+        "angle_deg": 15,
+        "target_overlap": 2,
+        "binder_overlap": 0,
+        "min_sep_A": 14.378206247474798
+      },
+      {
+        "template": 151,
+        "angle_deg": 30,
+        "target_overlap": 2,
+        "binder_overlap": 0,
+        "min_sep_A": 15.691838185415998
+      }
+    ],
+    "seed": 44,
+    "mode": "capture",
+    "cross_engine": [
+      {
+        "engine": "AF2",
+        "replicate": "model_1",
+        "pose_RMSD_A": 2.9438865063923494,
+        "epitope_jaccard": 0.85
+      },
+      {
+        "engine": "AF2",
+        "replicate": "model_3",
+        "pose_RMSD_A": 2.5744515543708797,
+        "epitope_jaccard": 0.8
+      },
+      {
+        "engine": "OF3",
+        "replicate": "seed42",
+        "pose_RMSD_A": 3.9582946120816507,
+        "epitope_jaccard": 0.8
+      },
+      {
+        "engine": "OF3",
+        "replicate": "seed43",
+        "pose_RMSD_A": 3.6186776857456144,
+        "epitope_jaccard": 0.7142857142857143
+      },
+      {
+        "engine": "OF3",
+        "replicate": "seed44",
+        "pose_RMSD_A": 3.2087199646398696,
+        "epitope_jaccard": 0.7272727272727273
+      },
+      {
+        "engine": "OF3",
+        "replicate": "seed45",
+        "pose_RMSD_A": 3.497537707422577,
+        "epitope_jaccard": 0.7619047619047619
+      }
+    ]
+  },
+  {
+    "id": "shared_face_03",
+    "engine": "ESMFold2",
+    "replicate": "swap-44",
+    "ipSAE": {
+      "10": 0.163842,
+      "15": 0.208487
+    },
+    "contacts_uniprot": [
+      77,
+      78,
+      79,
+      80,
+      81,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      158,
+      159,
+      161,
+      211,
+      212
+    ],
+    "glycosite_ND2_distances_A": [
+      [
+        49,
+        14.439010620117188
+      ],
+      [
+        65,
+        30.112478256225586
+      ],
+      [
+        151,
+        18.698698043823242
+      ],
+      [
+        182,
+        19.588239669799805
+      ],
+      [
+        232,
+        48.8460807800293
+      ],
+      [
+        233,
+        52.546207427978516
+      ]
+    ],
+    "heavy_clashes": 0,
+    "pose_RMSD_A": 10.239896241780084,
+    "crystal_NAG2_fixed_graft": [
+      {
+        "site": 49,
+        "min_binder_A": 12.122616481903163,
+        "severe_overlap": 0,
+        "target_environment_overlap": 0
+      },
+      {
+        "site": 65,
+        "min_binder_A": 25.471918414861552,
+        "severe_overlap": 0,
+        "target_environment_overlap": 13
+      },
+      {
+        "site": 151,
+        "min_binder_A": 16.069135094511655,
+        "severe_overlap": 0,
+        "target_environment_overlap": 0
+      }
+    ],
+    "N182_probe": [
+      {
+        "template": 49,
+        "angle_deg": -30,
+        "target_overlap": 3,
+        "binder_overlap": 0,
+        "min_sep_A": 14.471068939154987
+      },
+      {
+        "template": 49,
+        "angle_deg": -15,
+        "target_overlap": 6,
+        "binder_overlap": 0,
+        "min_sep_A": 16.628741307138633
+      },
+      {
+        "template": 49,
+        "angle_deg": 0,
+        "target_overlap": 10,
+        "binder_overlap": 0,
+        "min_sep_A": 17.859442297351602
+      },
+      {
+        "template": 49,
+        "angle_deg": 15,
+        "target_overlap": 3,
+        "binder_overlap": 0,
+        "min_sep_A": 19.01625118230161
+      },
+      {
+        "template": 49,
+        "angle_deg": 30,
+        "target_overlap": 0,
+        "binder_overlap": 0,
+        "min_sep_A": 19.842055509534845
+      },
+      {
+        "template": 65,
+        "angle_deg": -30,
+        "target_overlap": 7,
+        "binder_overlap": 0,
+        "min_sep_A": 12.67056817424628
+      },
+      {
+        "template": 65,
+        "angle_deg": -15,
+        "target_overlap": 8,
+        "binder_overlap": 0,
+        "min_sep_A": 13.738049310482829
+      },
+      {
+        "template": 65,
+        "angle_deg": 0,
+        "target_overlap": 7,
+        "binder_overlap": 0,
+        "min_sep_A": 15.381023014540956
+      },
+      {
+        "template": 65,
+        "angle_deg": 15,
+        "target_overlap": 5,
+        "binder_overlap": 0,
+        "min_sep_A": 17.287554153015193
+      },
+      {
+        "template": 65,
+        "angle_deg": 30,
+        "target_overlap": 4,
+        "binder_overlap": 0,
+        "min_sep_A": 18.188124899847292
+      },
+      {
+        "template": 151,
+        "angle_deg": -30,
+        "target_overlap": 0,
+        "binder_overlap": 0,
+        "min_sep_A": 14.954266354169182
+      },
+      {
+        "template": 151,
+        "angle_deg": -15,
+        "target_overlap": 0,
+        "binder_overlap": 0,
+        "min_sep_A": 14.711171558834193
+      },
+      {
+        "template": 151,
+        "angle_deg": 0,
+        "target_overlap": 0,
+        "binder_overlap": 0,
+        "min_sep_A": 15.019801619754384
+      },
+      {
+        "template": 151,
+        "angle_deg": 15,
+        "target_overlap": 1,
+        "binder_overlap": 0,
+        "min_sep_A": 15.828214617466779
+      },
+      {
+        "template": 151,
+        "angle_deg": 30,
+        "target_overlap": 2,
+        "binder_overlap": 0,
+        "min_sep_A": 17.015666348874237
+      }
+    ],
+    "seed": 44,
+    "mode": "swap",
+    "cross_engine": [
+      {
+        "engine": "AF2",
+        "replicate": "model_1",
+        "pose_RMSD_A": 10.14651738104628,
+        "epitope_jaccard": 0.5909090909090909
+      },
+      {
+        "engine": "AF2",
+        "replicate": "model_3",
+        "pose_RMSD_A": 7.886786620702073,
+        "epitope_jaccard": 0.6190476190476191
+      },
+      {
+        "engine": "OF3",
+        "replicate": "seed42",
+        "pose_RMSD_A": 11.513532587625479,
+        "epitope_jaccard": 0.5454545454545454
+      },
+      {
+        "engine": "OF3",
+        "replicate": "seed43",
+        "pose_RMSD_A": 11.148480928264192,
+        "epitope_jaccard": 0.5454545454545454
+      },
+      {
+        "engine": "OF3",
+        "replicate": "seed44",
+        "pose_RMSD_A": 10.598287538255732,
+        "epitope_jaccard": 0.5652173913043478
+      },
+      {
+        "engine": "OF3",
+        "replicate": "seed45",
+        "pose_RMSD_A": 10.705993864042611,
+        "epitope_jaccard": 0.5217391304347826
+      }
+    ]
+  },
+  {
+    "id": "shared_face_03",
+    "engine": "ESMFold2",
+    "replicate": "capture-47",
+    "ipSAE": {
+      "10": 0.188694,
+      "15": 0.224852
+    },
+    "contacts_uniprot": [
+      51,
+      77,
+      78,
+      79,
+      80,
+      81,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      158,
+      159,
+      160,
+      161,
+      162,
+      211,
+      212,
+      213
+    ],
+    "glycosite_ND2_distances_A": [
+      [
+        49,
+        13.41268539428711
+      ],
+      [
+        65,
+        29.786144256591797
+      ],
+      [
+        151,
+        16.76164436340332
+      ],
+      [
+        182,
+        17.856721878051758
+      ],
+      [
+        232,
+        49.00587463378906
+      ],
+      [
+        233,
+        49.902217864990234
+      ]
+    ],
+    "heavy_clashes": 0,
+    "pose_RMSD_A": 7.978053553151942,
+    "crystal_NAG2_fixed_graft": [
+      {
+        "site": 49,
+        "min_binder_A": 11.734189658445295,
+        "severe_overlap": 0,
+        "target_environment_overlap": 0
+      },
+      {
+        "site": 65,
+        "min_binder_A": 24.15031661973541,
+        "severe_overlap": 0,
+        "target_environment_overlap": 19
+      },
+      {
+        "site": 151,
+        "min_binder_A": 14.562584474767181,
+        "severe_overlap": 0,
+        "target_environment_overlap": 0
+      }
+    ],
+    "N182_probe": [
+      {
+        "template": 49,
+        "angle_deg": -30,
+        "target_overlap": 8,
+        "binder_overlap": 0,
+        "min_sep_A": 12.777565515517843
+      },
+      {
+        "template": 49,
+        "angle_deg": -15,
+        "target_overlap": 9,
+        "binder_overlap": 0,
+        "min_sep_A": 14.725549711663014
+      },
+      {
+        "template": 49,
+        "angle_deg": 0,
+        "target_overlap": 9,
+        "binder_overlap": 0,
+        "min_sep_A": 15.991673674461511
+      },
+      {
+        "template": 49,
+        "angle_deg": 15,
+        "target_overlap": 4,
+        "binder_overlap": 0,
+        "min_sep_A": 17.13253943974604
+      },
+      {
+        "template": 49,
+        "angle_deg": 30,
+        "target_overlap": 0,
+        "binder_overlap": 0,
+        "min_sep_A": 18.019745479237844
+      },
+      {
+        "template": 65,
+        "angle_deg": -30,
+        "target_overlap": 14,
+        "binder_overlap": 0,
+        "min_sep_A": 10.918680427893793
+      },
+      {
+        "template": 65,
+        "angle_deg": -15,
+        "target_overlap": 11,
+        "binder_overlap": 0,
+        "min_sep_A": 12.018255849065165
+      },
+      {
+        "template": 65,
+        "angle_deg": 0,
+        "target_overlap": 6,
+        "binder_overlap": 0,
+        "min_sep_A": 13.711333350934911
+      },
+      {
+        "template": 65,
+        "angle_deg": 15,
+        "target_overlap": 5,
+        "binder_overlap": 0,
+        "min_sep_A": 15.706198240015768
+      },
+      {
+        "template": 65,
+        "angle_deg": 30,
+        "target_overlap": 3,
+        "binder_overlap": 0,
+        "min_sep_A": 16.40658028700853
+      },
+      {
+        "template": 151,
+        "angle_deg": -30,
+        "target_overlap": 7,
+        "binder_overlap": 0,
+        "min_sep_A": 13.182880642723958
+      },
+      {
+        "template": 151,
+        "angle_deg": -15,
+        "target_overlap": 7,
+        "binder_overlap": 0,
+        "min_sep_A": 12.926363754875304
+      },
+      {
+        "template": 151,
+        "angle_deg": 0,
+        "target_overlap": 4,
+        "binder_overlap": 0,
+        "min_sep_A": 13.236153417911337
+      },
+      {
+        "template": 151,
+        "angle_deg": 15,
+        "target_overlap": 3,
+        "binder_overlap": 0,
+        "min_sep_A": 14.05527090440899
+      },
+      {
+        "template": 151,
+        "angle_deg": 30,
+        "target_overlap": 1,
+        "binder_overlap": 0,
+        "min_sep_A": 15.252281146446313
+      }
+    ],
+    "seed": 47,
+    "mode": "capture",
+    "cross_engine": [
+      {
+        "engine": "AF2",
+        "replicate": "model_1",
+        "pose_RMSD_A": 7.760550582009841,
+        "epitope_jaccard": 0.6956521739130435
+      },
+      {
+        "engine": "AF2",
+        "replicate": "model_3",
+        "pose_RMSD_A": 6.094354090078424,
+        "epitope_jaccard": 0.7272727272727273
+      },
+      {
+        "engine": "OF3",
+        "replicate": "seed42",
+        "pose_RMSD_A": 9.095442686966042,
+        "epitope_jaccard": 0.6521739130434783
+      },
+      {
+        "engine": "OF3",
+        "replicate": "seed43",
+        "pose_RMSD_A": 8.692684081005316,
+        "epitope_jaccard": 0.6521739130434783
+      },
+      {
+        "engine": "OF3",
+        "replicate": "seed44",
+        "pose_RMSD_A": 8.189828336531821,
+        "epitope_jaccard": 0.6666666666666666
+      },
+      {
+        "engine": "OF3",
+        "replicate": "seed45",
+        "pose_RMSD_A": 8.11029242675218,
+        "epitope_jaccard": 0.625
+      }
+    ]
+  },
+  {
+    "id": "shared_face_03",
+    "engine": "ESMFold2",
+    "replicate": "swap-47",
+    "ipSAE": {
+      "10": 0.651575,
+      "15": 0.6425
+    },
+    "contacts_uniprot": [
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      100,
+      101,
+      102,
+      103,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      210,
+      211,
+      212,
+      213
+    ],
+    "glycosite_ND2_distances_A": [
+      [
+        49,
+        17.97453498840332
+      ],
+      [
+        65,
+        33.04738235473633
+      ],
+      [
+        151,
+        16.732852935791016
+      ],
+      [
+        182,
+        17.444740295410156
+      ],
+      [
+        232,
+        44.81789016723633
+      ],
+      [
+        233,
+        49.76591873168945
+      ]
+    ],
+    "heavy_clashes": 0,
+    "pose_RMSD_A": 2.6052498363896426,
+    "crystal_NAG2_fixed_graft": [
+      {
+        "site": 49,
+        "min_binder_A": 15.876761029064093,
+        "severe_overlap": 0,
+        "target_environment_overlap": 0
+      },
+      {
+        "site": 65,
+        "min_binder_A": 27.374279095976423,
+        "severe_overlap": 0,
+        "target_environment_overlap": 19
+      },
+      {
+        "site": 151,
+        "min_binder_A": 15.27380142967567,
+        "severe_overlap": 0,
+        "target_environment_overlap": 0
+      }
+    ],
+    "N182_probe": [
+      {
+        "template": 49,
+        "angle_deg": -30,
+        "target_overlap": 5,
+        "binder_overlap": 0,
+        "min_sep_A": 12.873225219010077
+      },
+      {
+        "template": 49,
+        "angle_deg": -15,
+        "target_overlap": 5,
+        "binder_overlap": 0,
+        "min_sep_A": 14.574060686562953
+      },
+      {
+        "template": 49,
+        "angle_deg": 0,
+        "target_overlap": 4,
+        "binder_overlap": 0,
+        "min_sep_A": 15.837299401352631
+      },
+      {
+        "template": 49,
+        "angle_deg": 15,
+        "target_overlap": 1,
+        "binder_overlap": 0,
+        "min_sep_A": 17.012374297479074
+      },
+      {
+        "template": 49,
+        "angle_deg": 30,
+        "target_overlap": 0,
+        "binder_overlap": 0,
+        "min_sep_A": 17.799287352444992
+      },
+      {
+        "template": 65,
+        "angle_deg": -30,
+        "target_overlap": 12,
+        "binder_overlap": 0,
+        "min_sep_A": 10.617547326303393
+      },
+      {
+        "template": 65,
+        "angle_deg": -15,
+        "target_overlap": 11,
+        "binder_overlap": 0,
+        "min_sep_A": 11.934452083802025
+      },
+      {
+        "template": 65,
+        "angle_deg": 0,
+        "target_overlap": 6,
+        "binder_overlap": 0,
+        "min_sep_A": 13.751450963809855
+      },
+      {
+        "template": 65,
+        "angle_deg": 15,
+        "target_overlap": 3,
+        "binder_overlap": 0,
+        "min_sep_A": 15.628869555499504
+      },
+      {
+        "template": 65,
+        "angle_deg": 30,
+        "target_overlap": 1,
+        "binder_overlap": 0,
+        "min_sep_A": 15.958713870730618
+      },
+      {
+        "template": 151,
+        "angle_deg": -30,
+        "target_overlap": 3,
+        "binder_overlap": 0,
+        "min_sep_A": 12.485862602529817
+      },
+      {
+        "template": 151,
+        "angle_deg": -15,
+        "target_overlap": 4,
+        "binder_overlap": 0,
+        "min_sep_A": 12.393153580599314
+      },
+      {
+        "template": 151,
+        "angle_deg": 0,
+        "target_overlap": 4,
+        "binder_overlap": 0,
+        "min_sep_A": 12.864845300318603
+      },
+      {
+        "template": 151,
+        "angle_deg": 15,
+        "target_overlap": 1,
+        "binder_overlap": 0,
+        "min_sep_A": 13.814007855326066
+      },
+      {
+        "template": 151,
+        "angle_deg": 30,
+        "target_overlap": 1,
+        "binder_overlap": 0,
+        "min_sep_A": 15.09411374425323
+      }
+    ],
+    "seed": 47,
+    "mode": "swap",
+    "cross_engine": [
+      {
+        "engine": "AF2",
+        "replicate": "model_1",
+        "pose_RMSD_A": 2.773745972993084,
+        "epitope_jaccard": 0.9
+      },
+      {
+        "engine": "AF2",
+        "replicate": "model_3",
+        "pose_RMSD_A": 3.075512747752187,
+        "epitope_jaccard": 0.85
+      },
+      {
+        "engine": "OF3",
+        "replicate": "seed42",
+        "pose_RMSD_A": 3.4082661980924227,
+        "epitope_jaccard": 0.7619047619047619
+      },
+      {
+        "engine": "OF3",
+        "replicate": "seed43",
+        "pose_RMSD_A": 3.0339492270303285,
+        "epitope_jaccard": 0.7619047619047619
+      },
+      {
+        "engine": "OF3",
+        "replicate": "seed44",
+        "pose_RMSD_A": 2.554167779618256,
+        "epitope_jaccard": 0.7727272727272727
+      },
+      {
+        "engine": "OF3",
+        "replicate": "seed45",
+        "pose_RMSD_A": 2.8576555272818798,
+        "epitope_jaccard": 0.7272727272727273
+      }
+    ]
+  }
+]

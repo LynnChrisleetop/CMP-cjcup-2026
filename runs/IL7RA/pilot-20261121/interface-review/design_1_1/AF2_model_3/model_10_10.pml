@@ -1,0 +1,8 @@
+# Chn1 Chn2  PAE Dist  Type   ipSAE    ipSAE_d0chn ipSAE_d0dom  ipTM_af  ipTM_d0chn     pDockQ     pDockQ2    LIS      n0res  n0chn  n0dom   d0res   d0chn   d0dom  nres1   nres2   dist1   dist2  Model
+# B    C     10   10   asym  0.011767    0.324438    0.138433    -1.000    0.149638      0.0183     0.0073     0.0980       1    299    101    1.00    6.35    3.67     92       9       4       5   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/IL7RA/pilot-20261121/interface-review/design_1_1/AF2_model_3/model
+alias color_B_C, color gray80, all; color marine, chain  B and resi 20-26+33-38+50-53+58+60+62-66+72-89+97-101+103-113+126-131+143-147+149+159+161+166-167+169+180-181+183-189+193-194+196-201; color lime, chain  C and resi 16+19-20+23+33-34+36-37+40
+
+# C    B     10   10   asym  0.010935    0.308054    0.010935    -1.000    0.118237      0.0183     0.0073     0.0632       3    299     15    1.00    6.35    1.00     12       3       4       3   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/IL7RA/pilot-20261121/interface-review/design_1_1/AF2_model_3/model
+# B    C     10   10   max   0.011767    0.324438    0.138433    -1.000    0.149638      0.0183     0.0073     0.0806       1    299    101    1.00    6.35    3.67     92      12       4       5   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/IL7RA/pilot-20261121/interface-review/design_1_1/AF2_model_3/model
+alias color_C_B, color gray80, all; color lime, chain  C and resi 14-21+23+34+39-40; color marine, chain  B and resi 80-82
+

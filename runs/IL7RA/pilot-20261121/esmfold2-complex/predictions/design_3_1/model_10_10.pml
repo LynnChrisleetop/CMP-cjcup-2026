@@ -1,0 +1,8 @@
+# Chn1 Chn2  PAE Dist  Type   ipSAE    ipSAE_d0chn ipSAE_d0dom  ipTM_af  ipTM_d0chn     pDockQ     pDockQ2    LIS      n0res  n0chn  n0dom   d0res   d0chn   d0dom  nres1   nres2   dist1   dist2  Model
+# A    D     10   10   asym  0.073140    0.452205    0.385348    -1.000    0.321838      0.0183     0.0073     0.2702      42    299    220    1.92    6.35    5.51    175      45      40      32   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/IL7RA/pilot-20261121/esmfold2-complex/predictions/design_3_1/model
+alias color_A_D, color gray80, all; color magenta, chain  A and resi 18-29+32-41+48-68+70-91+94-151+158-209; color orange, chain  D and resi 25-69
+
+# D    A     10   10   asym  0.251443    0.404242    0.323804    -1.000    0.335428      0.0183     0.0073     0.1924     154    299    204    4.62    6.35    5.32     50     154      33      32   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/IL7RA/pilot-20261121/esmfold2-complex/predictions/design_3_1/model
+# A    D     10   10   max   0.251443    0.452205    0.385348    -1.000    0.335428      0.0183     0.0073     0.2313     154    299    220    4.62    6.35    5.51    175      50      40      33   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/IL7RA/pilot-20261121/esmfold2-complex/predictions/design_3_1/model
+alias color_D_A, color gray80, all; color orange, chain  D and resi 21+23-71; color magenta, chain  A and resi 19-40+51-66+71-89+97-120+122-150+158-175+181-206
+

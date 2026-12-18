@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "job_id": "66e0eff2a596",
+  "samples": [
+    {
+      "seed": 42,
+      "sample_id": 1,
+      "mapping": "IL7RA_shared_face_03/seed_42/IL7RA_shared_face_03_seed_42_sample_1_mapping.json",
+      "structure": "IL7RA_shared_face_03/seed_42/IL7RA_shared_face_03_seed_42_sample_1_model.cif",
+      "confidence": "IL7RA_shared_face_03/seed_42/IL7RA_shared_face_03_seed_42_sample_1_confidences.json",
+      "summary": "IL7RA_shared_face_03/seed_42/IL7RA_shared_face_03_seed_42_sample_1_confidences_aggregated.json"
+    },
+    {
+      "seed": 43,
+      "sample_id": 1,
+      "mapping": "IL7RA_shared_face_03/seed_43/IL7RA_shared_face_03_seed_43_sample_1_mapping.json",
+      "structure": "IL7RA_shared_face_03/seed_43/IL7RA_shared_face_03_seed_43_sample_1_model.cif",
+      "confidence": "IL7RA_shared_face_03/seed_43/IL7RA_shared_face_03_seed_43_sample_1_confidences.json",
+      "summary": "IL7RA_shared_face_03/seed_43/IL7RA_shared_face_03_seed_43_sample_1_confidences_aggregated.json"
+    },
+    {
+      "seed": 44,
+      "sample_id": 1,
+      "mapping": "IL7RA_shared_face_03/seed_44/IL7RA_shared_face_03_seed_44_sample_1_mapping.json",
+      "structure": "IL7RA_shared_face_03/seed_44/IL7RA_shared_face_03_seed_44_sample_1_model.cif",
+      "confidence": "IL7RA_shared_face_03/seed_44/IL7RA_shared_face_03_seed_44_sample_1_confidences.json",
+      "summary": "IL7RA_shared_face_03/seed_44/IL7RA_shared_face_03_seed_44_sample_1_confidences_aggregated.json"
+    },
+    {
+      "seed": 45,
+      "sample_id": 1,
+      "mapping": "IL7RA_shared_face_03/seed_45/IL7RA_shared_face_03_seed_45_sample_1_mapping.json",
+      "structure": "IL7RA_shared_face_03/seed_45/IL7RA_shared_face_03_seed_45_sample_1_model.cif",
+      "confidence": "IL7RA_shared_face_03/seed_45/IL7RA_shared_face_03_seed_45_sample_1_confidences.json",
+      "summary": "IL7RA_shared_face_03/seed_45/IL7RA_shared_face_03_seed_45_sample_1_confidences_aggregated.json"
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "chains": [
+      {
+        "chain_id": "A",
+        "role": "target",
+        "msa_mode": "precomputed"
+      },
+      {
+        "chain_id": "D",
+        "role": "binder",
+        "msa_mode": "single_sequence"
+      }
+    ],
+    "ligands": []
+  },
+  "output_dir": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/IL7RA/interface-consensus-20261122/of3-complex/results/66e0eff2a596"
+}
