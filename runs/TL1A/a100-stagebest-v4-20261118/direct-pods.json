@@ -1,0 +1,38 @@
+{
+  "k8s_namespace": "team-pygmalion",
+  "k8s_job_name": "",
+  "log_pod_name": "train-2122775343264702464-4mrqk",
+  "log_container": "trainer",
+  "items": [
+    {
+      "name": "train-2122775343264702464-4mrqk",
+      "provider_kind": "k8s",
+      "node": "",
+      "status": "Succeeded",
+      "ready": false,
+      "restarts": 0,
+      "started_at": "2026-11-17T19:35:19Z",
+      "containers": [
+        "trainer"
+      ]
+    }
+  ],
+  "provider_kind": "k8s",
+  "capabilities": {
+    "events": {
+      "supported": true
+    },
+    "history_logs": {
+      "supported": true
+    },
+    "logs": {
+      "supported": true
+    },
+    "telemetry": {
+      "supported": true
+    },
+    "terminal": {
+      "supported": true
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "checked_at": "2026-11-17T17:00:22.388072+00:00",
+  "job_id": "2122735210737971200",
+  "status": {
+    "stage": "watching",
+    "job_status": "preparing",
+    "message": "",
+    "updated_at": "2026-11-17T17:00:05.083516+00:00"
+  },
+  "tests": {
+    "unit_cases": 3,
+    "real_serializer_integration": "PASS",
+    "bundle_sha256": "PASS",
+    "bounded_source": "PASS"
+  },
+  "tools": {
+    "openfold3": "Health PASS and baseline complex inference completed",
+    "LigandMPNN": "weights present; torch CUDA available; run.py --help PASS",
+    "AlphaFold3": "default Docker image absent; not installed"
+  },
+  "results": {
+    "old72_openfold3": "reports/optimization-audit-20261118/openfold3-baseline72",
+    "new_design": "pending; no new candidate yet"
+  },
+  "monitor_pid": 441488
+}

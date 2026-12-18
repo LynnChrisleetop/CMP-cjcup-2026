@@ -1,0 +1,124 @@
+{
+  "items": [
+    {
+      "ts": "2026-11-17T17:10:19.734664365Z",
+      "line": "Started: Started container trainer | Pod/train-2122735210737971200-sqhkw on e01-cn-hyr4pbaf203",
+      "stream": {
+        "cluster": "w1",
+        "detected_level": "unknown",
+        "event_type": "Normal",
+        "kind": "Pod",
+        "log_type": "event",
+        "log_window": "2026111717",
+        "name": "train-2122735210737971200-sqhkw",
+        "namespace": "team-pygmalion",
+        "service_name": "train-2122735210737971200-sqhkw"
+      }
+    },
+    {
+      "ts": "2026-11-17T17:10:19.237776982Z",
+      "line": "Created: Created container: trainer | Pod/train-2122735210737971200-sqhkw on e01-cn-hyr4pbaf203",
+      "stream": {
+        "cluster": "w1",
+        "detected_level": "unknown",
+        "event_type": "Normal",
+        "kind": "Pod",
+        "log_type": "event",
+        "log_window": "2026111717",
+        "name": "train-2122735210737971200-sqhkw",
+        "namespace": "team-pygmalion",
+        "service_name": "train-2122735210737971200-sqhkw"
+      }
+    },
+    {
+      "ts": "2026-11-17T17:10:19.162513279Z",
+      "line": "Pulled: Successfully pulled image \"registry.dp.tech/dptech/dp/native/prod-1574167/poreva-bindcraft-fixed:20261113-node-cuda12\" in 6m15.39s (6m15.39s including waiting). Image size: 13786724160 bytes. | Pod/train-2122735210737971200-sqhkw on e01-cn-hyr4pbaf203",
+      "stream": {
+        "cluster": "w1",
+        "detected_level": "unknown",
+        "event_type": "Normal",
+        "kind": "Pod",
+        "log_type": "event",
+        "log_window": "2026111717",
+        "name": "train-2122735210737971200-sqhkw",
+        "namespace": "team-pygmalion",
+        "service_name": "train-2122735210737971200-sqhkw"
+      }
+    },
+    {
+      "ts": "2026-11-17T17:04:03.771983956Z",
+      "line": "Pulling: Pulling image \"registry.dp.tech/dptech/dp/native/prod-1574167/poreva-bindcraft-fixed:20261113-node-cuda12\" | Pod/train-2122735210737971200-sqhkw on e01-cn-hyr4pbaf203",
+      "stream": {
+        "cluster": "w1",
+        "detected_level": "unknown",
+        "event_type": "Normal",
+        "kind": "Pod",
+        "log_type": "event",
+        "log_window": "2026111717",
+        "name": "train-2122735210737971200-sqhkw",
+        "namespace": "team-pygmalion",
+        "service_name": "train-2122735210737971200-sqhkw"
+      }
+    },
+    {
+      "ts": "2026-11-17T17:04:02.828366631Z",
+      "line": "Started: Started container trisol-pfs-input-check | Pod/train-2122735210737971200-sqhkw on e01-cn-hyr4pbaf203",
+      "stream": {
+        "cluster": "w1",
+        "detected_level": "unknown",
+        "event_type": "Normal",
+        "kind": "Pod",
+        "log_type": "event",
+        "log_window": "2026111717",
+        "name": "train-2122735210737971200-sqhkw",
+        "namespace": "team-pygmalion",
+        "service_name": "train-2122735210737971200-sqhkw"
+      }
+    },
+    {
+      "ts": "2026-11-17T17:04:02.585299354Z",
+      "line": "Created: Created container: trisol-pfs-input-check | Pod/train-2122735210737971200-sqhkw on e01-cn-hyr4pbaf203",
+      "stream": {
+        "cluster": "w1",
+        "detected_level": "unknown",
+        "event_type": "Normal",
+        "kind": "Pod",
+        "log_type": "event",
+        "log_window": "2026111717",
+        "name": "train-2122735210737971200-sqhkw",
+        "namespace": "team-pygmalion",
+        "service_name": "train-2122735210737971200-sqhkw"
+      }
+    },
+    {
+      "ts": "2026-11-17T17:04:02.556975771Z",
+      "line": "Pulled: Container image \"registry.dp.tech/infra/trisol-warmup:0.1.0\" already present on machine | Pod/train-2122735210737971200-sqhkw on e01-cn-hyr4pbaf203",
+      "stream": {
+        "cluster": "w1",
+        "detected_level": "unknown",
+        "event_type": "Normal",
+        "kind": "Pod",
+        "log_type": "event",
+        "log_window": "2026111717",
+        "name": "train-2122735210737971200-sqhkw",
+        "namespace": "team-pygmalion",
+        "service_name": "train-2122735210737971200-sqhkw"
+      }
+    },
+    {
+      "ts": "2026-11-17T17:04:01.722066187Z",
+      "line": "Scheduled: Successfully assigned team-pygmalion/train-2122735210737971200-sqhkw to e01-cn-hyr4pbaf203 | Pod/train-2122735210737971200-sqhkw",
+      "stream": {
+        "cluster": "w1",
+        "detected_level": "unknown",
+        "event_type": "Normal",
+        "kind": "Pod",
+        "log_type": "event",
+        "log_window": "2026111717",
+        "name": "train-2122735210737971200-sqhkw",
+        "namespace": "team-pygmalion",
+        "service_name": "train-2122735210737971200-sqhkw"
+      }
+    }
+  ]
+}

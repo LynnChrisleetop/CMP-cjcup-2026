@@ -1,0 +1,43 @@
+{
+  "items": [
+    {
+      "id": "2122577010956972032",
+      "created_by": "",
+      "created_by_name": "",
+      "updated_by": "",
+      "updated_by_name": "",
+      "created_at": "2026-11-17T06:26:09.644Z",
+      "updated_at": "2026-11-17T06:27:15.92Z",
+      "training_job_id": "2122562698104283136",
+      "training_job_name": "cjcup-tl1a-a100-1117-132915",
+      "run_attempt": 0,
+      "name": "tl1a-pilot",
+      "framework": "custom",
+      "mode": "full",
+      "status": "ready",
+      "artifact_type": "opaque",
+      "source_prefix": "prod/output/training/2122562698104283136/tl1a-pilot/",
+      "storage_path": "prod/checkpoints/training/2122562698104283136/0/tl1a-pilot/raw/",
+      "file_count": 34,
+      "total_size_bytes": 1748201,
+      "resumable": true,
+      "registerable": true,
+      "deployable": false,
+      "adapter": false,
+      "convertible": false,
+      "archive_only": false,
+      "capability_reason": "custom checkpoint restore is delegated to the custom image",
+      "last_discovered_at": "2026-11-17T06:27:15.731Z",
+      "archived_at": "2026-11-17T06:27:15.919Z"
+    }
+  ],
+  "total": 1,
+  "limit": 20,
+  "summary": {
+    "total": 1,
+    "ready": 1,
+    "archiving": 0,
+    "discovered": 0,
+    "failed": 0
+  }
+}

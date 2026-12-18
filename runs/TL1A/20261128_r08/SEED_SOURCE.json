@@ -1,0 +1,14 @@
+{
+  "seed": "pt10_d_12_T8_d_23",
+  "why": "the strongest TL1A candidate of the campaign: G1 0.7888, selection median 0.7851, holdout median 0.7736. Different sub-lineage from r07's pt10_d_15 seed.",
+  "complex": "runs/of3-worker-3/outputs/d41011aefcbc/TL1A_r06w2_pt10_d_12_T8_d_23/seed_101/TL1A_r06w2_pt10_d_12_T8_d_23_seed_101_sample_1_model.cif",
+  "chains_kept": [
+    "A",
+    "D"
+  ],
+  "binder_sequence": "KVEEVLAEARALIRALARQCREGGAQTSAARLERALAALEEGNLEEAAKIVASVLIGGEAAQAQRDEAVALLKEAIELKK",
+  "binder_residues": 80,
+  "generation_seed": "seed_binder_80.pdb (binder chain D alone, 80 residues)",
+  "scoring_complex": "seed_pt10_d12t8_d23.pdb (chains A and D, used downstream not by RFdiffusion)",
+  "first_attempt_failed": "the complex (260 residues) was passed as the generation seed while the contig was [80-80]; RFdiffusion asserts that the seed length matches the contig. Zero designs were produced."
+}

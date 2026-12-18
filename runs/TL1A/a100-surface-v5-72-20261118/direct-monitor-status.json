@@ -1,0 +1,29 @@
+{
+  "status": "failed",
+  "pods": {
+    "k8s_namespace": "team-pygmalion",
+    "k8s_job_name": "",
+    "log_pod_name": "train-2122848002442797056-sh6d7",
+    "log_container": "trainer",
+    "items": [],
+    "provider_kind": "k8s",
+    "capabilities": {
+      "events": {
+        "supported": true
+      },
+      "history_logs": {
+        "supported": true
+      },
+      "logs": {
+        "supported": true
+      },
+      "telemetry": {
+        "supported": true
+      },
+      "terminal": {
+        "supported": true
+      }
+    }
+  },
+  "checked_at": "2026-11-18T02:31:11.186041+00:00"
+}

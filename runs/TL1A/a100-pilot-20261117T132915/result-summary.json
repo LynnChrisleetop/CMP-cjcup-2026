@@ -1,0 +1,33 @@
+{
+  "design_exit_code": 0,
+  "platform_status": "failed",
+  "platform_reason": "TrainingProcessFailed: exit code 1",
+  "pod_observed_status": "Succeeded",
+  "platform_exit_discrepancy_unresolved": true,
+  "actual_attempts": 2,
+  "trajectory_names": [
+    "TL1A_l82_s513007",
+    "TL1A_l72_s987751"
+  ],
+  "initial_stage_selected_plddt": [
+    "0.47",
+    "0.58"
+  ],
+  "rejections": {
+    "low_initial_confidence": 2,
+    "severe_clashes": 2
+  },
+  "accepted_candidates": 0,
+  "raw_failed_pdbs": 2,
+  "mpnn_fasta_files": 0,
+  "design_elapsed_seconds_from_log": 2586,
+  "sampled_peak_gpu_mib": 37407,
+  "mean_sampled_gpu_util_percent": 94.17,
+  "gpu_samples": 169,
+  "archive_files": 34,
+  "archive_bytes": 1748201,
+  "archive_count_size_match": true,
+  "local_sha256_recheck": "pass",
+  "platform_cost_cny_last_observed": 12.3,
+  "archive_checkpoint_id": "2122577010956972032"
+}

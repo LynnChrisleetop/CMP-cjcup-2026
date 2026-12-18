@@ -1,0 +1,664 @@
+{
+  "npz_files_read": 21,
+  "confidence_arrays_finite": true,
+  "greedy_rounds": 30,
+  "parent_loss_nonincreasing": true,
+  "primary_parent_ca_clashes_zero": true,
+  "accepted_rounds": [
+    2,
+    4,
+    10,
+    16,
+    20,
+    22,
+    26
+  ],
+  "clashing_mutants_excluded": 33,
+  "arrays": [
+    {
+      "file": "discrete_design_logits_2_best_confidence.npz",
+      "arrays": {
+        "pae_angstrom": {
+          "shape": [
+            564,
+            564
+          ],
+          "min": 0.75,
+          "max": 30.793115615844727
+        },
+        "plddt_0_to_1": {
+          "shape": [
+            564
+          ],
+          "min": 0.3366628587245941,
+          "max": 0.9874882698059082
+        },
+        "pae_models_angstrom": {
+          "shape": [
+            2,
+            564,
+            564
+          ],
+          "min": 0.7499999403953552,
+          "max": 31.295448303222656
+        },
+        "plddt_models_0_to_1": {
+          "shape": [
+            2,
+            564
+          ],
+          "min": 0.27027225494384766,
+          "max": 0.9882624745368958
+        }
+      }
+    },
+    {
+      "file": "discrete_design_logits_1_best_loss.npz",
+      "arrays": {
+        "pae_angstrom": {
+          "shape": [
+            564,
+            564
+          ],
+          "min": 0.75,
+          "max": 30.57544708251953
+        },
+        "plddt_0_to_1": {
+          "shape": [
+            564
+          ],
+          "min": 0.40715843439102173,
+          "max": 0.9876777529716492
+        },
+        "pae_models_angstrom": {
+          "shape": [
+            2,
+            564,
+            564
+          ],
+          "min": 0.7499999403953552,
+          "max": 30.70570182800293
+        },
+        "plddt_models_0_to_1": {
+          "shape": [
+            2,
+            564
+          ],
+          "min": 0.39564818143844604,
+          "max": 0.9884560704231262
+        }
+      }
+    },
+    {
+      "file": "discrete_design_hard_1_best_loss.npz",
+      "arrays": {
+        "pae_angstrom": {
+          "shape": [
+            564,
+            564
+          ],
+          "min": 0.75,
+          "max": 30.374271392822266
+        },
+        "plddt_0_to_1": {
+          "shape": [
+            564
+          ],
+          "min": 0.38498008251190186,
+          "max": 0.9877234101295471
+        },
+        "pae_models_angstrom": {
+          "shape": [
+            2,
+            564,
+            564
+          ],
+          "min": 0.7499999403953552,
+          "max": 30.686046600341797
+        },
+        "plddt_models_0_to_1": {
+          "shape": [
+            2,
+            564
+          ],
+          "min": 0.3669562339782715,
+          "max": 0.9886083602905273
+        }
+      }
+    },
+    {
+      "file": "design_hard_1_best_loss.npz",
+      "arrays": {
+        "pae_angstrom": {
+          "shape": [
+            564,
+            564
+          ],
+          "min": 0.7499999403953552,
+          "max": 30.974979400634766
+        },
+        "plddt_0_to_1": {
+          "shape": [
+            564
+          ],
+          "min": 0.35269880294799805,
+          "max": 0.988862156867981
+        },
+        "pae_models_angstrom": {
+          "shape": [
+            1,
+            564,
+            564
+          ],
+          "min": 0.7499999403953552,
+          "max": 30.974979400634766
+        },
+        "plddt_models_0_to_1": {
+          "shape": [
+            1,
+            564
+          ],
+          "min": 0.35269880294799805,
+          "max": 0.988862156867981
+        }
+      }
+    },
+    {
+      "file": "design_logits_1_restored_parameters.npz",
+      "arrays": {}
+    },
+    {
+      "file": "discrete_design_logits_2_best_loss.npz",
+      "arrays": {
+        "pae_angstrom": {
+          "shape": [
+            564,
+            564
+          ],
+          "min": 0.75,
+          "max": 30.502017974853516
+        },
+        "plddt_0_to_1": {
+          "shape": [
+            564
+          ],
+          "min": 0.38963407278060913,
+          "max": 0.9876718521118164
+        },
+        "pae_models_angstrom": {
+          "shape": [
+            2,
+            564,
+            564
+          ],
+          "min": 0.7499999403953552,
+          "max": 30.713031768798828
+        },
+        "plddt_models_0_to_1": {
+          "shape": [
+            2,
+            564
+          ],
+          "min": 0.38897740840911865,
+          "max": 0.9883800745010376
+        }
+      }
+    },
+    {
+      "file": "design_hard_1_best_confidence.npz",
+      "arrays": {
+        "pae_angstrom": {
+          "shape": [
+            564,
+            564
+          ],
+          "min": 0.7499999403953552,
+          "max": 31.107818603515625
+        },
+        "plddt_0_to_1": {
+          "shape": [
+            564
+          ],
+          "min": 0.3284018039703369,
+          "max": 0.98688143491745
+        },
+        "pae_models_angstrom": {
+          "shape": [
+            1,
+            564,
+            564
+          ],
+          "min": 0.7499999403953552,
+          "max": 31.107818603515625
+        },
+        "plddt_models_0_to_1": {
+          "shape": [
+            1,
+            564
+          ],
+          "min": 0.3284018039703369,
+          "max": 0.98688143491745
+        }
+      }
+    },
+    {
+      "file": "design_soft_1_restored_parameters.npz",
+      "arrays": {}
+    },
+    {
+      "file": "design_logits_1_best_loss.npz",
+      "arrays": {
+        "pae_angstrom": {
+          "shape": [
+            564,
+            564
+          ],
+          "min": 0.7499999403953552,
+          "max": 31.11465835571289
+        },
+        "plddt_0_to_1": {
+          "shape": [
+            564
+          ],
+          "min": 0.371349036693573,
+          "max": 0.9874904155731201
+        },
+        "pae_models_angstrom": {
+          "shape": [
+            1,
+            564,
+            564
+          ],
+          "min": 0.7499999403953552,
+          "max": 31.11465835571289
+        },
+        "plddt_models_0_to_1": {
+          "shape": [
+            1,
+            564
+          ],
+          "min": 0.371349036693573,
+          "max": 0.9874904155731201
+        }
+      }
+    },
+    {
+      "file": "design_logits_2_restored_parameters.npz",
+      "arrays": {}
+    },
+    {
+      "file": "discrete_design_hard_1_best_confidence.npz",
+      "arrays": {
+        "pae_angstrom": {
+          "shape": [
+            564,
+            564
+          ],
+          "min": 0.75,
+          "max": 30.361352920532227
+        },
+        "plddt_0_to_1": {
+          "shape": [
+            564
+          ],
+          "min": 0.3908982574939728,
+          "max": 0.9876063466072083
+        },
+        "pae_models_angstrom": {
+          "shape": [
+            2,
+            564,
+            564
+          ],
+          "min": 0.7499999403953552,
+          "max": 30.71061134338379
+        },
+        "plddt_models_0_to_1": {
+          "shape": [
+            2,
+            564
+          ],
+          "min": 0.36397016048431396,
+          "max": 0.9885573387145996
+        }
+      }
+    },
+    {
+      "file": "design_logits_2_best_loss.npz",
+      "arrays": {
+        "pae_angstrom": {
+          "shape": [
+            564,
+            564
+          ],
+          "min": 0.7499999403953552,
+          "max": 31.144819259643555
+        },
+        "plddt_0_to_1": {
+          "shape": [
+            564
+          ],
+          "min": 0.4074183702468872,
+          "max": 0.9873552322387695
+        },
+        "pae_models_angstrom": {
+          "shape": [
+            1,
+            564,
+            564
+          ],
+          "min": 0.7499999403953552,
+          "max": 31.144819259643555
+        },
+        "plddt_models_0_to_1": {
+          "shape": [
+            1,
+            564
+          ],
+          "min": 0.4074183702468872,
+          "max": 0.9873552322387695
+        }
+      }
+    },
+    {
+      "file": "greedy_current.npz",
+      "arrays": {
+        "pae_angstrom": {
+          "shape": [
+            564,
+            564
+          ],
+          "min": 0.75,
+          "max": 30.96344757080078
+        },
+        "plddt_0_to_1": {
+          "shape": [
+            564
+          ],
+          "min": 0.3348439037799835,
+          "max": 0.9879931807518005
+        },
+        "pae_models_angstrom": {
+          "shape": [
+            2,
+            564,
+            564
+          ],
+          "min": 0.7499999403953552,
+          "max": 31.065134048461914
+        },
+        "plddt_models_0_to_1": {
+          "shape": [
+            2,
+            564
+          ],
+          "min": 0.33434855937957764,
+          "max": 0.9886674284934998
+        }
+      }
+    },
+    {
+      "file": "discrete_design_soft_1_best_loss.npz",
+      "arrays": {
+        "pae_angstrom": {
+          "shape": [
+            564,
+            564
+          ],
+          "min": 0.75,
+          "max": 30.335773468017578
+        },
+        "plddt_0_to_1": {
+          "shape": [
+            564
+          ],
+          "min": 0.40090659260749817,
+          "max": 0.987699031829834
+        },
+        "pae_models_angstrom": {
+          "shape": [
+            2,
+            564,
+            564
+          ],
+          "min": 0.7499999403953552,
+          "max": 30.633739471435547
+        },
+        "plddt_models_0_to_1": {
+          "shape": [
+            2,
+            564
+          ],
+          "min": 0.38117337226867676,
+          "max": 0.9885608553886414
+        }
+      }
+    },
+    {
+      "file": "greedy_final.npz",
+      "arrays": {
+        "pae_angstrom": {
+          "shape": [
+            564,
+            564
+          ],
+          "min": 0.75,
+          "max": 30.96344757080078
+        },
+        "plddt_0_to_1": {
+          "shape": [
+            564
+          ],
+          "min": 0.3348439037799835,
+          "max": 0.9879931807518005
+        },
+        "pae_models_angstrom": {
+          "shape": [
+            2,
+            564,
+            564
+          ],
+          "min": 0.7499999403953552,
+          "max": 31.065134048461914
+        },
+        "plddt_models_0_to_1": {
+          "shape": [
+            2,
+            564
+          ],
+          "min": 0.33434855937957764,
+          "max": 0.9886674284934998
+        }
+      }
+    },
+    {
+      "file": "design_logits_2_best_confidence.npz",
+      "arrays": {
+        "pae_angstrom": {
+          "shape": [
+            564,
+            564
+          ],
+          "min": 0.7499999403953552,
+          "max": 31.148542404174805
+        },
+        "plddt_0_to_1": {
+          "shape": [
+            564
+          ],
+          "min": 0.4908578097820282,
+          "max": 0.9876970052719116
+        },
+        "pae_models_angstrom": {
+          "shape": [
+            1,
+            564,
+            564
+          ],
+          "min": 0.7499999403953552,
+          "max": 31.148542404174805
+        },
+        "plddt_models_0_to_1": {
+          "shape": [
+            1,
+            564
+          ],
+          "min": 0.4908578097820282,
+          "max": 0.9876970052719116
+        }
+      }
+    },
+    {
+      "file": "discrete_design_logits_1_best_confidence.npz",
+      "arrays": {
+        "pae_angstrom": {
+          "shape": [
+            564,
+            564
+          ],
+          "min": 0.75,
+          "max": 30.437374114990234
+        },
+        "plddt_0_to_1": {
+          "shape": [
+            564
+          ],
+          "min": 0.38806354999542236,
+          "max": 0.9875404834747314
+        },
+        "pae_models_angstrom": {
+          "shape": [
+            2,
+            564,
+            564
+          ],
+          "min": 0.7499999403953552,
+          "max": 30.790523529052734
+        },
+        "plddt_models_0_to_1": {
+          "shape": [
+            2,
+            564
+          ],
+          "min": 0.34799516201019287,
+          "max": 0.9883254170417786
+        }
+      }
+    },
+    {
+      "file": "design_logits_1_best_confidence.npz",
+      "arrays": {
+        "pae_angstrom": {
+          "shape": [
+            564,
+            564
+          ],
+          "min": 0.7499999403953552,
+          "max": 31.41999626159668
+        },
+        "plddt_0_to_1": {
+          "shape": [
+            564
+          ],
+          "min": 0.38665491342544556,
+          "max": 0.9870662093162537
+        },
+        "pae_models_angstrom": {
+          "shape": [
+            1,
+            564,
+            564
+          ],
+          "min": 0.7499999403953552,
+          "max": 31.41999626159668
+        },
+        "plddt_models_0_to_1": {
+          "shape": [
+            1,
+            564
+          ],
+          "min": 0.38665491342544556,
+          "max": 0.9870662093162537
+        }
+      }
+    },
+    {
+      "file": "design_soft_1_best_confidence.npz",
+      "arrays": {
+        "pae_angstrom": {
+          "shape": [
+            564,
+            564
+          ],
+          "min": 0.7499999403953552,
+          "max": 30.783384323120117
+        },
+        "plddt_0_to_1": {
+          "shape": [
+            564
+          ],
+          "min": 0.435802161693573,
+          "max": 0.9880259037017822
+        },
+        "pae_models_angstrom": {
+          "shape": [
+            1,
+            564,
+            564
+          ],
+          "min": 0.7499999403953552,
+          "max": 30.783384323120117
+        },
+        "plddt_models_0_to_1": {
+          "shape": [
+            1,
+            564
+          ],
+          "min": 0.435802161693573,
+          "max": 0.9880259037017822
+        }
+      }
+    },
+    {
+      "file": "design_soft_1_best_loss.npz",
+      "arrays": {
+        "pae_angstrom": {
+          "shape": [
+            564,
+            564
+          ],
+          "min": 0.7499999403953552,
+          "max": 31.05048179626465
+        },
+        "plddt_0_to_1": {
+          "shape": [
+            564
+          ],
+          "min": 0.43972650170326233,
+          "max": 0.988699734210968
+        },
+        "pae_models_angstrom": {
+          "shape": [
+            1,
+            564,
+            564
+          ],
+          "min": 0.7499999403953552,
+          "max": 31.05048179626465
+        },
+        "plddt_models_0_to_1": {
+          "shape": [
+            1,
+            564
+          ],
+          "min": 0.43972650170326233,
+          "max": 0.988699734210968
+        }
+      }
+    },
+    {
+      "file": "design_hard_1_restored_parameters.npz",
+      "arrays": {}
+    }
+  ]
+}

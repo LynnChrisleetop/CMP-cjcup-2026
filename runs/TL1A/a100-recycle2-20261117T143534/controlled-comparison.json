@@ -1,0 +1,53 @@
+{
+  "scope": "Same seeds/lengths, recycle count 1 versus 2. Folding/confidence and clashes only, not experimental binding performance. Missing structure means comparison unavailable, not zero quality.",
+  "comparisons": [
+    {
+      "trajectory": "TL1A_l82_s513007",
+      "baseline": {
+        "file": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/a100-pilot-20261117T132915/artifacts/design/Trajectory/Clashing/TL1A_l82_s513007.pdb",
+        "binder_length": 82,
+        "binder_mean_ca_plddt": 46.930365853658536,
+        "interchain_ca_clashes_below_2_5A": 1
+      },
+      "recycle2": {
+        "file": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/a100-recycle2-20261117T143534/artifacts/design/Trajectory/LowConfidence/TL1A_l82_s513007.pdb",
+        "binder_length": 82,
+        "binder_mean_ca_plddt": 63.84268292682928,
+        "interchain_ca_clashes_below_2_5A": 0
+      },
+      "new_matching_files": 1
+    },
+    {
+      "trajectory": "TL1A_l72_s987751",
+      "baseline": {
+        "file": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/a100-pilot-20261117T132915/artifacts/design/Trajectory/Clashing/TL1A_l72_s987751.pdb",
+        "binder_length": 72,
+        "binder_mean_ca_plddt": 58.28249999999999,
+        "interchain_ca_clashes_below_2_5A": 3
+      },
+      "recycle2": {
+        "file": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/a100-recycle2-20261117T143534/artifacts/design/Trajectory/LowConfidence/TL1A_l72_s987751.pdb",
+        "binder_length": 72,
+        "binder_mean_ca_plddt": 67.52902777777781,
+        "interchain_ca_clashes_below_2_5A": 0
+      },
+      "new_matching_files": 1
+    }
+  ],
+  "artifact_audit": {
+    "job_status": "failed",
+    "files": 36,
+    "bytes": 1883243,
+    "expected_files": 36,
+    "expected_bytes": 1883243,
+    "count_size_verified": true,
+    "csv_data_rows": {
+      "design/trajectory_stats.csv": 0,
+      "design/final_design_stats.csv": 0,
+      "design/mpnn_design_stats.csv": 0
+    },
+    "pdb_files": 2,
+    "fasta_files": 0,
+    "checkpoint_id": "2122607316715962368"
+  }
+}

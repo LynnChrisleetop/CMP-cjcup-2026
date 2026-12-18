@@ -1,0 +1,13 @@
+{
+  "platform_status": "failed",
+  "platform_message": "TrainingProcessFailed: TrainingProcessFailed: exit code 1",
+  "pod_status": "Succeeded",
+  "current_instance_bootstrap_exit_code": 0,
+  "accepted_designs_reported": 0,
+  "mpnn_rejections": 20,
+  "note": "Platform final status conflicts with current instance logs and Pod. Await archive run-summary/exit_code verification; do not equate scientific rejection with runtime failure.",
+  "archive_exit_code": 0,
+  "archive_shell_exit_code": 0,
+  "archive_verified": true,
+  "conclusion": "Compute completed normally with zero accepted candidates; platform status inconsistent."
+}
