@@ -1,0 +1,46 @@
+{
+  "id": "m31_t0.25_s99__m02_t0.18_s92__rim-1-bulk4__rim-1_02_am31_am36",
+  "length": 122,
+  "sequence_sha256": "ec9f388c023e444db28f3d9a72e3a664fe6f735fc56fdf027ef09df97beb7be1",
+  "target_copies": 1,
+  "target_chains": [
+    "A"
+  ],
+  "binder_chain": "B",
+  "seed": 42,
+  "samples": 1,
+  "loops": 20,
+  "sampling_steps": 200,
+  "templates": false,
+  "target_msa_rows": 202,
+  "msa_sha256": "91ba642352a8b89cd0638d10de0475d06773e9ddaf6aed3bd65b237d4a2737ff",
+  "binder_msa": "query only",
+  "ipSAE": {
+    "10": 0.394483,
+    "15": 0.394193
+  },
+  "ipSAE_pairs": {
+    "10": [
+      {
+        "chain1": "A",
+        "chain2": "B",
+        "ipSAE": 0.394483
+      }
+    ],
+    "15": [
+      {
+        "chain1": "A",
+        "chain2": "B",
+        "ipSAE": 0.394193
+      }
+    ]
+  },
+  "global_ipTM": 0.7129676342010498,
+  "global_pTM": 0.8214311599731445,
+  "peak_gpu_gib": 13.837525367736816,
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "seconds": 28.1,
+  "status": "complete",
+  "score_kind": "computational_proxy",
+  "official_alignment": "documented protocol reproduced; weights/seed/ipSAE params unconfirmed"
+}
