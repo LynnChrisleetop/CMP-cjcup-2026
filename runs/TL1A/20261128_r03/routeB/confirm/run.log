@@ -1,0 +1,18 @@
+screen passers: 5 -> ['pt10_d_16', 'pt10_d_2', 'pt10_d_5', 'pt10_d_9', 'pt15_d_1']
+  pt10_d_16 tier2: binder_iptm 0.188641 pae_min 16.02 pass False
+  pt10_d_2 tier2: binder_iptm 0.054035 pae_min 25.04 pass False
+  pt10_d_5 tier2: binder_iptm 0.52886 pae_min 6.46 pass True
+  pt10_d_5 G2: 102:0.613  103:0.559
+  pt10_d_5 G3: 201:0.568  202:0.575  203:0.526
+  pt10_d_9 tier2: binder_iptm 0.061623 pae_min 25.58 pass False
+  pt15_d_1 tier2: binder_iptm 0.068957 pae_min 24.0 pass False
+
+confirmation:
+  pt10_d_16    screen 0.645945  t2 0.188641 pae 16.02  sel med 0.188641  holdout None  -> hold
+  pt10_d_2     screen 0.377529  t2 0.054035 pae 25.04  sel med 0.054035  holdout None  -> hold
+  pt10_d_5     screen 0.323813  t2 0.52886 pae 6.46  sel med 0.558802  holdout 0.568278  -> PROMOTE
+  pt10_d_9     screen 0.461692  t2 0.061623 pae 25.58  sel med 0.061623  holdout None  -> hold
+  pt15_d_1     screen 0.331999  t2 0.068957 pae 24.0  sel med 0.068957  holdout None  -> hold
+
+promote 1/5
+wrote /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/two-track-generation-r03-tl1a-20261128/TL1A_CONFIRMATION.tsv
