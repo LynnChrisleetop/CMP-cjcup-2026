@@ -1,0 +1,8 @@
+{
+  "feature_generation": "native ColabFold functions, source integrity verified",
+  "model_forward": "native alphafold-colabfold multimer v3",
+  "chain_id_offset_note": "ColabFold CLI subtracts first asym_id before prediction. This wrapper retains native assembly IDs 1..4 and exports B..E. Inspected all multimer model uses: only equality/inequality masks; adding a constant does not affect prediction. Chain labels are mapped by order/sequence in analysis.",
+  "numeric_feature_filter": "object/string arrays excluded from JAX inputs; all numeric native features retained",
+  "probability_precision": "ColabFold RunModel converts output arrays to float16; binder-specific iPTM reconstructed from returned bin probabilities and native bin breaks in float32; global reconstruction checked within 0.002 for every model",
+  "no_custom_MSA_tensor_injection": true
+}

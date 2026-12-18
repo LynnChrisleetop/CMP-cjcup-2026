@@ -1,0 +1,108 @@
+Looking in indexes: https://pypi.tuna.tsinghua.edu.cn/simple
+Collecting tensorflow-cpu==2.18.0
+  Downloading tensorflow_cpu-2.18.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (230.0 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 230.0/230.0 MB 17.4 MB/s  0:00:13
+Collecting numpy==1.26.4
+  Downloading numpy-1.26.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (18.2 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 18.2/18.2 MB 33.7 MB/s  0:00:00
+Collecting ml-dtypes==0.4.1
+  Downloading ml_dtypes-0.4.1-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (2.2 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.2/2.2 MB 119.1 MB/s  0:00:00
+Collecting importlib-metadata==4.13.0
+  Downloading importlib_metadata-4.13.0-py3-none-any.whl (23 kB)
+Collecting appdirs
+  Downloading appdirs-1.4.4-py2.py3-none-any.whl (9.6 kB)
+Collecting biopython==1.81
+  Downloading biopython-1.81-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.1 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.1/3.1 MB 76.6 MB/s  0:00:00
+Collecting immutabledict
+  Downloading immutabledict-4.3.1-py3-none-any.whl (5.0 kB)
+Collecting py3Dmol
+  Downloading py3dmol-2.5.5-py2.py3-none-any.whl (7.2 kB)
+Collecting absl-py>=1.0.0 (from tensorflow-cpu==2.18.0)
+  Downloading absl_py-2.5.1-py3-none-any.whl (137 kB)
+Collecting astunparse>=1.6.0 (from tensorflow-cpu==2.18.0)
+  Downloading astunparse-1.6.3-py2.py3-none-any.whl (12 kB)
+Collecting flatbuffers>=24.3.25 (from tensorflow-cpu==2.18.0)
+  Downloading flatbuffers-25.12.19-py2.py3-none-any.whl (26 kB)
+Collecting gast!=0.5.0,!=0.5.1,!=0.5.2,>=0.2.1 (from tensorflow-cpu==2.18.0)
+  Downloading gast-0.7.0-py3-none-any.whl (22 kB)
+Collecting google-pasta>=0.1.1 (from tensorflow-cpu==2.18.0)
+  Downloading google_pasta-0.2.0-py3-none-any.whl (57 kB)
+Collecting libclang>=13.0.0 (from tensorflow-cpu==2.18.0)
+  Downloading libclang-18.1.1-py2.py3-none-manylinux2010_x86_64.whl (24.5 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 24.5/24.5 MB 18.1 MB/s  0:00:01
+Collecting opt-einsum>=2.3.2 (from tensorflow-cpu==2.18.0)
+  Downloading opt_einsum-3.4.0-py3-none-any.whl (71 kB)
+Collecting packaging (from tensorflow-cpu==2.18.0)
+  Downloading packaging-26.3-py3-none-any.whl (129 kB)
+Collecting protobuf!=4.21.0,!=4.21.1,!=4.21.2,!=4.21.3,!=4.21.4,!=4.21.5,<6.0.0dev,>=3.20.3 (from tensorflow-cpu==2.18.0)
+  Downloading protobuf-5.29.6-cp38-abi3-manylinux2014_x86_64.whl (320 kB)
+Collecting requests<3,>=2.21.0 (from tensorflow-cpu==2.18.0)
+  Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+Collecting setuptools (from tensorflow-cpu==2.18.0)
+  Downloading setuptools-84.2.1-py3-none-any.whl (876 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 876.3/876.3 kB 63.0 MB/s  0:00:00
+Collecting six>=1.12.0 (from tensorflow-cpu==2.18.0)
+  Downloading six-1.17.0-py2.py3-none-any.whl (11 kB)
+Collecting termcolor>=1.1.0 (from tensorflow-cpu==2.18.0)
+  Downloading termcolor-3.3.0-py3-none-any.whl (7.7 kB)
+Collecting typing-extensions>=3.6.6 (from tensorflow-cpu==2.18.0)
+  Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Collecting wrapt>=1.11.0 (from tensorflow-cpu==2.18.0)
+  Downloading wrapt-2.5.2-cp310-cp310-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (231 kB)
+Collecting grpcio<2.0,>=1.24.3 (from tensorflow-cpu==2.18.0)
+  Downloading grpcio-1.85.1-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (7.4 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.4/7.4 MB 30.2 MB/s  0:00:00
+Collecting tensorboard<2.19,>=2.18 (from tensorflow-cpu==2.18.0)
+  Downloading tensorboard-2.18.0-py3-none-any.whl (5.5 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.5/5.5 MB 22.9 MB/s  0:00:00
+Collecting keras>=3.5.0 (from tensorflow-cpu==2.18.0)
+  Downloading keras-3.12.4-py3-none-any.whl (2.1 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 43.6 MB/s  0:00:00
+Collecting h5py>=3.11.0 (from tensorflow-cpu==2.18.0)
+  Downloading h5py-3.16.0-cp310-cp310-manylinux_2_28_x86_64.whl (5.1 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.1/5.1 MB 23.4 MB/s  0:00:00
+Collecting tensorflow-io-gcs-filesystem>=0.23.1 (from tensorflow-cpu==2.18.0)
+  Downloading tensorflow_io_gcs_filesystem-0.37.1-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (5.1 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.1/5.1 MB 26.2 MB/s  0:00:00
+Collecting zipp>=0.5 (from importlib-metadata==4.13.0)
+  Downloading zipp-4.1.2-py3-none-any.whl (10 kB)
+Collecting charset_normalizer<4,>=2 (from requests<3,>=2.21.0->tensorflow-cpu==2.18.0)
+  Downloading charset_normalizer-3.5.2-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (271 kB)
+Collecting idna<4,>=2.5 (from requests<3,>=2.21.0->tensorflow-cpu==2.18.0)
+  Downloading idna-3.20-py3-none-any.whl (69 kB)
+Collecting urllib3<3,>=1.26 (from requests<3,>=2.21.0->tensorflow-cpu==2.18.0)
+  Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+Collecting certifi>=2023.5.7 (from requests<3,>=2.21.0->tensorflow-cpu==2.18.0)
+  Downloading certifi-2026.10.23-py3-none-any.whl (135 kB)
+Collecting markdown>=2.6.8 (from tensorboard<2.19,>=2.18->tensorflow-cpu==2.18.0)
+  Downloading markdown-3.10.3-py3-none-any.whl (110 kB)
+Collecting tensorboard-data-server<0.8.0,>=0.7.0 (from tensorboard<2.19,>=2.18->tensorflow-cpu==2.18.0)
+  Downloading tensorboard_data_server-0.7.2-py3-none-manylinux_2_31_x86_64.whl (6.6 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.6/6.6 MB 29.2 MB/s  0:00:00
+Collecting werkzeug>=1.0.1 (from tensorboard<2.19,>=2.18->tensorflow-cpu==2.18.0)
+  Downloading werkzeug-3.1.9-py3-none-any.whl (228 kB)
+Collecting wheel<1.0,>=0.23.0 (from astunparse>=1.6.0->tensorflow-cpu==2.18.0)
+  Downloading wheel-0.48.0-py3-none-any.whl (33 kB)
+Collecting rich (from keras>=3.5.0->tensorflow-cpu==2.18.0)
+  Downloading rich-15.0.0-py3-none-any.whl (310 kB)
+Collecting namex (from keras>=3.5.0->tensorflow-cpu==2.18.0)
+  Downloading namex-0.1.0-py3-none-any.whl (5.9 kB)
+Collecting optree (from keras>=3.5.0->tensorflow-cpu==2.18.0)
+  Downloading optree-0.20.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (452 kB)
+Collecting markupsafe>=2.1.1 (from werkzeug>=1.0.1->tensorboard<2.19,>=2.18->tensorflow-cpu==2.18.0)
+  Downloading markupsafe-3.0.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (20 kB)
+Collecting markdown-it-py>=2.2.0 (from rich->keras>=3.5.0->tensorflow-cpu==2.18.0)
+  Downloading markdown_it_py-4.3.0-py3-none-any.whl (96 kB)
+Collecting pygments<3.0.0,>=2.13.0 (from rich->keras>=3.5.0->tensorflow-cpu==2.18.0)
+  Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 84.8 MB/s  0:00:00
+Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich->keras>=3.5.0->tensorflow-cpu==2.18.0)
+  Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+Installing collected packages: py3Dmol, namex, libclang, flatbuffers, appdirs, zipp, wrapt, urllib3, typing-extensions, termcolor, tensorflow-io-gcs-filesystem, tensorboard-data-server, six, setuptools, pygments, protobuf, packaging, opt-einsum, numpy, mdurl, markupsafe, markdown, immutabledict, idna, gast, charset_normalizer, certifi, absl-py, wheel, werkzeug, requests, optree, ml-dtypes, markdown-it-py, importlib-metadata, h5py, grpcio, google-pasta, biopython, tensorboard, rich, astunparse, keras, tensorflow-cpu
+
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+tensorstore 0.1.78 requires ml_dtypes>=0.5.0, but you have ml-dtypes 0.4.1 which is incompatible.
+Successfully installed absl-py-2.5.1 appdirs-1.4.4 astunparse-1.6.3 biopython-1.81 certifi-2026.10.23 charset_normalizer-3.5.2 flatbuffers-25.12.19 gast-0.7.0 google-pasta-0.2.0 grpcio-1.85.1 h5py-3.16.0 idna-3.20 immutabledict-4.3.1 importlib-metadata-4.13.0 keras-3.12.4 libclang-18.1.1 markdown-3.10.3 markdown-it-py-4.3.0 markupsafe-3.0.4 mdurl-0.1.2 ml-dtypes-0.4.1 namex-0.1.0 numpy-1.26.4 opt-einsum-3.4.0 optree-0.20.0 packaging-26.3 protobuf-5.29.6 py3Dmol-2.5.5 pygments-2.21.0 requests-2.34.2 rich-15.0.0 setuptools-84.2.1 six-1.17.0 tensorboard-2.18.0 tensorboard-data-server-0.7.2 tensorflow-cpu-2.18.0 tensorflow-io-gcs-filesystem-0.37.1 termcolor-3.3.0 typing-extensions-4.16.0 urllib3-2.8.0 werkzeug-3.1.9 wheel-0.48.0 wrapt-2.5.2 zipp-4.1.2
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.

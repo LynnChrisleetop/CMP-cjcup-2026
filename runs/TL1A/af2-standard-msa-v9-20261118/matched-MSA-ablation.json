@@ -1,0 +1,57 @@
+{
+  "controlled_variables": {
+    "binder_sequence": "identical v8_03",
+    "target_sequences": "identical 164x3",
+    "weights": "model_1_multimer_v3",
+    "seed": 42,
+    "recycles": 6,
+    "templates": "none",
+    "inference_pipeline": "native ColabFold/AF2-Multimer"
+  },
+  "changed_variable": "target MSA content: real precomputed 1024 records vs query only; native pipeline handles padding",
+  "with_target_MSA": {
+    "id": "d20_v8_03",
+    "model": "model_1",
+    "seed": 42,
+    "recycles": 6,
+    "seconds": 167.42057966813445,
+    "global_iptm": 0.88525390625,
+    "binder_group_iptm": 0.8175835526457671,
+    "binder_pair_iptm": [
+      0.7360032132838067,
+      0.7032295244798196,
+      0.718281151637057
+    ],
+    "binder_pLDDT": 76.68241882324219,
+    "target_pLDDT": 85.8883056640625,
+    "target_to_binder_PAE_A": 10.796723365783691,
+    "binder_to_target_PAE_A": 11.47585391998291,
+    "reconstructed_global_iptm": 0.8850814462513765,
+    "qualified": false
+  },
+  "query_only": {
+    "id": "d20_v8_03_queryonly",
+    "model": "model_1",
+    "seed": 42,
+    "recycles": 6,
+    "seconds": 156.73626032471657,
+    "global_iptm": 0.11651611328125,
+    "binder_group_iptm": 0.11650407347379343,
+    "binder_pair_iptm": [
+      0.07080946682815875,
+      0.05576601799055715,
+      0.06844794856557626
+    ],
+    "binder_pLDDT": 55.91484451293945,
+    "target_pLDDT": 33.90313720703125,
+    "target_to_binder_PAE_A": 30.38982391357422,
+    "binder_to_target_PAE_A": 28.138710021972656,
+    "reconstructed_global_iptm": 0.11650407347379343,
+    "qualified": false
+  },
+  "target_RMSD_to_experiment_A": {
+    "with_MSA": 3.6041360923748758,
+    "query_only": 16.52076834317574
+  },
+  "interpretation": "Target MSA is essential in this setup. Query-only result loses target structure confidence and geometry, so its interface score is not an isolated binder-negative test. This controlled result explains one important source of previous disagreement, not every difference among AF2, OF3 and Boltz2."
+}
