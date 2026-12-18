@@ -1,0 +1,145 @@
+{
+  "n_requested": 2,
+  "n_complete": 2,
+  "target_copies": 3,
+  "seed": 42,
+  "score_kind": "computational_proxy",
+  "results": [
+    {
+      "id": "smoke_polygly_cdr3",
+      "length": 118,
+      "sequence_sha256": "8e312e1f833a115f18636c6ef097d3c556cba9f5de713ce0994b4316a6610957",
+      "target_copies": 3,
+      "target_chains": [
+        "A",
+        "B",
+        "C"
+      ],
+      "binder_chain": "D",
+      "seed": 42,
+      "samples": 1,
+      "loops": 20,
+      "sampling_steps": 200,
+      "templates": false,
+      "target_msa_rows": 202,
+      "msa_sha256": "91ba642352a8b89cd0638d10de0475d06773e9ddaf6aed3bd65b237d4a2737ff",
+      "binder_msa": "query only",
+      "ipSAE": {
+        "10": 0.0,
+        "15": 0.005398
+      },
+      "ipSAE_pairs": {
+        "10": [
+          {
+            "chain1": "A",
+            "chain2": "D",
+            "ipSAE": 0.0
+          },
+          {
+            "chain1": "B",
+            "chain2": "D",
+            "ipSAE": 0.0
+          },
+          {
+            "chain1": "C",
+            "chain2": "D",
+            "ipSAE": 0.0
+          }
+        ],
+        "15": [
+          {
+            "chain1": "A",
+            "chain2": "D",
+            "ipSAE": 0.005398
+          },
+          {
+            "chain1": "B",
+            "chain2": "D",
+            "ipSAE": 0.005349
+          },
+          {
+            "chain1": "C",
+            "chain2": "D",
+            "ipSAE": 0.005026
+          }
+        ]
+      },
+      "global_ipTM": 0.6933461427688599,
+      "global_pTM": 0.7551514506340027,
+      "peak_gpu_gib": 17.72940492630005,
+      "gpu": "NVIDIA L4",
+      "seconds": 569.1,
+      "status": "complete",
+      "score_kind": "computational_proxy",
+      "official_alignment": "documented protocol reproduced; weights/seed/ipSAE params unconfirmed"
+    },
+    {
+      "id": "smoke_shuffled_cdr",
+      "length": 119,
+      "sequence_sha256": "2b14ae5089f2e9161a138b5a0f87e249cdc4baf82b9cde6c05ebf603e529d99d",
+      "target_copies": 3,
+      "target_chains": [
+        "A",
+        "B",
+        "C"
+      ],
+      "binder_chain": "D",
+      "seed": 42,
+      "samples": 1,
+      "loops": 20,
+      "sampling_steps": 200,
+      "templates": false,
+      "target_msa_rows": 202,
+      "msa_sha256": "91ba642352a8b89cd0638d10de0475d06773e9ddaf6aed3bd65b237d4a2737ff",
+      "binder_msa": "query only",
+      "ipSAE": {
+        "10": 0.0,
+        "15": 0.0
+      },
+      "ipSAE_pairs": {
+        "10": [
+          {
+            "chain1": "A",
+            "chain2": "D",
+            "ipSAE": 0.0
+          },
+          {
+            "chain1": "B",
+            "chain2": "D",
+            "ipSAE": 0.0
+          },
+          {
+            "chain1": "C",
+            "chain2": "D",
+            "ipSAE": 0.0
+          }
+        ],
+        "15": [
+          {
+            "chain1": "A",
+            "chain2": "D",
+            "ipSAE": 0.0
+          },
+          {
+            "chain1": "B",
+            "chain2": "D",
+            "ipSAE": 0.0
+          },
+          {
+            "chain1": "C",
+            "chain2": "D",
+            "ipSAE": 0.0
+          }
+        ]
+      },
+      "global_ipTM": 0.6834551692008972,
+      "global_pTM": 0.7518272399902344,
+      "peak_gpu_gib": 17.745176315307617,
+      "gpu": "NVIDIA L4",
+      "seconds": 582.1,
+      "status": "complete",
+      "score_kind": "computational_proxy",
+      "official_alignment": "documented protocol reproduced; weights/seed/ipSAE params unconfirmed"
+    }
+  ]
+}

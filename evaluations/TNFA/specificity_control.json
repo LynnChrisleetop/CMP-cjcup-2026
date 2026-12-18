@@ -1,0 +1,41 @@
+{
+  "purpose": "specificity control: high TNF scores must not be reproduced on unrelated targets",
+  "method": "same official-protocol scorer, target swapped to a non-TNF protein with its own MSA",
+  "decoys": {
+    "arc": 67,
+    "il7ra": 236,
+    "tnf": 157
+  },
+  "rows": [
+    {
+      "id": "rim-1-bulk__rim-1_87",
+      "tnf_ipSAE10": 0.522171,
+      "arc_ipSAE10": 0.0,
+      "il7ra_ipSAE10": 0.0
+    },
+    {
+      "id": "rim-1-bulk__rim-1_02",
+      "tnf_ipSAE10": 0.313546,
+      "arc_ipSAE10": 0.014107,
+      "il7ra_ipSAE10": 0.0
+    },
+    {
+      "id": "rim-1-bulk2__rim-1_58",
+      "tnf_ipSAE10": 0.278152,
+      "arc_ipSAE10": 0.0,
+      "il7ra_ipSAE10": 0.014004
+    },
+    {
+      "id": "vhh_f2_6_s02",
+      "tnf_ipSAE10": 0.224049,
+      "arc_ipSAE10": 0.0,
+      "il7ra_ipSAE10": 0.282353
+    },
+    {
+      "id": "rim-1-bulk2__rim-1_93",
+      "tnf_ipSAE10": 0.184039,
+      "arc_ipSAE10": 0.013395,
+      "il7ra_ipSAE10": 0.022268
+    }
+  ]
+}

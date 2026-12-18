@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/competition-expansion-20261122/IL7RA/screen.py", line 29, in <module>
+    (r/'geometry.json').write_text(json.dumps(rows,indent=2))
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/bindcraft-env/lib/python3.10/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/bindcraft-env/lib/python3.10/json/encoder.py", line 201, in encode
+    chunks = list(chunks)
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/bindcraft-env/lib/python3.10/json/encoder.py", line 429, in _iterencode
+    yield from _iterencode_list(o, _current_indent_level)
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/bindcraft-env/lib/python3.10/json/encoder.py", line 325, in _iterencode_list
+    yield from chunks
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/bindcraft-env/lib/python3.10/json/encoder.py", line 405, in _iterencode_dict
+    yield from chunks
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/bindcraft-env/lib/python3.10/json/encoder.py", line 438, in _iterencode
+    o = _default(o)
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/bindcraft-env/lib/python3.10/json/encoder.py", line 179, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type bool_ is not JSON serializable
