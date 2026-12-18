@@ -1,0 +1,37 @@
+{
+  "priority_unchanged": "d20_v12_02",
+  "backup_unchanged": "d20_v12_07",
+  "panel": [
+    "d20_v12_02",
+    "d20_v12_07",
+    "alt80_design_3_0"
+  ],
+  "standard_target_MSA": "5430628b200b8395cfc37cd31f90aa6c0890f4dc4a6fc2f8881f5e8ad9450ab0",
+  "Mol1": {
+    "cycles": 20,
+    "steps": 200,
+    "samples": 1,
+    "seed": 42,
+    "purpose": "independent validation engine acceptance",
+    "detailed_confidence": true
+  },
+  "ESMFold2": {
+    "variant": "full MSA-enabled model",
+    "loops": 3,
+    "steps": 50,
+    "samples": 1,
+    "seed": 42,
+    "purpose": "initial integration/calibration, not exact official scoring"
+  },
+  "RFD3": {
+    "designs": 2,
+    "length": 80,
+    "patches": [
+      "old positive-control patch",
+      "Q167/A168 alternative patch"
+    ],
+    "purpose": "new generation route acceptance; no mandatory helix scaffold; diversity must be measured"
+  },
+  "SolubleMPNN": "existing production use plus independent official CLI CPU smoke; use after backbone geometry filtering",
+  "scope_limits": "no mass screening until inputs, raw confidence mapping and runtime acceptance pass; no main/backup promotion based on smoke panel"
+}

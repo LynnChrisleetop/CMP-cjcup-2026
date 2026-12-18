@@ -1,0 +1,41 @@
+{
+  "newpatch80_stableQE": {
+    "input": "target_core_ABC.pdb",
+    "contig": "80-80,/0,A17-180,/0,B17-180,/0,C17-180",
+    "select_hotspots": {
+      "A150": "CB",
+      "A151": "CB"
+    },
+    "ori_token": [
+      -6.3179473876953125,
+      34.6773796081543,
+      20.723251342773438
+    ]
+  },
+  "newpatch80_stableDI": {
+    "input": "target_core_ABC.pdb",
+    "contig": "80-80,/0,A17-180,/0,B17-180,/0,C17-180",
+    "select_hotspots": {
+      "A161": "CB",
+      "A162": "CB"
+    },
+    "ori_token": [
+      26.302383422851562,
+      17.688682556152344,
+      -7.1842780113220215
+    ]
+  },
+  "newpatch80_stableKN": {
+    "input": "target_core_ABC.pdb",
+    "contig": "80-80,/0,A17-180,/0,B17-180,/0,C17-180",
+    "select_hotspots": {
+      "A58": "CB",
+      "A59": "CB"
+    },
+    "ori_token": [
+      1.1959184408187866,
+      56.05085372924805,
+      3.8415565490722656
+    ]
+  }
+}

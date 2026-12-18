@@ -1,0 +1,136 @@
+{
+  "preregistration_id": "TNFA_20261128_r01",
+  "written_at": "2026-11-28T12:35:00+08:00",
+  "written_before": "any TNF-alpha candidate has been scored",
+  "track": "TNF-alpha VHH, changjiang-cup-2026",
+  "deadline_beijing": "2026-11-30T23:59:59+08:00",
+  "hard_stop_generation": "2026-11-30T04:00:00+08:00",
+  "freeze_draft": "2026-11-30T18:00:00+08:00",
+
+  "objective_statement": "Maximise the number of distinct, compliant VHH designs whose ESMFold2+ipSAE score under the organiser's stated protocol is high enough to earn a wet-lab slot, while keeping every design expressible enough that a measured KD is possible.",
+
+  "what_is_being_optimised": {
+    "primary_metric": "ipSAE at PAE cutoff d0=10 from an ESMFold2 prediction",
+    "secondary_metric": "ipSAE at PAE cutoff d0=15",
+    "ranking_key": "min(ipSAE_monomer_context, ipSAE_trimer_context) at d0=10",
+    "why_min_of_two_contexts": "The rules say 'the target sequence' with 1 seed, 1 sample, no templates, MSA on the target only. They give reference chains A/B/C for TNF-alpha but never state how many copies the scorer models. Taking the minimum across both contexts keeps a design's score from collapsing under whichever reading the organiser implements.",
+    "explicitly_not_ranked_by": [
+      "AF2 or OpenFold3 scores alone",
+      "ProteinMPNN or BoltzGen likelihood",
+      "global ipTM / pTM",
+      "visual inspection of the design model"
+    ],
+    "precedent_for_this_rule": "evaluations/tl1a ... runs/TL1A/esmfold2-calibration-20261120/REPORT.md: candidates that scored AF2 ipSAE 0.63 / OF3 0.45 scored 0.011 under ESMFold2, while a candidate scoring 0.556 under ESMFold2 scored only 0.38 under AF2. Ranking on non-official models was inverted relative to the official model."
+  },
+
+  "generation": {
+    "tool": "BoltzGen 0.3.2, protocol nanobody-anything",
+    "scaffold": {
+      "entry": "8QF4",
+      "chain": "E",
+      "length": 127,
+      "resolution_A": 1.02,
+      "why_this_scaffold": "real non-TNF nanobody domain, canonical disulfide, no glycosylation in framework, so it cannot be read as a known TNF-positive derivative",
+      "compliance_basis": "the competition judges novelty on CDRs; framework reuse is not restricted, and this framework does not come from a TNF binder"
+    },
+    "design_space": {
+      "framework_residues_fixed": 92,
+      "cdr_length_ranges": {"CDR1": [7, 13], "CDR2": [7, 11], "CDR3": [8, 22]},
+      "resulting_length_window": [114, 138],
+      "competition_length_window": [100, 150],
+      "cysteine_policy": "The framework sequence is passed as literal letters in the BoltzGen sequence field, so the two canonical cysteines (IMGT 23 and 104) are prespecified residues. filter.py documents that filter_cysteine counts only cysteines inside the design mask, so filter_cysteine=true and inverse_fold_avoid=C are left at their protocol defaults and cannot destroy the disulfide. Verified in the run log: 'Inverse fold will avoid the following residues: [CYS]' while the design mask contains only CDR positions.",
+      "rejected_alternative": "passing a bare length range such as '120..130' produces a cysteine-free domain, because every position is designed and the protocol then forbids C entirely"
+    },
+    "epitopes": [
+      {"name": "groove_1", "residues": [91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104], "style": "inter_subunit_groove"},
+      {"name": "groove_2", "residues": [112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125], "style": "inter_subunit_groove"},
+      {"name": "surface_1", "residues": [38, 39, 40, 42, 43, 44, 45, 46], "style": "single_subunit_surface"},
+      {"name": "surface_2", "residues": [19, 20, 21, 22, 23, 24, 25], "style": "single_subunit_surface"},
+      {"name": "surface_3", "residues": [66, 67, 70, 71, 72, 74, 77], "style": "single_subunit_surface"}
+    ],
+    "epitope_derivation": "tools/tnfa/propose_epitopes.py on the curated 1TNF trimer: CA-neighbour proxy for exposure and for inter-subunit contact. Not a full-atom SASA calculation and not taken from literature.",
+    "portfolio_split": {
+      "context_robust": 14,
+      "groove_targeted": 6,
+      "note": "allocation applies to the final 20; generation runs all five epitopes"
+    }
+  },
+
+  "scoring_protocol": {
+    "implementation": "tools/tnfa/score_esmfold2.py",
+    "model": "ESMFold2, public Biohub weights already on the shared disk",
+    "official_config_reproduced": {
+      "seed": 42,
+      "samples": 1,
+      "templates": false,
+      "target_msa": "runs/TNFA/msa-20261128/target_clean.a3m (157 aa query, 202 homologues, mmseqs vs uniref30_2302)",
+      "design_msa": "query only, single-sequence mode",
+      "ipsae": "vendor/tnfa-vhh/ipsae/ipsae-pinned.py, sha256 10cf9b08c68c91e06cb28526cf2026f47a3980c9048fd3226d13e3304eaf1c27"
+    },
+    "tiers": {
+      "coarse": {"target_copies": 1, "loops": 8, "steps": 60, "purpose": "cut thousands down to hundreds"},
+      "full": {"target_copies": [1, 3], "loops": 20, "steps": 200, "seeds": [42, 7, 2026], "purpose": "rank finalists"}
+    },
+    "tier_justification": "A full-config fold of a 3x157+127 complex took 609 s on an L4, so full-config scoring of thousands of designs is impossible before the deadline. The coarse tier is only trusted after its rank correlation with the full tier is measured on a calibration panel; if Spearman rho against the full tier is below 0.6 the coarse tier is abandoned and the funnel is shrunk instead.",
+    "declared_before_running": true
+  },
+
+  "acceptance_gates": {
+    "hard_rules_reject": [
+      "length outside 100-150",
+      "any residue outside the 20 standard amino acids",
+      "tag, Fc or fusion motif present",
+      "framework segments not preserved exactly",
+      "CDR length outside the preregistered range",
+      "cysteine count other than 2 (or 4 with explicit disclosure)",
+      "N-X-S/T glycosylation sequon",
+      "duplicate sequence sha256 within the batch"
+    ],
+    "developability_gates": {
+      "net_charge_abs_max": 6,
+      "max_hydrophobic_run": 7,
+      "gravy_warn_above": 0.1
+    },
+    "score_gates": {
+      "coarse": "min(monomer, trimer) ipSAE_d10 must be in the top quartile of the round",
+      "full": "min(monomer, trimer) ipSAE_d10 above the round's median, and at least 2 of 3 seeds above that median",
+      "cross_model_veto": "if both AF2 and OpenFold3 predict no interface at the designed site, the design is dropped regardless of ESMFold2"
+    },
+    "diversity_gates": [
+      "at most 4 finalists sharing the same epitope",
+      "at most 2 finalists whose CDR3 differ by fewer than 3 residues",
+      "no finalist may have CDR identity above 70% at 80% CDR coverage to another finalist"
+    ]
+  },
+
+  "controls": {
+    "negative_expectation": {
+      "id": "smoke_scaffold_as_is",
+      "description": "the unmodified 8QF4 framework with its own CDRs, a real VHH against an unrelated target",
+      "measured_ipSAE_d10_trimer": 0.0,
+      "meaning": "the scorer does not invent interfaces; a non-binder scores zero"
+    },
+    "synthetic_negative": {
+      "id": "smoke_polygly_cdr3",
+      "description": "framework with poly-glycine CDRs"
+    },
+    "positive_control_required_before_ranking": {
+      "description": "a documented TNF-alpha binder complex must be scored to establish what 'high' means on this scale",
+      "status": "not yet run",
+      "why_it_matters": "without a known-positive reference the threshold for a wet-lab-worthy score is a guess"
+    }
+  },
+
+  "stop_conditions": [
+    "generation stops 2026-11-30T04:00 Beijing regardless of funnel state",
+    "any generation route producing zero survivors twice in a row is switched off, not re-scaled",
+    "if the positive control cannot be run, finalists are ranked only by relative order and the absolute score is reported as uncalibrated"
+  ],
+
+  "what_this_preregistration_does_not_claim": [
+    "that the reproduced protocol is bit-identical to the organiser's (weights version, seed and ipSAE parameters are unpublished)",
+    "that any local score predicts measured KD",
+    "that novelty against the organiser's frozen reference library has been established",
+    "that any sequence has been submitted"
+  ]
+}

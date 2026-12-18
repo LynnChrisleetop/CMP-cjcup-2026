@@ -1,0 +1,33 @@
+2026-11-18 16:45:36,880 [/pyg-vepfs/public/qlw/Nuclease-bench/mol1_20261118/Mol-1/mol/runner/batch_inference.py:801] INFO mol.runner.batch_inference: Run infer with input=/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/tool-expansion-v14-20261118/mol1-pae/alt80_design_3_0/input.json, out_dir=/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/tool-expansion-v14-20261118/mol1-pae/alt80_design_3_0/predictions, sample=1
+2026-11-18 16:45:36,880 [/pyg-vepfs/public/qlw/Nuclease-bench/mol1_20261118/Mol-1/mol/runner/batch_inference.py:805] INFO mol.runner.batch_inference: Using default params for model mol-1-base: cycle=20, step=200, use_msa=True
+2026-11-18 16:45:36,880 [/pyg-vepfs/public/qlw/Nuclease-bench/mol1_20261118/Mol-1/mol/runner/batch_inference.py:455] INFO mol.runner.batch_inference: Will infer with 1 jsons
+2026-11-18 16:45:36,933 [/pyg-vepfs/public/qlw/Nuclease-bench/mol1_20261118/Mol-1/mol/runner/batch_inference.py:363] INFO mol.runner.batch_inference: Inference by Mol-1: model=mol-1-base, dtype=bf16
+2026-11-18 16:45:36,933 [/pyg-vepfs/public/qlw/Nuclease-bench/mol1_20261118/Mol-1/mol/runner/batch_inference.py:364] INFO mol.runner.batch_inference: Triangle_multiplicative kernel: auto, Triangle_attention kernel: auto
+2026-11-18 16:45:36,933 [/pyg-vepfs/public/qlw/Nuclease-bench/mol1_20261118/Mol-1/mol/runner/batch_inference.py:368] INFO mol.runner.batch_inference: diffusion_cache: full, enable_efficient_fusion: True, enable_tf32: False
+2026-11-18 16:45:36,933 [/pyg-vepfs/public/qlw/Nuclease-bench/mol1_20261118/Mol-1/mol/runner/inference.py:223] INFO mol.runner.inference: Distributed environment: world size: 1, global rank: 0, local rank: 0
+2026-11-18 16:45:36,933 [/pyg-vepfs/public/qlw/Nuclease-bench/mol1_20261118/Mol-1/mol/runner/inference.py:89] INFO root: LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+2026-11-18 16:45:37,061 [/pyg-vepfs/public/qlw/Nuclease-bench/mol1_20261118/Mol-1/mol/runner/inference.py:93] INFO root: Inference device: cuda:0 (requested 'cuda')
+2026-11-18 16:45:37,061 [/pyg-vepfs/public/qlw/Nuclease-bench/mol1_20261118/Mol-1/mol/runner/inference.py:104] INFO root: Finished environment initialization.
+2026-11-18 16:46:52,139 [/pyg-vepfs/public/qlw/Nuclease-bench/mol1_20261118/Mol-1/mol/runner/inference.py:223] INFO mol.runner.inference: Loading from /pyg-vepfs/public/qlw/Nuclease-bench/mol1_20261118/release_data/checkpoint/mol-1-base.pt, strict: True
+2026-11-18 16:46:55,157 [/pyg-vepfs/public/qlw/Nuclease-bench/mol1_20261118/Mol-1/mol/runner/inference.py:223] INFO mol.runner.inference: Sampled key: module.input_embedder.atom_attention_encoder.linear_no_bias_ref_pos.weight
+2026-11-18 16:46:55,290 [/pyg-vepfs/public/qlw/Nuclease-bench/mol1_20261118/Mol-1/mol/runner/inference.py:223] INFO mol.runner.inference: Finish loading checkpoint.
+2026-11-18 16:46:55,300 [/pyg-vepfs/public/qlw/Nuclease-bench/mol1_20261118/Mol-1/mol/runner/inference.py:223] INFO mol.runner.inference: Model parameters: 576.79M
+
+  0%|          | 0/1 [00:00<?, ?it/s]2026-11-18 16:46:55,357 [/pyg-vepfs/public/qlw/Nuclease-bench/mol1_20261118/Mol-1/mol/runner/msa_search.py:241] INFO mol.runner.msa_search: do not need to update msa result, so return itself /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/tool-expansion-v14-20261118/mol1-pae/alt80_design_3_0/input.json
+2026-11-18 16:46:55,357 [/pyg-vepfs/public/qlw/Nuclease-bench/mol1_20261118/Mol-1/mol/runner/inference.py:575] INFO mol.runner.inference: Loading data from /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/tool-expansion-v14-20261118/mol1-pae/alt80_design_3_0/input.json
+2026-11-18 16:46:55,374 [/pyg-vepfs/public/qlw/Nuclease-bench/mol1_20261118/Mol-1/mol/data/inference/infer_dataloader.py:254] INFO mol.data.inference.infer_dataloader: Featurizing alt80_design_3_0...
+2026-11-18 16:47:05,480 [/pyg-vepfs/public/qlw/Nuclease-bench/mol1_20261118/Mol-1/mol/data/template/template_featurizer.py:696] INFO mol.data.template.template_featurizer: Calling InferenceTemplateFeaturizer.make_template_feature
+2026-11-18 16:47:06,035 [/pyg-vepfs/public/qlw/Nuclease-bench/mol1_20261118/Mol-1/mol/runner/inference.py:634] INFO mol.runner.inference: [Rank 0 (1/1)] alt80_design_3_0 [seed:42]: N_asym 4, N_token 620, N_atom 4985, N_msa 1024
+2026-11-18 16:47:06,078 [/pyg-vepfs/public/qlw/Nuclease-bench/mol1_20261118/Mol-1/mol/runner/inference.py:203] INFO mol.runner.inference: Identical template slots share storage: 203543520 bytes saved
+/pyg-vepfs/public/qlw/Nuclease-bench/mol1_20261118/env_setup/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1480: DeprecationWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+2026-11-18 16:56:56,579 [/pyg-vepfs/public/qlw/Nuclease-bench/mol1_20261118/Mol-1/mol/model/mol.py:659] INFO mol.model.mol: Trunk completed in 590.39s; diffusion starts with 1 samples and 200 steps
+2026-11-18 16:57:16,172 [/pyg-vepfs/public/qlw/Nuclease-bench/mol1_20261118/Mol-1/mol/model/mol.py:734] INFO mol.model.mol: Diffusion completed in 19.59s; confidence stage follows
+/pyg-vepfs/public/qlw/Nuclease-bench/mol1_20261118/env_setup/.venv/lib/python3.12/site-packages/biotite/structure/io/pdbx/convert.py:1076: DeprecationWarning: The 'label_entity_id' annotation is deprecated, use 'entity_id' instead
+  warnings.warn(
+2026-11-18 16:57:23,069 [/pyg-vepfs/public/qlw/Nuclease-bench/mol1_20261118/Mol-1/mol/runner/inference.py:673] INFO mol.runner.inference: [Rank 0] alt80_design_3_0 [seed:42] succeeded. Model forward time: 617.03s. N_token 620, peak device memory 10587 MiB. Results saved to /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/tool-expansion-v14-20261118/mol1-pae/alt80_design_3_0/predictions
+2026-11-18 16:57:23,327 [/pyg-vepfs/public/qlw/Nuclease-bench/mol1_20261118/Mol-1/mol/runner/inference.py:698] INFO mol.runner.inference: [Rank 0] Seed 42 completed in 627.95s.
+2026-11-18 16:57:23,330 [/pyg-vepfs/public/qlw/Nuclease-bench/mol1_20261118/Mol-1/mol/runner/inference.py:710] INFO mol.runner.inference: [Rank 0] Job completed in 627.97s. 1 prediction(s) succeeded, 0 failed.
+
+100%|██████████| 1/1 [10:28<00:00, 628.02s/it]
+100%|██████████| 1/1 [10:28<00:00, 628.02s/it]

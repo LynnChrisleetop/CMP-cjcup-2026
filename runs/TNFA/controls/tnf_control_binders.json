@@ -1,0 +1,31 @@
+{
+  "source": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/references/novelty_db/TNFA_VHH/local_reference_cdrs.json",
+  "purpose": "calibrate whether the ESMFold2 trimer context recognises real TNF binders",
+  "note": "These are real, experimentally determined anti-TNF immunoglobulin chains taken from PDB entries. They are controls only: never submitted, never used as design parents, never counted as our designs.",
+  "controls": [
+    {
+      "id": "ctrl_9QTN_F",
+      "sequence": "EVQLVESGGGLVQAGGSLRLSCAAPGITLSRYGMYGMGWFRQAPGKEREFVAAITWSGGQTYYQDSVKGRFTISRDNAKKLTFLQMNSLKPEDTAVYYCAADGDRFYPEPVVDDNAYKFWGQGTQVTVSSA",
+      "length": 131,
+      "cdr1": "GITLSRYGMYG",
+      "cdr2": "ITWSGGQT",
+      "cdr3": "AADGDRFYPEPVVDDNAYKF"
+    },
+    {
+      "id": "ctrl_9FJF_C",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAASGFTLDYYAIGWFRQAPGKEREGVSCISSSDGSTYYADSAKGRFTISRDNAKNTVYLQMNSLKPEDTAVYYCATDRGQCTYYSSGYYRDLRWYDYWGQGTQVTVPP",
+      "length": 130,
+      "cdr1": "GFTLDYYA",
+      "cdr2": "ISSSDGST",
+      "cdr3": "ATDRGQCTYYSSGYYRDLRWYDY"
+    },
+    {
+      "id": "ctrl_7PIV_N",
+      "sequence": "QVQLQESGGGLVQPGGSLRLSCAASGFTFSNYKMNWVRQAPGKGLEWVSDISQSGASISYTGSVKGRFTISRDNAKNTLYLQMNSLKPEDTAVYYCARCPAPFTRDCFDVTSTTYAYRGQGTQVTVSS",
+      "length": 128,
+      "cdr1": "GFTFSNYK",
+      "cdr2": "ISQSGASI",
+      "cdr3": "ARCPAPFTRDCFDVTSTTYAY"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/tool-expansion-v14-20261118/a100_pipeline_v6.py", line 25, in <module>
+    wait('setup-v6',2400)
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/tool-expansion-v14-20261118/a100_pipeline_v6.py", line 15, in wait
+    if x.get('returncode')!=0:raise RuntimeError(name+': '+str(x))
+RuntimeError: setup-v6: {'returncode': 1, 'seconds': 0.22151589393615723}

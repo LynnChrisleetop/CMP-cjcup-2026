@@ -1,0 +1,11 @@
+/trisol/output/modern-env/lib/python3.12/site-packages/esm/models/esmc/kernels.py:54: UserWarning: ESMC: flash-attn is not installed or failed to import; attention and RoPE fall back to pure PyTorch. PyPI cannot carry our wheel, so install it by hand:
+
+    pip install "flash_attn @ https://github.com/evolutionaryscale/wheels/releases/download/py312-pt211-cu13-sm80-90/flash_attn-2.7.4.post1-cp312-cp312-linux_x86_64.whl"
+
+It needs Linux x86-64, Python 3.12, torch 2.11, CUDA 13, compute capability 8.0-9.0 and libstdc++ from GCC 13+ (Ubuntu 24.04, or LD_PRELOAD a newer libstdc++ on 22.04).
+  warnings.warn(
+Loading CCD dictionary from /trisol/input/model/ccd.pkl
+Loading weights:   0%|          | 0/2658 [00:00<?, ?it/s]Loading weights:   7%|▋         | 194/2658 [00:00<00:01, 1914.15it/s]Loading weights:  15%|█▍        | 386/2658 [00:00<00:02, 913.30it/s] Loading weights:  19%|█▉        | 505/2658 [00:00<00:02, 929.14it/s]Loading weights:  23%|██▎       | 614/2658 [00:00<00:02, 793.02it/s]Loading weights:  26%|██▋       | 703/2658 [00:00<00:02, 795.45it/s]Loading weights:  30%|██▉       | 789/2658 [00:00<00:02, 796.76it/s]Loading weights:  33%|███▎      | 873/2658 [00:01<00:02, 680.03it/s]Loading weights:  36%|███▌      | 948/2658 [00:01<00:02, 694.00it/s]Loading weights:  38%|███▊      | 1021/2658 [00:01<00:02, 700.51it/s]Loading weights:  41%|████      | 1094/2658 [00:01<00:02, 686.75it/s]Loading weights:  47%|████▋     | 1240/2658 [00:01<00:01, 894.20it/s]Loading weights:  61%|██████▏   | 1629/2658 [00:01<00:00, 1724.75it/s]Loading weights:  75%|███████▌  | 2004/2658 [00:01<00:00, 2299.41it/s]Loading weights:  89%|████████▉ | 2361/2658 [00:01<00:00, 2663.95it/s]Loading weights: 100%|█████████▉| 2647/2658 [00:01<00:00, 2720.95it/s]Loading weights: 100%|██████████| 2658/2658 [00:01<00:00, 1396.94it/s]
+d20_v12_02 {'ptm': 0.7735897898674011, 'iptm': 0.7395100593566895, 'plddt_mean': 0.7660687565803528, 'seconds': 30.166388154029846, 'peak_allocated_MiB': 17497.75537109375}
+d20_v12_07 {'ptm': 0.7587761878967285, 'iptm': 0.7192389965057373, 'plddt_mean': 0.7634150385856628, 'seconds': 27.15125086088665, 'peak_allocated_MiB': 17499.08154296875}
+alt80_design_3_0 {'ptm': 0.8483706712722778, 'iptm': 0.8427766561508179, 'plddt_mean': 0.795113205909729, 'seconds': 27.14365882286802, 'peak_allocated_MiB': 17499.12451171875}

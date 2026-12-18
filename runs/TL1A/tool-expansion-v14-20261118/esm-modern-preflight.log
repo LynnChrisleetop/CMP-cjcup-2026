@@ -1,0 +1,6 @@
+Loading CCD dictionary from /pyg-vepfs/public/database/huggingface/models--biohub--ESMFold2/snapshots/623490563d9e25221074976b586a303a4a1cc301/ccd.pkl
+Traceback (most recent call last):
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/tool-expansion-v14-20261118/run_esm_panel.py", line 22, in <module>
+    assert not features['msa_attention_mask'][0,1:,540:].any(), 'binder nonquery MSA must be masked'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: binder nonquery MSA must be masked

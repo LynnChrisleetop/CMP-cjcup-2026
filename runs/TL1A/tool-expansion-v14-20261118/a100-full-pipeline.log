@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/tool-expansion-v14-20261118/a100_full_pipeline.py", line 21, in <module>
+    wait('rfd3-panel',3000)
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/tool-expansion-v14-20261118/a100_full_pipeline.py", line 15, in wait
+    if x.get('returncode')!=0:raise RuntimeError(name+': '+str(x))
+RuntimeError: rfd3-panel: {'returncode': 1, 'seconds': 91.68636560440063}

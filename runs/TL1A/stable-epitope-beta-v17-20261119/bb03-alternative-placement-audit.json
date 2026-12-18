@@ -1,0 +1,167 @@
+{
+  "interpretation": "Weak OF3-only alternative placement; not recovery of designed epitope and not a promoted binder. AF2 does not support binding. Epitope overlap collapses symmetry-equivalent target-chain positions, not proof of identical pose.",
+  "OF3_samples": [
+    {
+      "replicate": "seed42",
+      "ipSAE10": 0.0,
+      "ipSAE15": 0.043042,
+      "epitope_UniProt_5A": [
+        100,
+        101,
+        102,
+        103,
+        120,
+        123,
+        124,
+        156,
+        158,
+        188,
+        190,
+        191,
+        238,
+        239,
+        240,
+        241,
+        242
+      ],
+      "design_epitope_Jaccard": 0.0,
+      "minimum_predicted_glycosite_ND2_distance_A": 10.991788864135742,
+      "heavy_atom_pairs_below_1_5A": 0,
+      "binder_pose_CA_RMSD_stable_core_A": 39.387990519574686
+    },
+    {
+      "replicate": "seed43",
+      "ipSAE10": 0.11221,
+      "ipSAE15": 0.160049,
+      "epitope_UniProt_5A": [
+        100,
+        101,
+        102,
+        103,
+        120,
+        123,
+        124,
+        156,
+        158,
+        188,
+        190,
+        191,
+        192,
+        193,
+        238,
+        239,
+        240,
+        241,
+        242
+      ],
+      "design_epitope_Jaccard": 0.0,
+      "minimum_predicted_glycosite_ND2_distance_A": 11.29324722290039,
+      "heavy_atom_pairs_below_1_5A": 0,
+      "binder_pose_CA_RMSD_stable_core_A": 38.12940397983749
+    },
+    {
+      "replicate": "seed44",
+      "ipSAE10": 0.011228,
+      "ipSAE15": 0.101745,
+      "epitope_UniProt_5A": [
+        100,
+        101,
+        102,
+        103,
+        112,
+        120,
+        123,
+        124,
+        156,
+        188,
+        190,
+        191,
+        192,
+        193,
+        238,
+        239,
+        240,
+        241,
+        242
+      ],
+      "design_epitope_Jaccard": 0.0,
+      "minimum_predicted_glycosite_ND2_distance_A": 10.574105262756348,
+      "heavy_atom_pairs_below_1_5A": 0,
+      "binder_pose_CA_RMSD_stable_core_A": 38.95794193955187
+    },
+    {
+      "replicate": "seed45",
+      "ipSAE10": 0.011719,
+      "ipSAE15": 0.119093,
+      "epitope_UniProt_5A": [
+        100,
+        101,
+        102,
+        103,
+        112,
+        120,
+        123,
+        124,
+        156,
+        188,
+        190,
+        191,
+        192,
+        193,
+        238,
+        239,
+        240,
+        241,
+        242
+      ],
+      "design_epitope_Jaccard": 0.0,
+      "minimum_predicted_glycosite_ND2_distance_A": 11.020905494689941,
+      "heavy_atom_pairs_below_1_5A": 0,
+      "binder_pose_CA_RMSD_stable_core_A": 39.20312287139968
+    }
+  ],
+  "pairwise_epitope_overlap": [
+    {
+      "replicates": [
+        "seed42",
+        "seed43"
+      ],
+      "epitope_Jaccard": 0.8947368421052632
+    },
+    {
+      "replicates": [
+        "seed42",
+        "seed44"
+      ],
+      "epitope_Jaccard": 0.8
+    },
+    {
+      "replicates": [
+        "seed42",
+        "seed45"
+      ],
+      "epitope_Jaccard": 0.8
+    },
+    {
+      "replicates": [
+        "seed43",
+        "seed44"
+      ],
+      "epitope_Jaccard": 0.9
+    },
+    {
+      "replicates": [
+        "seed43",
+        "seed45"
+      ],
+      "epitope_Jaccard": 0.9
+    },
+    {
+      "replicates": [
+        "seed44",
+        "seed45"
+      ],
+      "epitope_Jaccard": 1.0
+    }
+  ]
+}

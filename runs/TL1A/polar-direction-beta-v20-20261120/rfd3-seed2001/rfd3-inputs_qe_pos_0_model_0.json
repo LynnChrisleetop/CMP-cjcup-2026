@@ -1,0 +1,121 @@
+{
+    "diffused_index_map": {},
+    "metrics": {
+        "max_ca_deviation": 0.7941462993621826,
+        "n_chainbreaks": 1,
+        "n_clashing.interresidue_clashes_w_sidechain": 0,
+        "n_clashing.interresidue_clashes_w_backbone": 0,
+        "non_loop_fraction": 0.0,
+        "loop_fraction": 1.0,
+        "helix_fraction": 0.0,
+        "sheet_fraction": 0.0,
+        "num_ss_elements": 0,
+        "radius_of_gyration": 12.093405007440564,
+        "alanine_content": 0.045454545454545456,
+        "glycine_content": 0.06293706293706294,
+        "num_residues": 572,
+        "diffused_com": [
+            -0.20650579035282135,
+            0.02918723225593567,
+            0.10858218371868134
+        ],
+        "fixed_com": [
+            6.145162582397461,
+            -3.7391202449798584,
+            -33.7869987487793
+        ]
+    },
+    "specification": {
+        "input": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/polar-direction-beta-v20-20261120/inputs/qe_pos.pdb",
+        "contig": "A1-164,/0,B1-164,/0,C1-164,/0,D1-80",
+        "extra": {
+            "example": "qe_pos",
+            "task_name": "rfd3-inputs_qe_pos",
+            "num_tokens_in": 572,
+            "num_residues_in": 572,
+            "num_chains": 4,
+            "num_atoms": 4574,
+            "num_residues": 168,
+            "example_id": "rfd3-inputs_qe_pos_0"
+        },
+        "select_fixed_atoms": {
+            "A1-164": "ALL",
+            "B1-164": "ALL",
+            "C1-164": "ALL",
+            "D4": "BKBN",
+            "D5": "BKBN",
+            "D6": "BKBN",
+            "D7": "BKBN",
+            "D8": "BKBN",
+            "D9": "BKBN",
+            "D10": "BKBN",
+            "D11": "BKBN",
+            "D18": "BKBN",
+            "D19": "BKBN",
+            "D20": "BKBN",
+            "D21": "BKBN",
+            "D22": "BKBN",
+            "D23": "BKBN",
+            "D24": "BKBN",
+            "D25": "BKBN",
+            "D26": "BKBN",
+            "D27": "BKBN",
+            "D28": "BKBN",
+            "D29": "BKBN",
+            "D30": "BKBN",
+            "D31": "BKBN",
+            "D32": "BKBN",
+            "D33": "BKBN",
+            "D34": "BKBN",
+            "D35": "BKBN",
+            "D36": "BKBN",
+            "D37": "BKBN",
+            "D42": "BKBN",
+            "D43": "BKBN",
+            "D47": "BKBN",
+            "D48": "BKBN",
+            "D49": "BKBN",
+            "D55": "BKBN",
+            "D56": "BKBN",
+            "D57": "BKBN",
+            "D58": "BKBN",
+            "D59": "BKBN",
+            "D60": "BKBN",
+            "D61": "BKBN",
+            "D62": "BKBN",
+            "D63": "BKBN",
+            "D64": "BKBN",
+            "D65": "BKBN",
+            "D66": "BKBN",
+            "D67": "BKBN",
+            "D68": "BKBN",
+            "D69": "BKBN"
+        },
+        "select_unfixed_sequence": "D1,D2,D3,D12,D13,D14,D15,D16,D17,D38,D39,D40,D41,D44,D45,D46,D50,D51,D52,D53,D54,D70,D71,D72,D73,D74,D75,D76,D77,D78,D79,D80",
+        "select_hbond_acceptor": {
+            "A135": "OE2"
+        },
+        "select_hbond_donor": {
+            "A134": "NE2"
+        },
+        "select_hotspots": {
+            "A134": "NE2",
+            "A135": "OE2"
+        },
+        "partial_t": 5.0
+    },
+    "ckpt_path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/cjcup-toolkit-v14/checkpoints/rfd3_full.ckpt",
+    "seed": 2001,
+    "inference_settings": {
+        "mode": "fast",
+        "execution_path": "legacy",
+        "random_stream": "legacy_global",
+        "pooling": "fp32_mean",
+        "compile_model": false,
+        "compile_cuda_graphs": false,
+        "inference_batch_size": 1,
+        "kernel_backend": "triton",
+        "dense_attention_backend": "vanilla",
+        "inference_cuda_graph": false
+    }
+}

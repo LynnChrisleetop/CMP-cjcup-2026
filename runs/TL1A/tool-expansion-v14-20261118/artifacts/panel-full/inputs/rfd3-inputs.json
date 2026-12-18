@@ -1,0 +1,21 @@
+{
+  "tl1a_oldpatch80": {
+    "input": "target_core_ABC.pdb",
+    "contig": "80-80,/0,A17-180,/0,B17-180,/0,C17-180",
+    "select_hotspots": {
+      "A87": "CB",
+      "A138": "CB",
+      "A164": "CB"
+    },
+    "infer_ori_strategy": "hotspots"
+  },
+  "tl1a_altpatch80": {
+    "input": "target_core_ABC.pdb",
+    "contig": "80-80,/0,A17-180,/0,B17-180,/0,C17-180",
+    "select_hotspots": {
+      "A96": "CB",
+      "A97": "CB"
+    },
+    "infer_ori_strategy": "hotspots"
+  }
+}

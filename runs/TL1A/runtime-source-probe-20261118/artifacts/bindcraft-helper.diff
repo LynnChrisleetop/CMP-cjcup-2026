@@ -1,0 +1,10 @@
+--- reviewed/bindcraft-helper
++++ image/bindcraft-helper
+@@ -267,7 +267,6 @@
+                 'i_pAE': round(prediction_metrics['i_pae'], 2)
+             }
+             prediction_stats[model_num+1] = stats
+-            print(f"MPNN_AF2 {mpnn_design_name} model{model_num+1} {stats}", flush=True)
+ 
+             # List of filter conditions and corresponding keys
+             filter_conditions = [

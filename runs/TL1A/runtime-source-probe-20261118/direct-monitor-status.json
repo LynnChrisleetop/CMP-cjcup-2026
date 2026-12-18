@@ -1,0 +1,29 @@
+{
+  "status": "canceled",
+  "pods": {
+    "k8s_namespace": "team-pygmalion",
+    "k8s_job_name": "",
+    "log_pod_name": "",
+    "log_container": "",
+    "items": [],
+    "provider_kind": "k8s",
+    "capabilities": {
+      "events": {
+        "supported": true
+      },
+      "history_logs": {
+        "supported": true
+      },
+      "logs": {
+        "supported": true
+      },
+      "telemetry": {
+        "supported": true
+      },
+      "terminal": {
+        "supported": true
+      }
+    }
+  },
+  "checked_at": "2026-11-17T19:10:00.022412+00:00"
+}

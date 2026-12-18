@@ -1,0 +1,124 @@
+{
+  "id": "2123084397237252096",
+  "team_id": "2071430733234184192",
+  "team_name": "pygmalion",
+  "created_by": "2109842499718623232",
+  "created_by_name": "\u90b1\u7433\u96ef",
+  "updated_by": "2109842499718623232",
+  "updated_by_name": "\u90b1\u7433\u96ef",
+  "created_at": "2026-11-18T16:02:20.106Z",
+  "updated_at": "2026-11-18T17:26:52.596Z",
+  "name": "cjcup-tools-v14-1119",
+  "description": "",
+  "status": "succeeded",
+  "visibility": "team",
+  "shared_team_ids": [],
+  "framework": "custom",
+  "mode": "full",
+  "run_attempt": 0,
+  "cluster_id": "2071581637107265536",
+  "cluster_name": "w1",
+  "base_model_id": "2115848329303687168",
+  "base_model_name": "pyg-prompteina-esmfold2-full",
+  "base_model_version_code": 1,
+  "base_model_mount_path": "/trisol/input/model",
+  "base_model_mount_paths": [
+    "/trisol/input/model",
+    "/base_model"
+  ],
+  "datasets": [
+    {
+      "provider": "wenyon",
+      "dataset_id": "",
+      "version_code": 0,
+      "wenyon_id": "changjiang-cup-2026-tl1a-pilot",
+      "dataset_name": "changjiang-cup-2026-tl1a-pilot",
+      "display_name": "\u957f\u6c5f\u676f 2026 TL1A BindCraft \u5c0f\u8bd5\u8f93\u5165",
+      "wenyon_url": "https://wenyon.dp.tech/app/console/datasets/changjiang-cup-2026-tl1a-pilot",
+      "mount_path": "/trisol/input/datasets/ds-0"
+    }
+  ],
+  "models": [
+    {
+      "model_id": "2122228514907226112",
+      "model_name": "dsz-mol1-collagen-resources-20261116",
+      "version_code": 1,
+      "mount_path": "/trisol/input/models/model-0"
+    }
+  ],
+  "no_output_model": true,
+  "hyperparams_hash": "3b02607715691d742869226eb351089559cccc2af53fb40649ff842b97c7d938",
+  "stage": "terminal",
+  "substage": "",
+  "reason": "",
+  "next": "none",
+  "runtime_observed_at": "2026-11-18T17:26:52.596Z",
+  "runtime_stale": false,
+  "last_log_at": "2026-11-18T16:15:11.42Z",
+  "gpu_model": "NVIDIA A100-SXM4-80GB",
+  "configured_image": "registry.dp.tech/dptech/dp/native/prod-28882/pytorch:2.7.0-torch_geometric",
+  "custom_config": {
+    "image_ref": "registry.dp.tech/dptech/dp/native/prod-28882/pytorch:2.7.0-torch_geometric",
+    "command": [
+      "python",
+      "-u",
+      "-c",
+      "from pathlib import Path\nimport subprocess,time,json,sys,traceback,os\nr=Path('/trisol/output'); c=r/'checkpoint-0001';c.mkdir(exist_ok=True);q=r/'queue';q.mkdir(exist_ok=True)\nprint('PYTHON',sys.executable,flush=True)\nfor d in ['/trisol/input/model','/trisol/input/models/model-0','/trisol/input/datasets/ds-0','/opt','/app']:\n p=Path(d)\n if p.exists():print('DIR',d,[x.name for x in p.iterdir()],flush=True)\nprint(subprocess.run(['nvidia-smi','--query-gpu=name,memory.total','--format=csv'],capture_output=True,text=True).stdout,flush=True)\ndeadline=time.monotonic()+14400\nwhile time.monotonic()<deadline:\n if (r/'FINISH').exists():break\n for f in sorted(q.glob('*.json')):\n  done=f.with_suffix('.done.json')\n  if done.exists():continue\n  spec=json.loads(f.read_text()); start=time.time();out=c/spec['name'];out.mkdir(exist_ok=True)\n  with (out/'run.log').open('w') as log:\n   try:\n    x=subprocess.run(spec['argv'],cwd=spec.get('cwd',str(out)),env={**os.environ,**spec.get('env',{})},stdout=log,stderr=subprocess.STDOUT,timeout=spec.get('timeout',7200))\n    result={'returncode':x.returncode,'seconds':time.time()-start}\n   except Exception as e:result={'error':str(e),'seconds':time.time()-start}\n  done.write_text(json.dumps(result));print('TASK',spec['name'],result,flush=True)\n time.sleep(3)\n(c/'COMPLETE').write_text('completed controlled tool integration session')\nprint('SESSION_FINISHED',flush=True)\n"
+    ]
+  },
+  "resources": {
+    "gpu_count": 1,
+    "world_size": 1,
+    "cpu": "11",
+    "memory": "188Gi",
+    "shm": "94Gi",
+    "ephemeral_storage": "50Gi"
+  },
+  "checkpoint_discovery": {
+    "mode": "custom",
+    "prefix": "checkpoint-",
+    "completion": {
+      "type": "marker",
+      "path": "COMPLETE"
+    }
+  },
+  "backoff_limit": 0,
+  "output_lifecycle": {
+    "state": "retained",
+    "state_reason": "retention_pending",
+    "cleanup_phase": "idle",
+    "evict_after": "2026-11-25T17:26:52.6Z",
+    "emergency_evict_after": "2026-11-19T17:26:52.6Z"
+  },
+  "telemetry_available": true,
+  "total_cost_minor": 1774,
+  "cost_missing_reason": null,
+  "settle_type": "monthly",
+  "cost_as_of": "2026-11-18T17:00:00Z",
+  "currency": "CNY",
+  "cost_detail": [
+    {
+      "order_item_id": "78170591",
+      "run_attempt": 0,
+      "activation_seq": 1,
+      "action_kind": "training_create",
+      "quote_status": "quoted",
+      "quote": {
+        "sku_name": "1 * NVIDIA A100-SXM4-80GB",
+        "unit_price_minor": 1500,
+        "currency": "CNY",
+        "price_unit_seconds": 3600,
+        "quoted_at": "2026-11-18T16:02:20.02Z"
+      },
+      "cost_status": "settled",
+      "cost_settlement_source": "zhongtai_observed",
+      "total_cost_minor": 1774,
+      "cost_missing_reason": null,
+      "settle_type": "monthly",
+      "cost_as_of": "2026-11-18T17:00:00Z",
+      "currency": "CNY",
+      "billed_from": "2026-11-18T16:03:39.202Z",
+      "billed_until": "2026-11-18T17:21:49.214Z"
+    }
+  ]
+}

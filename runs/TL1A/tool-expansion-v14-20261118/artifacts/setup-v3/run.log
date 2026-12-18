@@ -1,0 +1,55 @@
+RUN ['/opt/mamba/bin/python', '-m', 'pip', 'install', 'uv']
+Looking in indexes: https://pypi.tuna.tsinghua.edu.cn/simple
+Collecting uv
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/3d/aa/26d64642d808de4a652579ef950d7cd2d37f080a8babf9c67c6b75fc4c3f/uv-0.13.9-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (17.6 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 17.6/17.6 MB 143.6 MB/s  0:00:00
+Installing collected packages: uv
+Successfully installed uv-0.13.9
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+
+[notice] A new release of pip is available: 25.2 -> 26.3
+[notice] To update, run: pip install --upgrade pip
+RUN ['/opt/mamba/bin/uv', 'venv', '--python', '3.12', '/trisol/output/modern-env']
+Downloading cpython-3.12.16-linux-x86_64-gnu (download) (33.1MiB)
+ Downloaded cpython-3.12.16-linux-x86_64-gnu (download)
+Using CPython 3.12.16
+Creating virtual environment at: /trisol/output/modern-env
+RUN ['/opt/mamba/bin/uv', 'pip', 'install', '--python', '/trisol/output/modern-env/bin/python']
+Using Python 3.12.16 environment at: /trisol/output/modern-env
+Resolved 29 packages in 1m 57s
+Downloading networkx (2.0MiB)
+Downloading sympy (6.0MiB)
+Downloading cuda-bindings (7.3MiB)
+Downloading setuptools (1.2MiB)
+Downloading triton (179.6MiB)
+Downloading torch (782.3MiB)
+Downloading nvidia-cusparselt-cu12 (273.9MiB)
+Downloading nvidia-nvjitlink-cu12 (37.4MiB)
+Downloading nvidia-cuda-cupti-cu12 (9.8MiB)
+Downloading nvidia-cusparse-cu12 (274.9MiB)
+Downloading nvidia-cudnn-cu12 (627.4MiB)
+Downloading nvidia-cublas-cu12 (566.8MiB)
+Downloading nvidia-cusolver-cu12 (255.1MiB)
+Downloading nvidia-cufile-cu12 (1.1MiB)
+Downloading nvidia-cufft-cu12 (184.2MiB)
+Downloading nvidia-nvshmem-cu12 (132.7MiB)
+Downloading nvidia-curand-cu12 (60.7MiB)
+Downloading nvidia-nccl-cu12 (283.0MiB)
+Downloading nvidia-cuda-nvrtc-cu12 (84.0MiB)
+ Downloaded nvidia-cufile-cu12
+ Downloaded nvidia-cuda-cupti-cu12
+ Downloaded setuptools
+ Downloaded nvidia-nvjitlink-cu12
+ Downloaded nvidia-curand-cu12
+ Downloaded nvidia-cuda-nvrtc-cu12
+ Downloaded triton
+ Downloaded nvidia-nvshmem-cu12
+ Downloaded nvidia-cufft-cu12
+ Downloaded nvidia-cusolver-cu12
+ Downloaded nvidia-cusparselt-cu12
+ Downloaded nvidia-cusparse-cu12
+ Downloaded nvidia-nccl-cu12
+ Downloaded nvidia-cublas-cu12
+ Downloaded nvidia-cudnn-cu12
+ Downloaded torch
+ Downloaded networkx

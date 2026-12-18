@@ -1,0 +1,7 @@
+Idempotency-Key: 488cd9d7-db81-4dd2-89f3-aafc5fe38167
+warning: --no-output-model: final /trisol/output will not be registered as a model version and its PFS copy is temporary — it is permanently deleted 7 days (platform default retention) after the job turns terminal. Only checkpoints discovered by the configured rule are archived. Pass --output-model NAME to preserve final output.
+Error: dataset version referenced in dataset_refs not found：dataset[0]=pb-esm-default-calibration-1029:1 未在文渊登记：请检查「文渊卡片ID:版本号」（形如 infra-ops-wenyon-smoke-v1:1——卡片 ID 是 create 时那个长得像名字的 kebab 串；卡片显示名兜底可用；本地目录：trisol dataset list）
+安装 wenyon CLI / SDK: curl -fsSL https://wenyon.dp.tech/install.sh | sh（需 jq）
+登录文渊直接用你的玻尔身份（与 Trisol 同一账号，无需单独注册）
+相关命令通过 wenyon-cli --help 查看
+文渊控制台: https://wenyon.dp.tech/app (code=dataset_ref_not_found)

@@ -1,0 +1,13 @@
+spec=/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TNFA/design-20261128/specs_sasa/rim-1.yaml
+out=/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TNFA/design-20261128/rim-1-bulk3
+num_designs=96
+diffusion_batch_size=4
+gpu=0
+steps=design inverse_folding
+started=2026-11-28T13:35:34+00:00
+protocol=nanobody-anything
+use_kernels=false
+checkpoints=/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/boltzgen-v6-pilot-20261118/checkpoints
+note=BoltzGen's own Boltz2 refolding (step 3) is skipped on purpose: selection is
+     done by the official-metric ESMFold2 scorer, and the refold costs ~3 min per
+     design while inverse folding costs ~3 s.

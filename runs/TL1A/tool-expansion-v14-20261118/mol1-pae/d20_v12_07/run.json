@@ -1,0 +1,70 @@
+{
+  "status": "validated",
+  "input_sha256": "2b77f10b8fe4879ba5a9d276180fbfe139368ba14fd30746423ef9edda553f1b",
+  "input_file": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/tool-expansion-v14-20261118/inputs/d20_v12_07.mol.json",
+  "resolved_input_sha256": "c679f7d5dfdfce5a1b311f08c3161a68babf0bbc9767403e4e2043be0b0ee91e",
+  "command": [
+    "/pyg-vepfs/public/qlw/Nuclease-bench/mol1_20261118/env_setup/.venv/bin/mol",
+    "pred",
+    "-i",
+    "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/tool-expansion-v14-20261118/mol1-pae/d20_v12_07/input.json",
+    "-o",
+    "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/tool-expansion-v14-20261118/mol1-pae/d20_v12_07/predictions",
+    "--device",
+    "cuda",
+    "--seeds",
+    "42",
+    "--cycle",
+    "20",
+    "--step",
+    "200",
+    "--sample",
+    "1",
+    "--use_msa",
+    "true",
+    "--use_template",
+    "false",
+    "--need_atom_confidence",
+    "true",
+    "--use_seeds_in_json",
+    "false",
+    "--infer_setting.chunk_size",
+    "128",
+    "--model.msa_module.msa_chunk_size",
+    "256"
+  ],
+  "preset": "standard",
+  "protocol": {
+    "seed": 42,
+    "cycles": 20,
+    "steps": 200,
+    "samples": 1,
+    "msa_mode": "supplied",
+    "allow_single_sequence": true,
+    "templates": false
+  },
+  "msa": [
+    {
+      "job": "d20_v12_07",
+      "entity": 1,
+      "field": "unpairedMsaPath",
+      "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/tool-expansion-v14-20261118/inputs/target.a3m",
+      "sha256": "5430628b200b8395cfc37cd31f90aa6c0890f4dc4a6fc2f8881f5e8ad9450ab0",
+      "rows": 1024,
+      "distinct_non_query_rows": 1023
+    },
+    {
+      "job": "d20_v12_07",
+      "entity": 2,
+      "field": "unpairedMsaPath",
+      "path": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/tool-expansion-v14-20261118/inputs/d20_v12_07.a3m",
+      "sha256": "11d094e6196297607127853fdedd9eed453823d8e91489edbbf883175368255d",
+      "rows": 1,
+      "distinct_non_query_rows": 0
+    }
+  ],
+  "data_directory": "/pyg-vepfs/public/qlw/Nuclease-bench/mol1_20261118/release_data",
+  "dry_run": false,
+  "exit_code": 0,
+  "elapsed_seconds": 694.8245644904673
+}

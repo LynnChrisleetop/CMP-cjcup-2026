@@ -1,0 +1,211 @@
+/trisol/output/modern-env/lib/python3.12/site-packages/hydra/_internal/config_loader_impl.py:216: UserWarning: provider=hydra.searchpath in main, path=configs is not available.
+  warnings.warn(
+Environment variable CCD_MIRROR_PATH not set. Will not be able to use function requiring this variable. To set it you may:
+  (1) add the line 'export VAR_NAME=path/to/variable' to your .bashrc or .zshrc file
+  (2) set it in your current shell with 'export VAR_NAME=path/to/variable'
+  (3) write it to a .env file in the root of the atomworks.io repository
+Environment variable PDB_MIRROR_PATH not set. Will not be able to use function requiring this variable. To set it you may:
+  (1) add the line 'export VAR_NAME=path/to/variable' to your .bashrc or .zshrc file
+  (2) set it in your current shell with 'export VAR_NAME=path/to/variable'
+  (3) write it to a .env file in the root of the atomworks.io repository
+Seed set to 42
+17:02:57 INFO rfd3.engine: [rank: 0] Outputs will be written to /trisol/output/checkpoint-0001/rfd3-design.
+17:02:57 INFO rfd3.engine: [rank: 0] Found 0 existing example IDs in the output directory (0 total).
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /trisol/output/modern-env/lib/python3.12/site-packages/hydra/_internal/insta │
+│ ntiate/_instantiate2.py:129 in _call_target                                  │
+│                                                                              │
+│   126 │   │   │   deferred._hydra_resolved_from = discovery_path or          │
+│       resolved_target_name                                                   │
+│   127 │   │   │   deferred._hydra_full_key = full_key                        │
+│   128 │   │   │   return deferred                                            │
+│ ❱ 129 │   │   result = _target_(*args, **kwargs)                             │
+│   130 │   except Exception as e:                                             │
+│   131 │   │   if _partial_:                                                  │
+│   132 │   │   │   msg = (                                                    │
+│                                                                              │
+│ /trisol/output/modern-env/lib/python3.12/site-packages/rfd3/transforms/pipel │
+│ ines.py:634 in build_atom14_base_pipeline                                    │
+│                                                                              │
+│   631 │   │   kwargs.setdefault("provide_elements_for_unindexed_components", │
+│       False)                                                                 │
+│   632 │   │   kwargs.setdefault("center_option", "all")                      │
+│   633 │                                                                      │
+│ ❱ 634 │   return build_atom14_base_pipeline_(                                │
+│   635 │   │   is_inference=is_inference,                                     │
+│   636 │   │   **kwargs,                                                      │
+│   637 │   )                                                                  │
+│                                                                              │
+│ /trisol/output/modern-env/lib/python3.12/site-packages/rfd3/transforms/pipel │
+│ ines.py:391 in build_atom14_base_pipeline_                                   │
+│                                                                              │
+│   388 │   ]                                                                  │
+│   389 │                                                                      │
+│   390 │   # Pre-crop transforms                                              │
+│ ❱ 391 │   transforms += get_pre_crop_transforms(                             │
+│   392 │   │   central_atom=central_atom,                                     │
+│   393 │   │   b_factor_min=b_factor_min,                                     │
+│   394 │   )                                                                  │
+│                                                                              │
+│ /trisol/output/modern-env/lib/python3.12/site-packages/rfd3/transforms/pipel │
+│ ines.py:169 in get_pre_crop_transforms                                       │
+│                                                                              │
+│   166 │   │   TrainingRoute(                                                 │
+│   167 │   │   │                                                              │
+│       RemoveTokensWithoutCorrespondingCentralAtom(central_atom=central_atom) │
+│       ,                                                                      │
+│   168 │   │   ),                                                             │
+│ ❱ 169 │   │   AnnotateCovalentModifications(                                 │
+│   170 │   │   │   p_reassign_modified_residue=1.0,                           │
+│       atomize_backbone_modifications=True                                    │
+│   171 │   │   ),                                                             │
+│   172 │   │   FlagNonPolymersForAtomization(),                               │
+╰──────────────────────────────────────────────────────────────────────────────╯
+TypeError: AnnotateCovalentModifications.__init__() got an unexpected keyword 
+argument 'p_reassign_modified_residue'
+
+The above exception was the direct cause of the following exception:
+
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /trisol/output/modern-env/lib/python3.12/site-packages/rfd3/cli.py:43 in     │
+│ design                                                                       │
+│                                                                              │
+│   40 │   │   from rfd3.run_inference import run_inference                    │
+│   41 │   │                                                                   │
+│   42 │   │   with suppress_warnings(is_inference=True):                      │
+│ ❱ 43 │   │   │   run_inference(cfg)                                          │
+│   44                                                                         │
+│   45                                                                         │
+│   46 if __name__ == "__main__":                                              │
+│                                                                              │
+│ /trisol/output/modern-env/lib/python3.12/site-packages/hydra/main.py:83 in   │
+│ decorated_main                                                               │
+│                                                                              │
+│    80 │   │   @functools.wraps(task_function)                                │
+│    81 │   │   def decorated_main(cfg_passthrough: Optional[DictConfig] =     │
+│       None) -> Any:                                                          │
+│    82 │   │   │   if cfg_passthrough is not None:                            │
+│ ❱  83 │   │   │   │   return task_function(cfg_passthrough)                  │
+│    84 │   │   │   else:                                                      │
+│    85 │   │   │   │   args_parser = get_args_parser()                        │
+│    86 │   │   │   │   args = args_parser.parse_args()                        │
+│                                                                              │
+│ /trisol/output/modern-env/lib/python3.12/site-packages/rfd3/run_inference.py │
+│ :43 in run_inference                                                         │
+│                                                                              │
+│   40 │                                                                       │
+│   41 │   # Run                                                               │
+│   42 │   engine =                                                            │
+│      RFD3InferenceEngine(**RFD3InferenceConfig(**init_cfg_dict))             │
+│ ❱ 43 │   engine.run(**run_params)                                            │
+│   44                                                                         │
+│   45                                                                         │
+│   46 if __name__ == "__main__":                                              │
+│                                                                              │
+│ /trisol/output/modern-env/lib/python3.12/site-packages/rfd3/engine.py:432 in │
+│ run                                                                          │
+│                                                                              │
+│   429 │   │   │   design_specifications, self.inference_sampler_overrides    │
+│   430 │   │   )                                                              │
+│   431 │   │   # init before                                                  │
+│ ❱ 432 │   │   self.initialize()                                              │
+│   433 │   │   outputs = self._run_multi(design_specifications)               │
+│   434 │   │   return outputs                                                 │
+│   435                                                                        │
+│                                                                              │
+│ /trisol/output/modern-env/lib/python3.12/site-packages/rfd3/engine.py:315 in │
+│ initialize                                                                   │
+│                                                                              │
+│   312 │   │   │   │   "compile_model=true requires torch.compile to be       │
+│       enabled; "                                                             │
+│   313 │   │   │   │   "set TORCH_COMPILE_DISABLE=0 before importing PyTorch" │
+│   314 │   │   │   )                                                          │
+│ ❱ 315 │   │   cfg = super().initialize()                                     │
+│   316 │   │   if first_initialize and self.inference_num_workers:            │
+│   317 │   │   │   from omegaconf import OmegaConf                            │
+│   318                                                                        │
+│                                                                              │
+│ /trisol/output/modern-env/lib/python3.12/site-packages/rfd3/_core/inference_ │
+│ engines/base.py:141 in initialize                                            │
+│                                                                              │
+│   138 │   │   cfg =                                                          │
+│       self._override_checkpoint_config(checkpoint["train_cfg"])              │
+│   139 │   │                                                                  │
+│   140 │   │   # Load pipeline first before trainer/model                     │
+│ ❱ 141 │   │   self._construct_pipeline(cfg)                                  │
+│   142 │   │   self._construct_trainer(cfg, checkpoint=checkpoint)            │
+│   143 │   │                                                                  │
+│   144 │   │   ranked_logger.info("Model loaded and ready for inference.")    │
+│                                                                              │
+│ /trisol/output/modern-env/lib/python3.12/site-packages/rfd3/_core/inference_ │
+│ engines/base.py:233 in _construct_pipeline                                   │
+│                                                                              │
+│   230 │   │   │   │   title="INFERENCE TRANSFORM PIPELINE",                  │
+│   231 │   │   │   )                                                          │
+│   232 │   │                                                                  │
+│ ❱ 233 │   │   self.pipeline = hydra.utils.instantiate(transform)             │
+│   234 │                                                                      │
+│   235 │   # aliases for run                                                  │
+│   236 │   def forward(self, *args: Any, **kwargs: Any) -> dict[str, dict] |  │
+│       None:                                                                  │
+│                                                                              │
+│ /trisol/output/modern-env/lib/python3.12/site-packages/hydra/_internal/insta │
+│ ntiate/_instantiate2.py:251 in instantiate                                   │
+│                                                                              │
+│   248 │                                                                      │
+│   249 │   policy = _validated_target_policy(_EXPECTED_TARGET_POLICY_DIGEST)  │
+│   250 │   with _target_policy_context(policy):                               │
+│ ❱ 251 │   │   return _instantiate_impl(config, args, kwargs)                 │
+│   252                                                                        │
+│   253                                                                        │
+│   254 def _instantiate_impl(                                                 │
+│                                                                              │
+│ /trisol/output/modern-env/lib/python3.12/site-packages/hydra/_internal/insta │
+│ ntiate/_instantiate2.py:299 in _instantiate_impl                             │
+│                                                                              │
+│   296 │   │   _convert_ = config.pop(_Keys.CONVERT, ConvertMode.NONE)        │
+│   297 │   │   _partial_ = config.pop(_Keys.PARTIAL, False)                   │
+│   298 │   │                                                                  │
+│ ❱ 299 │   │   return instantiate_node(                                       │
+│   300 │   │   │   config, *args, recursive=_recursive_, convert=_convert_,   │
+│       partial=_partial_                                                      │
+│   301 │   │   )                                                              │
+│   302 │   elif OmegaConf.is_list(config):                                    │
+│                                                                              │
+│ /trisol/output/modern-env/lib/python3.12/site-packages/hydra/_internal/insta │
+│ ntiate/_instantiate2.py:420 in instantiate_node                              │
+│                                                                              │
+│   417 │   │   │   │   │   │   )                                              │
+│   418 │   │   │   │   │   kwargs[key] = _convert_node(value, convert)        │
+│   419 │   │   │                                                              │
+│ ❱ 420 │   │   │   return _call_target(_target_, partial, args, kwargs,       │
+│       full_key)                                                              │
+│   421 │   │   else:                                                          │
+│   422 │   │   │   # If ALL or PARTIAL non structured or OBJECT non           │
+│       structured,                                                            │
+│   423 │   │   │   # instantiate in dict and resolve interpolations eagerly.  │
+│                                                                              │
+│ /trisol/output/modern-env/lib/python3.12/site-packages/hydra/_internal/insta │
+│ ntiate/_instantiate2.py:138 in _call_target                                  │
+│                                                                              │
+│   135 │   │   │   )                                                          │
+│   136 │   │   else:                                                          │
+│   137 │   │   │   msg = f"Error in call to target                            │
+│       '{_convert_target_to_string(_target_)}':\n{repr(e)}"                   │
+│ ❱ 138 │   │   raise InstantiationException(_with_full_key(msg, full_key))    │
+│       from e                                                                 │
+│   139 │                                                                      │
+│   140 │   return _mediate_target_result(                                     │
+│   141 │   │   result,                                                        │
+╰──────────────────────────────────────────────────────────────────────────────╯
+InstantiationException: Error in call to target 
+'rfd3.transforms.pipelines.build_atom14_base_pipeline':
+TypeError("AnnotateCovalentModifications.__init__() got an unexpected keyword 
+argument 'p_reassign_modified_residue'")
+full_key: datasets.val.unconditional.dataset.transform
+Traceback (most recent call last):
+  File "/trisol/output/checkpoint-0001/run_a100_rfd3.py", line 9, in <module>
+    subprocess.run(argv,cwd=root/'panel/inputs',env=env,check=True,timeout=2400)
+  File "/opt/mamba/lib/python3.10/subprocess.py", line 524, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/trisol/output/modern-env/bin/rfd3', 'design', 'inputs=/trisol/output/checkpoint-0001/panel/inputs/rfd3-inputs.json', 'out_dir=/trisol/output/checkpoint-0001/rfd3-design', 'ckpt_path=/trisol/output/checkpoints/rfd3_full.ckpt', 'seed=42', 'diffusion_batch_size=1', 'n_batches=1', 'compile_model=false', 'compile_cuda_graphs=false', 'inference_num_workers=0']' returned non-zero exit status 1.

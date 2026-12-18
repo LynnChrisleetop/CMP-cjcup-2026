@@ -1,0 +1,17 @@
+{'name': 'tl1a_oldpatch80', 'atom_count': 4345, 'chain_ids': ['A', 'B', 'C', 'D']}
+{'name': 'tl1a_altpatch80', 'atom_count': 4345, 'chain_ids': ['A', 'B', 'C', 'D']}
+Environment variable CCD_MIRROR_PATH not set. Will not be able to use function requiring this variable. To set it you may:
+  (1) add the line 'export VAR_NAME=path/to/variable' to your .bashrc or .zshrc file
+  (2) set it in your current shell with 'export VAR_NAME=path/to/variable'
+  (3) write it to a .env file in the root of the atomworks.io repository
+Environment variable PDB_MIRROR_PATH not set. Will not be able to use function requiring this variable. To set it you may:
+  (1) add the line 'export VAR_NAME=path/to/variable' to your .bashrc or .zshrc file
+  (2) set it in your current shell with 'export VAR_NAME=path/to/variable'
+  (3) write it to a .env file in the root of the atomworks.io repository
+WARNING:atomworks.io:PDB files always build all assemblies; ignoring build_assembly=('1',)
+INFO:rfd3.utils.inference:[rank: 0] No ori_token or infer_ori_strategy provided. Setting origin as COM of fixed motif ([ -1.4448317  27.800528  -14.5735445]).
+/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/cjcup-toolkit-v14/modern-reuse-env/lib/python3.12/site-packages/rfd3/transforms/conditioning_base.py:164: DeprecationWarning: Setting the dtype on a NumPy array has been deprecated in NumPy 2.5.
+Instead of changing the dtype on an array x, create a new array with x.view(new_dtype)
+  atom_array.get_annotation(annotation).dtype = bool
+WARNING:atomworks.io:PDB files always build all assemblies; ignoring build_assembly=('1',)
+INFO:rfd3.utils.inference:[rank: 0] No ori_token or infer_ori_strategy provided. Setting origin as COM of fixed motif ([ -1.4448317  27.800528  -14.5735445]).

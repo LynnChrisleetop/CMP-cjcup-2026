@@ -1,0 +1,21 @@
+[
+  "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/boltzgen-v6-env/bin/python",
+  "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/cjcup-toolkit-v14/ProteinMPNN/protein_mpnn_run.py",
+  "--pdb_path",
+  "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/stable-epitope-beta-v17-20261119/backbones/v17_bb12/input.pdb",
+  "--pdb_path_chains",
+  "D",
+  "--out_folder",
+  "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/stable-epitope-beta-v17-20261119/backbones/v17_bb12/mpnn-complex",
+  "--num_seq_per_target",
+  "8",
+  "--sampling_temp",
+  "0.1 0.2",
+  "--seed",
+  "1616",
+  "--batch_size",
+  "1",
+  "--use_soluble_model",
+  "--omit_AAs",
+  "C"
+]

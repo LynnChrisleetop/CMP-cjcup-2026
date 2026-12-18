@@ -1,0 +1,13 @@
+RUN ['/opt/mamba/bin/uv', 'pip', 'install', '--python', '/trisol/output/modern-env/bin/python']
+Using Python 3.12.16 environment at: /trisol/output/modern-env
+error: No solution found when resolving dependencies
+  cause: Because there is no version of torch==2.11.0+cu128 and esm>=3.4.3 depends on torch==2.11.0+cu128, we can conclude that esm>=3.4.3 cannot be used.
+         And because you require esm==3.4.3, we can conclude that your requirements are unsatisfiable.
+Traceback (most recent call last):
+  File "/trisol/output/setup_a100_v6.py", line 13, in <module>
+    call([uv,'pip','install','--python',str(v/'bin/python'),'--index-url','https://pypi.tuna.tsinghua.edu.cn/simple','--constraint','/trisol/output/runtime-constraints.txt','esm==3.4.3','transformers==5.21.0','accelerate'])
+  File "/trisol/output/setup_a100_v6.py", line 6, in call
+    def call(a): print('RUN',a[:5],flush=True);subprocess.run(a,env=env,check=True,timeout=1800)
+  File "/opt/mamba/lib/python3.10/subprocess.py", line 524, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/opt/mamba/bin/uv', 'pip', 'install', '--python', '/trisol/output/modern-env/bin/python', '--index-url', 'https://pypi.tuna.tsinghua.edu.cn/simple', '--constraint', '/trisol/output/runtime-constraints.txt', 'esm==3.4.3', 'transformers==5.21.0', 'accelerate']' returned non-zero exit status 1.
