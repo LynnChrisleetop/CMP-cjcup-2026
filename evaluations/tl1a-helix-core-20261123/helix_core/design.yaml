@@ -1,0 +1,92 @@
+{
+  "entities": [
+    {
+      "file": {
+        "path": "reference.pdb",
+        "include": [
+          {
+            "chain": {
+              "id": "A"
+            }
+          },
+          {
+            "chain": {
+              "id": "B"
+            }
+          },
+          {
+            "chain": {
+              "id": "C"
+            }
+          },
+          {
+            "chain": {
+              "id": "D",
+              "res_index": "1..26,53..80"
+            }
+          }
+        ],
+        "structure_groups": [
+          {
+            "group": {
+              "id": "A",
+              "visibility": 1
+            }
+          },
+          {
+            "group": {
+              "id": "B",
+              "visibility": 1
+            }
+          },
+          {
+            "group": {
+              "id": "C",
+              "visibility": 1
+            }
+          },
+          {
+            "group": {
+              "id": "D",
+              "visibility": 1,
+              "res_index": "1..26,53..80"
+            }
+          }
+        ],
+        "design_insertions": [
+          {
+            "insertion": {
+              "id": "D",
+              "res_index": 27,
+              "num_residues": "15",
+              "secondary_structure": "HELIX"
+            }
+          },
+          {
+            "insertion": {
+              "id": "D",
+              "res_index": 27,
+              "num_residues": "1",
+              "secondary_structure": "LOOP"
+            }
+          },
+          {
+            "insertion": {
+              "id": "D",
+              "res_index": 27,
+              "num_residues": "10",
+              "secondary_structure": "HELIX"
+            }
+          }
+        ],
+        "reset_res_index": [
+          {
+            "chain": {
+              "id": "D"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

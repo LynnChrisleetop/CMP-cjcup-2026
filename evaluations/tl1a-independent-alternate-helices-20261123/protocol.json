@@ -1,0 +1,66 @@
+{
+  "seeds": [
+    46,
+    47
+  ],
+  "msarows": 1024,
+  "first_gate_ipSAE10": 0.5,
+  "pose_gate_A": 3,
+  "anchor_pose_gate_A": 5,
+  "contact_gate": 0.6,
+  "df": "two backbones and two sequences per backbone from two anchors and explicit observed helix segments",
+  "default_mask": 0.1,
+  "controls": [
+    "alt80_design_3_0",
+    "alt80_R60K"
+  ],
+  "binder_residue_index_reset": true,
+  "binder_peptide_CN_max_A": 1.8,
+  "monomer_default_seed": 46,
+  "monomer_plddt_min": 70,
+  "monomer_backbone_CA_RMSD_max_A": 4,
+  "independent_CA_RMSD_min_A": 2.0,
+  "arm": "alternate_helices",
+  "secondary_segments": [
+    [
+      22,
+      3,
+      "LOOP"
+    ],
+    [
+      22,
+      14,
+      "HELIX"
+    ],
+    [
+      22,
+      4,
+      "LOOP"
+    ],
+    [
+      26,
+      9,
+      "HELIX"
+    ],
+    [
+      26,
+      4,
+      "LOOP"
+    ],
+    [
+      26,
+      15,
+      "HELIX"
+    ],
+    [
+      62,
+      15,
+      "HELIX"
+    ],
+    [
+      62,
+      4,
+      "LOOP"
+    ]
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "seeds": [
+    46,
+    47,
+    51
+  ],
+  "msarows": 1024,
+  "first_gate_ipSAE10": 0.5,
+  "pose_gate_A": 3,
+  "anchor_pose_gate_A": 5,
+  "contact_gate": 0.6,
+  "df": "paired contact rescue and conservative parent single substitution; single-chain filter before full ESMFold2",
+  "default_mask": 0.1,
+  "controls": [
+    "alt80_design_3_0",
+    "alt80_R60K"
+  ],
+  "binder_residue_index_reset": true,
+  "binder_peptide_CN_max_A": 1.8,
+  "monomer_default_seed": 46,
+  "monomer_plddt_min": 70,
+  "monomer_backbone_CA_RMSD_max_A": 4,
+  "source_parent": "alt80_R60K",
+  "generated_positions": "27\u201352 inclusive",
+  "condition_primary": "supplement insufficient folding recovery or no validated complex",
+  "holdout_seed": 51,
+  "edits": {
+    "tl_g53a_a53s": {
+      "53": "S"
+    },
+    "tl_g53a_l38q": {
+      "38": "Q"
+    }
+  }
+}

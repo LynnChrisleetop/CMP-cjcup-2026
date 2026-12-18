@@ -1,0 +1,62 @@
+[
+  {
+    "id": "tl_i79t_contact_53A",
+    "seed46": 0.621888,
+    "gate46": true,
+    "geometry46": {
+      "anchor_RMSD_A": 0.8214614743123354,
+      "anchor_contact_recovery": 0.9038461538461539,
+      "hard_overlap": 0,
+      "N133_ND2_min_A": 8.890353563432644,
+      "parent_pose_RMSD_A": 0.2435062430535901
+    },
+    "seed47": 0.633152,
+    "seed_pair_pose_A": 1.0102560262039604,
+    "contact_jaccard": 0.828125,
+    "geometry47": {
+      "anchor_RMSD_A": 1.107670437190376,
+      "anchor_contact_recovery": 0.9615384615384616,
+      "hard_overlap": 0,
+      "N133_ND2_min_A": 8.576742770300932,
+      "parent_pose_RMSD_A": 0.39635582762307636
+    },
+    "passed": true,
+    "seed50": 0.665776,
+    "holdout_pose_A": 1.3323262746309437,
+    "holdout_contact_jaccard": 0.7903225806451613,
+    "N133": [
+      {
+        "seed": 46,
+        "clear": true,
+        "distance_A": 9.249061424464424
+      },
+      {
+        "seed": 47,
+        "clear": true,
+        "distance_A": 8.962377427507313
+      },
+      {
+        "seed": 50,
+        "clear": true,
+        "distance_A": 9.84654428061503
+      }
+    ],
+    "developability": {
+      "GRAVY": -0.29625,
+      "instability_proxy": 11.697624999999999,
+      "charge_pH7_4": 2.2679171182294624
+    }
+  },
+  {
+    "id": "tl_i79t_contact_57F",
+    "seed46": 0.491358,
+    "gate46": false,
+    "geometry46": {
+      "anchor_RMSD_A": 0.8650303821891558,
+      "anchor_contact_recovery": 0.9038461538461539,
+      "hard_overlap": 0,
+      "N133_ND2_min_A": 9.47996299786992,
+      "parent_pose_RMSD_A": 0.2981850946911879
+    }
+  }
+]

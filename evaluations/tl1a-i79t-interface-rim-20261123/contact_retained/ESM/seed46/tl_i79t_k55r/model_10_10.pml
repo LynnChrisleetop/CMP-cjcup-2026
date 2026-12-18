@@ -1,0 +1,43 @@
+# Chn1 Chn2  PAE Dist  Type   ipSAE    ipSAE_d0chn ipSAE_d0dom  ipTM_af  ipTM_d0chn     pDockQ     pDockQ2    LIS      n0res  n0chn  n0dom   d0res   d0chn   d0dom  nres1   nres2   dist1   dist2  Model
+# A    B     10   10   asym  0.808885    0.881243    0.866109    -1.000    0.805065      0.0183     0.0073     0.6362     161    360    294    4.73    6.90    6.30    133     161      45      34   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-i79t-interface-rim-20261123/contact_retained/ESM/seed46/tl_i79t_k55r/model
+alias color_A_B, color gray80, all; color magenta, chain  A and resi 17+19+22-34+43-87+105-115+119-180; color marine, chain  B and resi 15-94+100-180
+
+# B    A     10   10   asym  0.811877    0.884869    0.869297    -1.000    0.804839      0.0183     0.0073     0.6355     160    360    292    4.71    6.90    6.28    131     161      36      47   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-i79t-interface-rim-20261123/contact_retained/ESM/seed46/tl_i79t_k55r/model
+# A    B     10   10   max   0.811877    0.884869    0.869297    -1.000    0.805065      0.0183     0.0073     0.6358     160    360    292    4.71    6.90    6.28    161     161      47      36   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-i79t-interface-rim-20261123/contact_retained/ESM/seed46/tl_i79t_k55r/model
+alias color_B_A, color gray80, all; color marine, chain  B and resi 17+23-33+43-86+103-116+118-133+136-180; color magenta, chain  A and resi 15-94+100-180
+
+# A    C     10   10   asym  0.812242    0.882658    0.867360    -1.000    0.805167      0.0183     0.0073     0.6406     161    360    292    4.73    6.90    6.28    131     161      35      45   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-i79t-interface-rim-20261123/contact_retained/ESM/seed46/tl_i79t_k55r/model
+alias color_A_C, color gray80, all; color magenta, chain  A and resi 22-33+43-86+103-116+118-133+136-180; color lime, chain  C and resi 15-94+100-180
+
+# C    A     10   10   asym  0.808081    0.882129    0.867115    -1.000    0.802569      0.0183     0.0073     0.6319     160    360    295    4.71    6.90    6.31    134     161      45      37   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-i79t-interface-rim-20261123/contact_retained/ESM/seed46/tl_i79t_k55r/model
+# A    C     10   10   max   0.812242    0.882658    0.867360    -1.000    0.805167      0.0183     0.0073     0.6362     161    360    292    4.73    6.90    6.28    161     161      37      45   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-i79t-interface-rim-20261123/contact_retained/ESM/seed46/tl_i79t_k55r/model
+alias color_C_A, color gray80, all; color lime, chain  C and resi 17+19+21-34+43-87+105-115+119-180; color magenta, chain  A and resi 15-94+100-180
+
+# A    D     10   10   asym  0.000000    0.000000    0.000000    -1.000    0.119472      0.0183     0.0073     0.0664       0    260      0    1.00    5.96    1.00      0       0       0       0   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-i79t-interface-rim-20261123/contact_retained/ESM/seed46/tl_i79t_k55r/model
+alias color_A_D, color gray80, all; color magenta, chain  A and resi None; color orange, chain  D and resi None
+
+# D    A     10   10   asym  0.000000    0.000000    0.000000    -1.000    0.099558      0.0183     0.0073     0.0460       0    260      0    1.00    5.96    1.00      0       0       0       0   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-i79t-interface-rim-20261123/contact_retained/ESM/seed46/tl_i79t_k55r/model
+# A    D     10   10   max   0.000000    0.000000    0.000000    -1.000    0.119472      0.0183     0.0073     0.0562       0    260      0    1.00    5.96    1.00      0       0       0       0   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-i79t-interface-rim-20261123/contact_retained/ESM/seed46/tl_i79t_k55r/model
+alias color_D_A, color gray80, all; color orange, chain  D and resi None; color magenta, chain  A and resi None
+
+# B    C     10   10   asym  0.804915    0.879167    0.863673    -1.000    0.802381      0.0183     0.0073     0.6330     161    360    294    4.73    6.90    6.30    133     161      46      36   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-i79t-interface-rim-20261123/contact_retained/ESM/seed46/tl_i79t_k55r/model
+alias color_B_C, color gray80, all; color marine, chain  B and resi 17+19+21-34+43-87+105-115+120-180; color lime, chain  C and resi 15-94+100-180
+
+# C    B     10   10   asym  0.810161    0.882889    0.867308    -1.000    0.802623      0.0183     0.0073     0.6314     160    360    292    4.71    6.90    6.28    131     161      37      48   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-i79t-interface-rim-20261123/contact_retained/ESM/seed46/tl_i79t_k55r/model
+# B    C     10   10   max   0.810161    0.882889    0.867308    -1.000    0.802623      0.0183     0.0073     0.6322     160    360    292    4.71    6.90    6.28    161     161      48      37   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-i79t-interface-rim-20261123/contact_retained/ESM/seed46/tl_i79t_k55r/model
+alias color_C_B, color gray80, all; color lime, chain  C and resi 17+22-33+43-86+103-116+118-132+136-180; color marine, chain  B and resi 15-94+100-180
+
+# B    D     10   10   asym  0.000000    0.000000    0.000000    -1.000    0.115390      0.0183     0.0073     0.0000       0    260      0    1.00    5.96    1.00      0       0       0       0   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-i79t-interface-rim-20261123/contact_retained/ESM/seed46/tl_i79t_k55r/model
+alias color_B_D, color gray80, all; color marine, chain  B and resi None; color orange, chain  D and resi None
+
+# D    B     10   10   asym  0.000000    0.000000    0.000000    -1.000    0.097564      0.0183     0.0073     0.0000       0    260      0    1.00    5.96    1.00      0       0       0       0   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-i79t-interface-rim-20261123/contact_retained/ESM/seed46/tl_i79t_k55r/model
+# B    D     10   10   max   0.000000    0.000000    0.000000    -1.000    0.115390      0.0183     0.0073     0.0000       0    260      0    1.00    5.96    1.00      0       0       0       0   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-i79t-interface-rim-20261123/contact_retained/ESM/seed46/tl_i79t_k55r/model
+alias color_D_B, color gray80, all; color orange, chain  D and resi None; color marine, chain  B and resi None
+
+# C    D     10   10   asym  0.000000    0.000000    0.000000    -1.000    0.110358      0.0000     0.0000     0.0000       0    260      0    1.00    5.96    1.00      0       0       0       0   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-i79t-interface-rim-20261123/contact_retained/ESM/seed46/tl_i79t_k55r/model
+alias color_C_D, color gray80, all; color lime, chain  C and resi None; color orange, chain  D and resi None
+
+# D    C     10   10   asym  0.000000    0.000000    0.000000    -1.000    0.071514      0.0000     0.0000     0.0000       0    260      0    1.00    5.96    1.00      0       0       0       0   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-i79t-interface-rim-20261123/contact_retained/ESM/seed46/tl_i79t_k55r/model
+# C    D     10   10   max   0.000000    0.000000    0.000000    -1.000    0.110358      0.0000     0.0000     0.0000       0    260      0    1.00    5.96    1.00      0       0       0       0   /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/evaluations/tl1a-i79t-interface-rim-20261123/contact_retained/ESM/seed46/tl_i79t_k55r/model
+alias color_D_C, color gray80, all; color orange, chain  D and resi None; color lime, chain  C and resi None
+

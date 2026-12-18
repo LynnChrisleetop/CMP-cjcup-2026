@@ -1,0 +1,98 @@
+[
+  {
+    "id": "tl_g53a_r31q",
+    "seed46": 0.632076,
+    "gate46": true,
+    "geometry46": {
+      "anchor_RMSD_A": 0.8580041317526239,
+      "anchor_contact_recovery": 0.9230769230769231,
+      "hard_overlap": 0,
+      "N133_ND2_min_A": 9.140362391285565,
+      "parent_pose_RMSD_A": 0.25223894103384464
+    },
+    "seed47": 0.634747,
+    "seed_pair_pose_A": 0.5586108362099721,
+    "contact_jaccard": 0.828125,
+    "geometry47": {
+      "anchor_RMSD_A": 0.9945189836828331,
+      "anchor_contact_recovery": 0.9423076923076923,
+      "hard_overlap": 0,
+      "N133_ND2_min_A": 8.134373655389588,
+      "parent_pose_RMSD_A": 0.7540272342096399
+    },
+    "passed": true,
+    "seed51": 0.60614,
+    "holdout_pose_A": 1.1907266707294812,
+    "holdout_contact_jaccard": 0.8153846153846154,
+    "N133": [
+      {
+        "seed": 46,
+        "clear": true,
+        "distance_A": 9.421768618249788
+      },
+      {
+        "seed": 47,
+        "clear": true,
+        "distance_A": 8.518571780607633
+      },
+      {
+        "seed": 51,
+        "clear": true,
+        "distance_A": 10.112140081871013
+      }
+    ],
+    "developability": {
+      "GRAVY": -0.28375000000000006,
+      "instability_proxy": 12.640125000000001,
+      "charge_pH7_4": 1.2679422364628365
+    }
+  },
+  {
+    "id": "tl_g53a_l33q",
+    "seed46": 0.626063,
+    "gate46": true,
+    "geometry46": {
+      "anchor_RMSD_A": 0.8114491547539024,
+      "anchor_contact_recovery": 0.9230769230769231,
+      "hard_overlap": 0,
+      "N133_ND2_min_A": 8.307846032202493,
+      "parent_pose_RMSD_A": 0.20595014659050398
+    },
+    "seed47": 0.638192,
+    "seed_pair_pose_A": 0.6570297288081369,
+    "contact_jaccard": 0.8636363636363636,
+    "geometry47": {
+      "anchor_RMSD_A": 1.0617961912114817,
+      "anchor_contact_recovery": 0.9423076923076923,
+      "hard_overlap": 0,
+      "N133_ND2_min_A": 9.584869377060071,
+      "parent_pose_RMSD_A": 0.844150077991518
+    },
+    "passed": true,
+    "seed51": 0.595128,
+    "holdout_pose_A": 0.6496350886881492,
+    "holdout_contact_jaccard": 0.78125,
+    "N133": [
+      {
+        "seed": 46,
+        "clear": true,
+        "distance_A": 8.535769000151888
+      },
+      {
+        "seed": 47,
+        "clear": true,
+        "distance_A": 9.529048007345192
+      },
+      {
+        "seed": 51,
+        "clear": true,
+        "distance_A": 8.569409850910056
+      }
+    ],
+    "developability": {
+      "GRAVY": -0.3875,
+      "instability_proxy": 21.265124999999998,
+      "charge_pH7_4": 2.2679171182294624
+    }
+  }
+]
