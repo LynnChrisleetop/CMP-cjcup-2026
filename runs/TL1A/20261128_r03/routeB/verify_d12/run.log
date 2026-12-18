@@ -1,0 +1,27 @@
+candidate pt10_d_12: len 80 binder_iptm 0.487667 pae_min 8.84
+  EIAQLREQALQLLETLRQKALEGGYDELAAKIEEAIALFKAGDLEAALALLKSLRLGGEQGQQLLQQAIQLIEQVIKLES
+  G1_repeat: job f6f9ca63b8f9 seeds [101]
+    101:0.488/8.82
+  G2: job d7cc8ba17553 seeds [102, 103]
+    102:0.546/7.87  103:0.492/9.19
+  G3: job 836864aff7d9 seeds [201, 202, 203]
+    201:0.451/9.25  202:0.484/8.9  203:0.563/7.5
+
+{
+ "selection_seeds": {
+  "n": 3,
+  "median": 0.492005,
+  "worst": 0.487938
+ },
+ "holdout_seeds": {
+  "n": 3,
+  "median": 0.484129
+ },
+ "gates": {
+  "G2_median_ge_0.40": true,
+  "G2_worst_ge_0.30": true,
+  "G3_holdout_median_ge_0.40": true
+ },
+ "promote": true
+}
+wrote /pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/20261128_r03/routeB/verify_d12/VERDICT.json
