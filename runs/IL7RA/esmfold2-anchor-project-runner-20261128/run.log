@@ -1,0 +1,14 @@
+/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TL1A/esmfold2-calibration-20261120/env/lib/python3.12/site-packages/esm/models/esmc/kernels.py:54: UserWarning: ESMC: flash-attn is not installed or failed to import; attention and RoPE fall back to pure PyTorch. PyPI cannot carry our wheel, so install it by hand:
+
+    pip install "flash_attn @ https://github.com/evolutionaryscale/wheels/releases/download/py312-pt211-cu13-sm80-90/flash_attn-2.7.4.post1-cp312-cp312-linux_x86_64.whl"
+
+It needs Linux x86-64, Python 3.12, torch 2.11, CUDA 13, compute capability 8.0-9.0 and libstdc++ from GCC 13+ (Ubuntu 24.04, or LD_PRELOAD a newer libstdc++ on 22.04).
+  warnings.warn(
+torch 2.11.0+cu128 GPU NVIDIA L4
+Loading CCD dictionary from /pyg-vepfs/public/database/huggingface/models--biohub--ESMFold2/snapshots/623490563d9e25221074976b586a303a4a1cc301/ccd.pkl
+failed {'error': '', 'traceback': 'Traceback (most recent call last):\n  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/IL7RA/esmfold2-anchor-project-runner-20261128/predict.py", line 61, in <module>\n    assert [x.token_index for c in chains for x in c.tokens] == list(range(299))\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n'}
+Traceback (most recent call last):
+  File "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/IL7RA/esmfold2-anchor-project-runner-20261128/predict.py", line 61, in <module>
+    assert [x.token_index for c in chains for x in c.tokens] == list(range(299))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

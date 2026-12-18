@@ -1,0 +1,59 @@
+{
+    "seeds": [
+        42
+    ],
+    "queries": {
+        "IL7RA_r03_pt10_d_17": {
+            "query_name": "IL7RA_r03_pt10_d_17",
+            "chains": [
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "A"
+                    ],
+                    "description": null,
+                    "sequence": "ESGYAQNGDLEDAELDDYSFSCYSQLEVNGSQHSLTCAFEDPDVNITNLEFEICGALVEVKCLNFRKLQEIYFIETKKFLLIGKSNICVKVGEKSLTCKKIDLTTIVKPEAPFDLSVVYREGANDFVVTFNTSHLQKKYVKVLMHDVAYRQEKDENKWTHVNLSSTKLTLLQRKLQPAAMYEIKVRSIPDHYFKGFWSEWSPSYYFRTPEINNSSGEMD",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": null,
+                    "main_msa_file_paths": [
+                        "/pyg-vepfs/public/pyg-compute-service/openfold/openfold-3-local/outputs/complex_msa/c4630ca68e05214c08207c09e0913d788d6e05f8a0a7a52c9d615281c004ecba/mmseqs_colabfold.a3m"
+                    ],
+                    "template_alignment_file_path": null,
+                    "template_entry_chain_ids": null,
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                },
+                {
+                    "molecule_type": "PROTEIN",
+                    "chain_ids": [
+                        "B"
+                    ],
+                    "description": null,
+                    "sequence": "PLQLLQYAVQLVVQQLQSSGTDVLYGLQQLLNILLTNPELALSLVSTMLKSSGLSPSQVQTILSLMQQHPQLFIQLLQQQILLQS",
+                    "non_canonical_residues": null,
+                    "smiles": null,
+                    "ccd_codes": null,
+                    "paired_msa_file_paths": null,
+                    "main_msa_file_paths": [
+                        "/pyg-vepfs/public/pyg-compute-service/openfold/openfold-3-local/outputs/complex_msa/725d5da949fba5318b72c1f698aa3ec891234d0087823791732d38170d8c5b34/mmseqs_colabfold.a3m"
+                    ],
+                    "template_alignment_file_path": null,
+                    "template_entry_chain_ids": null,
+                    "template_cif_paths": null,
+                    "template_cif_chain_ids": null,
+                    "sdf_file_path": null,
+                    "cyclic": false
+                }
+            ],
+            "use_msas": true,
+            "use_paired_msas": true,
+            "use_main_msas": true,
+            "covalent_bonds": null,
+            "pocket_constraint": null
+        }
+    }
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "name": "IL7RA_r03_pt10_d_10",
+  "chains": [
+    {
+      "chain_id": "A",
+      "role": "target",
+      "sequence": "ESGYAQNGDLEDAELDDYSFSCYSQLEVNGSQHSLTCAFEDPDVNITNLEFEICGALVEVKCLNFRKLQEIYFIETKKFLLIGKSNICVKVGEKSLTCKKIDLTTIVKPEAPFDLSVVYREGANDFVVTFNTSHLQKKYVKVLMHDVAYRQEKDENKWTHVNLSSTKLTLLQRKLQPAAMYEIKVRSIPDHYFKGFWSEWSPSYYFRTPEINNSSGEMD",
+      "msa_mode": "precomputed",
+      "msa_file": "target.a3m"
+    },
+    {
+      "chain_id": "B",
+      "role": "binder",
+      "sequence": "LQSYLQSVLLQIVSWLQSQGTDVISALNDLIYLLNYDLDLFVSIFGTLLKGVGFSPSLTQALQQLVRQHPQLFLSVLQQILQQLS",
+      "msa_mode": "single_sequence"
+    }
+  ],
+  "seeds": [
+    101
+  ],
+  "num_samples": 1
+}

@@ -1,0 +1,65 @@
+ESMC: transformer_engine is not installed; falling back to pure-PyTorch LayerNorm+Linear / LayerNorm+MLP. Outputs will differ numerically — measured on the unnormalized residual stream (before the final LayerNorm), ~O(10) max-diff in fp32 and ~O(100) in bf16; after the final LayerNorm these shrink to a few ULP and perplexity stays within rounding noise. Install with `pip install transformer-engine[pytorch]` to enable fused fp32-reduction LayerNorm.
+共加载 1 条序列
+输出目录：/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/IL7RA/esmfold2-smoke-20261128/out_cpu
+分数文件：/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/IL7RA/esmfold2-smoke-20261128/out_cpu/scores.csv
+单采样：num_seeds=1, num_diffusion_samples=1
+
+[INFO] HF_HUB_CACHE=/pyg-vepfs/public/database/huggingface
+[INFO] 正在加载模型: biohub/ESMFold2 (ESMC: biohub/ESMC-6B)
+🚨 No checkpoint found for ESMCForSequenceClassification.forward. Please add a `checkpoint` arg to `auto_docstring` or add one in ESMCConfig's docstring
+🚨 No checkpoint found for ESMCForTokenClassification.forward. Please add a `checkpoint` arg to `auto_docstring` or add one in ESMCConfig's docstring
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 2/6 [00:00<00:00, 12.40it/s]Loading checkpoint shards:  67%|██████▋   | 4/6 [00:00<00:00, 12.25it/s]Loading checkpoint shards: 100%|██████████| 6/6 [00:00<00:00, 14.21it/s]
+[1/1] ✗ il7ra_219_partial5_0_1 失败: Could not run 'flash_attn::_flash_attn_varlen_forward' with arguments from the 'CPU' backend. This could be because the operator doesn't exist for this backend, or was omitted during the selective/custom build process (if using custom build). If you are a Facebook employee using PyTorch on mobile, please visit https://fburl.com/ptmfixes for possible resolutions. 'flash_attn::_flash_attn_varlen_forward' is only available for these backends: [CUDA, Meta, BackendSelect, Python, FuncTorchDynamicLayerBackMode, Functionalize, Named, Conjugate, Negative, ZeroTensor, ADInplaceOrView, AutogradOther, AutogradCPU, AutogradCUDA, AutogradHIP, AutogradXLA, AutogradMPS, AutogradIPU, AutogradXPU, AutogradHPU, AutogradVE, AutogradLazy, AutogradMTIA, AutogradMAIA, AutogradPrivateUse1, AutogradPrivateUse2, AutogradPrivateUse3, AutogradMeta, AutogradNestedTensor, Tracer, AutocastCPU, AutocastMTIA, AutocastMAIA, AutocastXPU, AutocastMPS, AutocastCUDA, FuncTorchBatched, BatchedNestedTensor, FuncTorchVmapMode, Batched, VmapMode, FuncTorchGradWrapper, PythonTLSSnapshot, FuncTorchDynamicLayerFrontMode, PreDispatch, PythonDispatcher].
+
+CUDA: registered at /pyg-vepfs/public/lyl/collagen/tools/esmfold2/.venv/lib/python3.12/site-packages/torch/_library/custom_ops.py:942 [kernel]
+Meta: registered at /pyg-vepfs/public/lyl/collagen/tools/esmfold2/.venv/lib/python3.12/site-packages/torch/_library/custom_ops.py:942 [kernel]
+BackendSelect: fallthrough registered at /pytorch/aten/src/ATen/core/BackendSelectFallbackKernel.cpp:3 [backend fallback]
+Python: registered at /pytorch/aten/src/ATen/core/PythonFallbackKernel.cpp:198 [backend fallback]
+FuncTorchDynamicLayerBackMode: registered at /pytorch/aten/src/ATen/functorch/DynamicLayer.cpp:477 [backend fallback]
+Functionalize: registered at /pytorch/aten/src/ATen/FunctionalizeFallbackKernel.cpp:384 [backend fallback]
+Named: registered at /pytorch/aten/src/ATen/core/NamedRegistrations.cpp:5 [backend fallback]
+Conjugate: registered at /pytorch/aten/src/ATen/ConjugateFallback.cpp:17 [backend fallback]
+Negative: registered at /pytorch/aten/src/ATen/native/NegateFallback.cpp:18 [backend fallback]
+ZeroTensor: registered at /pytorch/aten/src/ATen/ZeroTensorFallback.cpp:115 [backend fallback]
+ADInplaceOrView: fallthrough registered at /pytorch/aten/src/ATen/core/VariableFallbackKernel.cpp:103 [backend fallback]
+AutogradOther: registered at /pyg-vepfs/public/lyl/collagen/tools/esmfold2/.venv/lib/python3.12/site-packages/torch/_library/custom_ops.py:942 [autograd kernel]
+AutogradCPU: registered at /pyg-vepfs/public/lyl/collagen/tools/esmfold2/.venv/lib/python3.12/site-packages/torch/_library/custom_ops.py:942 [autograd kernel]
+AutogradCUDA: registered at /pyg-vepfs/public/lyl/collagen/tools/esmfold2/.venv/lib/python3.12/site-packages/torch/_library/custom_ops.py:942 [autograd kernel]
+AutogradHIP: registered at /pyg-vepfs/public/lyl/collagen/tools/esmfold2/.venv/lib/python3.12/site-packages/torch/_library/custom_ops.py:942 [autograd kernel]
+AutogradXLA: registered at /pyg-vepfs/public/lyl/collagen/tools/esmfold2/.venv/lib/python3.12/site-packages/torch/_library/custom_ops.py:942 [autograd kernel]
+AutogradMPS: registered at /pyg-vepfs/public/lyl/collagen/tools/esmfold2/.venv/lib/python3.12/site-packages/torch/_library/custom_ops.py:942 [autograd kernel]
+AutogradIPU: registered at /pyg-vepfs/public/lyl/collagen/tools/esmfold2/.venv/lib/python3.12/site-packages/torch/_library/custom_ops.py:942 [autograd kernel]
+AutogradXPU: registered at /pyg-vepfs/public/lyl/collagen/tools/esmfold2/.venv/lib/python3.12/site-packages/torch/_library/custom_ops.py:942 [autograd kernel]
+AutogradHPU: registered at /pyg-vepfs/public/lyl/collagen/tools/esmfold2/.venv/lib/python3.12/site-packages/torch/_library/custom_ops.py:942 [autograd kernel]
+AutogradVE: registered at /pyg-vepfs/public/lyl/collagen/tools/esmfold2/.venv/lib/python3.12/site-packages/torch/_library/custom_ops.py:942 [autograd kernel]
+AutogradLazy: registered at /pyg-vepfs/public/lyl/collagen/tools/esmfold2/.venv/lib/python3.12/site-packages/torch/_library/custom_ops.py:942 [autograd kernel]
+AutogradMTIA: registered at /pyg-vepfs/public/lyl/collagen/tools/esmfold2/.venv/lib/python3.12/site-packages/torch/_library/custom_ops.py:942 [autograd kernel]
+AutogradMAIA: registered at /pyg-vepfs/public/lyl/collagen/tools/esmfold2/.venv/lib/python3.12/site-packages/torch/_library/custom_ops.py:942 [autograd kernel]
+AutogradPrivateUse1: registered at /pyg-vepfs/public/lyl/collagen/tools/esmfold2/.venv/lib/python3.12/site-packages/torch/_library/custom_ops.py:942 [autograd kernel]
+AutogradPrivateUse2: registered at /pyg-vepfs/public/lyl/collagen/tools/esmfold2/.venv/lib/python3.12/site-packages/torch/_library/custom_ops.py:942 [autograd kernel]
+AutogradPrivateUse3: registered at /pyg-vepfs/public/lyl/collagen/tools/esmfold2/.venv/lib/python3.12/site-packages/torch/_library/custom_ops.py:942 [autograd kernel]
+AutogradMeta: registered at /pyg-vepfs/public/lyl/collagen/tools/esmfold2/.venv/lib/python3.12/site-packages/torch/_library/custom_ops.py:942 [autograd kernel]
+AutogradNestedTensor: registered at /pyg-vepfs/public/lyl/collagen/tools/esmfold2/.venv/lib/python3.12/site-packages/torch/_library/custom_ops.py:942 [autograd kernel]
+Tracer: registered at /pytorch/torch/csrc/autograd/TraceTypeManual.cpp:296 [backend fallback]
+AutocastCPU: fallthrough registered at /pytorch/aten/src/ATen/autocast_mode.cpp:336 [backend fallback]
+AutocastMTIA: fallthrough registered at /pytorch/aten/src/ATen/autocast_mode.cpp:480 [backend fallback]
+AutocastMAIA: fallthrough registered at /pytorch/aten/src/ATen/autocast_mode.cpp:518 [backend fallback]
+AutocastXPU: fallthrough registered at /pytorch/aten/src/ATen/autocast_mode.cpp:556 [backend fallback]
+AutocastMPS: fallthrough registered at /pytorch/aten/src/ATen/autocast_mode.cpp:221 [backend fallback]
+AutocastCUDA: fallthrough registered at /pytorch/aten/src/ATen/autocast_mode.cpp:177 [backend fallback]
+FuncTorchBatched: registered at /pytorch/aten/src/ATen/functorch/LegacyBatchingRegistrations.cpp:727 [backend fallback]
+BatchedNestedTensor: registered at /pytorch/aten/src/ATen/functorch/LegacyBatchingRegistrations.cpp:754 [backend fallback]
+FuncTorchVmapMode: fallthrough registered at /pytorch/aten/src/ATen/functorch/VmapModeRegistrations.cpp:22 [backend fallback]
+Batched: registered at /pytorch/aten/src/ATen/LegacyBatchingRegistrations.cpp:1072 [backend fallback]
+VmapMode: fallthrough registered at /pytorch/aten/src/ATen/VmapModeRegistrations.cpp:32 [backend fallback]
+FuncTorchGradWrapper: registered at /pytorch/aten/src/ATen/functorch/TensorWrapper.cpp:210 [backend fallback]
+PythonTLSSnapshot: registered at /pytorch/aten/src/ATen/core/PythonFallbackKernel.cpp:206 [backend fallback]
+FuncTorchDynamicLayerFrontMode: registered at /pytorch/aten/src/ATen/functorch/DynamicLayer.cpp:473 [backend fallback]
+PreDispatch: registered at /pytorch/aten/src/ATen/core/PythonFallbackKernel.cpp:210 [backend fallback]
+PythonDispatcher: registered at /pytorch/aten/src/ATen/core/PythonFallbackKernel.cpp:202 [backend fallback]
+
+[INFO] 模型已加载到 cpu
+Loading CCD dictionary from /pyg-vepfs/public/database/huggingface/models--biohub--ESMFold2/snapshots/623490563d9e25221074976b586a303a4a1cc301/ccd.pkl
+
+完成！成功: 0  跳过: 0  失败: 1
+分数汇总：/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/IL7RA/esmfold2-smoke-20261128/out_cpu/scores.csv

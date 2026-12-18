@@ -1,0 +1,39 @@
+{
+  "candidate_count_per_sequence": 1,
+  "chain_copies": 1,
+  "cluster_ambiguity_margin": 0.05,
+  "cluster_cache": false,
+  "cluster_confidence_weight": 0.3,
+  "cluster_quality_confidence_weight": 0.2,
+  "cluster_seed_coverage_weight": 0.7,
+  "cluster_similarity_weight": 0.25,
+  "cluster_support_weight": 0.55,
+  "cluster_tm_threshold": 0.8,
+  "device": null,
+  "force": false,
+  "id_col": "id",
+  "input": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/IL7RA/esmfold2-smoke-20261128/test_input.csv",
+  "keep_all_samples": false,
+  "ligand_col": "ligands",
+  "ligands": "",
+  "normalized_num_diffusion_samples": 1,
+  "num_diffusion_samples": 1,
+  "num_loops": 1,
+  "num_sampling_steps": 24,
+  "num_seeds": 1,
+  "output_dir": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/IL7RA/esmfold2-smoke-20261128/out",
+  "output_format": "both",
+  "rank_metric": "plddt_mean",
+  "resolved_ligands": [
+    ""
+  ],
+  "resolved_seeds": [
+    8106944
+  ],
+  "seed_range": [
+    0,
+    2147483647
+  ],
+  "selection_method": "confidence",
+  "seq_col": "sequence"
+}

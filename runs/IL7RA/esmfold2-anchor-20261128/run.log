@@ -1,0 +1,17 @@
+ESMC: transformer_engine is not installed; falling back to pure-PyTorch LayerNorm+Linear / LayerNorm+MLP. Outputs will differ numerically — measured on the unnormalized residual stream (before the final LayerNorm), ~O(10) max-diff in fp32 and ~O(100) in bf16; after the final LayerNorm these shrink to a few ULP and perplexity stays within rounding noise. Install with `pip install transformer-engine[pytorch]` to enable fused fp32-reduction LayerNorm.
+共加载 1 条序列
+输出目录：/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/IL7RA/esmfold2-anchor-20261128/out
+分数文件：/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/IL7RA/esmfold2-anchor-20261128/out/scores.csv
+单采样：num_seeds=1, num_diffusion_samples=1
+
+[INFO] HF_HUB_CACHE=/pyg-vepfs/public/database/huggingface
+[INFO] 正在加载模型: biohub/ESMFold2 (ESMC: biohub/ESMC-6B)
+🚨 No checkpoint found for ESMCForSequenceClassification.forward. Please add a `checkpoint` arg to `auto_docstring` or add one in ESMCConfig's docstring
+🚨 No checkpoint found for ESMCForTokenClassification.forward. Please add a `checkpoint` arg to `auto_docstring` or add one in ESMCConfig's docstring
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 2/6 [00:00<00:00, 12.45it/s]Loading checkpoint shards:  67%|██████▋   | 4/6 [00:00<00:00, 12.45it/s]Loading checkpoint shards: 100%|██████████| 6/6 [00:00<00:00, 14.31it/s]
+[INFO] 模型已加载到 cuda:1
+Loading CCD dictionary from /pyg-vepfs/public/database/huggingface/models--biohub--ESMFold2/snapshots/623490563d9e25221074976b586a303a4a1cc301/ccd.pkl
+[1/1] ✓ il7ra_219_partial5_0_1  pLDDT=85.69  pTM=0.8479
+
+完成！成功: 1  跳过: 0  失败: 0
+分数汇总：/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/IL7RA/esmfold2-anchor-20261128/out/scores.csv
