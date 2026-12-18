@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-11-28T18:18:01.016837+08:00",
+  "track": "TNF-alpha VHH, changjiang-cup-2026",
+  "n_sequences": 19,
+  "max_allowed": 20,
+  "internal_checks": {
+    "length_100_150": true,
+    "standard_amino_acids_only": true,
+    "no_tag_or_fusion_motif": true,
+    "no_n_glycosylation_sequon": true,
+    "framework_preserved": true,
+    "cysteine_count_is_2": true,
+    "unique_sequences": true
+  },
+  "score_basis": {
+    "metric": "ESMFold2 + ipSAE d0=10, 1 seed, 1 sample, no templates, target MSA only, designed chain single-sequence",
+    "kind": "computational_proxy",
+    "best_in_this_draft": 0.522171,
+    "calibration_reference": {
+      "positive_control_real_binder_ipSAE10": 0.8344,
+      "negative_control_non_binder_ipSAE10": 0.0,
+      "source": "evaluations/TNFA/CALIBRATION-20261128.md"
+    }
+  },
+  "official_status": {
+    "official_precheck": "not_run",
+    "uploaded": false,
+    "submitted": false,
+    "note": "No organiser interface was contacted for this draft."
+  },
+  "known_gaps": [
+    "novelty against the organiser's frozen reference library is NOT established; only a local sequence/Cys/rule screen was performed",
+    "absolute scores are far below the measured positive control, so wet-lab selection is unlikely",
+    "no experimental binding data exists for any sequence here",
+    "ranking uses the monomer-context score only: trimer-context rescoring of the finalists was started but could not complete because the shared GPU was held by other tenants; the preregistered min(monomer, trimer) key is therefore not yet satisfied for this version"
+  ],
+  "source_preregistration": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TNFA/design-20261128/PREREGISTRATION.json",
+  "selection_rule": "rank by min(ipSAE_d10 across contexts); gates: internal compliance pass, <= 6 per epitope, CDR3 identity <= 0.85"
+}

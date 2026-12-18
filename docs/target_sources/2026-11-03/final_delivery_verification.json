@@ -1,0 +1,564 @@
+{
+  "verified_at": "2026-11-03T08:05:27.321562+00:00",
+  "method": "Independent direct mmCIF atom inspection and deposited native-interval arithmetic, not a second call to production mapper. No source or prepared file modified.",
+  "files": [
+    {
+      "target": "EGFR",
+      "structure": "6ARU",
+      "map": "targets\\EGFR\\prepared\\2026-11-03\\human\\6ARU.residue_map.tsv",
+      "map_sha256": "a18e9526997ad35c6cbb8d6d358524adba8457dd231a01e967877f0052bf391e",
+      "source_sha256": "6cb216f09a7af6eae45a3f1b7745589ed955e2d65155e1b5f3261e3b88c1e110",
+      "checks": [
+        "all official positions exactly once per accepted chain",
+        "native interval independent mapping",
+        "correct full canonical/target identity",
+        "excluded tags absent from mapping",
+        "direct atom coordinates identity, auth numbering, insertion codes",
+        "CA coverage and actual substitutions",
+        "prepared coordinates exact source atom subset",
+        "summary counts consistent"
+      ],
+      "status": "PASS",
+      "row_count": 645,
+      "prepared_atom_count": 4686,
+      "chain_results": [
+        {
+          "label_chain": "A",
+          "target_length": 645,
+          "mapped": 616,
+          "observed": 609,
+          "CA": 609,
+          "complete_backbone_reported": 609,
+          "mismatch_target_positions": [
+            540,
+            634
+          ]
+        }
+      ]
+    },
+    {
+      "target": "EGFR",
+      "structure": "6ARU_assembly",
+      "map": "targets\\EGFR\\prepared\\2026-11-03\\human\\6ARU_assembly.residue_map.tsv",
+      "map_sha256": "1ac8f65d4fafbaed8911c9528f7a15a6356a66d247935f445d222c74965346c1",
+      "source_sha256": "103d7ffe06946a7543b77a0c49fd59769bb8eccde58e39777f801a3adb8f4374",
+      "checks": [
+        "all official positions exactly once per accepted chain",
+        "native interval independent mapping",
+        "correct full canonical/target identity",
+        "excluded tags absent from mapping",
+        "direct atom coordinates identity, auth numbering, insertion codes",
+        "CA coverage and actual substitutions",
+        "prepared coordinates exact source atom subset",
+        "summary counts consistent"
+      ],
+      "status": "PASS",
+      "row_count": 645,
+      "prepared_atom_count": 4686,
+      "chain_results": [
+        {
+          "label_chain": "A",
+          "target_length": 645,
+          "mapped": 616,
+          "observed": 609,
+          "CA": 609,
+          "complete_backbone_reported": 609,
+          "mismatch_target_positions": [
+            540,
+            634
+          ]
+        }
+      ]
+    },
+    {
+      "target": "TNFA",
+      "structure": "1TNF",
+      "map": "targets\\TNFA\\prepared\\2026-11-03\\human\\1TNF.residue_map.tsv",
+      "map_sha256": "8d33ab3591c147b06192114293d286e3d960a2fd466d397de2d6cd5ca37db3d0",
+      "source_sha256": "c86bc5041124d7cdcc0585ded990b489ef603b0f0d2b6dbb45a0f76856594ba5",
+      "checks": [
+        "all official positions exactly once per accepted chain",
+        "native interval independent mapping",
+        "correct full canonical/target identity",
+        "excluded tags absent from mapping",
+        "direct atom coordinates identity, auth numbering, insertion codes",
+        "CA coverage and actual substitutions",
+        "prepared coordinates exact source atom subset",
+        "summary counts consistent"
+      ],
+      "status": "PASS",
+      "row_count": 471,
+      "prepared_atom_count": 3552,
+      "chain_results": [
+        {
+          "label_chain": "A",
+          "target_length": 157,
+          "mapped": 157,
+          "observed": 152,
+          "CA": 152,
+          "complete_backbone_reported": 152,
+          "mismatch_target_positions": [
+            143
+          ]
+        },
+        {
+          "label_chain": "B",
+          "target_length": 157,
+          "mapped": 157,
+          "observed": 152,
+          "CA": 152,
+          "complete_backbone_reported": 152,
+          "mismatch_target_positions": [
+            143
+          ]
+        },
+        {
+          "label_chain": "C",
+          "target_length": 157,
+          "mapped": 157,
+          "observed": 152,
+          "CA": 152,
+          "complete_backbone_reported": 152,
+          "mismatch_target_positions": [
+            143
+          ]
+        }
+      ]
+    },
+    {
+      "target": "TNFA",
+      "structure": "1TNF_assembly",
+      "map": "targets\\TNFA\\prepared\\2026-11-03\\human\\1TNF_assembly.residue_map.tsv",
+      "map_sha256": "045fc51cfda54565d098e01df4b22bcbc659e8de3a13bd2e4059530380e51e24",
+      "source_sha256": "f8f250e881a53bd0320f5c271e6d9c6fd8188eee1a0b359fee756ef149fad8bd",
+      "checks": [
+        "all official positions exactly once per accepted chain",
+        "native interval independent mapping",
+        "correct full canonical/target identity",
+        "excluded tags absent from mapping",
+        "direct atom coordinates identity, auth numbering, insertion codes",
+        "CA coverage and actual substitutions",
+        "prepared coordinates exact source atom subset",
+        "summary counts consistent"
+      ],
+      "status": "PASS",
+      "row_count": 471,
+      "prepared_atom_count": 3552,
+      "chain_results": [
+        {
+          "label_chain": "A",
+          "target_length": 157,
+          "mapped": 157,
+          "observed": 152,
+          "CA": 152,
+          "complete_backbone_reported": 152,
+          "mismatch_target_positions": [
+            143
+          ]
+        },
+        {
+          "label_chain": "B",
+          "target_length": 157,
+          "mapped": 157,
+          "observed": 152,
+          "CA": 152,
+          "complete_backbone_reported": 152,
+          "mismatch_target_positions": [
+            143
+          ]
+        },
+        {
+          "label_chain": "C",
+          "target_length": 157,
+          "mapped": 157,
+          "observed": 152,
+          "CA": 152,
+          "complete_backbone_reported": 152,
+          "mismatch_target_positions": [
+            143
+          ]
+        }
+      ]
+    },
+    {
+      "target": "GLP1R",
+      "structure": "6X18",
+      "map": "targets\\GLP1R\\prepared\\2026-11-03\\human\\6X18.residue_map.tsv",
+      "map_sha256": "58fab52b60c23bcccbe42fb6442a6fd8e42b77135b7f0d16ba5f85d969216380",
+      "source_sha256": "cf18ce80abdffd6c791e4047da0a6fb2a80a3233561842188d9133d255b00d17",
+      "checks": [
+        "all official positions exactly once per accepted chain",
+        "native interval independent mapping",
+        "correct full canonical/target identity",
+        "excluded tags absent from mapping",
+        "direct atom coordinates identity, auth numbering, insertion codes",
+        "CA coverage and actual substitutions",
+        "prepared coordinates exact source atom subset",
+        "summary counts consistent"
+      ],
+      "status": "PASS",
+      "row_count": 119,
+      "prepared_atom_count": 826,
+      "chain_results": [
+        {
+          "label_chain": "F",
+          "target_length": 119,
+          "mapped": 116,
+          "observed": 105,
+          "CA": 105,
+          "complete_backbone_reported": 105,
+          "mismatch_target_positions": []
+        }
+      ]
+    },
+    {
+      "target": "GLP1R",
+      "structure": "6X18_assembly",
+      "map": "targets\\GLP1R\\prepared\\2026-11-03\\human\\6X18_assembly.residue_map.tsv",
+      "map_sha256": "515f4ca5adf78c8852c7781b29a8d1613f71acde4295a56f64100b21f2d64fcf",
+      "source_sha256": "a46763521537c3e271c4c1bac1f48ef0291eb2a7c918a9ac6275d531cf1fb929",
+      "checks": [
+        "all official positions exactly once per accepted chain",
+        "native interval independent mapping",
+        "correct full canonical/target identity",
+        "excluded tags absent from mapping",
+        "direct atom coordinates identity, auth numbering, insertion codes",
+        "CA coverage and actual substitutions",
+        "prepared coordinates exact source atom subset",
+        "summary counts consistent"
+      ],
+      "status": "PASS",
+      "row_count": 119,
+      "prepared_atom_count": 826,
+      "chain_results": [
+        {
+          "label_chain": "F",
+          "target_length": 119,
+          "mapped": 116,
+          "observed": 105,
+          "CA": 105,
+          "complete_backbone_reported": 105,
+          "mismatch_target_positions": []
+        }
+      ]
+    },
+    {
+      "target": "TFR1",
+      "structure": "11QC",
+      "map": "targets\\TFR1\\prepared\\2026-11-03\\human\\11QC.residue_map.tsv",
+      "map_sha256": "ca6bfa858c5e6b63b91bb83e9729327124ddca267c50763acbbd32ccd40116fb",
+      "source_sha256": "4eaa5db67ed83a896713c4b42d1dc214c778bdac240fdf3a9a82e86a66f79495",
+      "checks": [
+        "all official positions exactly once per accepted chain",
+        "native interval independent mapping",
+        "correct full canonical/target identity",
+        "excluded tags absent from mapping",
+        "direct atom coordinates identity, auth numbering, insertion codes",
+        "CA coverage and actual substitutions",
+        "prepared coordinates exact source atom subset",
+        "summary counts consistent"
+      ],
+      "status": "PASS",
+      "row_count": 1344,
+      "prepared_atom_count": 10114,
+      "chain_results": [
+        {
+          "label_chain": "A",
+          "target_length": 672,
+          "mapped": 639,
+          "observed": 639,
+          "CA": 639,
+          "complete_backbone_reported": 639,
+          "mismatch_target_positions": []
+        },
+        {
+          "label_chain": "B",
+          "target_length": 672,
+          "mapped": 639,
+          "observed": 639,
+          "CA": 639,
+          "complete_backbone_reported": 639,
+          "mismatch_target_positions": []
+        }
+      ]
+    },
+    {
+      "target": "TFR1",
+      "structure": "11QC_assembly",
+      "map": "targets\\TFR1\\prepared\\2026-11-03\\human\\11QC_assembly.residue_map.tsv",
+      "map_sha256": "a0bee55d268c9ffe472cc707cc7c74d80f95ee58dbfb341d027e614116bcaa00",
+      "source_sha256": "aaf36ce28230e3fc90f266ae08bbe6df0f0f21c0d722742623c0405fe855ed19",
+      "checks": [
+        "all official positions exactly once per accepted chain",
+        "native interval independent mapping",
+        "correct full canonical/target identity",
+        "excluded tags absent from mapping",
+        "direct atom coordinates identity, auth numbering, insertion codes",
+        "CA coverage and actual substitutions",
+        "prepared coordinates exact source atom subset",
+        "summary counts consistent"
+      ],
+      "status": "PASS",
+      "row_count": 1344,
+      "prepared_atom_count": 10114,
+      "chain_results": [
+        {
+          "label_chain": "A",
+          "target_length": 672,
+          "mapped": 639,
+          "observed": 639,
+          "CA": 639,
+          "complete_backbone_reported": 639,
+          "mismatch_target_positions": []
+        },
+        {
+          "label_chain": "B",
+          "target_length": 672,
+          "mapped": 639,
+          "observed": 639,
+          "CA": 639,
+          "complete_backbone_reported": 639,
+          "mismatch_target_positions": []
+        }
+      ]
+    },
+    {
+      "target": "TL1A",
+      "structure": "2RE9",
+      "map": "targets\\TL1A\\prepared\\2026-11-03\\human\\2RE9.residue_map.tsv",
+      "map_sha256": "653bb2b85487ccb2e12f2756798cd0fdf84daedbe91e93660d5ee370f4ee808e",
+      "source_sha256": "8c8b9a48cf32d0350327a8c74ecb18bec0ebacb4bdea6f484460fd7b1d5dd89b",
+      "checks": [
+        "all official positions exactly once per accepted chain",
+        "native interval independent mapping",
+        "correct full canonical/target identity",
+        "excluded tags absent from mapping",
+        "direct atom coordinates identity, auth numbering, insertion codes",
+        "CA coverage and actual substitutions",
+        "prepared coordinates exact source atom subset",
+        "summary counts consistent"
+      ],
+      "status": "PASS",
+      "row_count": 540,
+      "prepared_atom_count": 3945,
+      "chain_results": [
+        {
+          "label_chain": "A",
+          "target_length": 180,
+          "mapped": 180,
+          "observed": 164,
+          "CA": 164,
+          "complete_backbone_reported": 164,
+          "mismatch_target_positions": []
+        },
+        {
+          "label_chain": "B",
+          "target_length": 180,
+          "mapped": 180,
+          "observed": 164,
+          "CA": 164,
+          "complete_backbone_reported": 164,
+          "mismatch_target_positions": []
+        },
+        {
+          "label_chain": "C",
+          "target_length": 180,
+          "mapped": 180,
+          "observed": 164,
+          "CA": 164,
+          "complete_backbone_reported": 164,
+          "mismatch_target_positions": []
+        }
+      ]
+    },
+    {
+      "target": "TL1A",
+      "structure": "2RE9_assembly",
+      "map": "targets\\TL1A\\prepared\\2026-11-03\\human\\2RE9_assembly.residue_map.tsv",
+      "map_sha256": "6fe63be4066609621322b6b33ce175a46c7fad69c9e383c63024f4b377b8c4f6",
+      "source_sha256": "df678ffb49dc14df888cf8987f983d6b4212bf183bee071fc229371ec2b4d564",
+      "checks": [
+        "all official positions exactly once per accepted chain",
+        "native interval independent mapping",
+        "correct full canonical/target identity",
+        "excluded tags absent from mapping",
+        "direct atom coordinates identity, auth numbering, insertion codes",
+        "CA coverage and actual substitutions",
+        "prepared coordinates exact source atom subset",
+        "summary counts consistent"
+      ],
+      "status": "PASS",
+      "row_count": 540,
+      "prepared_atom_count": 3945,
+      "chain_results": [
+        {
+          "label_chain": "A",
+          "target_length": 180,
+          "mapped": 180,
+          "observed": 164,
+          "CA": 164,
+          "complete_backbone_reported": 164,
+          "mismatch_target_positions": []
+        },
+        {
+          "label_chain": "B",
+          "target_length": 180,
+          "mapped": 180,
+          "observed": 164,
+          "CA": 164,
+          "complete_backbone_reported": 164,
+          "mismatch_target_positions": []
+        },
+        {
+          "label_chain": "C",
+          "target_length": 180,
+          "mapped": 180,
+          "observed": 164,
+          "CA": 164,
+          "complete_backbone_reported": 164,
+          "mismatch_target_positions": []
+        }
+      ]
+    },
+    {
+      "target": "TNFR1",
+      "structure": "9S3I",
+      "map": "targets\\TNFR1\\prepared\\2026-11-03\\human\\9S3I.residue_map.tsv",
+      "map_sha256": "5a05e9ccfd49a3b271b362c6892ec6fda9ec6614e491c64d17e3c7c007fa7149",
+      "source_sha256": "c667c862e748f04593ea8cce1f91d11192b1cb1f1fee5470114474cd188e4cfe",
+      "checks": [
+        "all official positions exactly once per accepted chain",
+        "native interval independent mapping",
+        "correct full canonical/target identity",
+        "excluded tags absent from mapping",
+        "direct atom coordinates identity, auth numbering, insertion codes",
+        "CA coverage and actual substitutions",
+        "prepared coordinates exact source atom subset",
+        "summary counts consistent"
+      ],
+      "status": "PASS",
+      "row_count": 422,
+      "prepared_atom_count": 3990,
+      "chain_results": [
+        {
+          "label_chain": "A",
+          "target_length": 211,
+          "mapped": 162,
+          "observed": 127,
+          "CA": 127,
+          "complete_backbone_reported": 127,
+          "mismatch_target_positions": []
+        },
+        {
+          "label_chain": "B",
+          "target_length": 211,
+          "mapped": 162,
+          "observed": 139,
+          "CA": 139,
+          "complete_backbone_reported": 139,
+          "mismatch_target_positions": []
+        }
+      ]
+    },
+    {
+      "target": "TNFR1",
+      "structure": "9S3I_assembly",
+      "map": "targets\\TNFR1\\prepared\\2026-11-03\\human\\9S3I_assembly.residue_map.tsv",
+      "map_sha256": "fbdf8806bd8f36e42d249a2f724584bdb24a6f2dd2044acd9d3385543ccb0463",
+      "source_sha256": "246a732840c55ce717bc6010f63679065a5f0ba863b624cd92807c2e717ac3ed",
+      "checks": [
+        "all official positions exactly once per accepted chain",
+        "native interval independent mapping",
+        "correct full canonical/target identity",
+        "excluded tags absent from mapping",
+        "direct atom coordinates identity, auth numbering, insertion codes",
+        "CA coverage and actual substitutions",
+        "prepared coordinates exact source atom subset",
+        "summary counts consistent"
+      ],
+      "status": "PASS",
+      "row_count": 211,
+      "prepared_atom_count": 1902,
+      "chain_results": [
+        {
+          "label_chain": "A",
+          "target_length": 211,
+          "mapped": 162,
+          "observed": 127,
+          "CA": 127,
+          "complete_backbone_reported": 127,
+          "mismatch_target_positions": []
+        }
+      ]
+    },
+    {
+      "target": "IL7RA",
+      "structure": "3DI3",
+      "map": "targets\\IL7RA\\prepared\\2026-11-03\\human\\3DI3.residue_map.tsv",
+      "map_sha256": "9fe369625a9fa8a00fe38546fa5b03c91fd19c258412336ca2af543665e173d7",
+      "source_sha256": "04ff2f0e75713307824e6cdbf9674a5920b194bcf086a782fbee7a529ab43eb1",
+      "checks": [
+        "all official positions exactly once per accepted chain",
+        "native interval independent mapping",
+        "correct full canonical/target identity",
+        "excluded tags absent from mapping",
+        "direct atom coordinates identity, auth numbering, insertion codes",
+        "CA coverage and actual substitutions",
+        "prepared coordinates exact source atom subset",
+        "summary counts consistent"
+      ],
+      "status": "PASS",
+      "row_count": 236,
+      "prepared_atom_count": 1536,
+      "chain_results": [
+        {
+          "label_chain": "B",
+          "target_length": 236,
+          "mapped": 216,
+          "observed": 193,
+          "CA": 193,
+          "complete_backbone_reported": 193,
+          "mismatch_target_positions": [
+            66
+          ]
+        }
+      ]
+    },
+    {
+      "target": "IL7RA",
+      "structure": "3DI3_assembly",
+      "map": "targets\\IL7RA\\prepared\\2026-11-03\\human\\3DI3_assembly.residue_map.tsv",
+      "map_sha256": "22d7be923006db84c3e3e0e5edd6130f32b17e53dcc971155258667a74d01944",
+      "source_sha256": "de19cc5d99a540bdfbf1fd3e0b3ba8aa77c9aa292ef82bac7243fdfbc93ae499",
+      "checks": [
+        "all official positions exactly once per accepted chain",
+        "native interval independent mapping",
+        "correct full canonical/target identity",
+        "excluded tags absent from mapping",
+        "direct atom coordinates identity, auth numbering, insertion codes",
+        "CA coverage and actual substitutions",
+        "prepared coordinates exact source atom subset",
+        "summary counts consistent"
+      ],
+      "status": "PASS",
+      "row_count": 236,
+      "prepared_atom_count": 1536,
+      "chain_results": [
+        {
+          "label_chain": "B",
+          "target_length": 236,
+          "mapped": 216,
+          "observed": 193,
+          "CA": 193,
+          "complete_backbone_reported": 193,
+          "mismatch_target_positions": [
+            66
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "all_pass": true,
+  "total_mapping_rows": 7343
+}

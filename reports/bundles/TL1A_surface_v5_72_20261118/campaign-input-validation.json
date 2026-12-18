@@ -1,0 +1,51 @@
+{
+  "input_sha256": "56f7d2d7b095ffa246a5b4f68cf513a8e318ba965a252a2f763c06d09ea49817",
+  "chains": "ABC",
+  "target_residues": 492,
+  "author_to_uniprot_offset": 71,
+  "hotspots": [
+    {
+      "id": 87,
+      "aa": "MET",
+      "sasa": 146.09976111920557,
+      "side_sasa": 122.78338927902547,
+      "ca": [
+        20.85099983215332,
+        20.47100067138672,
+        -21.253999710083008
+      ],
+      "ss": "E",
+      "min_glyco_CA_distance": 21.31734999137168,
+      "ss_method": "PyRosetta DSSP; bundled standalone dssp segfaulted on target"
+    },
+    {
+      "id": 138,
+      "aa": "PHE",
+      "sasa": 40.25427386799721,
+      "side_sasa": 40.25427386799721,
+      "ca": [
+        13.055999755859375,
+        24.674999237060547,
+        -21.084999084472656
+      ],
+      "ss": "E",
+      "min_glyco_CA_distance": 18.150074241797636,
+      "ss_method": "PyRosetta DSSP; bundled standalone dssp segfaulted on target"
+    },
+    {
+      "id": 164,
+      "aa": "LEU",
+      "sasa": 37.235203327897416,
+      "side_sasa": 37.235203327897416,
+      "ca": [
+        17.790000915527344,
+        24.451000213623047,
+        -13.454000473022461
+      ],
+      "ss": "H",
+      "min_glyco_CA_distance": 12.52852815368873,
+      "ss_method": "PyRosetta DSSP; bundled standalone dssp segfaulted on target"
+    }
+  ],
+  "caveat": "Surface accessibility and CA distance to predicted glycosylation sequons do not prove glycan-free accessibility or functional blockade. Nearby region partially overlaps prior predicted interface; not an orthogonal epitope claim."
+}

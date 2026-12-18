@@ -1,0 +1,32 @@
+{
+  "tests": 4,
+  "passed": true,
+  "events": [
+    [
+      "platform_status",
+      "failed",
+      {
+        "message": "x"
+      }
+    ],
+    [
+      "compute_finished",
+      "0",
+      {
+        "exit_code": 0
+      }
+    ],
+    [
+      "status_conflict",
+      "process_success_platform_failed",
+      {
+        "message": "x"
+      }
+    ],
+    [
+      "scientific_screen",
+      "no_accepted_mpnn",
+      {}
+    ]
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "tool": {
+    "name": "prepare_target.py",
+    "version": "1.0.0",
+    "sha256": "9945679b9930b6a20f9bb3d09085ac887d98f6ebf13ab00fcaaafa9b09c41d31",
+    "python": "3.12.10",
+    "biopython": "1.87"
+  },
+  "created_at": "2026-11-03T08:04:16.796589+00:00",
+  "target_id": "TL1A",
+  "competition": "changjiang-cup-2026",
+  "species": "human",
+  "config_filename": "TL1A_human.json",
+  "config_sha256": "3960230d9e897233390f39606b17344e72f37d59e243700d673afeee857a9f75",
+  "input_paths_relative_to": "config directory",
+  "inputs": [
+    {
+      "role": "target_fasta",
+      "path_relative_to_config": "../../targets/TL1A/official_human.fasta",
+      "sha256": "028e4ee563985fbc1beeafb2caa914e6c23a7ca8af74ae0767f69d6338791311",
+      "bytes": 240
+    },
+    {
+      "role": "uniprot_json",
+      "path_relative_to_config": "../../targets/TL1A/raw/2026-11-03/O95150.json",
+      "sha256": "9180825c2e7e436a9a479a7d3abae6458ea1e99088ae8f9f50e4a3e4ce7f648c",
+      "bytes": 41211
+    },
+    {
+      "role": "structure_cif",
+      "path_relative_to_config": "../../targets/TL1A/raw/2026-11-03/2RE9.cif",
+      "sha256": "8c8b9a48cf32d0350327a8c74ecb18bec0ebacb4bdea6f484460fd7b1d5dd89b",
+      "bytes": 507971
+    },
+    {
+      "role": "structure_cif",
+      "path_relative_to_config": "../../targets/TL1A/raw/2026-11-03/2RE9-assembly1.cif",
+      "sha256": "df678ffb49dc14df888cf8987f983d6b4212bf183bee071fc229371ec2b4d564",
+      "bytes": 497805
+    }
+  ],
+  "outputs": [
+    {
+      "path_relative_to_output": "2RE9.residue_map.tsv",
+      "bytes": 41309,
+      "sha256": "653bb2b85487ccb2e12f2756798cd0fdf84daedbe91e93660d5ee370f4ee808e"
+    },
+    {
+      "path_relative_to_output": "2RE9.summary.json",
+      "bytes": 111606,
+      "sha256": "1c1be00f0b0454a839ed98b45cf7c88876bab9db3f1edcc6731c784ea09a17a4"
+    },
+    {
+      "path_relative_to_output": "2RE9.target_observed.cif",
+      "bytes": 343929,
+      "sha256": "8cb0de493656baef585e499ce67ad19da3ac0bef573306f97dce76eb219ed13e"
+    },
+    {
+      "path_relative_to_output": "2RE9_assembly.residue_map.tsv",
+      "bytes": 46169,
+      "sha256": "6fe63be4066609621322b6b33ce175a46c7fad69c9e383c63024f4b377b8c4f6"
+    },
+    {
+      "path_relative_to_output": "2RE9_assembly.summary.json",
+      "bytes": 96204,
+      "sha256": "861ea3982cc030dd0f78cf133a38d8ca19e93cfb016d0b8189dc379783121c4c"
+    },
+    {
+      "path_relative_to_output": "2RE9_assembly.target_observed.cif",
+      "bytes": 383526,
+      "sha256": "bd13ef5b2e70230b7d66083641d00aff09e6d9f7d36503221fb70528202e5835"
+    },
+    {
+      "path_relative_to_output": "README.md",
+      "bytes": 1917,
+      "sha256": "99738db771c46a3d4b7aa199d9005199f76c65602634b1d8feb1478dbde5efec"
+    },
+    {
+      "path_relative_to_output": "sequence_review.json",
+      "bytes": 3981,
+      "sha256": "dace96b78da1abaaa44e66fe25cf73ecacfa9f7a3b89cfc7eec6b98c99bd6e7a"
+    }
+  ],
+  "sequence_exact_slice_match": true,
+  "structure_count": 2,
+  "accepted_target_chain_count": 6,
+  "all_structures_have_a_target_chain": true,
+  "status": "reference_pack_prepared_for_review",
+  "limitations": [
+    "No missing-coordinate reconstruction or sequence mutation repair",
+    "No GPU design, folding, or scoring",
+    "No experimental biological-function claim",
+    "Biological assembly transformations are not applied by this tool",
+    "Generated mmCIF is a coordinate-only target subset; keep raw complete source and residue_map.tsv together"
+  ]
+}

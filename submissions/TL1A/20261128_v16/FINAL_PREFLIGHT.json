@@ -1,0 +1,44 @@
+{
+  "rows": 5,
+  "added": [
+    "tl1a_r03B_pt10_d_12"
+  ],
+  "previous_version": "20261128_v14",
+  "note_on_v15": "TL1A v15 is left untouched. Its three additions are excluded here with measurement: global ipTM 0.41-0.45 but binder chain-pair ipTM 0.058-0.068 and PAE 22-23 A, and arm1_d_13 failed G0 with a 2.91 A target clash.",
+  "excluded_from_v15": [
+    {
+      "candidate": "tl1a_r02_arm1_d_11",
+      "g0": "G0_PASS",
+      "g0_reason": "ok",
+      "global_iptm": "",
+      "binder_iptm": "0.068365",
+      "pae_min": "22.34",
+      "reason": "promoted on global ipTM of a four-chain complex without holdout; the binder chain-pair ipTM is ~0.06 and PAE 22-23 A"
+    },
+    {
+      "candidate": "tl1a_r02_arm1_d_13",
+      "g0": "G0_FAIL",
+      "g0_reason": "target_clash:2.91",
+      "global_iptm": "",
+      "binder_iptm": "",
+      "pae_min": "",
+      "reason": "promoted on global ipTM of a four-chain complex without holdout; the binder chain-pair ipTM is ~0.06 and PAE 22-23 A"
+    },
+    {
+      "candidate": "tl1a_r02_arm1_d_15",
+      "g0": "G0_PASS",
+      "g0_reason": "ok",
+      "global_iptm": "",
+      "binder_iptm": "0.058045",
+      "pae_min": "23.08",
+      "reason": "promoted on global ipTM of a four-chain complex without holdout; the binder chain-pair ipTM is ~0.06 and PAE 22-23 A"
+    }
+  ],
+  "local_format_pass": true,
+  "official_novelty": "unverified",
+  "local_novelty": "NOT CHECKED - references/novelty_db contains no TL1A reference",
+  "metric_caveat": "OF3 ipTM proxy on the three-chain official contract; ipSAE not recomputed",
+  "uploaded": false,
+  "submitted": false,
+  "server_validation": "not run"
+}

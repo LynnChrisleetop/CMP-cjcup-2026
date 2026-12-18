@@ -1,0 +1,66 @@
+{
+  "rows": 6,
+  "restored": [
+    "tl1a_r03B_pt10_d_12",
+    "tl1a_r03B_pt10_d_5"
+  ],
+  "restored_reason": "both were fully validated here (three-chain G1 0.529, G2 median 0.559, G3 holdout 0.568 and 0.568) and are still present in registry/candidates.tsv with status shortlisted; versions v18-v21 omitted them from the draft file only",
+  "parked_provenance_pending": [
+    {
+      "candidate": "tl1a_r04_d0",
+      "length": 52,
+      "sha256": "8bd73bf0a22b0e93a298214e20099b476e033bc4dd94bfc6243fccabb898630c"
+    },
+    {
+      "candidate": "tl1a_r04_d6",
+      "length": 46,
+      "sha256": "7765024d856ebb9e3531a5036a0f66d4624b7a89167ac89a5e6b818c865cbf15"
+    },
+    {
+      "candidate": "tl1a_r04_d7",
+      "length": 54,
+      "sha256": "80215a6682893ce0111405ead752f8a1acca6665230884c92a745244c3b17657"
+    },
+    {
+      "candidate": "tl1a_r04_d9",
+      "length": 54,
+      "sha256": "230faabb54c090f5d53ac140109d98ac29b0bfcfabffc29c1b068d3f72dde755"
+    },
+    {
+      "candidate": "tl1a_r04_d10",
+      "length": 59,
+      "sha256": "b3581679a328f18294be75d75cc942d77f691bf984087ee1d8bcfc8a221b86e7"
+    },
+    {
+      "candidate": "tl1a_r04_d22",
+      "length": 52,
+      "sha256": "6dd41fc622c80ce37355a6fe4e35cc71c93f0f04df119f7f244e342fbeb8c60d"
+    },
+    {
+      "candidate": "tl1a_r04_d24",
+      "length": 57,
+      "sha256": "def8de9f29308db8ab7e232d2e4fed2c4e7d32060cca409d9297057ec005aa2d"
+    },
+    {
+      "candidate": "tl1a_r04_d25",
+      "length": 56,
+      "sha256": "1a13de3be92c8e15068d0a4c881f19c0b83cc26e1c15aa5e3e11a89436c224c6"
+    }
+  ],
+  "parked_reason": "no run artifact, no evaluation record and no registry entry exists for any of these eight ids; they appear only inside a sequences.csv. They cannot be admitted until their origin is established, regardless of score",
+  "excluded_on_measurement": {
+    "tl1a_r02_arm1_d_11": "binder chain-pair ipTM 0.068, binder PAE 22.34 A",
+    "tl1a_r02_arm1_d_13": "failed G0, target clash 2.91 A",
+    "tl1a_r02_arm1_d_15": "binder chain-pair ipTM 0.058, binder PAE 23.08 A",
+    "note": "the 0.42-0.45 figures previously cited for these are the GLOBAL ipTM of a four-chain complex, which is dominated by the receptor trimer's own confidence"
+  },
+  "previous_version": "20261128_v17",
+  "supersedes": "20261128_v21",
+  "local_format_pass": true,
+  "official_novelty": "unverified",
+  "local_novelty": "NOT CHECKED - references/novelty_db has no TL1A reference",
+  "metric_caveat": "OF3 binder chain-pair ipTM proxy on the three-chain official contract; the project ipSAE metric has not been recomputed under the ESMFold2 calendar",
+  "uploaded": false,
+  "submitted": false,
+  "server_validation": "not run"
+}

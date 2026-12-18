@@ -1,0 +1,3 @@
+date	timezone	gpu_model	gpu_memory_gb	purpose	run_id	wall_clock_hours	gpu_hours	queue_or_prep_hours	exit_status	notes
+2026-11-17	Asia/Shanghai	NVIDIA L4	24 nominal / 23034 MiB reported	TL1A bounded pilot incl launch preflight	l4-pilot-20261117T132153	0.054331			failed_oom	One GPU; device occupancy sampled, no billing GPU-hour record; first attempt failed requesting 20449884456 bytes; no candidates
+2026-11-17	Asia/Shanghai	NVIDIA A100-SXM4-80GB	80	TL1A bounded pilot after L4 OOM	a100-pilot-20261117T132915	0.718333			design_exit_0_platform_failed	2 actual attempts; 0 accepted; internal design timer only; platform cost last observed CNY12.30

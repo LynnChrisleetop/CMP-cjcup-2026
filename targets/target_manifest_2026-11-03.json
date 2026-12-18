@@ -1,0 +1,120 @@
+{
+  "created_at": "2026-11-03T08:11:54.785498+00:00",
+  "targets": [
+    {
+      "target": "EGFR",
+      "species": "human",
+      "accession": "P00533",
+      "range": [
+        1,
+        645
+      ],
+      "sequence_length": 645,
+      "config": "configs/target_inputs/EGFR_human.json",
+      "prepared_directory": "targets/EGFR/prepared/2026-11-03/human",
+      "source_kind": "experimental",
+      "coordinate_differences": [
+        "E634R",
+        "N540K"
+      ],
+      "status": "audited_reference_input; no repair or GPU generation"
+    },
+    {
+      "target": "GLP1R",
+      "species": "human",
+      "accession": "P43220",
+      "range": [
+        21,
+        139
+      ],
+      "sequence_length": 119,
+      "config": "configs/target_inputs/GLP1R_human.json",
+      "prepared_directory": "targets/GLP1R/prepared/2026-11-03/human",
+      "source_kind": "experimental",
+      "coordinate_differences": [],
+      "status": "audited_reference_input; no repair or GPU generation"
+    },
+    {
+      "target": "IL7RA",
+      "species": "human",
+      "accession": "P16871",
+      "range": [
+        1,
+        236
+      ],
+      "sequence_length": 236,
+      "config": "configs/target_inputs/IL7RA_human.json",
+      "prepared_directory": "targets/IL7RA/prepared/2026-11-03/human",
+      "source_kind": "experimental",
+      "coordinate_differences": [
+        "I66T"
+      ],
+      "status": "audited_reference_input; no repair or GPU generation"
+    },
+    {
+      "target": "TFR1",
+      "species": "human",
+      "accession": "P02786",
+      "range": [
+        89,
+        760
+      ],
+      "sequence_length": 672,
+      "config": "configs/target_inputs/TFR1_human.json",
+      "prepared_directory": "targets/TFR1/prepared/2026-11-03/human",
+      "source_kind": "experimental",
+      "coordinate_differences": [],
+      "status": "audited_reference_input; no repair or GPU generation"
+    },
+    {
+      "target": "TL1A",
+      "species": "human",
+      "accession": "O95150",
+      "range": [
+        72,
+        251
+      ],
+      "sequence_length": 180,
+      "config": "configs/target_inputs/TL1A_human.json",
+      "prepared_directory": "targets/TL1A/prepared/2026-11-03/human",
+      "source_kind": "experimental",
+      "coordinate_differences": [],
+      "status": "audited_reference_input; no repair or GPU generation"
+    },
+    {
+      "target": "TNFA",
+      "species": "human",
+      "accession": "P01375",
+      "range": [
+        77,
+        233
+      ],
+      "sequence_length": 157,
+      "config": "configs/target_inputs/TNFA_human.json",
+      "prepared_directory": "targets/TNFA/prepared/2026-11-03/human",
+      "source_kind": "experimental",
+      "coordinate_differences": [
+        "D219L"
+      ],
+      "status": "audited_reference_input; no repair or GPU generation"
+    },
+    {
+      "target": "TNFR1",
+      "species": "human",
+      "accession": "P19438",
+      "range": [
+        1,
+        211
+      ],
+      "sequence_length": 211,
+      "config": "configs/target_inputs/TNFR1_human.json",
+      "prepared_directory": "targets/TNFR1/prepared/2026-11-03/human",
+      "source_kind": "experimental",
+      "coordinate_differences": [],
+      "status": "audited_reference_input; no repair or GPU generation"
+    }
+  ],
+  "data_preparation_status": "CPU reference-input audit complete",
+  "design_status": "not_started",
+  "experimental_construct_status": "see per-target warnings"
+}

@@ -1,0 +1,84 @@
+{
+  "created_at": "2026-11-03T08:11:54.777495+00:00",
+  "environment": {
+    "python": "3.12.10",
+    "biopython": "1.87",
+    "numpy": "2.5.1",
+    "platform": "Windows"
+  },
+  "checks": [
+    {
+      "project": "changjiang-cup-2026",
+      "target": "EGFR",
+      "species": "human",
+      "length": 645,
+      "structure_sets": 2,
+      "mapping_rows": 1290,
+      "manifest_hash_checks": "pass",
+      "residue_and_subset_checks": "pass"
+    },
+    {
+      "project": "changjiang-cup-2026",
+      "target": "GLP1R",
+      "species": "human",
+      "length": 119,
+      "structure_sets": 2,
+      "mapping_rows": 238,
+      "manifest_hash_checks": "pass",
+      "residue_and_subset_checks": "pass"
+    },
+    {
+      "project": "changjiang-cup-2026",
+      "target": "IL7RA",
+      "species": "human",
+      "length": 236,
+      "structure_sets": 2,
+      "mapping_rows": 472,
+      "manifest_hash_checks": "pass",
+      "residue_and_subset_checks": "pass"
+    },
+    {
+      "project": "changjiang-cup-2026",
+      "target": "TFR1",
+      "species": "human",
+      "length": 672,
+      "structure_sets": 2,
+      "mapping_rows": 2688,
+      "manifest_hash_checks": "pass",
+      "residue_and_subset_checks": "pass"
+    },
+    {
+      "project": "changjiang-cup-2026",
+      "target": "TL1A",
+      "species": "human",
+      "length": 180,
+      "structure_sets": 2,
+      "mapping_rows": 1080,
+      "manifest_hash_checks": "pass",
+      "residue_and_subset_checks": "pass"
+    },
+    {
+      "project": "changjiang-cup-2026",
+      "target": "TNFA",
+      "species": "human",
+      "length": 157,
+      "structure_sets": 2,
+      "mapping_rows": 942,
+      "manifest_hash_checks": "pass",
+      "residue_and_subset_checks": "pass"
+    },
+    {
+      "project": "changjiang-cup-2026",
+      "target": "TNFR1",
+      "species": "human",
+      "length": 211,
+      "structure_sets": 2,
+      "mapping_rows": 633,
+      "manifest_hash_checks": "pass",
+      "residue_and_subset_checks": "pass"
+    }
+  ],
+  "scope": "Local CPU preparation, exact slices, 10-category synthetic tests, independent raw-coordinate mapping review, input/output hashes. No GPU model run.",
+  "independent_review": "docs/target_sources/2026-11-03/final_delivery_verification.json",
+  "result": "pass"
+}

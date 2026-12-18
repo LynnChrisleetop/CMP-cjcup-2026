@@ -1,0 +1,13 @@
+{
+  "numbering": "label_seq_id, not auth_seq_id",
+  "verified_against": "mmCIF struct_ref_seq, struct_ref_seq_dif, entity_poly, atom_site; current UniProt canonical sequence alignment",
+  "structures": {
+    "6ARU": {"label_chains": ["A"], "exclude_intervals_inclusive": [[617, 622]], "native_label_interval": [1, 616], "uniprot_interval": [25, 640], "current_sequence_differences": ["N540K", "E634R"]},
+    "1TNF": {"label_chains": ["A", "B", "C"], "exclude_intervals_inclusive": [], "native_label_interval": [1, 157], "uniprot_interval": [77, 233], "current_sequence_differences": ["D219L"], "note": "Historical seq_dif positions/identities disagree with current actual sequence; do not use as substitution authority."},
+    "6X18": {"label_chains": ["F"], "auth_chains": ["R"], "exclude_intervals_inclusive": [[1, 32], [473, 491]], "native_label_interval": [33, 472], "uniprot_interval": [24, 463], "current_sequence_differences": ["L260F"], "note": "L260F lies outside Changjiang official interval21–139, but inside Poreva21–429."},
+    "11QC": {"label_chains": ["A", "B"], "exclude_intervals_inclusive": [], "native_label_interval": [1, 639], "uniprot_interval": [122, 760], "current_sequence_differences": []},
+    "2RE9": {"label_chains": ["A", "B", "C"], "exclude_intervals_inclusive": [[1, 1]], "native_label_interval": [2, 181], "uniprot_interval": [72, 251], "current_sequence_differences": [], "note": "Deposited accession Q8NFE9 is secondary accession of current O95150."},
+    "9S3I": {"label_chains": ["A", "B"], "exclude_intervals_inclusive": [[1, 2]], "native_label_interval": [3, 164], "uniprot_interval": [40, 201], "current_sequence_differences": [], "note": "Assembly1 contains only A; ASU A+B are two monomeric biological assemblies, not evidence of receptor dimer."},
+    "3DI3": {"label_chains": ["B"], "exclude_intervals_inclusive": [[1, 4]], "native_label_interval": [5, 223], "uniprot_interval": [21, 239], "current_sequence_differences": ["I66T"], "note": "Historical I138V annotation retained separately; current canonical UniProt138 is already V."}
+  }
+}

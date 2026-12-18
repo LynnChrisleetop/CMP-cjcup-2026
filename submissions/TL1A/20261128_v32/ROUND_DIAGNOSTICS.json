@@ -1,0 +1,93 @@
+[
+  {
+    "candidate": "tl1a_r05_pt10_d_12",
+    "sequence_sha256": "0ded8783fccbdc0ee1a32701c040c5d075ae29925689b02449e99c3ac1fc4a98",
+    "length": 80,
+    "parent": "tl1a_r03B_pt10_d_12",
+    "lane": "w1",
+    "per_seed": {
+      "G1_101": 0.6867,
+      "G2_0": 0.631,
+      "G2_1": 0.5385,
+      "G3_0": 0.59,
+      "G3_1": 0.6493,
+      "G3_2": 0.6842
+    },
+    "gates": {
+      "selection_median": 0.631,
+      "selection_worst": 0.5385,
+      "holdout_median": 0.6493
+    },
+    "contract": "three-chain official O95150 72-251 (180 aa per chain) + binder",
+    "metric": "OF3 binder chain-pair ipTM; computational proxy, not the ipSAE contract"
+  },
+  {
+    "candidate": "tl1a_r05_pt10_d_15",
+    "sequence_sha256": "9c68b5218adff4cdd5d0b524785b4807db37b25e0ee4c1b53163566cd32bcd35",
+    "length": 80,
+    "parent": "tl1a_r03B_pt10_d_12",
+    "lane": "w1",
+    "per_seed": {
+      "G1_101": 0.7221,
+      "G2_0": 0.7014,
+      "G2_1": 0.6016,
+      "G3_0": 0.7007,
+      "G3_1": 0.7258,
+      "G3_2": 0.6711
+    },
+    "gates": {
+      "selection_median": 0.7014,
+      "selection_worst": 0.6016,
+      "holdout_median": 0.7007
+    },
+    "charged_fraction_below_reference": true,
+    "contract": "three-chain official O95150 72-251 (180 aa per chain) + binder",
+    "metric": "OF3 binder chain-pair ipTM; computational proxy, not the ipSAE contract"
+  },
+  {
+    "candidate": "tl1a_r05_pt6_d_12",
+    "sequence_sha256": "9a71bd385fc61b02b06cd60a9a3d2152f99dfe24fb57f71522deb416122387ab",
+    "length": 80,
+    "parent": "tl1a_r03B_pt10_d_12",
+    "lane": "w2",
+    "per_seed": {
+      "G1_101": 0.3858,
+      "G2_0": 0.4641,
+      "G2_1": 0.4641,
+      "G3_0": 0.4322,
+      "G3_1": 0.4322,
+      "G3_2": 0.4322
+    },
+    "gates": {
+      "selection_median": 0.4641,
+      "selection_worst": 0.3858,
+      "holdout_median": 0.4322
+    },
+    "charged_fraction_below_reference": false,
+    "contract": "three-chain official O95150 72-251 (180 aa per chain) + binder",
+    "metric": "OF3 binder chain-pair ipTM; computational proxy, not the ipSAE contract"
+  },
+  {
+    "candidate": "tl1a_r06_pt10_d_15_T12_d_10",
+    "sequence_sha256": "9198c3ac55dd7054e394bfd6d1da18d36dc56438dc024a815cd0374a74d349db",
+    "length": 80,
+    "parent": "tl1a_r03B_pt10_d_12",
+    "lane": "r6a",
+    "per_seed": {
+      "G1_101": 0.7081,
+      "G2_0": 0.7063,
+      "G2_1": 0.7063,
+      "G3_0": 0.6758,
+      "G3_1": 0.6758,
+      "G3_2": 0.6758
+    },
+    "gates": {
+      "selection_median": 0.7063,
+      "selection_worst": 0.7063,
+      "holdout_median": 0.6758
+    },
+    "charged_fraction_below_reference": false,
+    "contract": "three-chain official O95150 72-251 (180 aa per chain) + binder",
+    "metric": "OF3 binder chain-pair ipTM; computational proxy, not the ipSAE contract"
+  }
+]

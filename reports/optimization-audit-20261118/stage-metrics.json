@@ -1,0 +1,248 @@
+[
+  {
+    "trajectory": "TL1A_l82_s513007",
+    "stage": "Stage 1: Test Logits",
+    "steps": 50,
+    "lowest_logged_loss": {
+      "loss": 6.9,
+      "i_pae": 0.87,
+      "con": 2.13,
+      "i_con": 5.16,
+      "plddt": 0.64,
+      "i_ptm": 0.18,
+      "iteration": 48
+    },
+    "highest_logged_plddt": {
+      "loss": 7.05,
+      "i_pae": 0.96,
+      "con": 2.0,
+      "i_con": 5.47,
+      "plddt": 0.69,
+      "i_ptm": 0.14,
+      "iteration": 49
+    },
+    "first": {
+      "loss": 16.3,
+      "i_pae": 0.97,
+      "con": 4.9,
+      "i_con": 5.49,
+      "plddt": 0.21,
+      "i_ptm": 0.1,
+      "iteration": 1
+    },
+    "last": {
+      "loss": 8.57,
+      "i_pae": 0.89,
+      "con": 3.4,
+      "i_con": 5.37,
+      "plddt": 0.39,
+      "i_ptm": 0.18,
+      "iteration": 50
+    }
+  },
+  {
+    "trajectory": "TL1A_l72_s987751",
+    "stage": "Stage 1: Test Logits",
+    "steps": 50,
+    "lowest_logged_loss": {
+      "loss": 6.79,
+      "i_pae": 0.87,
+      "con": 1.72,
+      "i_con": 4.92,
+      "plddt": 0.73,
+      "i_ptm": 0.15,
+      "iteration": 47
+    },
+    "highest_logged_plddt": {
+      "loss": 7.06,
+      "i_pae": 0.95,
+      "con": 1.62,
+      "i_con": 5.26,
+      "plddt": 0.76,
+      "i_ptm": 0.13,
+      "iteration": 45
+    },
+    "first": {
+      "loss": 16.72,
+      "i_pae": 0.99,
+      "con": 4.69,
+      "i_con": 6.12,
+      "plddt": 0.22,
+      "i_ptm": 0.1,
+      "iteration": 1
+    },
+    "last": {
+      "loss": 7.33,
+      "i_pae": 0.91,
+      "con": 1.99,
+      "i_con": 5.18,
+      "plddt": 0.65,
+      "i_ptm": 0.14,
+      "iteration": 50
+    }
+  },
+  {
+    "trajectory": "TL1A_l72_s987751",
+    "stage": "Stage 1: Additional Logits Optimisation",
+    "steps": 25,
+    "lowest_logged_loss": {
+      "loss": 6.3,
+      "i_pae": 0.84,
+      "con": 1.54,
+      "i_con": 4.64,
+      "plddt": 0.76,
+      "i_ptm": 0.16,
+      "iteration": 60
+    },
+    "highest_logged_plddt": {
+      "loss": 6.69,
+      "i_pae": 0.94,
+      "con": 1.59,
+      "i_con": 4.94,
+      "plddt": 0.78,
+      "i_ptm": 0.19,
+      "iteration": 57
+    },
+    "first": {
+      "loss": 6.97,
+      "i_pae": 0.94,
+      "con": 1.6,
+      "i_con": 5.15,
+      "plddt": 0.76,
+      "i_ptm": 0.16,
+      "iteration": 51
+    },
+    "last": {
+      "loss": 12.37,
+      "i_pae": 0.96,
+      "con": 4.38,
+      "i_con": 5.83,
+      "plddt": 0.24,
+      "i_ptm": 0.15,
+      "iteration": 75
+    }
+  },
+  {
+    "trajectory": "TL1A_l72_s987751",
+    "stage": "Stage 2: Softmax Optimisation",
+    "steps": 45,
+    "lowest_logged_loss": {
+      "loss": 6.8,
+      "i_pae": 0.89,
+      "con": 1.83,
+      "i_con": 4.87,
+      "plddt": 0.7,
+      "i_ptm": 0.15,
+      "iteration": 99
+    },
+    "highest_logged_plddt": {
+      "loss": 6.97,
+      "i_pae": 0.93,
+      "con": 1.66,
+      "i_con": 5.08,
+      "plddt": 0.74,
+      "i_ptm": 0.13,
+      "iteration": 80
+    },
+    "first": {
+      "loss": 7.85,
+      "i_pae": 0.96,
+      "con": 2.13,
+      "i_con": 5.57,
+      "plddt": 0.59,
+      "i_ptm": 0.13,
+      "iteration": 76
+    },
+    "last": {
+      "loss": 6.95,
+      "i_pae": 0.9,
+      "con": 1.83,
+      "i_con": 5.0,
+      "plddt": 0.72,
+      "i_ptm": 0.13,
+      "iteration": 120
+    }
+  },
+  {
+    "trajectory": "TL1A_l72_s987751",
+    "stage": "Stage 3: One-hot Optimisation",
+    "steps": 5,
+    "lowest_logged_loss": {
+      "loss": 6.9,
+      "i_pae": 0.88,
+      "con": 1.64,
+      "i_con": 5.16,
+      "plddt": 0.68,
+      "i_ptm": 0.15,
+      "iteration": 121
+    },
+    "highest_logged_plddt": {
+      "loss": 6.9,
+      "i_pae": 0.88,
+      "con": 1.64,
+      "i_con": 5.16,
+      "plddt": 0.68,
+      "i_ptm": 0.15,
+      "iteration": 121
+    },
+    "first": {
+      "loss": 6.9,
+      "i_pae": 0.88,
+      "con": 1.64,
+      "i_con": 5.16,
+      "plddt": 0.68,
+      "i_ptm": 0.15,
+      "iteration": 121
+    },
+    "last": {
+      "loss": 7.09,
+      "i_pae": 0.95,
+      "con": 1.73,
+      "i_con": 5.19,
+      "plddt": 0.64,
+      "i_ptm": 0.13,
+      "iteration": 125
+    }
+  },
+  {
+    "trajectory": "TL1A_l72_s987751",
+    "stage": "Stage 4: PSSM Semigreedy Optimisation",
+    "steps": 15,
+    "lowest_logged_loss": {
+      "loss": 7.06,
+      "i_pae": 0.95,
+      "con": 1.8,
+      "i_con": 5.07,
+      "plddt": 0.65,
+      "i_ptm": 0.12,
+      "iteration": 127
+    },
+    "highest_logged_plddt": {
+      "loss": 7.06,
+      "i_pae": 0.95,
+      "con": 1.8,
+      "i_con": 5.07,
+      "plddt": 0.65,
+      "i_ptm": 0.12,
+      "iteration": 127
+    },
+    "first": {
+      "loss": 7.09,
+      "i_pae": 0.94,
+      "con": 1.83,
+      "i_con": 5.06,
+      "plddt": 0.64,
+      "i_ptm": 0.12,
+      "iteration": 126
+    },
+    "last": {
+      "loss": 9.44,
+      "i_pae": 0.92,
+      "con": 3.68,
+      "i_con": 5.27,
+      "plddt": 0.31,
+      "i_ptm": 0.15,
+      "iteration": 140
+    }
+  }
+]

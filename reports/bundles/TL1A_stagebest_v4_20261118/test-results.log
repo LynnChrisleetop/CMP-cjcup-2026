@@ -1,0 +1,15 @@
+STAGE_RESTORE {"stage": "design_logits_1", "selected_step": 2, "loss": 1.0, "state_alignment": "parameters and optimizer captured BEFORE the forward/gradient step", "rng": "not rewound; future stochastic samples remain fresh", "completed_step_counter": 3}
+STAGE_RESTORE {"stage": "design_logits_1", "selected_step": 2, "loss": 1.0, "state_alignment": "parameters and optimizer captured BEFORE the forward/gradient step", "rng": "not rewound; future stochastic samples remain fresh", "completed_step_counter": 3}
+test_cross_chain_overlapping_numbers (test_stage_geometry.GeometryTest) ... ok
+test_lower_loss_clashing_seed_and_mutant_rejected (test_stage_geometry.GeometryTest) ... ok
+test_disabled_preserves_last_state (test_stage_restore.RestoreTest) ... ok
+test_installed_colabdesign_step_alignment (test_stage_restore.RestoreTest) ... ok
+test_preupdate_alignment (test_stage_restore.RestoreTest) ... ok
+test_capture_and_greedy (test_stagegreedy.Test) ... ok
+test_choice (test_stagegreedy.Test) ... ok
+test_single_model_downstream (test_stagegreedy.Test) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.125s
+
+OK

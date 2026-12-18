@@ -1,0 +1,40 @@
+{
+  "track": "TL1A-minibinder",
+  "unique_sequences": 20,
+  "lengths": [
+    80
+  ],
+  "evidence_groups": {
+    "ESMFold2 ipSAE archive": 4,
+    "OpenFold3 three-stage archive": 16
+  },
+  "names_unique": true,
+  "valid_characters": true,
+  "source_hashes_verified": true,
+  "contiguous_overlap_gt_90pct": false,
+  "omitted_from_previous_upload": [
+    {
+      "id": "tl1a_r06_pt10_d_12_T8_d_27",
+      "previous_rank": 18,
+      "of3_holdout_median": "0.6347"
+    },
+    {
+      "id": "tl1a_r06_pt10_d_12_T8_d_6",
+      "previous_rank": 19,
+      "of3_holdout_median": "0.6264"
+    },
+    {
+      "id": "tl1a_r03B_pt10_d_5",
+      "previous_rank": 20,
+      "of3_holdout_median": "0.5683"
+    }
+  ],
+  "skipped": [],
+  "previously_uploaded": false,
+  "submission_status": "prepared_locally",
+  "local_novelty_documentation": {
+    "no_conflict_with_available_local_refs": 4,
+    "NO_LOCAL_REFERENCE_AVAILABLE_for_TL1A": 16
+  },
+  "official_novelty": "unverified"
+}

@@ -1,0 +1,43 @@
+{
+  "target_id": "TL1A",
+  "competition": "changjiang-cup-2026",
+  "species": "human",
+  "accession": "O95150",
+  "official_accession": "O95150",
+  "target_start": 72,
+  "target_end": 251,
+  "target_fasta": "../../targets/TL1A/official_human.fasta",
+  "uniprot_json": "../../targets/TL1A/raw/2026-11-03/O95150.json",
+  "structures": [
+    {
+      "id": "2RE9",
+      "cif": "../../targets/TL1A/raw/2026-11-03/2RE9.cif",
+      "role": "experimental_reference",
+      "structure_type": "experimental",
+      "source_kind": "experimental",
+      "preferred_auth_chains": [
+        "A",
+        "B",
+        "C"
+      ],
+      "exclude_label_seq_ids": {
+        "A": [
+          1
+        ],
+        "B": [
+          1
+        ],
+        "C": [
+          1
+        ]
+      },
+      "exclusion_reason": "Reviewer-verified non-native expression/initiator residues; label_seq_id, not author residue number. See source audit.",
+      "assembly_cif": "../../targets/TL1A/raw/2026-11-03/2RE9-assembly1.cif"
+    }
+  ],
+  "sequence_source": "https://aiprotein.sjtu.edu.cn/targets",
+  "cpu_preparation_only": true,
+  "notes": [
+    "Official target sequence preserved; reference atoms are not repaired, mutated, relaxed or experimentally validated."
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "job_id": "fb524f59e202",
+  "input_mode": "All chains explicit single_sequence; no target MSA found in project. One seed/sample, preliminary cross-check only.",
+  "chain_plddt": {
+    "A": {
+      "CA_count": 164,
+      "mean_CA_plddt": 35.278787585365855
+    },
+    "B": {
+      "CA_count": 164,
+      "mean_CA_plddt": 35.10506408536585
+    },
+    "C": {
+      "CA_count": 164,
+      "mean_CA_plddt": 34.415954731707316
+    },
+    "D": {
+      "CA_count": 72,
+      "mean_CA_plddt": 75.39773290277778
+    }
+  },
+  "aggregate": {
+    "avg_plddt": 38.662582,
+    "gpde": 3.913578,
+    "iptm": 0.110667,
+    "ptm": 0.212094,
+    "disorder": 0.0,
+    "has_clash": 0.0,
+    "sample_ranking_score": 0.130952,
+    "chain_ptm": {
+      "A": 0.323284,
+      "B": 0.322672,
+      "C": 0.313783,
+      "D": 0.852375
+    },
+    "chain_pair_iptm": {
+      "(A, B)": 0.084958,
+      "(A, C)": 0.079989,
+      "(A, D)": 0.054107,
+      "(B, C)": 0.08234,
+      "(B, D)": 0.050355,
+      "(C, D)": 0.053727
+    },
+    "bespoke_iptm": {
+      "(A, B)": 0.072784,
+      "(A, C)": 0.072518,
+      "(A, D)": 0.062874,
+      "(B, C)": 0.072285,
+      "(B, D)": 0.06264,
+      "(C, D)": 0.062374
+    }
+  },
+  "interpretation": "Target folding is low-confidence, so low target-binder scores are inconclusive about binding; this does not validate the 72-aa candidate. Retain as baseline and compare later under matched inputs."
+}

@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "scientific_parameter_diff": {
+    "num_recycles_design": {
+      "old": 1,
+      "new": 2
+    }
+  },
+  "schedule": [
+    {
+      "seed": 513007,
+      "length": 82
+    },
+    {
+      "seed": 987751,
+      "length": 72
+    }
+  ],
+  "tests": [
+    "two-attempt cap including failed attempts",
+    "exact schedule replay",
+    "invalid length rejected",
+    "locked upstream hash and compiled patched source",
+    "bundle SHA256 checks",
+    "bash syntax"
+  ]
+}

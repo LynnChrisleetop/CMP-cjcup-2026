@@ -1,0 +1,4358 @@
+{
+  "structure_id": "2RE9_assembly",
+  "input_cif": "../../targets/TL1A/raw/2026-11-03/2RE9-assembly1.cif",
+  "source_kind": "experimental",
+  "role": "downloaded biological assembly; verify metadata",
+  "selected_model": "1",
+  "target_chain_acceptance": {
+    "minimum_identity": 0.75,
+    "minimum_target_aligned_residues": 20,
+    "mapping_basis": "Sequence alignment inference; not SIFTS residue mapping"
+  },
+  "preferred_auth_chains": [
+    "A",
+    "B",
+    "C"
+  ],
+  "polymer_and_chain_context": [
+    {
+      "label_chain": "A",
+      "auth_chains": [
+        "A"
+      ],
+      "entity_id": "1",
+      "entity_length": 181,
+      "entity_sequence_source": "deposited_entity_poly_sequence",
+      "alignment": {
+        "score": 537.0,
+        "aligned_pairs": 181,
+        "identity_over_aligned_pairs": 0.994475138121547,
+        "equal_score_alternative_mapping": false,
+        "equal_score_alternative_alignment_exists": false,
+        "algorithm": "Biopython PairwiseAligner semiglobal; match=3 mismatch=-3 open=-8 extend=-0.5; both terminal gaps=0",
+        "excluded_label_seq_ids": [
+          1
+        ],
+        "aligned_pairs_after_exclusions": 180,
+        "identity_over_aligned_pairs_after_exclusions": 1.0
+      },
+      "target_aligned_residues": 180,
+      "target_identity_over_aligned_pairs": 1.0,
+      "classification": "sequence_matched_target"
+    },
+    {
+      "label_chain": "B",
+      "auth_chains": [
+        "B"
+      ],
+      "entity_id": "1",
+      "entity_length": 181,
+      "entity_sequence_source": "deposited_entity_poly_sequence",
+      "alignment": {
+        "score": 537.0,
+        "aligned_pairs": 181,
+        "identity_over_aligned_pairs": 0.994475138121547,
+        "equal_score_alternative_mapping": false,
+        "equal_score_alternative_alignment_exists": false,
+        "algorithm": "Biopython PairwiseAligner semiglobal; match=3 mismatch=-3 open=-8 extend=-0.5; both terminal gaps=0",
+        "excluded_label_seq_ids": [
+          1
+        ],
+        "aligned_pairs_after_exclusions": 180,
+        "identity_over_aligned_pairs_after_exclusions": 1.0
+      },
+      "target_aligned_residues": 180,
+      "target_identity_over_aligned_pairs": 1.0,
+      "classification": "sequence_matched_target"
+    },
+    {
+      "label_chain": "C",
+      "auth_chains": [
+        "C"
+      ],
+      "entity_id": "1",
+      "entity_length": 181,
+      "entity_sequence_source": "deposited_entity_poly_sequence",
+      "alignment": {
+        "score": 537.0,
+        "aligned_pairs": 181,
+        "identity_over_aligned_pairs": 0.994475138121547,
+        "equal_score_alternative_mapping": false,
+        "equal_score_alternative_alignment_exists": false,
+        "algorithm": "Biopython PairwiseAligner semiglobal; match=3 mismatch=-3 open=-8 extend=-0.5; both terminal gaps=0",
+        "excluded_label_seq_ids": [
+          1
+        ],
+        "aligned_pairs_after_exclusions": 180,
+        "identity_over_aligned_pairs_after_exclusions": 1.0
+      },
+      "target_aligned_residues": 180,
+      "target_identity_over_aligned_pairs": 1.0,
+      "classification": "sequence_matched_target"
+    },
+    {
+      "label_chain": "D",
+      "auth_chains": [
+        "A"
+      ],
+      "entity_id": "2",
+      "classification": "non_target_or_non_polypeptide"
+    },
+    {
+      "label_chain": "E",
+      "auth_chains": [
+        "A"
+      ],
+      "entity_id": "3",
+      "classification": "non_target_or_non_polypeptide"
+    },
+    {
+      "label_chain": "F",
+      "auth_chains": [
+        "B"
+      ],
+      "entity_id": "3",
+      "classification": "non_target_or_non_polypeptide"
+    },
+    {
+      "label_chain": "G",
+      "auth_chains": [
+        "A"
+      ],
+      "entity_id": "4",
+      "classification": "non_target_or_non_polypeptide"
+    },
+    {
+      "label_chain": "H",
+      "auth_chains": [
+        "B"
+      ],
+      "entity_id": "4",
+      "classification": "non_target_or_non_polypeptide"
+    },
+    {
+      "label_chain": "I",
+      "auth_chains": [
+        "C"
+      ],
+      "entity_id": "4",
+      "classification": "non_target_or_non_polypeptide"
+    }
+  ],
+  "accepted_target_chains": [
+    {
+      "label_chain": "A",
+      "auth_chains": [
+        "A"
+      ],
+      "entity_id": "1",
+      "entity_length": 181,
+      "entity_sequence_source": "deposited_entity_poly_sequence",
+      "alignment": {
+        "score": 537.0,
+        "aligned_pairs": 181,
+        "identity_over_aligned_pairs": 0.994475138121547,
+        "equal_score_alternative_mapping": false,
+        "equal_score_alternative_alignment_exists": false,
+        "algorithm": "Biopython PairwiseAligner semiglobal; match=3 mismatch=-3 open=-8 extend=-0.5; both terminal gaps=0",
+        "excluded_label_seq_ids": [
+          1
+        ],
+        "aligned_pairs_after_exclusions": 180,
+        "identity_over_aligned_pairs_after_exclusions": 1.0
+      },
+      "target_aligned_residues": 180,
+      "target_identity_over_aligned_pairs": 1.0,
+      "classification": "sequence_matched_target",
+      "target_length": 180,
+      "mapped_sequence_residues": 180,
+      "observed_residues": 164,
+      "observed_CA_residues": 164,
+      "complete_backbone_residues": 164,
+      "sequence_mismatch_residues": [],
+      "coordinate_mismatch_residues": [],
+      "not_in_polymer_residues": [],
+      "mapped_without_coordinates": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "preferred_auth_chain_match": true,
+      "observed_CA_fraction": 0.9111111111111111
+    },
+    {
+      "label_chain": "B",
+      "auth_chains": [
+        "B"
+      ],
+      "entity_id": "1",
+      "entity_length": 181,
+      "entity_sequence_source": "deposited_entity_poly_sequence",
+      "alignment": {
+        "score": 537.0,
+        "aligned_pairs": 181,
+        "identity_over_aligned_pairs": 0.994475138121547,
+        "equal_score_alternative_mapping": false,
+        "equal_score_alternative_alignment_exists": false,
+        "algorithm": "Biopython PairwiseAligner semiglobal; match=3 mismatch=-3 open=-8 extend=-0.5; both terminal gaps=0",
+        "excluded_label_seq_ids": [
+          1
+        ],
+        "aligned_pairs_after_exclusions": 180,
+        "identity_over_aligned_pairs_after_exclusions": 1.0
+      },
+      "target_aligned_residues": 180,
+      "target_identity_over_aligned_pairs": 1.0,
+      "classification": "sequence_matched_target",
+      "target_length": 180,
+      "mapped_sequence_residues": 180,
+      "observed_residues": 164,
+      "observed_CA_residues": 164,
+      "complete_backbone_residues": 164,
+      "sequence_mismatch_residues": [],
+      "coordinate_mismatch_residues": [],
+      "not_in_polymer_residues": [],
+      "mapped_without_coordinates": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "preferred_auth_chain_match": true,
+      "observed_CA_fraction": 0.9111111111111111
+    },
+    {
+      "label_chain": "C",
+      "auth_chains": [
+        "C"
+      ],
+      "entity_id": "1",
+      "entity_length": 181,
+      "entity_sequence_source": "deposited_entity_poly_sequence",
+      "alignment": {
+        "score": 537.0,
+        "aligned_pairs": 181,
+        "identity_over_aligned_pairs": 0.994475138121547,
+        "equal_score_alternative_mapping": false,
+        "equal_score_alternative_alignment_exists": false,
+        "algorithm": "Biopython PairwiseAligner semiglobal; match=3 mismatch=-3 open=-8 extend=-0.5; both terminal gaps=0",
+        "excluded_label_seq_ids": [
+          1
+        ],
+        "aligned_pairs_after_exclusions": 180,
+        "identity_over_aligned_pairs_after_exclusions": 1.0
+      },
+      "target_aligned_residues": 180,
+      "target_identity_over_aligned_pairs": 1.0,
+      "classification": "sequence_matched_target",
+      "target_length": 180,
+      "mapped_sequence_residues": 180,
+      "observed_residues": 164,
+      "observed_CA_residues": 164,
+      "complete_backbone_residues": 164,
+      "sequence_mismatch_residues": [],
+      "coordinate_mismatch_residues": [],
+      "not_in_polymer_residues": [],
+      "mapped_without_coordinates": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "preferred_auth_chain_match": true,
+      "observed_CA_fraction": 0.9111111111111111
+    }
+  ],
+  "nonpolymer_coordinate_residues": [
+    {
+      "label_chain": "D",
+      "auth_chain": "A",
+      "component": "MG",
+      "auth_seq_id": "181",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "E",
+      "auth_chain": "A",
+      "component": "GOL",
+      "auth_seq_id": "182",
+      "insertion_code": "",
+      "atoms": 6
+    },
+    {
+      "label_chain": "F",
+      "auth_chain": "B",
+      "component": "GOL",
+      "auth_seq_id": "181",
+      "insertion_code": "",
+      "atoms": 6
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "183",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "184",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "185",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "186",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "187",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "188",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "189",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "190",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "191",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "192",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "193",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "194",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "195",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "196",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "197",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "198",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "199",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "200",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "201",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "202",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "203",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "204",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "205",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "206",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "207",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "208",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "209",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "210",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "211",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "212",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "213",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "214",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "215",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "216",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "217",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "218",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "219",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "220",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "221",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "222",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "223",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "224",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "225",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "226",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "227",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "228",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "229",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "230",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "231",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "232",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "233",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "234",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "235",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "236",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "237",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "238",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "239",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "240",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "241",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "242",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "243",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "244",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "245",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "246",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "247",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "248",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "249",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "250",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "251",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "252",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "253",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "254",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "255",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "256",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "257",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "258",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "259",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "260",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "261",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "262",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "263",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "264",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "265",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "266",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "267",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "268",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "269",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "270",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "271",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "272",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "273",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "274",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "275",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "276",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "277",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "278",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "279",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "280",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "281",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "282",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "283",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "284",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "285",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "286",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "287",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "288",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "289",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "290",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "291",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "292",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "293",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "294",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "295",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "296",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "297",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "298",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "299",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "300",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "301",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "302",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "303",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "304",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "305",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "306",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "307",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "308",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "309",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "310",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "311",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "312",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "313",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "314",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "315",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "316",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "317",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "318",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "319",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "320",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "321",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "322",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "323",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "324",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "325",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "326",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "327",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "328",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "329",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "330",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "331",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "332",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "333",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "334",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "335",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "336",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "337",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "182",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "183",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "184",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "185",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "186",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "187",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "188",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "189",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "190",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "191",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "192",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "193",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "194",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "195",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "196",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "197",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "198",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "199",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "200",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "201",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "202",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "203",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "204",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "205",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "206",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "207",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "208",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "209",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "210",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "211",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "212",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "213",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "214",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "215",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "216",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "217",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "218",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "219",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "220",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "221",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "222",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "223",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "224",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "225",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "226",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "227",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "228",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "229",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "230",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "231",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "232",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "233",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "234",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "235",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "236",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "237",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "238",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "239",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "240",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "241",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "242",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "243",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "244",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "245",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "246",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "247",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "248",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "249",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "250",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "251",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "252",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "253",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "254",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "255",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "256",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "257",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "258",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "259",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "260",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "261",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "262",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "263",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "264",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "265",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "266",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "267",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "268",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "269",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "270",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "271",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "272",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "273",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "274",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "275",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "276",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "277",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "278",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "279",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "280",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "281",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "282",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "283",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "284",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "285",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "286",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "287",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "288",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "289",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "290",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "291",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "292",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "293",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "294",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "295",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "296",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "297",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "298",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "299",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "300",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "301",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "302",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "303",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "304",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "305",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "306",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "307",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "308",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "309",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "310",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "311",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "312",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "313",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "314",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "315",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "316",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "317",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "318",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "319",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "320",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "321",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "322",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "323",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "324",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "325",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "326",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "327",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "328",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "329",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "330",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "331",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "332",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "333",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "334",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "335",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "336",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "337",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "338",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "339",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "340",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "341",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "342",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "343",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "344",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "345",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "346",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "347",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "348",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "349",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "350",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "351",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "352",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "353",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "354",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "355",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "356",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "357",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "358",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "359",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "360",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "361",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "362",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "363",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "364",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "365",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "H",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "366",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "181",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "182",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "183",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "184",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "185",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "186",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "187",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "188",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "189",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "190",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "191",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "192",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "193",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "194",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "195",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "196",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "197",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "198",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "199",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "200",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "201",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "202",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "203",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "204",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "205",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "206",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "207",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "208",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "209",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "210",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "211",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "212",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "213",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "214",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "215",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "216",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "217",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "218",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "219",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "220",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "221",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "222",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "223",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "224",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "225",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "226",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "227",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "228",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "229",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "230",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "231",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "232",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "233",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "234",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "235",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "236",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "237",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "238",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "239",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "240",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "241",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "242",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "243",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "244",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "245",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "246",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "247",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "248",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "249",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "250",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "251",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "252",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "253",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "254",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "255",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "256",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "257",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "258",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "259",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "260",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "261",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "262",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "263",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "264",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "265",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "266",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "267",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "268",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "269",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "270",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "271",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "272",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "273",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "274",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "275",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "276",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "277",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "278",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "279",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "280",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "281",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "282",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "283",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "284",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "285",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "286",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "287",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "288",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "289",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "290",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "291",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "292",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "293",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "294",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "295",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "296",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "297",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "298",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "299",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "300",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "301",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "302",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "303",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "304",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "305",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "306",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "307",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "308",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "309",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "310",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "311",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "312",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "313",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "314",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "315",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "316",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "317",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "318",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "319",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "320",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "321",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "322",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "323",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "324",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "325",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "326",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "327",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "328",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "329",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "330",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "331",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "332",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "333",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "334",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "335",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "336",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "337",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "338",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "339",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "I",
+      "auth_chain": "C",
+      "component": "HOH",
+      "auth_seq_id": "340",
+      "insertion_code": "",
+      "atoms": 1
+    }
+  ],
+  "observed_glycan_residues": [],
+  "deposited_crossreferences": [],
+  "deposited_reference_alignment": [],
+  "deposited_sequence_differences": [],
+  "reviewer_supplied_excluded_label_seq_ids": {
+    "A": [
+      1
+    ],
+    "B": [
+      1
+    ],
+    "C": [
+      1
+    ]
+  },
+  "assemblies": [],
+  "assembly_generators": [],
+  "assembly_operators": [],
+  "connections": [],
+  "warnings": [
+    "Coordinates do not cover the entire official target; missing regions have NOT been reconstructed."
+  ],
+  "assembly_transforms_applied_by_this_tool": false,
+  "prepared_coordinate_policy": "Only observed atoms of accepted target chains within mapped official-target positions; original label/auth residue and chain IDs, insertion codes, model and altlocs retained. Coordinate-only mmCIF; full polymer sequence and partner/glycan context remain in raw source. No repair, minimization, protonation, mutation correction, or glycan completion.",
+  "mapping_file": "2RE9_assembly.residue_map.tsv",
+  "mapping_row_count": 540,
+  "prepared_coordinate_file": "2RE9_assembly.target_observed.cif",
+  "prepared_atom_count": 3945,
+  "status": "coordinates_and_mapping_ready_for_review"
+}

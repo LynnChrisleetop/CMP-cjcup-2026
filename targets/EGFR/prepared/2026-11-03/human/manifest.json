@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "tool": {
+    "name": "prepare_target.py",
+    "version": "1.0.0",
+    "sha256": "9945679b9930b6a20f9bb3d09085ac887d98f6ebf13ab00fcaaafa9b09c41d31",
+    "python": "3.12.10",
+    "biopython": "1.87"
+  },
+  "created_at": "2026-11-03T08:04:01.916792+00:00",
+  "target_id": "EGFR",
+  "competition": "changjiang-cup-2026",
+  "species": "human",
+  "config_filename": "EGFR_human.json",
+  "config_sha256": "2b90c50017987be46b1d08e8b28a60c0f0d9d9b65466d299786ffb0de98c59d1",
+  "input_paths_relative_to": "config directory",
+  "inputs": [
+    {
+      "role": "target_fasta",
+      "path_relative_to_config": "../../targets/EGFR/official_human.fasta",
+      "sha256": "c8145596d566a8f599ee584b9b983cbd2d1de44a3060d926b957a0087e69730d",
+      "bytes": 718
+    },
+    {
+      "role": "uniprot_json",
+      "path_relative_to_config": "../../targets/EGFR/raw/2026-11-03/P00533.json",
+      "sha256": "90c459656751eac791efc2f369f49145d38cc949f5b41bf628180ac0a6874b02",
+      "bytes": 418611
+    },
+    {
+      "role": "structure_cif",
+      "path_relative_to_config": "../../targets/EGFR/raw/2026-11-03/6ARU.cif",
+      "sha256": "6cb216f09a7af6eae45a3f1b7745589ed955e2d65155e1b5f3261e3b88c1e110",
+      "bytes": 1548867
+    },
+    {
+      "role": "structure_cif",
+      "path_relative_to_config": "../../targets/EGFR/raw/2026-11-03/6ARU-assembly1.cif",
+      "sha256": "103d7ffe06946a7543b77a0c49fd59769bb8eccde58e39777f801a3adb8f4374",
+      "bytes": 1730666
+    }
+  ],
+  "outputs": [
+    {
+      "path_relative_to_output": "6ARU.residue_map.tsv",
+      "bytes": 48428,
+      "sha256": "a18e9526997ad35c6cbb8d6d358524adba8457dd231a01e967877f0052bf391e"
+    },
+    {
+      "path_relative_to_output": "6ARU.summary.json",
+      "bytes": 73290,
+      "sha256": "91c39c6635d6f61071bbdad511c16610c91d4339c83e4a742b0165cf3b6153fb"
+    },
+    {
+      "path_relative_to_output": "6ARU.target_observed.cif",
+      "bytes": 408396,
+      "sha256": "4b34c0ea33e0662d416e92dce64f950701ee6669d3732f4502047170a3d09d7b"
+    },
+    {
+      "path_relative_to_output": "6ARU_assembly.residue_map.tsv",
+      "bytes": 54233,
+      "sha256": "1ac8f65d4fafbaed8911c9528f7a15a6356a66d247935f445d222c74965346c1"
+    },
+    {
+      "path_relative_to_output": "6ARU_assembly.summary.json",
+      "bytes": 13335,
+      "sha256": "fbc5dbd4dbead834b898b4ee3d0822386ce72e81e0ab72f4d226871428da2c6d"
+    },
+    {
+      "path_relative_to_output": "6ARU_assembly.target_observed.cif",
+      "bytes": 455403,
+      "sha256": "0155aadb248002305e7e9f001e3d4ea27cfdc324f5bfb77c1a2dc985062f30ac"
+    },
+    {
+      "path_relative_to_output": "README.md",
+      "bytes": 2320,
+      "sha256": "1b8e2c169356928446974802208de7558c29a67c15d5857051588d09928ecb20"
+    },
+    {
+      "path_relative_to_output": "sequence_review.json",
+      "bytes": 82330,
+      "sha256": "dc3d49f79bfda6affbf6014a398ca181bbb234ff4d2250edb7e76d7c25af916a"
+    }
+  ],
+  "sequence_exact_slice_match": true,
+  "structure_count": 2,
+  "accepted_target_chain_count": 2,
+  "all_structures_have_a_target_chain": true,
+  "status": "reference_pack_prepared_for_review",
+  "limitations": [
+    "No missing-coordinate reconstruction or sequence mutation repair",
+    "No GPU design, folding, or scoring",
+    "No experimental biological-function claim",
+    "Biological assembly transformations are not applied by this tool",
+    "Generated mmCIF is a coordinate-only target subset; keep raw complete source and residue_map.tsv together"
+  ]
+}

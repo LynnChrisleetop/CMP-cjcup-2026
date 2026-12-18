@@ -1,0 +1,445 @@
+{
+  "structure_id": "3DI3_assembly",
+  "input_cif": "../../targets/IL7RA/raw/2026-11-03/3DI3-assembly1.cif",
+  "source_kind": "experimental",
+  "role": "downloaded biological assembly; verify metadata",
+  "selected_model": "1",
+  "target_chain_acceptance": {
+    "minimum_identity": 0.75,
+    "minimum_target_aligned_residues": 20,
+    "mapping_basis": "Sequence alignment inference; not SIFTS residue mapping"
+  },
+  "preferred_auth_chains": [
+    "B"
+  ],
+  "polymer_and_chain_context": [
+    {
+      "label_chain": "A",
+      "auth_chains": [
+        "A"
+      ],
+      "entity_id": "1",
+      "entity_length": 154,
+      "entity_sequence_source": "deposited_entity_poly_sequence",
+      "alignment": {
+        "score": 0.0,
+        "aligned_pairs": 0,
+        "identity_over_aligned_pairs": 0.0,
+        "equal_score_alternative_mapping": false,
+        "equal_score_alternative_alignment_exists": true,
+        "algorithm": "Biopython PairwiseAligner semiglobal; match=3 mismatch=-3 open=-8 extend=-0.5; both terminal gaps=0",
+        "excluded_label_seq_ids": [],
+        "aligned_pairs_after_exclusions": 0,
+        "identity_over_aligned_pairs_after_exclusions": 0.0
+      },
+      "target_aligned_residues": 0,
+      "target_identity_over_aligned_pairs": 0.0,
+      "classification": "not_accepted_as_target"
+    },
+    {
+      "label_chain": "B",
+      "auth_chains": [
+        "B"
+      ],
+      "entity_id": "2",
+      "entity_length": 223,
+      "entity_sequence_source": "deposited_entity_poly_sequence",
+      "alignment": {
+        "score": 645.0,
+        "aligned_pairs": 220,
+        "identity_over_aligned_pairs": 0.9954545454545455,
+        "equal_score_alternative_mapping": false,
+        "equal_score_alternative_alignment_exists": false,
+        "algorithm": "Biopython PairwiseAligner semiglobal; match=3 mismatch=-3 open=-8 extend=-0.5; both terminal gaps=0",
+        "excluded_label_seq_ids": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "aligned_pairs_after_exclusions": 219,
+        "identity_over_aligned_pairs_after_exclusions": 0.9954337899543378
+      },
+      "target_aligned_residues": 216,
+      "target_identity_over_aligned_pairs": 0.9953703703703703,
+      "classification": "sequence_matched_target"
+    },
+    {
+      "label_chain": "C",
+      "auth_chains": [
+        "C"
+      ],
+      "entity_id": "3",
+      "classification": "non_target_or_non_polypeptide"
+    },
+    {
+      "label_chain": "D",
+      "auth_chains": [
+        "D"
+      ],
+      "entity_id": "3",
+      "classification": "non_target_or_non_polypeptide"
+    },
+    {
+      "label_chain": "E",
+      "auth_chains": [
+        "E"
+      ],
+      "entity_id": "3",
+      "classification": "non_target_or_non_polypeptide"
+    },
+    {
+      "label_chain": "F",
+      "auth_chains": [
+        "A"
+      ],
+      "entity_id": "4",
+      "classification": "non_target_or_non_polypeptide"
+    },
+    {
+      "label_chain": "G",
+      "auth_chains": [
+        "B"
+      ],
+      "entity_id": "4",
+      "classification": "non_target_or_non_polypeptide"
+    }
+  ],
+  "accepted_target_chains": [
+    {
+      "label_chain": "B",
+      "auth_chains": [
+        "B"
+      ],
+      "entity_id": "2",
+      "entity_length": 223,
+      "entity_sequence_source": "deposited_entity_poly_sequence",
+      "alignment": {
+        "score": 645.0,
+        "aligned_pairs": 220,
+        "identity_over_aligned_pairs": 0.9954545454545455,
+        "equal_score_alternative_mapping": false,
+        "equal_score_alternative_alignment_exists": false,
+        "algorithm": "Biopython PairwiseAligner semiglobal; match=3 mismatch=-3 open=-8 extend=-0.5; both terminal gaps=0",
+        "excluded_label_seq_ids": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "aligned_pairs_after_exclusions": 219,
+        "identity_over_aligned_pairs_after_exclusions": 0.9954337899543378
+      },
+      "target_aligned_residues": 216,
+      "target_identity_over_aligned_pairs": 0.9953703703703703,
+      "classification": "sequence_matched_target",
+      "target_length": 236,
+      "mapped_sequence_residues": 216,
+      "observed_residues": 193,
+      "observed_CA_residues": 193,
+      "complete_backbone_residues": 193,
+      "sequence_mismatch_residues": [
+        66
+      ],
+      "coordinate_mismatch_residues": [
+        66
+      ],
+      "not_in_polymer_residues": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "mapped_without_coordinates": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        230,
+        231,
+        232,
+        233,
+        234,
+        235,
+        236
+      ],
+      "preferred_auth_chain_match": true,
+      "observed_CA_fraction": 0.8177966101694916
+    }
+  ],
+  "nonpolymer_coordinate_residues": [
+    {
+      "label_chain": "C",
+      "auth_chain": "C",
+      "component": "NAG",
+      "auth_seq_id": "1",
+      "insertion_code": "",
+      "atoms": 14
+    },
+    {
+      "label_chain": "C",
+      "auth_chain": "C",
+      "component": "NAG",
+      "auth_seq_id": "2",
+      "insertion_code": "",
+      "atoms": 14
+    },
+    {
+      "label_chain": "D",
+      "auth_chain": "D",
+      "component": "NAG",
+      "auth_seq_id": "1",
+      "insertion_code": "",
+      "atoms": 14
+    },
+    {
+      "label_chain": "D",
+      "auth_chain": "D",
+      "component": "NAG",
+      "auth_seq_id": "2",
+      "insertion_code": "",
+      "atoms": 14
+    },
+    {
+      "label_chain": "E",
+      "auth_chain": "E",
+      "component": "NAG",
+      "auth_seq_id": "1",
+      "insertion_code": "",
+      "atoms": 14
+    },
+    {
+      "label_chain": "E",
+      "auth_chain": "E",
+      "component": "NAG",
+      "auth_seq_id": "2",
+      "insertion_code": "",
+      "atoms": 13
+    },
+    {
+      "label_chain": "F",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "154",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "F",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "155",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "F",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "157",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "F",
+      "auth_chain": "A",
+      "component": "HOH",
+      "auth_seq_id": "158",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "907",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "908",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "909",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "914",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "915",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "916",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "917",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "923",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "924",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "925",
+      "insertion_code": "",
+      "atoms": 1
+    },
+    {
+      "label_chain": "G",
+      "auth_chain": "B",
+      "component": "HOH",
+      "auth_seq_id": "928",
+      "insertion_code": "",
+      "atoms": 1
+    }
+  ],
+  "observed_glycan_residues": [
+    {
+      "label_chain": "C",
+      "auth_chain": "C",
+      "component": "NAG",
+      "auth_seq_id": "1",
+      "insertion_code": "",
+      "atoms": 14
+    },
+    {
+      "label_chain": "C",
+      "auth_chain": "C",
+      "component": "NAG",
+      "auth_seq_id": "2",
+      "insertion_code": "",
+      "atoms": 14
+    },
+    {
+      "label_chain": "D",
+      "auth_chain": "D",
+      "component": "NAG",
+      "auth_seq_id": "1",
+      "insertion_code": "",
+      "atoms": 14
+    },
+    {
+      "label_chain": "D",
+      "auth_chain": "D",
+      "component": "NAG",
+      "auth_seq_id": "2",
+      "insertion_code": "",
+      "atoms": 14
+    },
+    {
+      "label_chain": "E",
+      "auth_chain": "E",
+      "component": "NAG",
+      "auth_seq_id": "1",
+      "insertion_code": "",
+      "atoms": 14
+    },
+    {
+      "label_chain": "E",
+      "auth_chain": "E",
+      "component": "NAG",
+      "auth_seq_id": "2",
+      "insertion_code": "",
+      "atoms": 13
+    }
+  ],
+  "deposited_crossreferences": [],
+  "deposited_reference_alignment": [],
+  "deposited_sequence_differences": [],
+  "reviewer_supplied_excluded_label_seq_ids": {
+    "B": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "assemblies": [],
+  "assembly_generators": [],
+  "assembly_operators": [],
+  "connections": [],
+  "warnings": [
+    "Reference has substitutions or microheterogeneity relative to the official target; coordinates have NOT been corrected.",
+    "Coordinates do not cover the entire official target; missing regions have NOT been reconstructed.",
+    "Deposited glycan coordinates exist in raw context and are omitted from the target-only subset; review steric accessibility against raw context."
+  ],
+  "assembly_transforms_applied_by_this_tool": false,
+  "prepared_coordinate_policy": "Only observed atoms of accepted target chains within mapped official-target positions; original label/auth residue and chain IDs, insertion codes, model and altlocs retained. Coordinate-only mmCIF; full polymer sequence and partner/glycan context remain in raw source. No repair, minimization, protonation, mutation correction, or glycan completion.",
+  "mapping_file": "3DI3_assembly.residue_map.tsv",
+  "mapping_row_count": 236,
+  "prepared_coordinate_file": "3DI3_assembly.target_observed.cif",
+  "prepared_atom_count": 1536,
+  "status": "coordinates_and_mapping_ready_for_review"
+}

@@ -1,0 +1,106 @@
+{
+  "candidates": [
+    {
+      "candidate": "tl1a_r03B_pt10_d_12",
+      "sequence_sha256": "a683c363fec51849241c4b38e2b62ec32d79a026c5b525d3d11c33c4b1acdabb",
+      "length": 80,
+      "parent": "alt80_design_3_0",
+      "per_seed": [
+        {
+          "group": "G1_repeat",
+          "seed": "101",
+          "binder_iptm": 0.487938,
+          "pae_min": 8.82
+        },
+        {
+          "group": "G2",
+          "seed": "102",
+          "binder_iptm": 0.546082,
+          "pae_min": 7.87
+        },
+        {
+          "group": "G2",
+          "seed": "103",
+          "binder_iptm": 0.492005,
+          "pae_min": 9.19
+        },
+        {
+          "group": "G3",
+          "seed": "201",
+          "binder_iptm": 0.451098,
+          "pae_min": 9.25
+        },
+        {
+          "group": "G3",
+          "seed": "202",
+          "binder_iptm": 0.484129,
+          "pae_min": 8.9
+        },
+        {
+          "group": "G3",
+          "seed": "203",
+          "binder_iptm": 0.563499,
+          "pae_min": 7.5
+        }
+      ],
+      "gates": {
+        "G2_median_ge_0.40": true,
+        "G2_worst_ge_0.30": true,
+        "G3_holdout_median_ge_0.40": true
+      },
+      "contract": "three-chain official O95150 72-251 (180 aa per chain) + binder",
+      "excluded_from_previous_version": [
+        {
+          "candidate": "tl1a_r02_arm1_d_11",
+          "g0": "G0_PASS",
+          "g0_reason": "ok",
+          "global_iptm": "",
+          "binder_iptm": "0.068365",
+          "pae_min": "22.34",
+          "reason": "promoted on global ipTM of a four-chain complex without holdout; the binder chain-pair ipTM is ~0.06 and PAE 22-23 A"
+        },
+        {
+          "candidate": "tl1a_r02_arm1_d_13",
+          "g0": "G0_FAIL",
+          "g0_reason": "target_clash:2.91",
+          "global_iptm": "",
+          "binder_iptm": "",
+          "pae_min": "",
+          "reason": "promoted on global ipTM of a four-chain complex without holdout; the binder chain-pair ipTM is ~0.06 and PAE 22-23 A"
+        },
+        {
+          "candidate": "tl1a_r02_arm1_d_15",
+          "g0": "G0_PASS",
+          "g0_reason": "ok",
+          "global_iptm": "",
+          "binder_iptm": "0.058045",
+          "pae_min": "23.08",
+          "reason": "promoted on global ipTM of a four-chain complex without holdout; the binder chain-pair ipTM is ~0.06 and PAE 22-23 A"
+        }
+      ],
+      "metric": "OF3 binder chain-pair ipTM and binder PAE. Computational proxy; not the ipSAE contract."
+    },
+    {
+      "candidate": "tl1a_r03B_pt10_d_5",
+      "sequence_sha256": "22bbe4e2a41082d7c3f3245dcf078567148b2ee2f2dddfc4516709533f996396",
+      "length": 80,
+      "parent": "alt80_design_3_0",
+      "per_seed": {
+        "tier2_101": 0.52886,
+        "G2_102": 0.613071,
+        "G2_103": 0.558802,
+        "G3_201": 0.568278,
+        "G3_202": 0.574634,
+        "G3_203": 0.526178
+      },
+      "gates": {
+        "selection_median": 0.558802,
+        "selection_worst": 0.52886,
+        "holdout_median": 0.568278
+      },
+      "one_chain_screen_score": 0.323813,
+      "contract": "three-chain official O95150 72-251 (180 aa per chain) + binder",
+      "metric": "OF3 binder chain-pair ipTM and binder PAE. Computational proxy; not the ipSAE contract."
+    }
+  ]
+}

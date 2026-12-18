@@ -1,0 +1,59 @@
+{
+  "counts": {
+    "models": 16,
+    "paired": 8,
+    "history": 6
+  },
+  "history_primary_statistics": {
+    "median_deltas": {
+      "best_pair_min": 0.08769756520323085,
+      "worst_pair_min": 0.019020787524803212,
+      "merged_min": 0.08769756520323085
+    },
+    "positive_pairs": 4,
+    "pose_pass": 6,
+    "stable_score_and_pose_lead": false
+  },
+  "profile_sensitivity": [
+    {
+      "seed": 84,
+      "delta_sensitivity": {
+        "best_pair_min": -0.006462231936782636,
+        "worst_pair_min": 0.02283948646484385,
+        "merged_min": -0.006462231936782636
+      },
+      "history_overlap": 0,
+      "paper_overlap": 0,
+      "history_focal_A": 3.4889190196990967,
+      "paper_focal_A": 2.8456408977508545
+    },
+    {
+      "seed": 85,
+      "delta_sensitivity": {
+        "best_pair_min": 0.060071110039950804,
+        "worst_pair_min": 0.018252057591336135,
+        "merged_min": 0.060071110039950804
+      },
+      "history_overlap": 0,
+      "paper_overlap": 0,
+      "history_focal_A": 3.327127456665039,
+      "paper_focal_A": 8.93940258026123
+    }
+  ],
+  "geometry_conditional": false,
+  "roles": {
+    "fixed_2": "priority_candidate",
+    "tail72": "independent_backup"
+  },
+  "decision": "No geometry repair trigger and score result falls short of the preregistered 5/6 criterion.",
+  "evidence": "TL1A/branch-summary.json",
+  "submitted": false,
+  "uploaded": false,
+  "historical_geometry_risk": {
+    "seed75_original_N_O_A": 0.884,
+    "seed75_replay_N_O_A": 0.876,
+    "seed78_N_O_A": 1.787,
+    "seed79_N_O_A": 1.907,
+    "note": "Seeds 78/79 have severe site-specific Probe dot gaps under the current all-atom protocol. None of the eight new structures reproduced the event."
+  }
+}

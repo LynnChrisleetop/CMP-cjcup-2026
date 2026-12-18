@@ -1,0 +1,3 @@
+target_id	tool	tool_version	gpu_model	gpu_hours	jobs_total	jobs_ok	jobs_oom	jobs_other_error	sequences_total	sequences_unique	compliance_pass	review_pass	n_families	notes
+TL1A	BindCraft	7713aa0d0d351e4117a8befeb8541f3a8ebd3368	NVIDIA L4		1	0	1	0	0	0	0	0	0	l4-pilot-20261117T132153; environment preflight passed, first design gradient OOM; no biological validation
+TL1A	BindCraft	7713aa0d0d351e4117a8befeb8541f3a8ebd3368	NVIDIA A100-SXM4-80GB		1	0	0	1	2			0		a100-pilot-20261117T132915; 2 raw failed PDB sequences only, no MPNN/final candidates; outer platform failure, inner exit0; no sequence compliance audit

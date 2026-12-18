@@ -1,0 +1,110 @@
+{
+  "track": "IL7RA",
+  "draft": "20261125_v07",
+  "draft_rows": 7,
+  "retained_draft_sha256": "4d03c2c4442c127fbcaa53e8a3b122494d719bcce2fd260ea810c80407bfccd6",
+  "input_sha256": "f48d18a106e318b9b22c0646d402a4b089aa10fb2a83b132b992e1b5d78f554e",
+  "pinned_reference_manifest_sha256": "8bcd3a00105bca82720a96b2298e24f494598f022ce4ef9a08e7e65abaad5359",
+  "reference_sha256": {
+    "evaluations/TL1A/developability-novelty-v11-20261118/novelty/pdb-proteins.fasta": "503283fbf8e554dd9003fab3c772232a8c8bb818d97849c4ee6dbd79030b45a4",
+    "evaluations/TL1A/developability-novelty-v11-20261118/novelty/swissprot.fasta": "a9134aede671854f8377f109840ed075dd017d597df0f5ddbe3d259b787afbdf",
+    "evaluations/two-track-calibration-20261125/novelty/public/rfdiff-screening.csv": "48a25c7e930b42ac80530e237a4eacaf3bf8a2ca0b5cbc37a82667d214a2244b",
+    "runs/IL7RA/interface-n182-20261122/patents/references.fasta": "af4795c76642569551cf94bd7237939105581ff33e12e3a35aea0a840f040412",
+    "evaluations/two-track-calibration-20261125/novelty/public/rfdiff-sequences.fasta": "02a7eec2cee9ef3dc34dffb23821724aa7dfda3e90ce4597f9ae80f756bf029f",
+    "evaluations/two-track-calibration-20261125/novelty/public/cao-7OPB.fasta": "4bec95c77b7c3c30af71cfa43049791485f1b6d132ea8cc52180c026a309d2a3",
+    "evaluations/two-track-calibration-20261125/novelty/public/maksymenko-FigS20-curated.fasta": "af7cc5594418056b1f7a97034a09e9aae1e055207030f40349b29cf024f9b7a8",
+    "evaluations/two-track-calibration-20261125/novelty/public/alphaproteo-IL7RA.fasta": "2e41080c893feefcfad1aeada732b97b6726931bb24ffd586955afe70f199db7"
+  },
+  "broad_counts": {
+    "pdb-proteins": {
+      "records": 1120028,
+      "exact_scanned": 127467,
+      "excluded_short_fragment": 25581
+    },
+    "swissprot": {
+      "records": 576073,
+      "exact_scanned": 47792,
+      "excluded_short_fragment": 2771
+    }
+  },
+  "target_counts": {
+    "IL7RA_patents_mixed_extractions": {
+      "compared": 177,
+      "confirmed_positive": 0,
+      "excluded": 128
+    },
+    "IL7RA_Watson2023_RFdiffusion": {
+      "compared": 95,
+      "confirmed_positive": 32
+    },
+    "IL7RA_Cao2022_PDB_7OPB": {
+      "compared": 1,
+      "confirmed_positive": 1
+    },
+    "IL7RA_Maksymenko2025_FigS20": {
+      "compared": 8,
+      "confirmed_positive": 6
+    },
+    "IL7RA_AlphaProteo2024_TableS7": {
+      "compared": 3,
+      "confirmed_positive": 3
+    }
+  },
+  "rules_url": "https://aiprotein.sjtu.edu.cn/rules",
+  "caveats": [
+    "A 100% identical retained/reference fragment covering >90% of the earlier sequence is conservatively flagged.",
+    "Targeted >70% identity at >=80% candidate or reference coverage is reported, including both coverages.",
+    "PDB and Swiss-Prot checks screen for exact duplicate fragments using snapshots. Broad short fragments <16 aa are excluded.",
+    "Selected TL1A references do not establish a comprehensive verified same-target minibinder-positive library.",
+    "Experimental binding evidence and official novelty are separate. Official alignment and frozen database unverified."
+  ],
+  "candidates": [
+    {
+      "candidate": "il7_independent_surface_f847376e8d",
+      "length": 84,
+      "sequence_sha256": "f847376e8d9a9fc372387561941e9345b9d2c02a2e26c7b18fc534c7e9b0e6e9",
+      "decision": "no_conflict_with_available_local_refs",
+      "name_already_in_draft": false,
+      "draft_or_batch_exact": [],
+      "broad_exact": [],
+      "targeted_exact": [],
+      "known_70_80": [],
+      "other_70_80_review": [],
+      "strongest_covered_targeted": {
+        "other_targeted": {
+          "matches": 23,
+          "alignment_columns": 61,
+          "identity": 0.3770491803278688,
+          "query_coverage": 0.6547619047619048,
+          "reference_coverage": 0.9384615384615385,
+          "query_start": 30,
+          "query_end": 84,
+          "reference_start": 1,
+          "reference_end": 61,
+          "reference": "IL7Ra_binder_AF2_75",
+          "source": "IL7RA_Watson2023_RFdiffusion",
+          "alignment_mode": "global",
+          "known_same_target": false
+        },
+        "known_same_target": {
+          "matches": 32,
+          "alignment_columns": 82,
+          "identity": 0.3902439024390244,
+          "query_coverage": 0.9523809523809523,
+          "reference_coverage": 0.8041237113402062,
+          "query_start": 2,
+          "query_end": 81,
+          "reference_start": 8,
+          "reference_end": 85,
+          "reference": "IL7Ra_binder_AF2_48",
+          "source": "IL7RA_Watson2023_RFdiffusion",
+          "alignment_mode": "local",
+          "known_same_target": true
+        }
+      }
+    }
+  ],
+  "official_novelty": "unverified",
+  "uploaded": false,
+  "submitted": false
+}

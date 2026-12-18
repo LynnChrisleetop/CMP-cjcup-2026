@@ -1,0 +1,17 @@
+{
+  "source": "targets/IL7RA/prepared/2026-11-03/human/3DI3_assembly.target_observed.cif",
+  "source_sha256": "829a23aa15618d7e76694c6319123a780c2081a1c4a6ea31137960d696c150f5",
+  "output": "3DI3_chain_B.observed.pdb",
+  "output_sha256": "9f1862d1df53a323fdc0e64912575b2d5a4c8a65f7a85db56fa2910d6795021d",
+  "chain": "B",
+  "residues": 193,
+  "atoms": 1536,
+  "max_coordinate_rounding_A": 0.0,
+  "policy": "Observed atoms only; author residue numbering retained. No mutation correction or missing-residue repair.",
+  "limitations": [
+    "I66T retained",
+    "glycans not in this target-only PDB; consult raw assembly",
+    "not a validated BindCraft IL7RA design configuration"
+  ],
+  "biopython": "1.87"
+}

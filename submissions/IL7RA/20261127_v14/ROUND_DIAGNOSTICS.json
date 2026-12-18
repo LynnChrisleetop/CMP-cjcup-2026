@@ -1,0 +1,37 @@
+{
+  "candidate": "il7ra_stable_archive1_partial5_0_1",
+  "role": "independent_archive_backup",
+  "sequence_sha256": "e02300166b5a81d9bfae82ea9b50fdf4c2ef6097cf20eb3a2768a155b02324b9",
+  "scores": {
+    "129": {
+      "candidate": 0.6596178103348109,
+      "primary": 0.7051286103829649,
+      "relative": -0.045510800048154
+    },
+    "130": {
+      "candidate": 0.6408637822109146,
+      "primary": 0.7308562774923019,
+      "relative": -0.08999249528138731
+    },
+    "131": {
+      "candidate": 0.6484693959855802,
+      "primary": 0.7145072796157952,
+      "relative": -0.06603788363021501
+    }
+  },
+  "property": {
+    "instability_index": 57.25294117647057,
+    "note": "Computed descriptor; no experimental stability measured."
+  },
+  "sources": {
+    "evaluations/two-track-tail72-stability-20261127/IL7RA/partial-backbone/blind-config.json": "c86426f854730ce29a1f4c68d244698f1d76c4087131760b7f96e44d5294b679",
+    "evaluations/two-track-tail72-stability-20261127/IL7RA/partial-backbone/model-records.json": "113c4b21840e323c006eae3ff3bc133ba4e3360284ed9f27331b7c89ebb84709",
+    "evaluations/two-track-tail72-stability-20261127/IL7RA/partial-backbone/properties/summary.json": "d3e15fd47422307731a6d1c86c2c8d7f04f21c66cd7a5416a655589d0dbe3117",
+    "evaluations/two-track-tail72-stability-20261127/IL7RA/partial-backbone/conclusion.md": "52d8cba58b23021f0aaa9d2ddb8f49c8b7a5c67b590576cea1b522171995d158",
+    "evaluations/two-track-tail72-stability-20261127/evidence/partial5-augmented-novelty.json": "842020f8b059b4f61977a5ccef50f2a2cc253f9c45f0f796002eba5c680a4165"
+  },
+  "decision": "Independent archive route met preregistered absolute 0.55 and both holdouts. Relative to 7_1, both holdouts miss −0.05; retain as independent backup.",
+  "official_novelty": "unverified",
+  "uploaded": false,
+  "submitted": false
+}

@@ -1,0 +1,17 @@
+v08 supersedes v07.
+
+Sequences: byte-identical to v07 (same selection_v07_final.json).
+Checksum of sequences.csv will match v07's.
+
+What changed: the design_intent label for the six designs built on the alternative
+scaffolds (5E03, 9UOI). v07 marked them "on_designed_epitope". That was wrong.
+
+Those designs were generated against rim-1 (residues 1,2,3,4,6) but consistently dock
+elsewhere. The patch they share (residues 23-27, 45-47, 90, 133-140) was derived FROM
+these designs, so calling it a "designed" epitope is circular reasoning. The label now
+reads "on_scaffold_preferred_patch", which is what the evidence supports: two unrelated
+frameworks converge on the same surface, which is interesting but is not a confirmation
+that the generator hit an intended target.
+
+Nothing else changed. The ranking key, the specificity screen, the interface audit and
+the Boltz-2 cross-check are identical.

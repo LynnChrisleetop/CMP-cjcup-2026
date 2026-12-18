@@ -1,0 +1,84 @@
+{
+  "parsed_target_residues": 492,
+  "hotspot_zero_based_positions": [
+    18,
+    19,
+    20,
+    21,
+    22
+  ],
+  "hotspot_mapping": [
+    {
+      "chain": "A",
+      "residue": 35
+    },
+    {
+      "chain": "A",
+      "residue": 36
+    },
+    {
+      "chain": "A",
+      "residue": 37
+    },
+    {
+      "chain": "A",
+      "residue": 38
+    },
+    {
+      "chain": "A",
+      "residue": 39
+    }
+  ],
+  "structures": [
+    {
+      "file": "TL1A_l72_s987751.pdb",
+      "target_sequence_order_matches": true,
+      "hotspot_min_ca_distance_to_binder": [
+        12.883866915947353,
+        16.511607319006444,
+        18.3073550044068,
+        18.85215233540011,
+        22.488806437459203
+      ],
+      "clashes": [
+        {
+          "original_target_chain": "B",
+          "original_target_residue": 97,
+          "binder_residue": 28,
+          "ca_distance": 2.1097956010079395
+        },
+        {
+          "original_target_chain": "B",
+          "original_target_residue": 98,
+          "binder_residue": 26,
+          "ca_distance": 2.41895769363474
+        },
+        {
+          "original_target_chain": "B",
+          "original_target_residue": 99,
+          "binder_residue": 26,
+          "ca_distance": 2.021756263524563
+        }
+      ]
+    },
+    {
+      "file": "TL1A_l82_s513007.pdb",
+      "target_sequence_order_matches": true,
+      "hotspot_min_ca_distance_to_binder": [
+        14.467336006231418,
+        18.03201868142684,
+        20.133874354660964,
+        20.901608013112174,
+        24.68287429184872
+      ],
+      "clashes": [
+        {
+          "original_target_chain": "B",
+          "original_target_residue": 102,
+          "binder_residue": 11,
+          "ca_distance": 2.4981132526062018
+        }
+      ]
+    }
+  ]
+}

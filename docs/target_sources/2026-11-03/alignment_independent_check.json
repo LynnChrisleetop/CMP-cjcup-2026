@@ -1,0 +1,165 @@
+[
+  {
+    "target": "EGFR",
+    "metrics": {
+      "score": 1825.5,
+      "aligned_pairs": 616,
+      "identity_over_aligned_pairs": 0.9967532467532467,
+      "equal_score_alternative_mapping": false,
+      "equal_score_alternative_alignment_exists": false,
+      "algorithm": "Biopython PairwiseAligner semiglobal; match=3 mismatch=-3 open=-8 extend=-0.5; both terminal gaps=0"
+    },
+    "mismatches": [
+      {
+        "uniprot": 540,
+        "label_seq": 516,
+        "canonical": "N",
+        "entity": "K"
+      },
+      {
+        "uniprot": 634,
+        "label_seq": 610,
+        "canonical": "E",
+        "entity": "R"
+      }
+    ],
+    "crossref_versus_alignment_disagreements": [],
+    "canonical_secondaryAccessions": []
+  },
+  {
+    "target": "TNFA",
+    "metrics": {
+      "score": 465.0,
+      "aligned_pairs": 157,
+      "identity_over_aligned_pairs": 0.9936305732484076,
+      "equal_score_alternative_mapping": false,
+      "equal_score_alternative_alignment_exists": false,
+      "algorithm": "Biopython PairwiseAligner semiglobal; match=3 mismatch=-3 open=-8 extend=-0.5; both terminal gaps=0"
+    },
+    "mismatches": [
+      {
+        "uniprot": 219,
+        "label_seq": 143,
+        "canonical": "D",
+        "entity": "L"
+      }
+    ],
+    "crossref_versus_alignment_disagreements": [],
+    "canonical_secondaryAccessions": []
+  },
+  {
+    "target": "GLP1R",
+    "metrics": {
+      "score": 1296.0,
+      "aligned_pairs": 442,
+      "identity_over_aligned_pairs": 0.995475113122172,
+      "equal_score_alternative_mapping": false,
+      "equal_score_alternative_alignment_exists": false,
+      "algorithm": "Biopython PairwiseAligner semiglobal; match=3 mismatch=-3 open=-8 extend=-0.5; both terminal gaps=0"
+    },
+    "mismatches": [
+      {
+        "uniprot": 1,
+        "label_seq": 31,
+        "canonical": "M",
+        "entity": "P"
+      },
+      {
+        "uniprot": 260,
+        "label_seq": 269,
+        "canonical": "L",
+        "entity": "F"
+      }
+    ],
+    "crossref_versus_alignment_disagreements": [],
+    "canonical_secondaryAccessions": []
+  },
+  {
+    "target": "TFR1",
+    "metrics": {
+      "score": 1917.0,
+      "aligned_pairs": 639,
+      "identity_over_aligned_pairs": 1.0,
+      "equal_score_alternative_mapping": false,
+      "equal_score_alternative_alignment_exists": false,
+      "algorithm": "Biopython PairwiseAligner semiglobal; match=3 mismatch=-3 open=-8 extend=-0.5; both terminal gaps=0"
+    },
+    "mismatches": [],
+    "crossref_versus_alignment_disagreements": [],
+    "canonical_secondaryAccessions": []
+  },
+  {
+    "target": "TL1A",
+    "metrics": {
+      "score": 537.0,
+      "aligned_pairs": 181,
+      "identity_over_aligned_pairs": 0.994475138121547,
+      "equal_score_alternative_mapping": false,
+      "equal_score_alternative_alignment_exists": false,
+      "algorithm": "Biopython PairwiseAligner semiglobal; match=3 mismatch=-3 open=-8 extend=-0.5; both terminal gaps=0"
+    },
+    "mismatches": [
+      {
+        "uniprot": 71,
+        "label_seq": 1,
+        "canonical": "A",
+        "entity": "G"
+      }
+    ],
+    "crossref_versus_alignment_disagreements": [],
+    "canonical_secondaryAccessions": [
+      "Q3SX69",
+      "Q5VJK8",
+      "Q5VWH1",
+      "Q8NFE9"
+    ]
+  },
+  {
+    "target": "TNFR1",
+    "metrics": {
+      "score": 480.0,
+      "aligned_pairs": 164,
+      "identity_over_aligned_pairs": 0.9878048780487805,
+      "equal_score_alternative_mapping": false,
+      "equal_score_alternative_alignment_exists": false,
+      "algorithm": "Biopython PairwiseAligner semiglobal; match=3 mismatch=-3 open=-8 extend=-0.5; both terminal gaps=0"
+    },
+    "mismatches": [
+      {
+        "uniprot": 38,
+        "label_seq": 1,
+        "canonical": "E",
+        "entity": "G"
+      },
+      {
+        "uniprot": 39,
+        "label_seq": 2,
+        "canonical": "K",
+        "entity": "P"
+      }
+    ],
+    "crossref_versus_alignment_disagreements": [],
+    "canonical_secondaryAccessions": []
+  },
+  {
+    "target": "IL7RA",
+    "metrics": {
+      "score": 645.0,
+      "aligned_pairs": 220,
+      "identity_over_aligned_pairs": 0.9954545454545455,
+      "equal_score_alternative_mapping": false,
+      "equal_score_alternative_alignment_exists": false,
+      "algorithm": "Biopython PairwiseAligner semiglobal; match=3 mismatch=-3 open=-8 extend=-0.5; both terminal gaps=0"
+    },
+    "mismatches": [
+      {
+        "uniprot": 66,
+        "label_seq": 50,
+        "canonical": "I",
+        "entity": "T"
+      }
+    ],
+    "crossref_versus_alignment_disagreements": [],
+    "canonical_secondaryAccessions": []
+  }
+]

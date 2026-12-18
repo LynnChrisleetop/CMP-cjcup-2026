@@ -1,0 +1,7 @@
+本次提交为 TL1A（TNFSF15，UniProt O95150）赛道的 20 条团队自主设计 minibinder。候选均为 80 个标准氨基酸组成的单链成熟蛋白。设计和结构评估使用 Leu72–Leu251 区间的完整三聚体，参考 2RE9 的 A、B、C 链。
+
+名单包含 4 条有早期本地 ESMFold2 复评记录的候选，以及 16 条来自原上传包且有 OpenFold3 三阶段评估汇总的候选。早期组包含 alt80_design_3_0、alt80_R60K、tl_prospective_fixed_2 和 tl1a_surface_followup_1，既有记录来自完整三聚体、标准靶点 MSA、候选链单序列的本地复评，归档保留了各批种子、模型设置和 ipSAE 记录。alt80_design_3_0 也有后来补齐的 OpenFold3 三阶段汇总，本次只计一条。
+
+后续组由项目用 RFdiffusion 生成或调整骨架，经 ProteinMPNN 序列设计和基础几何筛选，再用 OpenFold3 做初筛、选择集和留出集评估。本次按原上传包的留出 ipTM 顺序，从后续组保留 16 条。OpenFold3 的 ipTM、基于 OpenFold3 结构后处理的 ipSAE 和本地 ESMFold2 的 ipSAE 分别记录。两组按各自证据纳入，未将不同模型的分数合成统一排名。
+
+导出时按归档候选编号和序列 SHA-256 校验了来源、CSV 格式、条数、唯一性、长度及氨基酸字符。提交对象均为项目自研候选。官方新颖性与归属由平台按赛规核验。结构分数为计算预测，尚无本次名单的实验亲和力、表达或细胞活性结果。

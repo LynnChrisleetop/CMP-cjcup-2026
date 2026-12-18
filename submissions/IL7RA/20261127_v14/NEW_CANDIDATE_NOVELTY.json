@@ -1,0 +1,83 @@
+{
+  "candidate": "il7ra_stable_archive1_partial5_0_1",
+  "sequence_sha256": "e02300166b5a81d9bfae82ea9b50fdf4c2ef6097cf20eb3a2768a155b02324b9",
+  "length": 85,
+  "decision": "no_conflict_with_available_local_refs",
+  "draft_or_batch_exact": [],
+  "broad_exact": [],
+  "targeted_exact": [],
+  "known_70_80": [],
+  "other_70_80_review": [],
+  "strongest_covered_targeted": {
+    "other_targeted": {
+      "matches": 24,
+      "alignment_columns": 64,
+      "identity": 0.375,
+      "query_coverage": 0.7058823529411765,
+      "reference_coverage": 0.9538461538461539,
+      "query_start": 2,
+      "query_end": 61,
+      "reference_start": 4,
+      "reference_end": 65,
+      "reference": "IL7Ra_binder_AF2_27",
+      "source": "IL7RA_Watson2023_RFdiffusion",
+      "alignment_mode": "local",
+      "known_same_target": false
+    },
+    "known_same_target": {
+      "matches": 18,
+      "alignment_columns": 53,
+      "identity": 0.33962264150943394,
+      "query_coverage": 0.49411764705882355,
+      "reference_coverage": 0.9636363636363636,
+      "query_start": 23,
+      "query_end": 64,
+      "reference_start": 2,
+      "reference_end": 54,
+      "reference": "7OPB_2|Chains",
+      "source": "IL7RA_Cao2022_PDB_7OPB",
+      "alignment_mode": "local",
+      "known_same_target": true
+    }
+  },
+  "added_references": {
+    "Anthropic_IL7RA_experimental_positive": {
+      "n": 49,
+      "exact": [],
+      "above70_and_cov80": [],
+      "strongest": {
+        "matches": 28,
+        "alignment_columns": 74,
+        "identity": 0.3783783783783784,
+        "query_coverage": 0.788235294117647,
+        "reference_coverage": 0.8902439024390244,
+        "query_start": 6,
+        "query_end": 72,
+        "reference_start": 4,
+        "reference_end": 76,
+        "reference": "e1a36592-f2e6-55b8-963c-916b73d0705f",
+        "alignment_mode": "local",
+        "known_same_target": true
+      }
+    },
+    "PXDesign_IL7RA_labels_unavailable": {
+      "n": 10,
+      "exact": [],
+      "above70_and_cov80": [],
+      "strongest": {
+        "matches": 24,
+        "alignment_columns": 71,
+        "identity": 0.3380281690140845,
+        "query_coverage": 0.8352941176470589,
+        "reference_coverage": 0.7032967032967034,
+        "query_start": 5,
+        "query_end": 75,
+        "reference_start": 26,
+        "reference_end": 89,
+        "reference": "IL-7RA_Binder_09",
+        "alignment_mode": "local",
+        "known_same_target": false
+      }
+    }
+  }
+}

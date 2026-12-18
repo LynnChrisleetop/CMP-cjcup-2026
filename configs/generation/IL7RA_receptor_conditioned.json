@@ -1,0 +1,75 @@
+{
+  "schema": "project.rfdiffusion.binder_design.v1",
+  "track": "IL7RA",
+  "batch_id": "two-track-generation-r01-20261128",
+  "note": "RFdiffusion is protein-only; glycan atoms are NOT passed to generation. Glycan space is protected by the hotspot eligibility rule (>=10 A from NAG) and re-tested at scoring with NAG as explicit ligands.",
+  "engine": {
+    "source": "/pyg-vepfs/public/yw/algorithms/source_repos/RFdiffusion",
+    "python": "/pyg-vepfs/public/yw/algorithms/conda_envs/rfdiffusion/bin/python",
+    "pythonpath_required": true,
+    "ckpt_override_path": "vendor/rfdiffusion-weights/Complex_base_ckpt.pt"
+  },
+  "target": {
+    "input_pdb": "targets/IL7RA/prepared/2026-11-28/IL7RA_receptor_protein_only.pdb",
+    "target_chain": "B",
+    "target_range_auth": [
+      17,
+      209
+    ],
+    "scoring_receptor_pdb_with_glycan": "targets/IL7RA/prepared/2026-11-28/IL7RA_receptor_only.pdb",
+    "scoring_receptor_pdb_with_partner": "targets/IL7RA/prepared/2026-11-28/IL7RA_receptor_with_partner.pdb"
+  },
+  "epitope_arms": [
+    {
+      "arm": "patch_A",
+      "hotspots_auth": [
+        122,
+        155,
+        156,
+        153
+      ],
+      "hotspots_official": [
+        142,
+        175,
+        176,
+        173
+      ],
+      "designs": 12
+    },
+    {
+      "arm": "patch_B",
+      "hotspots_auth": [
+        69,
+        41,
+        17,
+        93
+      ],
+      "hotspots_official": [
+        89,
+        61,
+        37,
+        113
+      ],
+      "designs": 12
+    }
+  ],
+  "binder": {
+    "length_min": 70,
+    "length_max": 90,
+    "contig_suffix": "70-90"
+  },
+  "diffusion": {
+    "timesteps": 50,
+    "deterministic": false
+  },
+  "sequence_design": {
+    "engine": "ProteinMPNN",
+    "weights": "v_48_020",
+    "num_seq_per_backbone": 8,
+    "fix_interface": true
+  },
+  "outputs": {
+    "run_root": "runs/IL7RA/20261128_r01"
+  },
+  "preregistration": "evaluations/two-track-generation-r01-20261128/PREREGISTRATION.json"
+}

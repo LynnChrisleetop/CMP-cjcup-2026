@@ -1,0 +1,121 @@
+{
+  "method": "Biopython ShrakeRupley, 300 points, default radii/probe; heavy-atom nearest distances",
+  "hotspots": [
+    {
+      "hotspot": "A35",
+      "target_index": 35,
+      "uniprot_index": 106,
+      "residue": "PRO",
+      "sasa_trimer_A2": 125.23,
+      "sasa_isolated_chain_A2": 125.23,
+      "buried_by_other_chains_A2": 0.0,
+      "nearest_other_chain_heavy_atom_A": 23.04,
+      "sequon_CA_distances": [
+        {
+          "uniprot_index": 133,
+          "motif": "NYT",
+          "CA_distance_A": 22.65
+        },
+        {
+          "uniprot_index": 229,
+          "motif": "NVS",
+          "CA_distance_A": 14.11
+        }
+      ]
+    },
+    {
+      "hotspot": "A36",
+      "target_index": 36,
+      "uniprot_index": 107,
+      "residue": "THR",
+      "sasa_trimer_A2": 98.67,
+      "sasa_isolated_chain_A2": 98.67,
+      "buried_by_other_chains_A2": 0.0,
+      "nearest_other_chain_heavy_atom_A": 20.71,
+      "sequon_CA_distances": [
+        {
+          "uniprot_index": 133,
+          "motif": "NYT",
+          "CA_distance_A": 21.45
+        },
+        {
+          "uniprot_index": 229,
+          "motif": "NVS",
+          "CA_distance_A": 13.0
+        }
+      ]
+    },
+    {
+      "hotspot": "A37",
+      "target_index": 37,
+      "uniprot_index": 108,
+      "residue": "GLN",
+      "sasa_trimer_A2": 124.62,
+      "sasa_isolated_chain_A2": 124.62,
+      "buried_by_other_chains_A2": 0.0,
+      "nearest_other_chain_heavy_atom_A": 21.86,
+      "sequon_CA_distances": [
+        {
+          "uniprot_index": 133,
+          "motif": "NYT",
+          "CA_distance_A": 24.18
+        },
+        {
+          "uniprot_index": 229,
+          "motif": "NVS",
+          "CA_distance_A": 14.82
+        }
+      ]
+    },
+    {
+      "hotspot": "A38",
+      "target_index": 38,
+      "uniprot_index": 109,
+      "residue": "HIS",
+      "sasa_trimer_A2": 156.82,
+      "sasa_isolated_chain_A2": 156.82,
+      "buried_by_other_chains_A2": 0.0,
+      "nearest_other_chain_heavy_atom_A": 19.28,
+      "sequon_CA_distances": [
+        {
+          "uniprot_index": 133,
+          "motif": "NYT",
+          "CA_distance_A": 25.71
+        },
+        {
+          "uniprot_index": 229,
+          "motif": "NVS",
+          "CA_distance_A": 13.78
+        }
+      ]
+    },
+    {
+      "hotspot": "A39",
+      "target_index": 39,
+      "uniprot_index": 110,
+      "residue": "PHE",
+      "sasa_trimer_A2": 157.05,
+      "sasa_isolated_chain_A2": 157.05,
+      "buried_by_other_chains_A2": 0.0,
+      "nearest_other_chain_heavy_atom_A": 21.01,
+      "sequon_CA_distances": [
+        {
+          "uniprot_index": 133,
+          "motif": "NYT",
+          "CA_distance_A": 25.94
+        },
+        {
+          "uniprot_index": 229,
+          "motif": "NVS",
+          "CA_distance_A": 14.97
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Geometric exposure does not establish affinity or a functional epitope.",
+    "Distances to sequon CA atoms do not establish glycan clearance or occupancy.",
+    "Competition experimental construct and glycoform remain unconfirmed.",
+    "No coordinates or hotspot choices were changed."
+  ]
+}

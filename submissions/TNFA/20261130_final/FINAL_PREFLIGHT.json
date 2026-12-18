@@ -1,0 +1,39 @@
+{
+  "target": "TNF-alpha (P01375, Val77-Leu233)",
+  "molecule_type": "VHH",
+  "submission_status": {
+    "prepared_locally": true,
+    "official_precheck": "not_run",
+    "uploaded": false,
+    "submitted": false,
+    "note": "no organiser interface was contacted; uploading is the team's action"
+  },
+  "counts": {
+    "sequences": 20,
+    "clean_interface": 13,
+    "on_designed_epitope": 17,
+    "boltz2_covered": 20,
+    "soft_flagged": 11
+  },
+  "scaffolds": {
+    "H11": 16,
+    "5E03": 3,
+    "9UOI": 1
+  },
+  "score_basis": {
+    "metric": "ESMFold2 + ipSAE10, monomer target context",
+    "best_in_batch": 0.8494,
+    "is_measurement": false,
+    "is_official_score": false
+  },
+  "known_gaps": [
+    "all numbers are predictions, not assays",
+    "the top proxy score exceeds this project's real nanobody positive control (0.8344)",
+    "specificity was screened against two unrelated proteins only",
+    "7 candidates have predicted interface clashes below 2.5 A",
+    "11 candidates carry an 8-9 residue hydrophobic run, a disclosed heuristic flag",
+    "no KD, expression, solubility or stability data of any kind",
+    "the official CSV template columns and summary word limit were never obtained",
+    "novelty screening covers this project's archived anti-TNF set, not the organiser's reference library"
+  ]
+}

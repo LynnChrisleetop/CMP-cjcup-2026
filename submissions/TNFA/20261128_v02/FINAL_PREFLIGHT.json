@@ -1,0 +1,49 @@
+{
+  "generated_at": "2026-11-28T21:38:45.786251+08:00",
+  "track": "TNF-alpha VHH, changjiang-cup-2026",
+  "n_sequences": 20,
+  "max_allowed": 20,
+  "internal_checks": {
+    "length_100_150": true,
+    "standard_amino_acids_only": true,
+    "no_tag_or_fusion_motif": true,
+    "no_n_glycosylation_sequon": true,
+    "framework_preserved": true,
+    "cysteine_count_is_2": true,
+    "unique_sequences": true
+  },
+  "score_basis": {
+    "metric": "ESMFold2 + ipSAE d0=10, 1 seed, 1 sample, no templates, target MSA only, designed chain single-sequence",
+    "kind": "computational_proxy",
+    "ranked_by": "monomer",
+    "best_in_this_draft": 0.522171,
+    "calibration_reference": {
+      "positive_control_real_nanobody_other_target_ipSAE10": 0.8344,
+      "negative_control_non_binder_ipSAE10": 0.0,
+      "real_anti_TNF_nanobodies_ipSAE10_range": [
+        0.0,
+        0.117
+      ],
+      "source": [
+        "evaluations/TNFA/CALIBRATION-20261128.md",
+        "evaluations/TNFA/controls-vhh-monomer/",
+        "docs/tnfa/AMENDMENT_T01_ranking_key.md"
+      ]
+    }
+  },
+  "official_status": {
+    "official_precheck": "not_run",
+    "uploaded": false,
+    "submitted": false,
+    "note": "No organiser interface was contacted for this draft."
+  },
+  "known_gaps": [
+    "novelty against the organiser's frozen reference library is NOT established; only a local screen against anti-TNF immunoglobulin chains from PDB was performed",
+    "no experimental binding data exists for any sequence here",
+    "RANKING KEY AMENDED AFTER SEEING DATA (amendment T-01): the preregistered min(monomer, trimer) key was replaced by the monomer score because the trimer context also scored real, experimentally validated anti-TNF nanobodies at 0.0000 - it has a floor effect and cannot discriminate. Trimer scores are still recorded per candidate in candidate_mapping.tsv",
+    "several designs here score ABOVE the range observed for real anti-TNF nanobodies (0.00-0.117). That is either genuine quality or an artefact of selecting candidates against this exact metric; local computation cannot tell the two apart and it must not be reported as binding evidence",
+    "trimer-context ipSAE is near zero for almost every design, including the best monomer scorers; if the organiser evaluates the assembled trimer these candidates may not behave as the monomer scores suggest"
+  ],
+  "source_preregistration": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TNFA/design-20261128/PREREGISTRATION.json",
+  "selection_rule": "rank by min(ipSAE_d10 across contexts); gates: internal compliance pass, <= 6 per epitope, CDR3 identity <= 0.85"
+}

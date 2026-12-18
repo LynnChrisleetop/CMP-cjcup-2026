@@ -1,0 +1,31 @@
+{
+  "target_id": "TNFA",
+  "competition": "changjiang-cup-2026",
+  "species": "human",
+  "accession": "P01375",
+  "official_accession": "P01375",
+  "target_start": 77,
+  "target_end": 233,
+  "target_fasta": "../../targets/TNFA/official_human.fasta",
+  "uniprot_json": "../../targets/TNFA/raw/2026-11-03/P01375.json",
+  "structures": [
+    {
+      "id": "1TNF",
+      "cif": "../../targets/TNFA/raw/2026-11-03/1TNF.cif",
+      "role": "experimental_reference",
+      "structure_type": "experimental",
+      "source_kind": "experimental",
+      "preferred_auth_chains": [
+        "A",
+        "B",
+        "C"
+      ],
+      "assembly_cif": "../../targets/TNFA/raw/2026-11-03/1TNF-assembly1.cif"
+    }
+  ],
+  "sequence_source": "https://aiprotein.sjtu.edu.cn/targets",
+  "cpu_preparation_only": true,
+  "notes": [
+    "Official target sequence preserved; reference atoms are not repaired, mutated, relaxed or experimentally validated."
+  ]
+}

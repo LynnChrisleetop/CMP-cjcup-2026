@@ -1,0 +1,54 @@
+{
+  "generated_at": "2026-11-29T17:27:53.366723+08:00",
+  "track": "TNF-alpha VHH, changjiang-cup-2026",
+  "n_sequences": 20,
+  "max_allowed": 20,
+  "internal_checks": {
+    "length_100_150": true,
+    "standard_amino_acids_only": true,
+    "no_tag_or_fusion_motif": true,
+    "no_n_glycosylation_sequon": true,
+    "framework_preserved": true,
+    "cysteine_count_is_2": true,
+    "unique_sequences": true
+  },
+  "score_basis": {
+    "metric": "ESMFold2 + ipSAE d0=10, 1 seed, 1 sample, no templates, target MSA only, designed chain single-sequence",
+    "kind": "computational_proxy",
+    "ranked_by": "monomer",
+    "best_in_this_draft": 0.849387,
+    "calibration_reference": {
+      "positive_control_real_nanobody_other_target_ipSAE10": 0.8344,
+      "negative_control_non_binder_ipSAE10": 0.0,
+      "real_anti_TNF_nanobodies_ipSAE10_range": [
+        0.0,
+        0.117
+      ],
+      "source": [
+        "evaluations/TNFA/CALIBRATION-20261128.md",
+        "evaluations/TNFA/controls-vhh-monomer/",
+        "docs/tnfa/AMENDMENT_T01_ranking_key.md"
+      ]
+    }
+  },
+  "official_status": {
+    "official_precheck": "not_run",
+    "uploaded": false,
+    "submitted": false,
+    "note": "No organiser interface was contacted for this draft."
+  },
+  "known_gaps": [
+    "novelty against the organiser's frozen reference library is NOT established; only a local screen against anti-TNF immunoglobulin chains from PDB was performed",
+    "no experimental binding data exists for any sequence here",
+    "SPECIFICITY SCREEN ADDED THIS ROUND: every candidate was scored against two unrelated proteins (Arc 67 aa, IL-7Ralpha 236 aa) under the same protocol. 18 designs that had passed score, novelty and compliance were dropped because they also scored on a decoy - several scored HIGHER on IL-7Ralpha than on TNF-alpha, i.e. they were binders of the wrong protein. Earlier drafts (v01, v02) contained such designs",
+    "INTERFACE PHYSICS AUDITED: every candidate's predicted complex was checked for heavy-atom clashes against a real crystal interface (H11 x Arc: min 2.69 A, zero pairs under 2.5 A). Designs whose predicted interface interpenetrates the target are physically impossible and are kept out of the top tier; their verdict is recorded per candidate",
+    "HARD vs SOFT COMPLIANCE: every candidate passes the competition's own requirements (100-150 aa, 20 standard residues, complete framework and CDRs, exactly two cysteines with an intact disulfide, no glycosylation sequon). Some candidates additionally carry an 8-9 residue hydrophobic run at the CDR3 base, above our own <=7 developability heuristic; they were kept deliberately because their predicted scores and interface quality are much higher. This may raise aggregation risk during expression and cannot be assessed locally. The flag is recorded per candidate in candidate_mapping.tsv",
+    "INDEPENDENT CROSS-CHECK: every candidate in this draft was re-predicted with Boltz-2, a different model family, using the same target MSA and a single-sequence alignment for the designed chain. Ranking agreed with ESMFold2 and a negative-control design scored far lower. Per-candidate values are in candidate_mapping.tsv. This is still prediction, not measurement, and two models can share the same blind spot",
+    "the decoy screen covers two proteins only; broad cross-reactivity cannot be excluded and no specificity claim beyond these two controls is made",
+    "RANKING KEY AMENDED AFTER SEEING DATA (amendment T-01): the preregistered min(monomer, trimer) key was replaced by the monomer score. The original rationale (a trimer 'floor effect') was wrong and is corrected in the amendment: a H11 x Arc control scores 0.7779 in a 3-copy context, so the context works, but multi-copy predictions from this model contain heavy-atom clashes down to 0.46 A and are structurally invalid. Trimer scores are still recorded per candidate",
+    "several designs here score ABOVE the range observed for real anti-TNF nanobodies (0.00-0.117). That is either genuine quality or an artefact of selecting candidates against this exact metric; local computation cannot tell the two apart and it must not be reported as binding evidence",
+    "trimer-context ipSAE is near zero for almost every design, including the best monomer scorers; if the organiser evaluates the assembled trimer these candidates may not behave as the monomer scores suggest"
+  ],
+  "source_preregistration": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/runs/TNFA/design-20261128/PREREGISTRATION.json",
+  "selection_rule": "rank by monomer-context ipSAE_d10 (amendment T-01) with designs whose predicted complex engages the designed epitope and score >= 0.10 placed first; gates: internal compliance pass, local novelty clear, max decoy-target ipSAE < 0.1, <= 6 per epitope, CDR3 identity <= 0.85"
+}

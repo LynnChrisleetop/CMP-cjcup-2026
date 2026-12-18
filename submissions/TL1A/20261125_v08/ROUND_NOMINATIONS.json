@@ -1,0 +1,70 @@
+[
+  {
+    "id": "tl_fixed2_next_a53n",
+    "profile": "history",
+    "lanes": [
+      "property"
+    ],
+    "holdout_scores": {
+      "65": {
+        "A_to_D": 0.4135579142166165,
+        "D_to_A": 0.4276878993104156,
+        "AD_min": 0.4135579142166165,
+        "B_to_D": 0.5342971094985632,
+        "D_to_B": 0.6511677911504539,
+        "BD_min": 0.5342971094985632,
+        "C_to_D": 0.4641293277059497,
+        "D_to_C": 0.5439439367276987,
+        "CD_min": 0.4641293277059497,
+        "best_pair_min": 0.5342971094985632,
+        "worst_pair_min": 0.4135579142166165,
+        "merged_min": 0.5342971094985632
+      },
+      "66": {
+        "A_to_D": 0.4236514284277675,
+        "D_to_A": 0.5131952121649153,
+        "AD_min": 0.4236514284277675,
+        "B_to_D": 0.5040248744431857,
+        "D_to_B": 0.634052228519575,
+        "BD_min": 0.5040248744431857,
+        "C_to_D": 0.3663617557146859,
+        "D_to_C": 0.4051847477274806,
+        "CD_min": 0.3663617557146859,
+        "best_pair_min": 0.5040248744431857,
+        "worst_pair_min": 0.3663617557146859,
+        "merged_min": 0.5040248744431857
+      }
+    },
+    "novelty_evidence": "evaluations/two-track-calibration-20261125/novelty/preflights/motif-epitope-tl1a-A.json",
+    "raw_report": "evaluations/two-track-motif-epitope-20261125/TL1A/A/properties/summary.json",
+    "profile_sensitivity": {
+      "seed": 66,
+      "score_delta": {
+        "best_pair_min": 0.035847287832914354,
+        "worst_pair_min": 0.03456413521141144,
+        "merged_min": 0.035847287832914354
+      },
+      "historic_score_delta": {
+        "best_pair_min": 0.007689595551146233,
+        "worst_pair_min": 0.010705644590035424,
+        "merged_min": 0.007689595551146233
+      },
+      "pose_pass": true,
+      "binder_rmsd_A": 0.4527775562545875,
+      "contact_jaccard": 0.9411764705882353,
+      "hard_overlaps": 1,
+      "official_profile_verified": false,
+      "overlap_details": [
+        {
+          "distance_A": 0.6418804679685718,
+          "binder_residue": "ARG31",
+          "binder_atom": "NH1",
+          "target_chain": "A",
+          "target_residue": "TYR117",
+          "target_atom": "OH"
+        }
+      ]
+    },
+    "role": "conditional_property_backup"
+  }
+]

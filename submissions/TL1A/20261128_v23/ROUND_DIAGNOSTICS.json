@@ -1,0 +1,24 @@
+[
+  {
+    "candidate": "tl1a_r05_pt10_d_12",
+    "sequence_sha256": "0ded8783fccbdc0ee1a32701c040c5d075ae29925689b02449e99c3ac1fc4a98",
+    "length": 80,
+    "parent": "tl1a_r03B_pt10_d_12",
+    "lane": "w1",
+    "per_seed": {
+      "G1_101": 0.6867,
+      "G2_0": 0.631,
+      "G2_1": 0.5385,
+      "G3_0": 0.59,
+      "G3_1": 0.6493,
+      "G3_2": 0.6842
+    },
+    "gates": {
+      "selection_median": 0.631,
+      "selection_worst": 0.5385,
+      "holdout_median": 0.6493
+    },
+    "contract": "three-chain official O95150 72-251 (180 aa per chain) + binder",
+    "metric": "OF3 binder chain-pair ipTM; computational proxy, not the ipSAE contract"
+  }
+]

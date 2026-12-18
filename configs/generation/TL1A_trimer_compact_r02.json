@@ -1,0 +1,49 @@
+{
+  "schema": "project.rfdiffusion.binder_design.v1",
+  "track": "TL1A",
+  "batch_id": "two-track-generation-r02-20261128",
+  "engine": {
+    "source": "/pyg-vepfs/public/yw/algorithms/source_repos/RFdiffusion",
+    "python": "/pyg-vepfs/public/yw/algorithms/conda_envs/rfdiffusion/bin/python",
+    "pythonpath_required": true,
+    "ckpt_override_path": "vendor/rfdiffusion-weights/Complex_base_ckpt.pt"
+  },
+  "target": {
+    "input_pdb": "targets/TL1A/prepared/2026-11-03/human/design_input/2RE9_assembly_ABC.pdb",
+    "chains": [
+      "A",
+      "B",
+      "C"
+    ],
+    "range": [
+      17,
+      180
+    ]
+  },
+  "epitope_arms": [
+    {
+      "arm": "arm_1",
+      "hotspots": [
+        "A35",
+        "A36",
+        "A37",
+        "A38",
+        "A39",
+        "A40"
+      ],
+      "designs": 24
+    }
+  ],
+  "binder": {
+    "length_min": 45,
+    "length_max": 60,
+    "contig_suffix": "45-60"
+  },
+  "diffusion": {
+    "timesteps": 50
+  },
+  "outputs": {
+    "run_root": "runs/TL1A/20261128_r02"
+  },
+  "preregistration": "evaluations/two-track-generation-r02-20261128/PREREGISTRATION_r02.json"
+}

@@ -1,0 +1,36 @@
+{
+  "rows": 28,
+  "added": [
+    "tl1a_r06_pt10_d_12_T12_d_16",
+    "tl1a_r06_pt10_d_12_T8_d_6",
+    "tl1a_r06_pt10_d_15_T12_d_27",
+    "tl1a_r06_pt10_d_15_T16_d_21",
+    "tl1a_r06_pt10_d_15_T16_d_22",
+    "tl1a_r06_pt10_d_15_T16_d_5",
+    "tl1a_r06_pt10_d_15_T16_d_9",
+    "tl1a_r06_pt10_d_15_T8_d_18"
+  ],
+  "previous_version": "20261128_v42",
+  "supersedes": "20261128_v42",
+  "version_rule": "a new directory every time; no existing draft is ever overwritten",
+  "base_choice": "based on 20261128_v42, NOT on the numerically latest directory. The other writer's v24-v26 contain rows this project measured as invalid or of unestablished origin, so inheriting them would inflate the validated count.",
+  "not_included_from_the_other_chain": {
+    "tl1a_r02_arm1_d_11": "measured: binder chain-pair ipTM 0.068, binder PAE 22.34 A",
+    "tl1a_r02_arm1_d_13": "measured: failed G0, target clash 2.91 A",
+    "tl1a_r02_arm1_d_15": "measured: binder chain-pair ipTM 0.058, binder PAE 23.08 A",
+    "tl1a_r04_d0/d6/d7/d9/d10/d22/d24/d25/d32/d33": "no run artifact, no evaluation record and no registry entry; origin unestablished",
+    "tl1a_r05_d0": "origin unestablished by this project; not yet evaluated",
+    "tl1a_r05_d3": "origin unestablished by this project; not yet evaluated",
+    "note": "these rows remain in the other writer's versions untouched. They are excluded from this draft because they have no complete internal acceptance evidence, not because of their scores. Any of them may be admitted later by running G1/G2/G3."
+  },
+  "validated_chain": true,
+  "second_worker_used": true,
+  "local_format_pass": true,
+  "official_novelty": "unverified",
+  "local_novelty": "NOT CHECKED - references/novelty_db has no TL1A reference",
+  "metric_caveat": "OF3 binder chain-pair ipTM on the three-chain official contract; project ipSAE not recomputed under the ESMFold2 calendar",
+  "uploaded": false,
+  "submitted": false,
+  "server_validation": "not run",
+  "composition_annotation": "pt10_d_15 carries charged fraction 0.175 versus a reference range of 0.263-0.463; flagged, not excluded"
+}

@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-11-28",
+  "source": "targets/IL7RA/raw/2026-11-03/3DI3-assembly1.cif",
+  "source_sha256": "de19cc5d99a540bdfbf1fd3e0b3ba8aa77c9aa292ef82bac7243fdfbc93ae499",
+  "official_fasta": "targets/IL7RA/official_human.fasta",
+  "official_length": 236,
+  "numbering_offset": 36,
+  "numbering_rule": "official_position = crystal_index_within_chain_B + 37 (1-based); verified by alignment, single mismatch = I66T",
+  "crystal_chain_B_auth_range": [
+    17,
+    209
+  ],
+  "crystal_covers_official_range": [
+    37,
+    229
+  ],
+  "partner_chain_A_present": true,
+  "glycan_linkages": [
+    {
+      "nag_chain": "C",
+      "nag_num": 1,
+      "asn_auth": 131,
+      "dist": 1.45
+    },
+    {
+      "nag_chain": "D",
+      "nag_num": 1,
+      "asn_auth": 45,
+      "dist": 1.457
+    },
+    {
+      "nag_chain": "E",
+      "nag_num": 1,
+      "asn_auth": 29,
+      "dist": 1.45
+    }
+  ],
+  "variants": {
+    "receptor_only": "IL7RA_receptor_only.pdb",
+    "receptor_with_partner": "IL7RA_receptor_with_partner.pdb"
+  },
+  "notes": [
+    "glycan linkage derived from covalent geometry (NAG C1 - ASN ND2 < 1.8 A); _struct_conn absent from this file",
+    "N182 is a surface ASN in these coordinates with NO resolved glycan; any glycan there is a modelled scenario, not an observation",
+    "N49 and N65 carry resolved glycans and were never accounted for in prior design inputs"
+  ]
+}

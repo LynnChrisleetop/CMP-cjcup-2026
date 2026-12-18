@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "job_id": "fb524f59e202",
+  "samples": [
+    {
+      "seed": 42,
+      "sample_id": 1,
+      "mapping": "TL1A_previous72_query_only/seed_42/TL1A_previous72_query_only_seed_42_sample_1_mapping.json",
+      "structure": "TL1A_previous72_query_only/seed_42/TL1A_previous72_query_only_seed_42_sample_1_model.cif",
+      "confidence": "TL1A_previous72_query_only/seed_42/TL1A_previous72_query_only_seed_42_sample_1_confidences.json",
+      "summary": "TL1A_previous72_query_only/seed_42/TL1A_previous72_query_only_seed_42_sample_1_confidences_aggregated.json"
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "chains": [
+      {
+        "chain_id": "A",
+        "role": "target",
+        "msa_mode": "single_sequence"
+      },
+      {
+        "chain_id": "B",
+        "role": "target",
+        "msa_mode": "single_sequence"
+      },
+      {
+        "chain_id": "C",
+        "role": "target",
+        "msa_mode": "single_sequence"
+      },
+      {
+        "chain_id": "D",
+        "role": "binder",
+        "msa_mode": "single_sequence"
+      }
+    ]
+  },
+  "output_dir": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/personal/DPcompetition/changjiang-cup-2026/reports/optimization-audit-20261118/openfold3-baseline72/results/fb524f59e202"
+}

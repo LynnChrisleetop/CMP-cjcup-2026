@@ -1,0 +1,109 @@
+[
+  {
+    "length": 72,
+    "compute_exit_code": 0,
+    "accepted": 0,
+    "archive": {
+      "job_status": "failed",
+      "files": 88,
+      "bytes": 31632732,
+      "expected_files": 88,
+      "expected_bytes": 31632732,
+      "count_size_verified": true,
+      "csv_data_rows": {
+        "design/trajectory_stats.csv": 0,
+        "design/final_design_stats.csv": 0,
+        "design/mpnn_design_stats.csv": 0
+      },
+      "pdb_files": 22,
+      "fasta_files": 10,
+      "checkpoint_id": "2122872023641235456"
+    },
+    "validation_count": 0,
+    "trajectories": []
+  },
+  {
+    "length": 84,
+    "compute_exit_code": 0,
+    "accepted": 0,
+    "archive": {
+      "job_status": "failed",
+      "files": 237,
+      "bytes": 104674422,
+      "expected_files": 237,
+      "expected_bytes": 104674422,
+      "count_size_verified": true,
+      "csv_data_rows": {
+        "design/trajectory_stats.csv": 1,
+        "design/final_design_stats.csv": 0,
+        "design/mpnn_design_stats.csv": 0
+      },
+      "pdb_files": 66,
+      "fasta_files": 38,
+      "checkpoint_id": "2122879827684892672"
+    },
+    "validation_count": 20,
+    "validation_ranges": {
+      "plddt": [
+        0.8039362728595734,
+        0.8777577057480812
+      ],
+      "i_ptm": [
+        0.154868945479393,
+        0.17075622081756592
+      ],
+      "i_pae": [
+        0.9038031101226807,
+        0.9203490018844604
+      ]
+    },
+    "trajectories": [
+      {
+        "Design": "TL1A_l84_s731003",
+        "Protocol": "4stage",
+        "Length": "84",
+        "Seed": "731003",
+        "Helicity": "-0.3",
+        "Target_Hotspot": "A87,A138,A164",
+        "Sequence": "SMINIRIRYIEFELDNMDWDVEHFPPDPRNKRWASEQYTVMVTTLTTIMKILRVIDPNSEDHRDLVEMSSEATSYIAMFRKVIS",
+        "InterfaceResidues": "B4,B5,B8,B9,B11,B12,B15,B16,B18,B19,B20,B23,B24,B29,B33,B36,B37,B60,B61,B64",
+        "pLDDT": "0.86",
+        "pTM": "0.9",
+        "i_pTM": "0.71",
+        "pAE": "0.32",
+        "i_pAE": "0.28",
+        "i_pLDDT": "0.76",
+        "ss_pLDDT": "0.86",
+        "Unrelaxed_Clashes": "20",
+        "Relaxed_Clashes": "0",
+        "Binder_Energy_Score": "-196.6",
+        "Surface_Hydrophobicity": "0.28",
+        "ShapeComplementarity": "0.46",
+        "PackStat": "0.67",
+        "dG": "-33.23",
+        "dSASA": "1830.14",
+        "dG/dSASA": "-1.82",
+        "Interface_SASA_%": "39.29",
+        "Interface_Hydrophobicity": "30.0",
+        "n_InterfaceResidues": "20",
+        "n_InterfaceHbonds": "7",
+        "InterfaceHbondsPercentage": "35.0",
+        "n_InterfaceUnsatHbonds": "0.0",
+        "InterfaceUnsatHbondsPercentage": "0.0",
+        "Interface_Helix%": "92.86",
+        "Interface_BetaSheet%": "0.0",
+        "Interface_Loop%": "7.14",
+        "Binder_Helix%": "80.95",
+        "Binder_BetaSheet%": "0.0",
+        "Binder_Loop%": "19.05",
+        "InterfaceAAs": "{'A': 0, 'C': 0, 'D': 5, 'E': 3, 'F': 2, 'G': 0, 'H': 1, 'I': 1, 'K': 0, 'L': 0, 'M': 0, 'N': 2, 'P': 0, 'Q': 1, 'R': 2, 'S': 0, 'T': 0, 'V': 0, 'W': 2, 'Y': 1}",
+        "Target_RMSD": "0.48",
+        "TrajectoryTime": "1 hours, 26 minutes, 57 seconds",
+        "Notes": "",
+        "TargetSettings": "settings",
+        "Filters": "filters",
+        "AdvancedSettings": "advanced"
+      }
+    ]
+  }
+]

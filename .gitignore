@@ -1,0 +1,29 @@
+# 密钥与本地环境
+.env
+*.pem
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.python-version
+
+# 外部工具与模型权重默认不进仓库
+vendor/*
+!vendor/README.md
+*.pt
+*.ckpt
+*.safetensors
+*.bin
+
+# 大体积计算产物；清单、配置和小型索引仍保留
+runs/**/raw_outputs/
+evaluations/**/structures/
+evaluations/**/raw_scores/
+
+# 回执可能含身份信息
+submissions/**/receipts/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+*.swp
