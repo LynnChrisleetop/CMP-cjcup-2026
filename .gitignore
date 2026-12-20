@@ -14,6 +14,9 @@ vendor/*
 *.ckpt
 *.safetensors
 *.bin
+!runs/IL7RA/shared-face03-mask-swap-20261122/masks/*.pt
+!runs/IL7RA/shared-face03-trunk-diffusion-20261122/states/*.pt
+!runs/TL1A/cpu-proteinmpnn-rescue72-20261118/**/stats/*.pt
 
 # 大体积计算产物；清单、配置和小型索引仍保留
 runs/**/raw_outputs/
