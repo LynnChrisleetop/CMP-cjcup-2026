@@ -1,0 +1,116 @@
+{
+  "id": "2120156414344175616",
+  "team_id": "2071430733234184192",
+  "team_name": "pygmalion",
+  "created_by": "2109842499718623232",
+  "created_by_name": "邱琳雯",
+  "updated_by": "2109842499718623232",
+  "updated_by_name": "邱琳雯",
+  "created_at": "2026-11-10T14:07:34.754Z",
+  "updated_at": "2026-11-10T14:09:36.262Z",
+  "name": "poreva-tnfa-bindcraft-try3",
+  "description": "Retry BindCraft after missing pandas. One TNF-alpha design. Not a competition submission.",
+  "status": "failed",
+  "visibility": "team",
+  "shared_team_ids": [],
+  "framework": "custom",
+  "mode": "full",
+  "run_attempt": 0,
+  "cluster_id": "2071581637107265536",
+  "cluster_name": "w1",
+  "base_model_id": "2120077985498271744",
+  "base_model_name": "poreva-open-2026-placeholder",
+  "base_model_version_code": 1,
+  "base_model_mount_path": "/trisol/input/model",
+  "base_model_mount_paths": [
+    "/trisol/input/model",
+    "/base_model"
+  ],
+  "datasets": [
+    {
+      "provider": "wenyon",
+      "dataset_id": "",
+      "version_code": 0,
+      "wenyon_id": "poreva-open-2026-tnfa-target",
+      "dataset_name": "poreva-open-2026-tnfa-target",
+      "display_name": "Poreva Open 2026 TNFA human trimer",
+      "wenyon_url": "https://wenyon.dp.tech/app/console/datasets/poreva-open-2026-tnfa-target",
+      "mount_path": "/trisol/input/datasets/ds-0"
+    }
+  ],
+  "no_output_model": true,
+  "hyperparams_hash": "384fa0d9c7a0ab3218a6dbca9e30ccc84cfc65e2e41080e9947bec2300a2a18a",
+  "message": "BackoffLimitExceeded: Job has reached the specified backoff limit (pod: Error (exit 3): TrainingProcessFailed: exit code 3)",
+  "stage": "terminal",
+  "substage": "",
+  "reason": "BackoffLimitExceeded",
+  "next": "none",
+  "runtime_observed_at": "2026-11-10T14:09:36.261Z",
+  "runtime_stale": true,
+  "gpu_model": "NVIDIA A100-SXM4-80GB",
+  "configured_image": "registry.dp.tech/davinci/bindcraft:20251220175754",
+  "custom_config": {
+    "image_ref": "registry.dp.tech/davinci/bindcraft:20251220175754",
+    "command": [
+      "bash",
+      "-lc",
+      "python -c \"import base64,pathlib; pathlib.Path('/tmp/run_design.py').write_bytes(base64.b64decode('CmltcG9ydCBqc29uLCBvcywgc3VicHJvY2Vzcywgc3lzCnByaW50KCJERVNJR05fVEVTVF9TVEFSVCIsIGZsdXNoPVRydWUpCnN1YnByb2Nlc3MucnVuKFsibnZpZGlhLXNtaSIsICItTCJdLCBjaGVjaz1GYWxzZSkKcGRiID0gIi90cmlzb2wvaW5wdXQvZGF0YXNldHMvZHMtMC8xVE5GX2Fzc2VtYmx5X0FCQy5wZGIiCmJjID0gIi9hcHAvQmluZENyYWZ0L2JpbmRjcmFmdC5weSIKcHJpbnQoIlBEQiIsIG9zLnBhdGguZXhpc3RzKHBkYiksICJCQyIsIG9zLnBhdGguZXhpc3RzKGJjKSwgZmx1c2g9VHJ1ZSkKaWYgbm90IChvcy5wYXRoLmV4aXN0cyhwZGIpIGFuZCBvcy5wYXRoLmV4aXN0cyhiYykpOgogICAgc3lzLmV4aXQoMikKY2FuZGlkYXRlcyA9IFtdCmNvbmRhID0gIi9yb290L21pbmljb25kYTMvYmluL2NvbmRhIgppZiBvcy5wYXRoLmV4aXN0cyhjb25kYSk6CiAgICBsaXN0ZWQgPSBzdWJwcm9jZXNzLmNoZWNrX291dHB1dChbY29uZGEsICJlbnYiLCAibGlzdCJdLCB0ZXh0PVRydWUsIHN0ZGVycj1zdWJwcm9jZXNzLlNURE9VVCkKICAgIHByaW50KGxpc3RlZCwgZmx1c2g9VHJ1ZSkKICAgIGZvciBsaW5lIGluIGxpc3RlZC5zcGxpdGxpbmVzKCk6CiAgICAgICAgbGluZSA9IGxpbmUuc3RyaXAoKQogICAgICAgIGlmIG5vdCBsaW5lIG9yIGxpbmUuc3RhcnRzd2l0aCgiIyIpOgogICAgICAgICAgICBjb250aW51ZQogICAgICAgIHBhdGggPSBsaW5lLnNwbGl0KClbLTFdCiAgICAgICAgcHkgPSBvcy5wYXRoLmpvaW4ocGF0aCwgImJpbiIsICJweXRob24iKQogICAgICAgIGlmIG9zLnBhdGguZXhpc3RzKHB5KToKICAgICAgICAgICAgY2FuZGlkYXRlcy5hcHBlbmQocHkpCmJhc2UgPSAiL3Jvb3QvbWluaWNvbmRhMy9iaW4vcHl0aG9uIgppZiBvcy5wYXRoLmV4aXN0cyhiYXNlKSBhbmQgYmFzZSBub3QgaW4gY2FuZGlkYXRlczoKICAgIGNhbmRpZGF0ZXMuaW5zZXJ0KDAsIGJhc2UpCmdvb2QgPSAiIgpmb3IgcHkgaW4gY2FuZGlkYXRlczoKICAgIHByb2JlID0gc3VicHJvY2Vzcy5ydW4oW3B5LCAiLWMiLCAiaW1wb3J0IHBhbmRhcywgbnVtcHk7IHByaW50KCdkZXBzLW9rJykiXSwgY2FwdHVyZV9vdXRwdXQ9VHJ1ZSwgdGV4dD1UcnVlKQogICAgcHJpbnQoIlRSWSIsIHB5LCBwcm9iZS5yZXR1cm5jb2RlLCAocHJvYmUuc3Rkb3V0IG9yIHByb2JlLnN0ZGVycikuc3RyaXAoKVs6MjQwXSwgZmx1c2g9VHJ1ZSkKICAgIGlmIHByb2JlLnJldHVybmNvZGUgPT0gMDoKICAgICAgICBnb29kID0gcHkKICAgICAgICBicmVhawppZiBub3QgZ29vZDoKICAgIHByaW50KCJOT19QQU5EQVNfUFlUSE9OIiwgZmx1c2g9VHJ1ZSkKICAgIHN5cy5leGl0KDMpCnByaW50KCJVU0lORyIsIGdvb2QsIGZsdXNoPVRydWUpCnNldHRpbmdzID0gewogICAgImRlc2lnbl9wYXRoIjogIi90cmlzb2wvb3V0cHV0L2Rlc2lnbnMiLAogICAgImJpbmRlcl9uYW1lIjogInRuZmFfc21va2UiLAogICAgInN0YXJ0aW5nX3BkYiI6IHBkYiwKICAgICJjaGFpbnMiOiAiQSxCLEMiLAogICAgInRhcmdldF9ob3RzcG90X3Jlc2lkdWVzIjogTm9uZSwKICAgICJsZW5ndGhzIjogWzcwLCA5MF0sCiAgICAibnVtYmVyX29mX2ZpbmFsX2Rlc2lnbnMiOiAxLAp9Cm9zLm1ha2VkaXJzKCIvdHJpc29sL291dHB1dC9kZXNpZ25zIiwgZXhpc3Rfb2s9VHJ1ZSkKd2l0aCBvcGVuKCIvdHJpc29sL291dHB1dC9zZXR0aW5ncy5qc29uIiwgInciKSBhcyBoYW5kbGU6CiAgICBqc29uLmR1bXAoc2V0dGluZ3MsIGhhbmRsZSwgaW5kZW50PTIpCnByaW50KCJTRVRUSU5HU19PSyIsIGZsdXNoPVRydWUpCm9zLmNoZGlyKCIvYXBwL0JpbmRDcmFmdCIpCnJjID0gc3VicHJvY2Vzcy5jYWxsKFtnb29kLCAiLXUiLCBiYywgIi0tc2V0dGluZ3MiLCAiL3RyaXNvbC9vdXRwdXQvc2V0dGluZ3MuanNvbiJdKQpwcmludCgiREVTSUdOX0VYSVQiLCByYywgZmx1c2g9VHJ1ZSkKc3lzLmV4aXQocmMpCg=='))\" \u0026\u0026 python -u /tmp/run_design.py"
+    ]
+  },
+  "resources": {
+    "gpu_count": 1,
+    "world_size": 1,
+    "cpu": "11",
+    "memory": "188Gi",
+    "shm": "94Gi",
+    "ephemeral_storage": "50Gi"
+  },
+  "checkpoint_discovery": {
+    "mode": "default",
+    "prefix": "checkpoint-",
+    "completion": {
+      "type": "hf_trainer"
+    }
+  },
+  "checkpoint_rescan_pending": false,
+  "backoff_limit": 0,
+  "output_lifecycle": {
+    "state": "retained",
+    "state_reason": "retention_pending",
+    "cleanup_phase": "idle",
+    "observed_bytes": 4096,
+    "evict_after": "2026-11-17T14:09:36.275Z",
+    "emergency_evict_after": "2026-11-11T14:09:36.275Z"
+  },
+  "telemetry_available": true,
+  "total_cost_minor": 1,
+  "cost_missing_reason": null,
+  "settle_type": "monthly",
+  "cost_as_of": "2026-11-10T15:00:00Z",
+  "currency": "CNY",
+  "cost_detail": [
+    {
+      "order_item_id": "71769980",
+      "run_attempt": 0,
+      "activation_seq": 1,
+      "action_kind": "training_create",
+      "quote_status": "quoted",
+      "quote": {
+        "sku_name": "1 * NVIDIA A100-SXM4-80GB",
+        "unit_price_minor": 1500,
+        "currency": "CNY",
+        "price_unit_seconds": 3600,
+        "quoted_at": "2026-11-10T14:07:34.527Z"
+      },
+      "cost_status": "settled",
+      "cost_settlement_source": "zhongtai_observed",
+      "total_cost_minor": 1,
+      "cost_missing_reason": null,
+      "settle_type": "monthly",
+      "cost_as_of": "2026-11-10T15:00:00Z",
+      "currency": "CNY",
+      "billed_from": "2026-11-10T14:07:41.489Z",
+      "billed_until": "2026-11-10T14:10:16.228Z"
+    }
+  ]
+}

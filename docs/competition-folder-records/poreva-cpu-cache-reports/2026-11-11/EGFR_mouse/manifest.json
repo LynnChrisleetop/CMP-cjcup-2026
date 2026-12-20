@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "tool": {
+    "name": "prepare_target.py",
+    "version": "1.0.0",
+    "sha256": "9945679b9930b6a20f9bb3d09085ac887d98f6ebf13ab00fcaaafa9b09c41d31",
+    "python": "3.10.6",
+    "biopython": "1.87"
+  },
+  "created_at": "2026-11-11T02:28:16.796884+00:00",
+  "target_id": "EGFR",
+  "competition": "poreva-open-2026",
+  "species": "mouse",
+  "config_filename": "EGFR_mouse.json",
+  "config_sha256": "206f5744fd9f69a18730f0d2e8b64a7dbbbf64173b74b0edb1597e1a87deeb45",
+  "input_paths_relative_to": "config directory",
+  "inputs": [
+    {
+      "role": "target_fasta",
+      "path_relative_to_config": "../../targets/EGFR/official_mouse.fasta",
+      "sha256": "222ec4b0ea3f94c9adf7c09115abfdb3015fa1a70bec50e5f2373987872560a6",
+      "bytes": 730
+    },
+    {
+      "role": "uniprot_json",
+      "path_relative_to_config": "../../targets/EGFR/raw/2026-11-03/Q01279.json",
+      "sha256": "0abc115c5883c877f33490d53afeb869761bf0d9b33d4ca367bcabf62dbb5fa8",
+      "bytes": 91268
+    },
+    {
+      "role": "structure_cif",
+      "path_relative_to_config": "../../targets/EGFR/raw/2026-11-03/AF-Q01279-F1.cif",
+      "sha256": "3bc1b688244943670e585a4821cce35f25fd2dfbfbcbf8403180e847b98a157d",
+      "bytes": 1132686
+    }
+  ],
+  "outputs": [
+    {
+      "path_relative_to_output": "AF-Q01279-F1.residue_map.tsv",
+      "bytes": 51498,
+      "sha256": "d11bef5292c9868b71c55b68383a4f4c2c77c80ea1a38b182960bc3a7a67dfe8"
+    },
+    {
+      "path_relative_to_output": "AF-Q01279-F1.summary.json",
+      "bytes": 5670,
+      "sha256": "b60da8e47a4a3d03e90472a48619d917a6d468c95f6e85722683310991b75af2"
+    },
+    {
+      "path_relative_to_output": "AF-Q01279-F1.target_observed.cif",
+      "bytes": 497710,
+      "sha256": "4da62e102c5e0999d6e1f56329c3c9c292d9b849b199949df13077b306b16d01"
+    },
+    {
+      "path_relative_to_output": "README.md",
+      "bytes": 1408,
+      "sha256": "dff77315605879a592e538d3269c26d6420aa162c5a6b99c5b0c37b10e394c64"
+    },
+    {
+      "path_relative_to_output": "sequence_review.json",
+      "bytes": 17844,
+      "sha256": "115dec0600c40bfa7141ff1ddfbb0a5589882965e232f4b02fcea7ee0ebfa5bc"
+    }
+  ],
+  "sequence_exact_slice_match": true,
+  "structure_count": 1,
+  "accepted_target_chain_count": 1,
+  "all_structures_have_a_target_chain": true,
+  "status": "reference_pack_prepared_for_review",
+  "limitations": [
+    "No missing-coordinate reconstruction or sequence mutation repair",
+    "No GPU design, folding, or scoring",
+    "No experimental biological-function claim",
+    "Biological assembly transformations are not applied by this tool",
+    "Generated mmCIF is a coordinate-only target subset; keep raw complete source and residue_map.tsv together"
+  ]
+}

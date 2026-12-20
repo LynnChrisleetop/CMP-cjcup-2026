@@ -1,0 +1,79 @@
+{
+  "mode": "input_only",
+  "python": "/opt/mamba/bin/python",
+  "gpu_tested": false,
+  "design_run": false,
+  "passed": true,
+  "checks": [
+    {
+      "name": "settings_keys",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "lengths",
+      "ok": true,
+      "detail": [
+        70,
+        90
+      ]
+    },
+    {
+      "name": "design_count",
+      "ok": true,
+      "detail": 1
+    },
+    {
+      "name": "single_model",
+      "ok": true,
+      "detail": 0
+    },
+    {
+      "name": "selected_chains",
+      "ok": true,
+      "detail": {
+        "A": 152,
+        "B": 152,
+        "C": 152
+      }
+    },
+    {
+      "name": "unique_atoms",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "finite_coordinates",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "backbone_complete_observed_residues",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "standard_residue_names",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "pdb_sha256",
+      "ok": true,
+      "detail": "ef705d1c8a0dc7b775e60e1c869f5f3bc20e24a956c49e21a57bd600ca356b82"
+    },
+    {
+      "name": "complex_residue_range",
+      "ok": true,
+      "detail": [
+        526,
+        546
+      ]
+    },
+    {
+      "name": "bindcraft_entrypoint",
+      "ok": true,
+      "detail": "/personal/DPcompetition/poreva-open-2026/vendor/BindCraft/bindcraft.py"
+    }
+  ]
+}

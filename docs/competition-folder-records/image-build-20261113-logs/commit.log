@@ -1,0 +1,6 @@
+Getting image source signatures
+Copying blob sha256:be42df8b41c94cf850c7c5baa7e0bad34bd98e32e9c514b60c3b658d976ba428
+Copying blob sha256:dce4c4585aa05ac10f67515ef55081fd629924cb75da94e67ee16495dee718aa
+time="2026-11-13T10:18:20+08:00" level=error msg="Error while applying layer: ApplyLayer exit status 1 stdout:  stderr: write /opt/BindCraft/params/params_model_1_multimer_v3.npz: no space left on device"
+error committing container "poreva-bindcraft-fixed" to "localhost/poreva-bindcraft:20261113-cuda12": error copying layers and metadata for container "911bfd1753c56dd9e1c07bd9e190730a2ba9cb5fa5d82bff4aba152c4f553556": writing blob: adding layer with blob "sha256:dce4c4585aa05ac10f67515ef55081fd629924cb75da94e67ee16495dee718aa": ApplyLayer exit status 1 stdout:  stderr: write /opt/BindCraft/params/params_model_1_multimer_v3.npz: no space left on device
+time="2026-11-13T10:18:26+08:00" level=error msg="exit status 125"

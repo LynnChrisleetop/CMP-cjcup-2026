@@ -1,0 +1,28 @@
+{
+  "timestamp": "2026-11-16T03:14:45.593540+00:00",
+  "host": {
+    "exit_code": 0,
+    "stdout": "di-20260810135306-hjzbh",
+    "stderr": ""
+  },
+  "gpu": {
+    "exit_code": 0,
+    "stdout": "name, uuid, utilization.gpu [%], memory.used [MiB], memory.total [MiB]\nNVIDIA A100-SXM4-80GB, GPU-8bcec993-5390-5507-2987-649de4059e00, 0 %, 521 MiB, 81920 MiB",
+    "stderr": ""
+  },
+  "gpu_processes": {
+    "exit_code": 0,
+    "stdout": "pid, process_name, used_gpu_memory [MiB]\n3177520, [Not Found], 508 MiB",
+    "stderr": ""
+  },
+  "sessions": {
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "processes": {
+    "exit_code": 0,
+    "stdout": "USER         PID    PPID ELAPSED %CPU %MEM COMMAND\nroot     3760418 3760417 1105692  6.9  3.7 python\nroot           1       0 8457668  0.0  0.0 .supervisord-wr\nroot         134       1 8457664  0.0  0.0 supervisor-list\nroot         135       1 8457664  0.0  0.0 node\nroot         136       1 8457664  0.0  0.0 sh\nroot         137       1 8457664  0.0  0.0 sh\nroot         138       1 8457664  0.0  0.0 sh\nroot         148     137 8457664  0.0  0.0 sshd\nroot         169     135 8457664  0.0  0.0 node\nroot       21621       1 8449661  0.0  0.0 code-df53daabb1\nroot       42574       1 8445325  0.0  0.0 supervisord\nroot       44737       1 8444842  0.0  0.0 PM2 v7.0.3: God\nroot     1168143     138 3707864  0.0  0.0 inotifywait\nroot     1439221     148       0  0.0  0.0 sshd-session\nroot     1439225 1439221       0  0.0  0.0 sshd-session\nroot     1439226 1439225       0  0.0  0.0 python3\nroot     1439231 1439226       0  0.0  0.0 ps\nroot     1669693       1 2231214  0.0  0.0 code-6d62b1d5da\nroot     2296960     169 5254405  0.0  0.0 node\nroot     2296971 2296960 5254405  0.0  0.0 zsh\nroot     2612311       1 1724948  0.0  0.0 node-MainThread\nroot     2612325 2612311 1724948  0.0  0.1 codex\nroot     3680396 2612325 1167436  0.0  0.0 codex-code-mode\nroot     3760180   44737 1105693  0.0  0.0 pixi\nroot     3760415 3760180 1105692  0.0  0.2 python\nroot     3760416 3760415 1105692  0.0  0.0 python\nroot     3760417 3760415 1105692  0.0  0.0 python\nroot     3762591 3760418 1100682  0.0  0.0 python",
+    "stderr": ""
+  }
+}

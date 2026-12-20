@@ -1,0 +1,227 @@
+{
+  "Type": "buildah 0.0.1",
+  "FromImage": "public.ecr.aws/ubuntu/ubuntu:22.04",
+  "FromImageID": "3b0904ac063a56dbfe1cd5496f5bc417ad9897e1e2e12768fa67be06fecf758a",
+  "FromImageDigest": "sha256:45e9ddc6895604674618a409ca9f73d301da8fdb75fe330e8e9a27b3b219e4ad",
+  "Config": "{\"architecture\": \"amd64\", \"config\": {\"Hostname\": \"\", \"Domainname\": \"\", \"User\": \"\", \"AttachStdin\": false, \"AttachStdout\": false, \"AttachStderr\": false, \"Tty\": false, \"OpenStdin\": false, \"StdinOnce\": false, \"Env\": [\"PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin\"], \"Cmd\": [\"/bin/bash\"], \"Image\": \"sha256:5739c094fcef12554d5cefa1b9341dd39e528b392c0d7c5e44dd08a45a472636\", \"Volumes\": null, \"WorkingDir\": \"\", \"Entrypoint\": null, \"OnBuild\": null, \"Labels\": {\"org.opencontainers.image.version\": \"22.04\"}}, \"container\": \"b2febbc79878fd2bd9845cc88bf0dba3851e26300a11b13a595c5f26bbad2595\", \"container_config\": {\"Hostname\": \"b2febbc79878\", \"Domainname\": \"\", \"User\": \"\", \"AttachStdin\": false, \"AttachStdout\": false, \"AttachStderr\": false, \"Tty\": false, \"OpenStdin\": false, \"StdinOnce\": false, \"Env\": [\"PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin\"], \"Cmd\": [\"/bin/sh\", \"-c\", \"#(nop) \", \"CMD [\\\"/bin/bash\\\"]\"], \"Image\": \"sha256:5739c094fcef12554d5cefa1b9341dd39e528b392c0d7c5e44dd08a45a472636\", \"Volumes\": null, \"WorkingDir\": \"\", \"Entrypoint\": null, \"OnBuild\": null, \"Labels\": {\"org.opencontainers.image.version\": \"22.04\"}}, \"created\": \"2026-11-10T08:08:37.686893689Z\", \"docker_version\": \"26.1.3\", \"history\": [{\"created\": \"2026-11-10T08:08:35.055245169Z\", \"created_by\": \"/bin/sh -c #(nop)  ARG RELEASE\", \"empty_layer\": true}, {\"created\": \"2026-11-10T08:08:35.082525047Z\", \"created_by\": \"/bin/sh -c #(nop)  ARG LAUNCHPAD_BUILD_ARCH\", \"empty_layer\": true}, {\"created\": \"2026-11-10T08:08:35.111633563Z\", \"created_by\": \"/bin/sh -c #(nop)  LABEL org.opencontainers.image.version=22.04\", \"empty_layer\": true}, {\"created\": \"2026-11-10T08:08:37.304371638Z\", \"created_by\": \"/bin/sh -c #(nop) ADD file:f5e63f24ff2ea992d0d2b5e5c013cff5b0b8054baa392912813e7d238f62d44c in / \"}, {\"created\": \"2026-11-10T08:08:37.686893689Z\", \"created_by\": \"/bin/sh -c #(nop)  CMD [\\\"/bin/bash\\\"]\", \"empty_layer\": true}], \"os\": \"linux\", \"rootfs\": {\"type\": \"layers\", \"diff_ids\": [\"sha256:be42df8b41c94cf850c7c5baa7e0bad34bd98e32e9c514b60c3b658d976ba428\"]}}",
+  "Manifest": "{\"schemaVersion\": 2, \"mediaType\": \"application/vnd.oci.image.manifest.v1+json\", \"config\": {\"mediaType\": \"application/vnd.oci.image.config.v1+json\", \"size\": 2052, \"digest\": \"sha256:3b0904ac063a56dbfe1cd5496f5bc417ad9897e1e2e12768fa67be06fecf758a\"}, \"layers\": [{\"mediaType\": \"application/vnd.oci.image.layer.v1.tar+gzip\", \"size\": 30069533, \"digest\": \"sha256:02163de04dd1fb14a97b06804be3fbc51b564fa8744b8f97153744e0cba5de4c\"}]}",
+  "Container": "",
+  "ContainerID": "",
+  "MountPoint": "",
+  "ProcessLabel": "",
+  "MountLabel": "",
+  "ImageAnnotations": null,
+  "ImageCreatedBy": "",
+  "OCIv1": {
+    "created": "2026-11-10T08:08:37.686893689Z",
+    "architecture": "amd64",
+    "os": "linux",
+    "config": {
+      "Env": [
+        "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+      ],
+      "Cmd": [
+        "/bin/bash"
+      ],
+      "Labels": {
+        "org.opencontainers.image.version": "22.04"
+      }
+    },
+    "rootfs": {
+      "type": "layers",
+      "diff_ids": [
+        "sha256:be42df8b41c94cf850c7c5baa7e0bad34bd98e32e9c514b60c3b658d976ba428"
+      ]
+    },
+    "history": [
+      {
+        "created": "2026-11-10T08:08:35.055245169Z",
+        "created_by": "/bin/sh -c #(nop)  ARG RELEASE",
+        "empty_layer": true
+      },
+      {
+        "created": "2026-11-10T08:08:35.082525047Z",
+        "created_by": "/bin/sh -c #(nop)  ARG LAUNCHPAD_BUILD_ARCH",
+        "empty_layer": true
+      },
+      {
+        "created": "2026-11-10T08:08:35.111633563Z",
+        "created_by": "/bin/sh -c #(nop)  LABEL org.opencontainers.image.version=22.04",
+        "empty_layer": true
+      },
+      {
+        "created": "2026-11-10T08:08:37.304371638Z",
+        "created_by": "/bin/sh -c #(nop) ADD file:f5e63f24ff2ea992d0d2b5e5c013cff5b0b8054baa392912813e7d238f62d44c in / "
+      },
+      {
+        "created": "2026-11-10T08:08:37.686893689Z",
+        "created_by": "/bin/sh -c #(nop)  CMD [\"/bin/bash\"]",
+        "empty_layer": true
+      }
+    ]
+  },
+  "Docker": {
+    "created": "2026-11-10T08:08:37.686893689Z",
+    "container": "b2febbc79878fd2bd9845cc88bf0dba3851e26300a11b13a595c5f26bbad2595",
+    "container_config": {
+      "Hostname": "",
+      "Domainname": "",
+      "User": "",
+      "AttachStdin": false,
+      "AttachStdout": false,
+      "AttachStderr": false,
+      "Tty": false,
+      "OpenStdin": false,
+      "StdinOnce": false,
+      "Env": [
+        "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+      ],
+      "Cmd": [
+        "/bin/bash"
+      ],
+      "Image": "sha256:5739c094fcef12554d5cefa1b9341dd39e528b392c0d7c5e44dd08a45a472636",
+      "Volumes": null,
+      "WorkingDir": "",
+      "Entrypoint": null,
+      "OnBuild": null,
+      "Labels": {
+        "org.opencontainers.image.version": "22.04"
+      }
+    },
+    "config": {
+      "Hostname": "",
+      "Domainname": "",
+      "User": "",
+      "AttachStdin": false,
+      "AttachStdout": false,
+      "AttachStderr": false,
+      "Tty": false,
+      "OpenStdin": false,
+      "StdinOnce": false,
+      "Env": [
+        "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+      ],
+      "Cmd": [
+        "/bin/bash"
+      ],
+      "Image": "sha256:5739c094fcef12554d5cefa1b9341dd39e528b392c0d7c5e44dd08a45a472636",
+      "Volumes": null,
+      "WorkingDir": "",
+      "Entrypoint": null,
+      "OnBuild": null,
+      "Labels": {
+        "org.opencontainers.image.version": "22.04"
+      }
+    },
+    "architecture": "amd64",
+    "os": "linux",
+    "rootfs": {
+      "type": "layers",
+      "diff_ids": [
+        "sha256:be42df8b41c94cf850c7c5baa7e0bad34bd98e32e9c514b60c3b658d976ba428"
+      ]
+    },
+    "history": [
+      {
+        "created": "2026-11-10T08:08:35.055245169Z",
+        "created_by": "/bin/sh -c #(nop)  ARG RELEASE",
+        "empty_layer": true
+      },
+      {
+        "created": "2026-11-10T08:08:35.082525047Z",
+        "created_by": "/bin/sh -c #(nop)  ARG LAUNCHPAD_BUILD_ARCH",
+        "empty_layer": true
+      },
+      {
+        "created": "2026-11-10T08:08:35.111633563Z",
+        "created_by": "/bin/sh -c #(nop)  LABEL org.opencontainers.image.version=22.04",
+        "empty_layer": true
+      },
+      {
+        "created": "2026-11-10T08:08:37.304371638Z",
+        "created_by": "/bin/sh -c #(nop) ADD file:f5e63f24ff2ea992d0d2b5e5c013cff5b0b8054baa392912813e7d238f62d44c in / "
+      },
+      {
+        "created": "2026-11-10T08:08:37.686893689Z",
+        "created_by": "/bin/sh -c #(nop)  CMD [\"/bin/bash\"]",
+        "empty_layer": true
+      }
+    ]
+  },
+  "DefaultMountsFilePath": "",
+  "Isolation": "oci",
+  "NamespaceOptions": [
+    {
+      "Name": "cgroup",
+      "Host": true,
+      "Path": ""
+    },
+    {
+      "Name": "ipc",
+      "Host": false,
+      "Path": ""
+    },
+    {
+      "Name": "mount",
+      "Host": false,
+      "Path": ""
+    },
+    {
+      "Name": "network",
+      "Host": false,
+      "Path": ""
+    },
+    {
+      "Name": "pid",
+      "Host": false,
+      "Path": ""
+    },
+    {
+      "Name": "user",
+      "Host": true,
+      "Path": ""
+    },
+    {
+      "Name": "uts",
+      "Host": false,
+      "Path": ""
+    }
+  ],
+  "Capabilities": null,
+  "ConfigureNetwork": "NetworkDefault",
+  "CNIPluginPath": "",
+  "CNIConfigDir": "",
+  "IDMappingOptions": {
+    "HostUIDMapping": true,
+    "HostGIDMapping": true,
+    "UIDMap": [],
+    "GIDMap": []
+  },
+  "History": [
+    {
+      "created": "2026-11-10T08:08:35.055245169Z",
+      "created_by": "/bin/sh -c #(nop)  ARG RELEASE",
+      "empty_layer": true
+    },
+    {
+      "created": "2026-11-10T08:08:35.082525047Z",
+      "created_by": "/bin/sh -c #(nop)  ARG LAUNCHPAD_BUILD_ARCH",
+      "empty_layer": true
+    },
+    {
+      "created": "2026-11-10T08:08:35.111633563Z",
+      "created_by": "/bin/sh -c #(nop)  LABEL org.opencontainers.image.version=22.04",
+      "empty_layer": true
+    },
+    {
+      "created": "2026-11-10T08:08:37.304371638Z",
+      "created_by": "/bin/sh -c #(nop) ADD file:f5e63f24ff2ea992d0d2b5e5c013cff5b0b8054baa392912813e7d238f62d44c in / "
+    },
+    {
+      "created": "2026-11-10T08:08:37.686893689Z",
+      "created_by": "/bin/sh -c #(nop)  CMD [\"/bin/bash\"]",
+      "empty_layer": true
+    }
+  ],
+  "Devices": null
+}

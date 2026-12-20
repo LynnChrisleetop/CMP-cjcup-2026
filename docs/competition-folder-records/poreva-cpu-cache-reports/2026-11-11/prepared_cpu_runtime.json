@@ -1,0 +1,219 @@
+{
+  "mode": "cpu_runtime",
+  "python": "/personal/DPcompetition/poreva-open-2026/vendor/envs/bindcraft-cpu/bin/python",
+  "gpu_tested": false,
+  "design_run": false,
+  "passed": false,
+  "checks": [
+    {
+      "name": "settings_keys",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "lengths",
+      "ok": true,
+      "detail": [
+        70,
+        90
+      ]
+    },
+    {
+      "name": "design_count",
+      "ok": true,
+      "detail": 1
+    },
+    {
+      "name": "single_model",
+      "ok": true,
+      "detail": 0
+    },
+    {
+      "name": "selected_chains",
+      "ok": true,
+      "detail": {
+        "A": 152,
+        "B": 152,
+        "C": 152
+      }
+    },
+    {
+      "name": "unique_atoms",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "finite_coordinates",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "backbone_complete_observed_residues",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "standard_residue_names",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "pdb_sha256",
+      "ok": true,
+      "detail": "ef705d1c8a0dc7b775e60e1c869f5f3bc20e24a956c49e21a57bd600ca356b82"
+    },
+    {
+      "name": "complex_residue_range",
+      "ok": true,
+      "detail": [
+        526,
+        546
+      ]
+    },
+    {
+      "name": "bindcraft_entrypoint",
+      "ok": true,
+      "detail": "/personal/DPcompetition/poreva-open-2026/vendor/BindCraft/bindcraft.py"
+    },
+    {
+      "name": "import:numpy",
+      "ok": true,
+      "detail": "1.26.4\n"
+    },
+    {
+      "name": "import:pandas",
+      "ok": true,
+      "detail": "2.3.3\n"
+    },
+    {
+      "name": "import:scipy",
+      "ok": true,
+      "detail": "1.15.3\n"
+    },
+    {
+      "name": "import:matplotlib",
+      "ok": true,
+      "detail": "3.10.9\n"
+    },
+    {
+      "name": "import:Bio",
+      "ok": true,
+      "detail": "1.88\n"
+    },
+    {
+      "name": "import:jax",
+      "ok": true,
+      "detail": "0.4.35\n"
+    },
+    {
+      "name": "import:jaxlib",
+      "ok": true,
+      "detail": "0.4.35\n"
+    },
+    {
+      "name": "import:haiku",
+      "ok": true,
+      "detail": "0.0.13\n"
+    },
+    {
+      "name": "import:flax",
+      "ok": true,
+      "detail": "0.9.0\n"
+    },
+    {
+      "name": "import:optax",
+      "ok": true,
+      "detail": "0.2.4\n"
+    },
+    {
+      "name": "import:chex",
+      "ok": true,
+      "detail": "0.1.88\n"
+    },
+    {
+      "name": "import:pdbfixer",
+      "ok": true,
+      "detail": "import OK\n"
+    },
+    {
+      "name": "import:pyrosetta",
+      "ok": false,
+      "detail": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\nModuleNotFoundError: No module named 'pyrosetta'\n"
+    },
+    {
+      "name": "import:colabdesign",
+      "ok": true,
+      "detail": "import OK\n"
+    },
+    {
+      "name": "weight:params_model_1_ptm.npz",
+      "ok": true,
+      "detail": "/personal/DPcompetition/poreva-open-2026/vendor/BindCraft/params/params_model_1_ptm.npz"
+    },
+    {
+      "name": "weight:params_model_2_ptm.npz",
+      "ok": true,
+      "detail": "/personal/DPcompetition/poreva-open-2026/vendor/BindCraft/params/params_model_2_ptm.npz"
+    },
+    {
+      "name": "weight:params_model_3_ptm.npz",
+      "ok": true,
+      "detail": "/personal/DPcompetition/poreva-open-2026/vendor/BindCraft/params/params_model_3_ptm.npz"
+    },
+    {
+      "name": "weight:params_model_4_ptm.npz",
+      "ok": true,
+      "detail": "/personal/DPcompetition/poreva-open-2026/vendor/BindCraft/params/params_model_4_ptm.npz"
+    },
+    {
+      "name": "weight:params_model_5_ptm.npz",
+      "ok": true,
+      "detail": "/personal/DPcompetition/poreva-open-2026/vendor/BindCraft/params/params_model_5_ptm.npz"
+    },
+    {
+      "name": "weight:params_model_1_multimer_v3.npz",
+      "ok": true,
+      "detail": "/personal/DPcompetition/poreva-open-2026/vendor/BindCraft/params/params_model_1_multimer_v3.npz"
+    },
+    {
+      "name": "weight:params_model_2_multimer_v3.npz",
+      "ok": true,
+      "detail": "/personal/DPcompetition/poreva-open-2026/vendor/BindCraft/params/params_model_2_multimer_v3.npz"
+    },
+    {
+      "name": "weight:params_model_3_multimer_v3.npz",
+      "ok": true,
+      "detail": "/personal/DPcompetition/poreva-open-2026/vendor/BindCraft/params/params_model_3_multimer_v3.npz"
+    },
+    {
+      "name": "weight:params_model_4_multimer_v3.npz",
+      "ok": true,
+      "detail": "/personal/DPcompetition/poreva-open-2026/vendor/BindCraft/params/params_model_4_multimer_v3.npz"
+    },
+    {
+      "name": "weight:params_model_5_multimer_v3.npz",
+      "ok": true,
+      "detail": "/personal/DPcompetition/poreva-open-2026/vendor/BindCraft/params/params_model_5_multimer_v3.npz"
+    },
+    {
+      "name": "executable:dssp",
+      "ok": true,
+      "detail": "/personal/DPcompetition/poreva-open-2026/vendor/BindCraft/functions/dssp"
+    },
+    {
+      "name": "shared_libraries:dssp",
+      "ok": true,
+      "detail": "\tnot a dynamic executable\n"
+    },
+    {
+      "name": "executable:DAlphaBall.gcc",
+      "ok": true,
+      "detail": "/personal/DPcompetition/poreva-open-2026/vendor/BindCraft/functions/DAlphaBall.gcc"
+    },
+    {
+      "name": "shared_libraries:DAlphaBall.gcc",
+      "ok": true,
+      "detail": "\tlinux-vdso.so.1 (0x00007ffc11a9d000)\n\tlibgmp.so.10 => /usr/lib/x86_64-linux-gnu/libgmp.so.10 (0x00007effed64d000)\n\tlibm.so.6 => /usr/lib/x86_64-linux-gnu/libm.so.6 (0x00007effed566000)\n\tlibgfortran.so.5 => /personal/DPcompetition/poreva-open-2026/vendor/envs/bindcraft-cpu/lib/libgfortran.so.5 (0x00007effed200000)\n\tlibc.so.6 => /usr/lib/x86_64-linux-gnu/libc.so.6 (0x00007effece00000)\n\t/lib64/ld-linux-x86-64.so.2 (0x00007effed6d9000)\n\tlibquadmath.so.0 => /personal/DPcompetition/poreva-open-2026/vendor/envs/bindcraft-cpu/lib/./libquadmath.so.0 (0x00007effed1b7000)\n\tlibgcc_s.so.1 => /personal/DPcompetition/poreva-open-2026/vendor/envs/bindcraft-cpu/lib/./libgcc_s.so.1 (0x00007effed189000)\n"
+    }
+  ]
+}

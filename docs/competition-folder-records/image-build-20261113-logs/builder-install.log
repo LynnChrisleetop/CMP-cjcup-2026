@@ -1,0 +1,200 @@
+Hit:1 http://archive.ubuntu.com/ubuntu jammy InRelease
+Get:2 http://security.ubuntu.com/ubuntu jammy-security InRelease [129 kB]
+Get:3 http://archive.ubuntu.com/ubuntu jammy-updates InRelease [128 kB]
+Get:4 https://developer.download.nvidia.cn/compute/cuda/repos/ubuntu2204/x86_64  InRelease [1578 B]
+Get:5 https://developer.download.nvidia.cn/compute/cuda/repos/ubuntu2204/x86_64  Packages [3223 kB]
+Get:6 http://archive.ubuntu.com/ubuntu jammy-backports InRelease [127 kB]
+Get:7 http://archive.ubuntu.com/ubuntu jammy-updates/multiverse amd64 Packages [104 kB]
+Get:8 http://archive.ubuntu.com/ubuntu jammy-updates/restricted amd64 Packages [8373 kB]
+Get:9 http://security.ubuntu.com/ubuntu jammy-security/multiverse amd64 Packages [96.7 kB]
+Get:10 http://security.ubuntu.com/ubuntu jammy-security/restricted amd64 Packages [8086 kB]
+Get:11 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 Packages [4847 kB]
+Get:12 http://archive.ubuntu.com/ubuntu jammy-updates/universe amd64 Packages [1631 kB]
+Get:13 http://archive.ubuntu.com/ubuntu jammy-backports/universe amd64 Packages [35.6 kB]
+Get:14 http://archive.ubuntu.com/ubuntu jammy-backports/main amd64 Packages [82.9 kB]
+Get:15 http://security.ubuntu.com/ubuntu jammy-security/universe amd64 Packages [1328 kB]
+Get:16 http://security.ubuntu.com/ubuntu jammy-security/main amd64 Packages [4521 kB]
+Fetched 32.7 MB in 8s (4089 kB/s)
+Reading package lists...
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  glib-networking glib-networking-common glib-networking-services
+  golang-github-containers-common golang-github-containers-image
+  gsettings-desktop-schemas libavahi-client3 libavahi-common-data
+  libavahi-common3 libavahi-glib1 libgpgme11 libostree-1-1 libproxy1v5
+  libsoup2.4-1 libsoup2.4-common session-migration uidmap
+Suggested packages:
+  containers-storage
+Recommended packages:
+  fuse-overlayfs crun | runc
+The following NEW packages will be installed:
+  buildah glib-networking glib-networking-common glib-networking-services
+  golang-github-containers-common golang-github-containers-image
+  gsettings-desktop-schemas libavahi-glib1 libgpgme11 libostree-1-1
+  libproxy1v5 libsoup2.4-1 libsoup2.4-common session-migration skopeo uidmap
+The following packages will be upgraded:
+  libavahi-client3 libavahi-common-data libavahi-common3
+3 upgraded, 16 newly installed, 0 to remove and 211 not upgraded.
+Need to get 12.3 MB of archives.
+After this operation, 39.8 MB of additional disk space will be used.
+Get:1 http://archive.ubuntu.com/ubuntu jammy-updates/universe amd64 uidmap amd64 1:4.8.1-2ubuntu2.2 [22.4 kB]
+Get:2 http://archive.ubuntu.com/ubuntu jammy/universe amd64 golang-github-containers-image all 5.16.0-3 [29.3 kB]
+Get:3 http://archive.ubuntu.com/ubuntu jammy/universe amd64 golang-github-containers-common all 0.44.4+ds1-1 [28.1 kB]
+Get:4 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libgpgme11 amd64 1.16.0-1.2ubuntu4.2 [136 kB]
+Get:5 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libavahi-client3 amd64 0.8-5ubuntu5.5 [28.1 kB]
+Get:6 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libavahi-common3 amd64 0.8-5ubuntu5.5 [23.9 kB]
+Get:7 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libavahi-common-data amd64 0.8-5ubuntu5.5 [24.0 kB]
+Get:8 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libavahi-glib1 amd64 0.8-5ubuntu5.5 [8302 B]
+Get:9 http://archive.ubuntu.com/ubuntu jammy/main amd64 libproxy1v5 amd64 0.4.17-2 [51.9 kB]
+Get:10 http://archive.ubuntu.com/ubuntu jammy/main amd64 glib-networking-common all 2.72.0-1 [3718 B]
+Get:11 http://archive.ubuntu.com/ubuntu jammy/main amd64 glib-networking-services amd64 2.72.0-1 [9982 B]
+Get:12 http://archive.ubuntu.com/ubuntu jammy/main amd64 session-migration amd64 0.3.6 [9774 B]
+Get:13 http://archive.ubuntu.com/ubuntu jammy/main amd64 gsettings-desktop-schemas all 42.0-1ubuntu1 [31.1 kB]
+Get:14 http://archive.ubuntu.com/ubuntu jammy/main amd64 glib-networking amd64 2.72.0-1 [69.8 kB]
+Get:15 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libsoup2.4-common all 2.74.2-3ubuntu0.10 [5284 B]
+Get:16 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libsoup2.4-1 amd64 2.74.2-3ubuntu0.10 [289 kB]
+Get:17 http://archive.ubuntu.com/ubuntu jammy/universe amd64 libostree-1-1 amd64 2022.2-3 [333 kB]
+Get:18 http://archive.ubuntu.com/ubuntu jammy/universe amd64 buildah amd64 1.23.1+ds1-2 [6094 kB]
+Get:19 http://archive.ubuntu.com/ubuntu jammy-updates/universe amd64 skopeo amd64 1.4.1+ds1-1ubuntu0.1 [5090 kB]
+debconf: delaying package configuration, since apt-utils is not installed
+Fetched 12.3 MB in 5s (2251 kB/s)
+Selecting previously unselected package uidmap.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 44752 files and directories currently installed.)
+Preparing to unpack .../00-uidmap_1%3a4.8.1-2ubuntu2.2_amd64.deb ...
+Unpacking uidmap (1:4.8.1-2ubuntu2.2) ...
+Selecting previously unselected package golang-github-containers-image.
+Preparing to unpack .../01-golang-github-containers-image_5.16.0-3_all.deb ...
+Unpacking golang-github-containers-image (5.16.0-3) ...
+Selecting previously unselected package golang-github-containers-common.
+Preparing to unpack .../02-golang-github-containers-common_0.44.4+ds1-1_all.deb ...
+Unpacking golang-github-containers-common (0.44.4+ds1-1) ...
+Selecting previously unselected package libgpgme11:amd64.
+Preparing to unpack .../03-libgpgme11_1.16.0-1.2ubuntu4.2_amd64.deb ...
+Unpacking libgpgme11:amd64 (1.16.0-1.2ubuntu4.2) ...
+Preparing to unpack .../04-libavahi-client3_0.8-5ubuntu5.5_amd64.deb ...
+Unpacking libavahi-client3:amd64 (0.8-5ubuntu5.5) over (0.8-5ubuntu5.2) ...
+Preparing to unpack .../05-libavahi-common3_0.8-5ubuntu5.5_amd64.deb ...
+Unpacking libavahi-common3:amd64 (0.8-5ubuntu5.5) over (0.8-5ubuntu5.2) ...
+Preparing to unpack .../06-libavahi-common-data_0.8-5ubuntu5.5_amd64.deb ...
+Unpacking libavahi-common-data:amd64 (0.8-5ubuntu5.5) over (0.8-5ubuntu5.2) ...
+Selecting previously unselected package libavahi-glib1:amd64.
+Preparing to unpack .../07-libavahi-glib1_0.8-5ubuntu5.5_amd64.deb ...
+Unpacking libavahi-glib1:amd64 (0.8-5ubuntu5.5) ...
+Selecting previously unselected package libproxy1v5:amd64.
+Preparing to unpack .../08-libproxy1v5_0.4.17-2_amd64.deb ...
+Unpacking libproxy1v5:amd64 (0.4.17-2) ...
+Selecting previously unselected package glib-networking-common.
+Preparing to unpack .../09-glib-networking-common_2.72.0-1_all.deb ...
+Unpacking glib-networking-common (2.72.0-1) ...
+Selecting previously unselected package glib-networking-services.
+Preparing to unpack .../10-glib-networking-services_2.72.0-1_amd64.deb ...
+Unpacking glib-networking-services (2.72.0-1) ...
+Selecting previously unselected package session-migration.
+Preparing to unpack .../11-session-migration_0.3.6_amd64.deb ...
+Unpacking session-migration (0.3.6) ...
+Selecting previously unselected package gsettings-desktop-schemas.
+Preparing to unpack .../12-gsettings-desktop-schemas_42.0-1ubuntu1_all.deb ...
+Unpacking gsettings-desktop-schemas (42.0-1ubuntu1) ...
+Selecting previously unselected package glib-networking:amd64.
+Preparing to unpack .../13-glib-networking_2.72.0-1_amd64.deb ...
+Unpacking glib-networking:amd64 (2.72.0-1) ...
+Selecting previously unselected package libsoup2.4-common.
+Preparing to unpack .../14-libsoup2.4-common_2.74.2-3ubuntu0.10_all.deb ...
+Unpacking libsoup2.4-common (2.74.2-3ubuntu0.10) ...
+Selecting previously unselected package libsoup2.4-1:amd64.
+Preparing to unpack .../15-libsoup2.4-1_2.74.2-3ubuntu0.10_amd64.deb ...
+Unpacking libsoup2.4-1:amd64 (2.74.2-3ubuntu0.10) ...
+Selecting previously unselected package libostree-1-1:amd64.
+Preparing to unpack .../16-libostree-1-1_2022.2-3_amd64.deb ...
+Unpacking libostree-1-1:amd64 (2022.2-3) ...
+Selecting previously unselected package buildah.
+Preparing to unpack .../17-buildah_1.23.1+ds1-2_amd64.deb ...
+Unpacking buildah (1.23.1+ds1-2) ...
+Selecting previously unselected package skopeo.
+Preparing to unpack .../18-skopeo_1.4.1+ds1-1ubuntu0.1_amd64.deb ...
+Unpacking skopeo (1.4.1+ds1-1ubuntu0.1) ...
+Setting up session-migration (0.3.6) ...
+Created symlink /etc/systemd/user/graphical-session-pre.target.wants/session-migration.service → /usr/lib/systemd/user/session-migration.service.
+Setting up libproxy1v5:amd64 (0.4.17-2) ...
+Setting up uidmap (1:4.8.1-2ubuntu2.2) ...
+Setting up libgpgme11:amd64 (1.16.0-1.2ubuntu4.2) ...
+Setting up golang-github-containers-image (5.16.0-3) ...
+Setting up libavahi-common-data:amd64 (0.8-5ubuntu5.5) ...
+Setting up libsoup2.4-common (2.74.2-3ubuntu0.10) ...
+Setting up golang-github-containers-common (0.44.4+ds1-1) ...
+Setting up glib-networking-common (2.72.0-1) ...
+Setting up gsettings-desktop-schemas (42.0-1ubuntu1) ...
+Setting up glib-networking-services (2.72.0-1) ...
+Setting up libavahi-common3:amd64 (0.8-5ubuntu5.5) ...
+Setting up skopeo (1.4.1+ds1-1ubuntu0.1) ...
+Setting up libavahi-glib1:amd64 (0.8-5ubuntu5.5) ...
+Setting up libavahi-client3:amd64 (0.8-5ubuntu5.5) ...
+Processing triggers for libglib2.0-0:amd64 (2.72.4-0ubuntu2.2) ...
+Processing triggers for libc-bin (2.35-0ubuntu3.4) ...
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-ml.so.1 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-ml.so.580.105.08 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libcudadebugger.so.580.105.08 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-pkcs11.so.535.274.02 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-pkcs11-openssl3.so.535.274.02 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libcudadebugger.so.535.274.02 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libcuda.so.1 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-allocator.so.535.274.02 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libcuda.so.535.274.02 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-allocator.so.580.105.08 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-nvvm.so.4 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-opencl.so.1 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-nvvm.so.580.105.08 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-cfg.so.1 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-gpucomp.so.580.105.08 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-ptxjitcompiler.so.1 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libcuda.so.580.105.08 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-opencl.so.580.105.08 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libcuda.so is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-cfg.so.535.274.02 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libcudadebugger.so.1 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-ptxjitcompiler.so.580.105.08 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-opencl.so.535.274.02 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-pkcs11-openssl3.so.580.105.08 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-ml.so.535.274.02 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-pkcs11.so.580.105.08 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-cfg.so.580.105.08 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-allocator.so.1 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-ptxjitcompiler.so.535.274.02 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-nvvm.so.535.274.02 is empty, not checked.
+Setting up glib-networking:amd64 (2.72.0-1) ...
+Setting up libsoup2.4-1:amd64 (2.74.2-3ubuntu0.10) ...
+Setting up libostree-1-1:amd64 (2022.2-3) ...
+Setting up buildah (1.23.1+ds1-2) ...
+Processing triggers for libc-bin (2.35-0ubuntu3.4) ...
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-ml.so.1 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-ml.so.580.105.08 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libcudadebugger.so.580.105.08 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-pkcs11.so.535.274.02 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-pkcs11-openssl3.so.535.274.02 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libcudadebugger.so.535.274.02 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libcuda.so.1 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-allocator.so.535.274.02 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libcuda.so.535.274.02 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-allocator.so.580.105.08 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-nvvm.so.4 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-opencl.so.1 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-nvvm.so.580.105.08 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-cfg.so.1 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-gpucomp.so.580.105.08 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-ptxjitcompiler.so.1 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libcuda.so.580.105.08 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-opencl.so.580.105.08 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libcuda.so is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-cfg.so.535.274.02 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libcudadebugger.so.1 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-ptxjitcompiler.so.580.105.08 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-opencl.so.535.274.02 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-pkcs11-openssl3.so.580.105.08 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-ml.so.535.274.02 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-pkcs11.so.580.105.08 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-cfg.so.580.105.08 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-allocator.so.1 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-ptxjitcompiler.so.535.274.02 is empty, not checked.
+/sbin/ldconfig.real: File /lib/x86_64-linux-gnu/libnvidia-nvvm.so.535.274.02 is empty, not checked.

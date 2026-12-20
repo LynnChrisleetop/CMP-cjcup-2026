@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "tool": {
+    "name": "prepare_target.py",
+    "version": "1.0.0",
+    "sha256": "9945679b9930b6a20f9bb3d09085ac887d98f6ebf13ab00fcaaafa9b09c41d31",
+    "python": "3.10.6",
+    "biopython": "1.87"
+  },
+  "created_at": "2026-11-11T02:28:19.361585+00:00",
+  "target_id": "TNFA",
+  "competition": "poreva-open-2026",
+  "species": "human",
+  "config_filename": "TNFA_human.json",
+  "config_sha256": "2e7b209de03d929af7c738dc3b53bfc4b0827982c6fce2103df9a8f20168c781",
+  "input_paths_relative_to": "config directory",
+  "inputs": [
+    {
+      "role": "target_fasta",
+      "path_relative_to_config": "../../targets/TNFA/official_human.fasta",
+      "sha256": "dad2bb620abe9122be4e67def3a26b40c4ca7048281ab88d510654aae542ef4d",
+      "bytes": 266
+    },
+    {
+      "role": "uniprot_json",
+      "path_relative_to_config": "../../targets/TNFA/raw/2026-11-03/P01375.json",
+      "sha256": "d2f10fbfec4c92fa45eb5f71c479069fcaa05d4cce176e6c9f87c8a9ce428011",
+      "bytes": 125221
+    },
+    {
+      "role": "structure_cif",
+      "path_relative_to_config": "../../targets/TNFA/raw/2026-11-03/1TNF.cif",
+      "sha256": "c86bc5041124d7cdcc0585ded990b489ef603b0f0d2b6dbb45a0f76856594ba5",
+      "bytes": 383234
+    },
+    {
+      "role": "structure_cif",
+      "path_relative_to_config": "../../targets/TNFA/raw/2026-11-03/1TNF-assembly1.cif",
+      "sha256": "f8f250e881a53bd0320f5c271e6d9c6fd8188eee1a0b359fee756ef149fad8bd",
+      "bytes": 367506
+    }
+  ],
+  "outputs": [
+    {
+      "path_relative_to_output": "1TNF.residue_map.tsv",
+      "bytes": 34688,
+      "sha256": "8d33ab3591c147b06192114293d286e3d960a2fd466d397de2d6cd5ca37db3d0"
+    },
+    {
+      "path_relative_to_output": "1TNF.summary.json",
+      "bytes": 16190,
+      "sha256": "78b42e1192b78c8d73aaae9944347c8d883007cb9a353d9c1975469a1caacf8f"
+    },
+    {
+      "path_relative_to_output": "1TNF.target_observed.cif",
+      "bytes": 299053,
+      "sha256": "b62e4223e2cb3ed5beb952bd7ce34758bc9c36c0cb45cc0495a5c9cef0b56344"
+    },
+    {
+      "path_relative_to_output": "1TNF_assembly.residue_map.tsv",
+      "bytes": 38927,
+      "sha256": "045fc51cfda54565d098e01df4b22bcbc659e8de3a13bd2e4059530380e51e24"
+    },
+    {
+      "path_relative_to_output": "1TNF_assembly.summary.json",
+      "bytes": 8715,
+      "sha256": "97eafa004fe4692f2399ddf5629b0cc9d5144d41905ffa7e211a63aaaa4d4550"
+    },
+    {
+      "path_relative_to_output": "1TNF_assembly.target_observed.cif",
+      "bytes": 334715,
+      "sha256": "5210278a4b50a33e281dcb8133e2f3db5f3a18ada7b32a2e32fa8c721b576936"
+    },
+    {
+      "path_relative_to_output": "README.md",
+      "bytes": 2156,
+      "sha256": "a315eca0df96c2b631009682a982cf8796eb7675617d8213200c315e68d36a95"
+    },
+    {
+      "path_relative_to_output": "sequence_review.json",
+      "bytes": 3037,
+      "sha256": "4b63f8d4f7f8b748d008443194c42bae3e088d0481755b30236e563cd963bac1"
+    }
+  ],
+  "sequence_exact_slice_match": true,
+  "structure_count": 2,
+  "accepted_target_chain_count": 6,
+  "all_structures_have_a_target_chain": true,
+  "status": "reference_pack_prepared_for_review",
+  "limitations": [
+    "No missing-coordinate reconstruction or sequence mutation repair",
+    "No GPU design, folding, or scoring",
+    "No experimental biological-function claim",
+    "Biological assembly transformations are not applied by this tool",
+    "Generated mmCIF is a coordinate-only target subset; keep raw complete source and residue_map.tsv together"
+  ]
+}

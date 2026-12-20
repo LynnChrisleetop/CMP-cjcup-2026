@@ -1,0 +1,68 @@
+{
+  "checked_at_utc": "2026-11-16T14:40:48.708239+00:00",
+  "gpu": {
+    "exit_code": 0,
+    "stdout": "name, utilization.gpu [%], memory.used [MiB], memory.total [MiB]\nNVIDIA A100-SXM4-80GB, 0 %, 37922 MiB, 81920 MiB\n",
+    "stderr": ""
+  },
+  "gpu_processes": {
+    "exit_code": 0,
+    "stdout": "pid, process_name, used_gpu_memory [MiB]\n3177520, [Not Found], 508 MiB\n800835, [Not Found], 37396 MiB\n",
+    "stderr": ""
+  },
+  "gpu-highest-precision-results.json": {
+    "poreva-runtime": {
+      "exit_code": 0,
+      "stdout": "error 3.814697265625e-06\n{\"devices\": [\"cuda:0\"], \"shape\": [64, 64], \"seconds\": 0.571941215544939, \"max_abs_error\": 3.814697265625e-06}\n",
+      "stderr": ""
+    },
+    "changjiang": {
+      "exit_code": 0,
+      "stdout": "error 3.814697265625e-06\n{\"devices\": [\"cuda:0\"], \"shape\": [64, 64], \"seconds\": 0.8043674975633621, \"max_abs_error\": 3.814697265625e-06}\n",
+      "stderr": ""
+    }
+  },
+  "certificate-fix-results.json": {
+    "poreva-runtime": {
+      "exit_code": 0,
+      "stdout": "{\"certificates\": {\"x509\": 118, \"crl\": 0, \"x509_ca\": 118}, \"cafile\": \"/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/bindcraft-env/ssl/cacert.pem\"}\n",
+      "stderr": ""
+    },
+    "poreva-cpu": {
+      "exit_code": 0,
+      "stdout": "{\"certificates\": {\"x509\": 118, \"crl\": 0, \"x509_ca\": 118}, \"cafile\": \"/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/poreva-cpu-cache/bindcraft-cpu/ssl/cacert.pem\"}\n",
+      "stderr": ""
+    },
+    "changjiang": {
+      "exit_code": 0,
+      "stdout": "{\"certificates\": {\"x509\": 118, \"crl\": 0, \"x509_ca\": 118}, \"cafile\": \"/pyg-vepfs/public/qlw/bohrium-competitions-20261116/root/.cache/changjiang-cup-2026/bindcraft-env/ssl/cacert.pem\"}\n",
+      "stderr": ""
+    }
+  },
+  "activation-results.json": {
+    "created": [
+      "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/poreva-cpu-cache/bindcraft-cpu/bin/activate",
+      "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/poreva-cpu-cache/bindcraft-cpu/bin/deactivate",
+      "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/root/.cache/changjiang-cup-2026/bindcraft-env/bin/activate",
+      "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/root/.cache/changjiang-cup-2026/bindcraft-env/bin/deactivate"
+    ],
+    "results": {
+      "poreva-runtime": {
+        "exit_code": 0,
+        "stdout": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/bindcraft-env/bin/python\n/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/bindcraft-env\n",
+        "stderr": ""
+      },
+      "poreva-cpu": {
+        "exit_code": 0,
+        "stdout": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/poreva-cpu-cache/bindcraft-cpu/bin/python\n/pyg-vepfs/public/qlw/bohrium-competitions-20261116/opt/poreva-cpu-cache/bindcraft-cpu\n",
+        "stderr": ""
+      },
+      "changjiang": {
+        "exit_code": 0,
+        "stdout": "/pyg-vepfs/public/qlw/bohrium-competitions-20261116/root/.cache/changjiang-cup-2026/bindcraft-env/bin/python\n/pyg-vepfs/public/qlw/bohrium-competitions-20261116/root/.cache/changjiang-cup-2026/bindcraft-env\n",
+        "stderr": ""
+      }
+    },
+    "absolute_pth_entries": []
+  }
+}

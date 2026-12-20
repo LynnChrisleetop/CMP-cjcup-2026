@@ -1,0 +1,18 @@
+PFSCheckReady: all inputs verified (2026-11-10T14:09:11Z)
+DESIGN_TEST_START
+GPU 0: NVIDIA A100-SXM4-80GB (UUID: GPU-ce689a61-0cac-da38-745c-416182b97d30)
+PDB True BC True
+
+# conda environments:
+#
+# * -> active
+# + -> frozen
+base                     /root/miniconda3
+
+
+TRY /root/miniconda3/bin/python 1 Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import pandas, numpy; print('deps-ok')
+    ^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'pandas'
+NO_PANDAS_PYTHON

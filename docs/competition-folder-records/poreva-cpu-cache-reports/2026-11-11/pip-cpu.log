@@ -1,0 +1,141 @@
+Fatal Python error: init_import_site: Failed to import the site module
+Python runtime state: initialized
+Traceback (most recent call last):
+  File "/personal/DPcompetition/poreva-open-2026/vendor/envs/bindcraft-cpu/lib/python3.10/site.py", line 73, in <module>
+    import os
+  File "/personal/DPcompetition/poreva-open-2026/vendor/envs/bindcraft-cpu/lib/python3.10/os.py", line 27, in <module>
+    import stat as st
+ModuleNotFoundError: No module named 'stat'
+Looking in indexes: https://pypi.tuna.tsinghua.edu.cn/simple
+Collecting numpy<2
+  Downloading numpy-1.26.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (18.2 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 18.2/18.2 MB 7.0 MB/s  0:00:02
+Collecting pandas
+  Using cached pandas-2.3.3-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (12.8 MB)
+Collecting scipy
+  Downloading scipy-1.15.3-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (37.7 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 37.7/37.7 MB 6.0 MB/s  0:00:06
+Collecting matplotlib
+  Using cached matplotlib-3.10.9-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (8.8 MB)
+Collecting biopython
+  Downloading biopython-1.88-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (3.2 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.2/3.2 MB 5.5 MB/s  0:00:00
+Collecting seaborn
+  Using cached seaborn-0.13.2-py3-none-any.whl (294 kB)
+Collecting tqdm
+  Downloading tqdm-4.70.1-py3-none-any.whl (80 kB)
+Collecting fsspec
+  Downloading fsspec-2026.9.0-py3-none-any.whl (221 kB)
+Collecting py3dmol
+  Using cached py3dmol-2.5.5-py2.py3-none-any.whl (7.2 kB)
+Collecting jax==0.4.35 (from jax[cpu]==0.4.35)
+  Downloading jax-0.4.35-py3-none-any.whl (2.2 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.2/2.2 MB 4.6 MB/s  0:00:00
+Collecting flax==0.9.0
+  Downloading flax-0.9.0-py3-none-any.whl (780 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 780.7/780.7 kB 5.4 MB/s  0:00:00
+Collecting optax==0.2.4
+  Downloading optax-0.2.4-py3-none-any.whl (319 kB)
+Collecting chex==0.1.88
+  Downloading chex-0.1.88-py3-none-any.whl (99 kB)
+Collecting orbax-checkpoint==0.10.3
+  Downloading orbax_checkpoint-0.10.3-py3-none-any.whl (359 kB)
+Collecting dm-haiku
+  Downloading dm_haiku-0.0.17-py3-none-any.whl (377 kB)
+Collecting dm-tree
+  Downloading dm_tree-0.1.10-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (183 kB)
+Collecting joblib
+  Downloading joblib-1.6.0-py3-none-any.whl (306 kB)
+Collecting ml-collections
+  Downloading ml_collections-1.1.0-py3-none-any.whl (76 kB)
+Collecting immutabledict
+  Downloading immutabledict-4.3.1-py3-none-any.whl (5.0 kB)
+Collecting jaxlib<=0.4.35,>=0.4.34 (from jax==0.4.35->jax[cpu]==0.4.35)
+  Downloading jaxlib-0.4.35-cp310-cp310-manylinux2014_x86_64.whl (87.3 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 87.3/87.3 MB 257.7 kB/s  0:03:41
+Collecting ml-dtypes>=0.4.0 (from jax==0.4.35->jax[cpu]==0.4.35)
+  Downloading ml_dtypes-0.6.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (412 kB)
+Collecting opt-einsum (from jax==0.4.35->jax[cpu]==0.4.35)
+  Downloading opt_einsum-3.4.0-py3-none-any.whl (71 kB)
+Collecting msgpack (from flax==0.9.0)
+  Downloading msgpack-1.2.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (461 kB)
+Collecting tensorstore (from flax==0.9.0)
+  Downloading tensorstore-0.1.78-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (20.0 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 20.0/20.0 MB 229.6 kB/s  0:01:25
+Collecting rich>=11.1 (from flax==0.9.0)
+  Downloading rich-15.0.0-py3-none-any.whl (310 kB)
+Collecting typing-extensions>=4.2 (from flax==0.9.0)
+  Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Collecting PyYAML>=5.4.1 (from flax==0.9.0)
+  Using cached pyyaml-6.0.3-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (770 kB)
+Collecting absl-py>=0.7.1 (from optax==0.2.4)
+  Downloading absl_py-2.5.1-py3-none-any.whl (137 kB)
+Collecting etils[epy] (from optax==0.2.4)
+  Downloading etils-1.13.0-py3-none-any.whl (170 kB)
+Collecting toolz>=0.9.0 (from chex==0.1.88)
+  Downloading toolz-1.2.0-py3-none-any.whl (60 kB)
+Collecting nest_asyncio (from orbax-checkpoint==0.10.3)
+  Downloading nest_asyncio-1.6.0-py3-none-any.whl (5.2 kB)
+Collecting protobuf (from orbax-checkpoint==0.10.3)
+  Downloading protobuf-7.36.2-cp310-abi3-manylinux2014_x86_64.whl (343 kB)
+Collecting humanize (from orbax-checkpoint==0.10.3)
+  Downloading humanize-4.16.0-py3-none-any.whl (137 kB)
+Collecting simplejson>=3.16.0 (from orbax-checkpoint==0.10.3)
+  Downloading simplejson-4.3.0-cp310-cp310-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (191 kB)
+Collecting python-dateutil>=2.8.2 (from pandas)
+  Downloading python_dateutil-3.0.0-py2.py3-none-any.whl (94 kB)
+Collecting pytz>=2020.1 (from pandas)
+  Downloading pytz-2026.6-py2.py3-none-any.whl (506 kB)
+Collecting tzdata>=2022.7 (from pandas)
+  Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Collecting contourpy>=1.0.1 (from matplotlib)
+  Using cached contourpy-1.3.2-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (325 kB)
+Collecting cycler>=0.10 (from matplotlib)
+  Using cached cycler-0.12.1-py3-none-any.whl (8.3 kB)
+Collecting fonttools>=4.22.0 (from matplotlib)
+  Downloading fonttools-4.65.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (5.3 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.3/5.3 MB 233.4 kB/s  0:00:22
+Collecting kiwisolver>=1.3.1 (from matplotlib)
+  Downloading kiwisolver-1.5.1-cp310-cp310-manylinux_2_12_x86_64.manylinux2010_x86_64.whl (1.6 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.6/1.6 MB 217.6 kB/s  0:00:07
+Requirement already satisfied: packaging>=20.0 in ./vendor/envs/bindcraft-cpu/lib/python3.10/site-packages (from matplotlib) (26.3)
+Collecting pillow>=8 (from matplotlib)
+  Downloading pillow-12.3.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (6.9 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.9/6.9 MB 267.5 kB/s  0:00:25
+Collecting pyparsing>=3 (from matplotlib)
+  Downloading pyparsing-3.3.3-py3-none-any.whl (126 kB)
+Collecting jmp>=0.0.2 (from dm-haiku)
+  Downloading jmp-0.0.4-py3-none-any.whl (18 kB)
+Collecting tabulate>=0.8.9 (from dm-haiku)
+  Downloading tabulate-0.10.0-py3-none-any.whl (39 kB)
+Collecting attrs>=18.2.0 (from dm-tree)
+  Downloading attrs-26.1.0-py3-none-any.whl (67 kB)
+Collecting wrapt>=1.11.2 (from dm-tree)
+  Downloading wrapt-2.5.2-cp310-cp310-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (231 kB)
+Collecting cloudpickle>=3.0 (from joblib)
+  Downloading cloudpickle-3.1.2-py3-none-any.whl (22 kB)
+INFO: pip is looking at multiple versions of ml-dtypes to determine which version is compatible with other requirements. This could take a while.
+Collecting ml-dtypes>=0.4.0 (from jax==0.4.35->jax[cpu]==0.4.35)
+  Downloading ml_dtypes-0.5.4-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (5.0 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.0/5.0 MB 292.4 kB/s  0:00:17
+Collecting six>=1.6 (from python-dateutil>=2.8.2->pandas)
+  Downloading six-1.17.0-py2.py3-none-any.whl (11 kB)
+Collecting markdown-it-py>=2.2.0 (from rich>=11.1->flax==0.9.0)
+  Downloading markdown_it_py-4.3.0-py3-none-any.whl (96 kB)
+Collecting pygments<3.0.0,>=2.13.0 (from rich>=11.1->flax==0.9.0)
+  Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 214.9 kB/s  0:00:05
+Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich>=11.1->flax==0.9.0)
+  Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+Collecting importlib_resources (from etils[epath,epy]->orbax-checkpoint==0.10.3)
+  Downloading importlib_resources-7.1.0-py3-none-any.whl (37 kB)
+Collecting zipp (from etils[epath,epy]->orbax-checkpoint==0.10.3)
+  Downloading zipp-4.1.2-py3-none-any.whl (10 kB)
+Installing collected packages: pytz, py3dmol, zipp, wrapt, tzdata, typing-extensions, tqdm, toolz, tabulate, six, simplejson, PyYAML, pyparsing, pygments, protobuf, pillow, opt-einsum, numpy, nest_asyncio, msgpack, mdurl, kiwisolver, importlib_resources, immutabledict, humanize, fsspec, fonttools, etils, cycler, cloudpickle, attrs, absl-py, scipy, python-dateutil, ml-dtypes, ml-collections, markdown-it-py, joblib, jmp, dm-tree, contourpy, biopython, tensorstore, rich, pandas, matplotlib, jaxlib, dm-haiku, seaborn, jax, orbax-checkpoint, chex, optax, flax
+
+Successfully installed PyYAML-6.0.3 absl-py-2.5.1 attrs-26.1.0 biopython-1.88 chex-0.1.88 cloudpickle-3.1.2 contourpy-1.3.2 cycler-0.12.1 dm-haiku-0.0.17 dm-tree-0.1.10 etils-1.13.0 flax-0.9.0 fonttools-4.65.0 fsspec-2026.9.0 humanize-4.16.0 immutabledict-4.3.1 importlib_resources-7.1.0 jax-0.4.35 jaxlib-0.4.35 jmp-0.0.4 joblib-1.6.0 kiwisolver-1.5.1 markdown-it-py-4.3.0 matplotlib-3.10.9 mdurl-0.1.2 ml-collections-1.1.0 ml-dtypes-0.5.4 msgpack-1.2.4 nest_asyncio-1.6.0 numpy-1.26.4 opt-einsum-3.4.0 optax-0.2.4 orbax-checkpoint-0.10.3 pandas-2.3.3 pillow-12.3.0 protobuf-7.36.2 py3dmol-2.5.5 pygments-2.21.0 pyparsing-3.3.3 python-dateutil-3.0.0 pytz-2026.6 rich-15.0.0 scipy-1.15.3 seaborn-0.13.2 simplejson-4.3.0 six-1.17.0 tabulate-0.10.0 tensorstore-0.1.78 toolz-1.2.0 tqdm-4.70.1 typing-extensions-4.16.0 tzdata-2026.6 wrapt-2.5.2 zipp-4.1.2
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+Looking in indexes: https://pypi.tuna.tsinghua.edu.cn/simple
+Looking in links: https://west.rosettacommons.org/pyrosetta/quarterly/release.cxx11thread.serialization
+Collecting pyrosetta
+  Downloading pyrosetta-2026.29%2Breleasequarterly.80a0635615-cp310-cp310-linux_x86_64.whl (1667.1 MB)

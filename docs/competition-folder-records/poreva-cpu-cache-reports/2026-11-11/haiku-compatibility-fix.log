@@ -1,0 +1,14 @@
+Looking in indexes: https://pypi.tuna.tsinghua.edu.cn/simple
+Collecting dm-haiku==0.0.13
+  Downloading dm_haiku-0.0.13-py3-none-any.whl (373 kB)
+Requirement already satisfied: absl-py>=0.7.1 in /opt/poreva-cpu-cache/bindcraft-cpu/lib/python3.10/site-packages (from dm-haiku==0.0.13) (2.5.1)
+Requirement already satisfied: jmp>=0.0.2 in /opt/poreva-cpu-cache/bindcraft-cpu/lib/python3.10/site-packages (from dm-haiku==0.0.13) (0.0.4)
+Requirement already satisfied: numpy>=1.18.0 in /opt/poreva-cpu-cache/bindcraft-cpu/lib/python3.10/site-packages (from dm-haiku==0.0.13) (1.26.4)
+Requirement already satisfied: tabulate>=0.8.9 in /opt/poreva-cpu-cache/bindcraft-cpu/lib/python3.10/site-packages (from dm-haiku==0.0.13) (0.10.0)
+Installing collected packages: dm-haiku
+  Attempting uninstall: dm-haiku
+    Found existing installation: dm-haiku 0.0.17
+    Uninstalling dm-haiku-0.0.17:
+      Successfully uninstalled dm-haiku-0.0.17
+Successfully installed dm-haiku-0.0.13
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.

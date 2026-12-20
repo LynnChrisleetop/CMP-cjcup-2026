@@ -1,0 +1,38 @@
+{
+  "poreva-runtime": {
+    "cpu_probe": {
+      "exit_code": 0,
+      "stdout": "{\"numpy\": {\"version\": \"1.26.4\", \"sum\": 45.0}, \"scipy\": {\"version\": \"1.15.3\"}, \"pandas\": {\"version\": \"2.3.3\"}, \"jax\": {\"version\": \"0.4.35\", \"devices\": [\"TFRT_CPU_0\"], \"sum\": 45.0}, \"torch\": {\"error\": \"No module named 'torch'\"}}\n",
+      "stderr": ""
+    },
+    "pip_check": {
+      "exit_code": 0,
+      "stdout": "No broken requirements found.\n",
+      "stderr": ""
+    }
+  },
+  "poreva-cpu": {
+    "cpu_probe": {
+      "exit_code": 0,
+      "stdout": "{\"numpy\": {\"version\": \"1.26.4\", \"sum\": 45.0}, \"scipy\": {\"version\": \"1.15.3\"}, \"pandas\": {\"version\": \"2.3.3\"}, \"jax\": {\"version\": \"0.4.35\", \"devices\": [\"TFRT_CPU_0\"], \"sum\": 45.0}, \"torch\": {\"error\": \"No module named 'torch'\"}}\n",
+      "stderr": ""
+    },
+    "pip_check": {
+      "exit_code": 0,
+      "stdout": "No broken requirements found.\n",
+      "stderr": ""
+    }
+  },
+  "changjiang": {
+    "cpu_probe": {
+      "exit_code": 0,
+      "stdout": "{\"numpy\": {\"version\": \"1.26.4\", \"sum\": 45.0}, \"scipy\": {\"version\": \"1.15.2\"}, \"pandas\": {\"version\": \"2.3.3\"}, \"jax\": {\"version\": \"0.6.0\", \"devices\": [\"TFRT_CPU_0\"], \"sum\": 45.0}, \"torch\": {\"error\": \"No module named 'torch'\"}}\n",
+      "stderr": ""
+    },
+    "pip_check": {
+      "exit_code": 0,
+      "stdout": "No broken requirements found.\n",
+      "stderr": ""
+    }
+  }
+}
